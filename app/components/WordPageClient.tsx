@@ -1172,7 +1172,7 @@ const grammarTags = useMemo<GrammarTagsBySense>(() => {
   }, [dictionary])
 
   return (
-    <div className={noCard ? 'bg-white' : 'min-h-screen bg-[#f8fafc]'}>
+    <div className={noCard ? 'bg-white' : 'min-h-screen bg-[#f8fafc] pb-12 md:pb-16'}>
     {/* SP top bar — 戻る + 検索バー + 共有 (Figma xe5UwVx38JWu5doqwXczQu / 2897:6526 準拠)
         外側の sticky 帯は幅 100% (ロゴ Header と同じ)、中身だけ max-w-[600px] mx-auto。 */}
     {dictionary && (
