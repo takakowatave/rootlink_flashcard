@@ -8,6 +8,8 @@
  *
  * 入力: posts/schedule.json
  *   [{ "word": "avocado", "postAt": "2026-08-17T20:00:00+09:00", "text": "..." }, ...]
+ *   ブログ記事など単語カード以外の画像を付けるときは "imageUrl" を指定する（word より優先）
+ *   [{ "slug": "tract", "imageUrl": "https://www.rootlink.app/blog/tract/cover.png", "postAt": "...", "text": "..." }]
  *
  * 出力: 投稿成功したエントリに postedAt と tweetId を追記して同ファイルを更新。
  *
@@ -51,8 +53,20 @@ async function fetchCardImage(word) {
   return buf
 }
 
+async function fetchImageUrl(url) {
+  const res = await fetch(url, { cache: 'no-store' })
+  if (!res.ok) throw new Error(`fetch image failed: HTTP ${res.status} (${url})`)
+  const type = res.headers.get('content-type') ?? ''
+  if (!type.startsWith('image/')) throw new Error(`not an image: ${type} (${url})`)
+  return Buffer.from(await res.arrayBuffer())
+}
+
+function entryLabel(entry) {
+  return entry.word ?? entry.slug ?? entry.imageUrl
+}
+
 async function postEntry(client, entry) {
-  const img = await fetchCardImage(entry.word)
+  const img = entry.imageUrl ? await fetchImageUrl(entry.imageUrl) : await fetchCardImage(entry.word)
   const mediaId = await client.v1.uploadMedia(img, { mimeType: 'image/png' })
   const { data } = await client.v2.tweet({
     text: entry.text,
@@ -73,7 +87,7 @@ async function main() {
     return
   }
 
-  console.log(`Due entries (${due.length}): ${due.map((e) => e.word).join(', ')}`)
+  console.log(`Due entries (${due.length}): ${due.map(entryLabel).join(', ')}`)
 
   if (DRY_RUN) {
     console.log('--dry-run: not posting.')
@@ -91,14 +105,14 @@ async function main() {
   let changed = false
   for (const entry of due) {
     try {
-      console.log(`Posting: ${entry.word}`)
+      console.log(`Posting: ${entryLabel(entry)}`)
       const tweetId = await postEntry(client, entry)
       entry.postedAt = new Date().toISOString()
       entry.tweetId = tweetId
       changed = true
       console.log(`  ✓ tweetId=${tweetId}`)
     } catch (err) {
-      console.error(`  ✗ ${entry.word}: ${err.message}`)
+      console.error(`  ✗ ${entryLabel(entry)}: ${err.message}`)
     }
   }
 

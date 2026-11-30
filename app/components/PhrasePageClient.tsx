@@ -200,7 +200,7 @@ export default function PhrasePageClient({ card, containingDecks, linkableCompon
   const usEquivalent = card.locale === 'en-GB' ? (card.us_equivalent ?? null) : null
 
   return (
-    <div className={embedded ? 'bg-surface' : 'bg-surface min-h-screen'}>
+    <div className={embedded ? 'bg-surface' : 'bg-surface min-h-screen pb-12 md:pb-16'}>
       {showSignupModal && <SignupRequiredModal onClose={() => setShowSignupModal(false)} />}
       <CardShell>
         {/* タイトル + 再生 + ブックマーク */}
