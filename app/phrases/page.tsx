@@ -9,7 +9,7 @@ import type { DisplayLocale } from '@/types/DisplayLocale'
 import { detectDisplayLocale } from '@/lib/displayLocale'
 import PhraseCard, { type PhraseCardData } from '@/components/PhraseCard'
 import { useTtsAudio } from '@/lib/useTtsAudio'
-import { buildPhraseSpanRegex } from '@/lib/phraseDisplay'
+import { findPhraseSpan } from '@/lib/phraseDisplay'
 import { jaHighlightMatches } from '@/lib/jaHighlight'
 
 type PhraseCardRow = PhraseCardData & {
@@ -170,11 +170,11 @@ function PhrasesPageInner() {
   // 要修正: ハイライトが失敗するカード。英例文に phrase 本体がマッチしない、
   // または meaning_ja の候補が example_ja に出てこないケース。gate 合格済み (skip_reason=null) のみ対象。
   const highlightFailCards = keptCards.filter(c => {
-    const enFail = !!c.example_en && !new RegExp(buildPhraseSpanRegex(c.phrase), 'gi').test(c.example_en)
+    const enFail = !!c.example_en && !findPhraseSpan(c.phrase, c.example_en)
     const jaFail = !!c.meaning_ja && !!c.example_ja && jaHighlightMatches(c.meaning_ja, c.example_ja).length === 0
     return enFail || jaFail
   }).map(c => {
-    const enFail = !!c.example_en && !new RegExp(buildPhraseSpanRegex(c.phrase), 'gi').test(c.example_en)
+    const enFail = !!c.example_en && !findPhraseSpan(c.phrase, c.example_en)
     const jaFail = !!c.meaning_ja && !!c.example_ja && jaHighlightMatches(c.meaning_ja, c.example_ja).length === 0
     return { card: c, enFail, jaFail }
   })

@@ -21,7 +21,7 @@ type Props = {
   tutorialPinAttr?: boolean
   // フレーズ用: 例文中の強調語（複数）と解説
   highlights?: string[] | null
-  // 熟語の見出し語。渡すと buildPhraseSpanRegex で example を活用対応で連続ハイライト。
+  // 熟語の見出し語。渡すと findPhraseSpan で example を活用対応で連続ハイライト。
   phrase?: string | null
   explanation?: string | null
   usEquivalent?: string | null

@@ -3,7 +3,7 @@
 import { HiSpeakerWave } from 'react-icons/hi2'
 import type { DisplayLocale } from '@/types/DisplayLocale'
 import HighlightedText from '@/components/blog/HighlightedText'
-import { buildPhraseSpanRegex } from '@/lib/phraseDisplay'
+import { splitByPhrase } from '@/lib/phraseDisplay'
 import { jaHighlightMatches } from '@/lib/jaHighlight'
 
 type Props = {
@@ -14,7 +14,7 @@ type Props = {
   isLoading?: boolean
   // 例文の中で強調する表現 (単純一致版)。phrase を使う場合は不要。
   highlights?: string[] | null
-  // 熟語の見出し語。渡すと buildPhraseSpanRegex で活用・冠詞揺らぎ・連続スパンを吸収して
+  // 熟語の見出し語。渡すと findPhraseSpan で活用・冠詞揺らぎ・挿入語を吸収して
   // example 側をハイライトする。
   phrase?: string | null
   // meaning_ja。渡すと jaHighlightMatches で translation 側もハイライトする。
@@ -26,13 +26,8 @@ function escapeRe(s: string): string {
 }
 
 function renderExampleWithPhrase(text: string, phrase: string): React.ReactNode {
-  const pat = buildPhraseSpanRegex(phrase)
-  const re = new RegExp(`(${pat})`, 'gi')
-  const parts = text.split(re)
-  const match = new RegExp(`^(?:${pat})$`, 'i')
-  return parts.map((p, i) => match.test(p)
-    ? <span key={i} className="font-bold text-primary">{p}</span>
-    : <span key={i}>{p}</span>)
+  const [before, hit, after] = splitByPhrase(phrase, text)
+  return <>{before}{hit && <span className="font-bold text-primary">{hit}</span>}{after}</>
 }
 
 function renderTranslationWithMeaning(ja: string, meaning: string): React.ReactNode {
