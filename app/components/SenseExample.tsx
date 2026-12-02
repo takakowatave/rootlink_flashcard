@@ -4,7 +4,7 @@ import { HiSpeakerWave } from 'react-icons/hi2'
 import type { DisplayLocale } from '@/types/DisplayLocale'
 import HighlightedText from '@/components/blog/HighlightedText'
 import { splitByPhrase } from '@/lib/phraseDisplay'
-import { jaHighlightMatches } from '@/lib/jaHighlight'
+import { splitJaHighlight } from '@/lib/jaHighlight'
 
 type Props = {
   example: string | null | undefined
@@ -17,12 +17,8 @@ type Props = {
   // 熟語の見出し語。渡すと findPhraseSpan で活用・冠詞揺らぎ・挿入語を吸収して
   // example 側をハイライトする。
   phrase?: string | null
-  // meaning_ja。渡すと jaHighlightMatches で translation 側もハイライトする。
+  // meaning_ja。渡すと splitJaHighlight で translation 側もハイライトする。
   meaning?: string | null
-}
-
-function escapeRe(s: string): string {
-  return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 }
 
 function renderExampleWithPhrase(text: string, phrase: string): React.ReactNode {
@@ -31,13 +27,9 @@ function renderExampleWithPhrase(text: string, phrase: string): React.ReactNode 
 }
 
 function renderTranslationWithMeaning(ja: string, meaning: string): React.ReactNode {
-  const matches = jaHighlightMatches(meaning, ja)
-  if (matches.length === 0) return ja
-  const re = new RegExp(`(${matches.map(escapeRe).join('|')})`, 'g')
-  const matchSet = new Set(matches)
-  return ja.split(re).map((p, i) => matchSet.has(p)
-    ? <span key={i} className="font-bold text-primary">{p}</span>
-    : <span key={i}>{p}</span>)
+  return splitJaHighlight(meaning, ja).map(([t, hit], i) => hit
+    ? <span key={i} className="font-bold text-primary">{t}</span>
+    : <span key={i}>{t}</span>)
 }
 
 export default function SenseExample({ example, translation, displayLocale, onPlay, isLoading, highlights, phrase, meaning }: Props) {

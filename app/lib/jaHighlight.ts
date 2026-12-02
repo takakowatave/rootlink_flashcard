@@ -89,3 +89,121 @@ export function jaHighlightMatches(meaning: string, ja: string): string[] {
 
   return candidates.filter(c => ja.includes(c))
 }
+
+// ─── 和訳中の強調範囲 ─────────────────────────────────────────────────────────
+// jaHighlightMatches の候補をそのまま光らせると、「【役】に【立つ】」「【急】いで」「や【めさせ】た」
+// 「個【人】情報」のように細切れ・語の途中・無関係な漢字 1 字が光っていた。
+// ここでは候補の一致位置を文字単位で集めてから、
+//   1. meaning と同じ並びのかなを左右に伸ばす（や|めさせ → やめさせ）
+//   2. 五段動詞の活用（急ぐ → 急いで、取る → 取ろう、出す → 出した）まで伸ばす
+//   3. 間が meaning に含まれるかな 2 字以内なら 1 つにつなぐ（役|に|立つ → 役に立つ）
+//   4. 熟語の中の漢字 1 字だけの一致は捨てる（個人 の 人）
+// をして、[start, end) の範囲の配列を返す。
+const GODAN_ROWS: Array<{ base: string; extra: string }> = [
+  { base: 'わいうえお', extra: 'っ' }, { base: 'かきくけこ', extra: 'いっ' }, { base: 'がぎぐげご', extra: 'い' },
+  { base: 'さしすせそ', extra: '' }, { base: 'たちつてと', extra: 'っ' }, { base: 'なにぬねの', extra: 'ん' },
+  { base: 'ばびぶべぼ', extra: 'ん' }, { base: 'まみむめも', extra: 'ん' }, { base: 'らりるれろ', extra: 'っ' },
+]
+const EDGE_PARTICLES = 'はをにがでともへのて'
+const TAIL_PARTICLES = 'はをにがでともへの'
+const isKana = (c: string | undefined) => !!c && /[ぁ-ゟー]/.test(c)
+const isHan = (c: string | undefined) => !!c && /\p{Script=Han}/u.test(c)
+const isContent = (c: string | undefined) => !!c && /[\p{Script=Han}゠-ヿ0-9０-９]/u.test(c)
+
+export function jaHighlightRanges(meaning: string, ja: string): Array<[number, number]> {
+  // 熟語の一部だけが和訳に出ることがある（不法侵入 → 住居侵入）ので、漢字列の 2 字以上の部分も候補にする
+  const kanjiSubs: string[] = []
+  for (const run of meaning.match(/\p{Script=Han}{3,}/gu) ?? []) {
+    // 後ろ側だけ（不法侵入 → 侵入）。前側（一人前 → 一人）は別の語に当たりやすい
+    for (let a = 1; a <= run.length - 2; a++) kanjiSubs.push(run.slice(a))
+  }
+  const cands = Array.from(new Set([...jaHighlightMatches(meaning, ja), ...kanjiSubs.filter(k => ja.includes(k))]))
+    .sort((a, b) => b.length - a.length)
+    .filter(c => !JA_RANGE_STOP.has(c))
+    // 漢字 1 字の候補は、meaning の中で単独で立っている字（急ぐ の 急、実を言う の 実）だけ使う。
+    // 熟語の一部（お菓子 の 子、朝食 の 朝、電飾 の 飾）は和訳の無関係な字に当たるので使わない。
+    .filter(c => !(c.length === 1 && isHan(c) && !standaloneKanji(meaning, c)))
+  const ranges: Array<[number, number]> = []
+  for (const c of cands) {
+    const k0 = meaning.indexOf(c)
+    let from = 0
+    for (;;) {
+      const s0 = ja.indexOf(c, from)
+      if (s0 < 0) break
+      from = s0 + 1
+      let s = s0
+      let e = s0 + c.length
+      if (k0 >= 0) {
+        let k = k0
+        while (s > 0 && k > 0 && isKana(ja[s - 1]) && ja[s - 1] === meaning[k - 1]) { s--; k-- }
+        // 語の途中で止まったら、手前が語の切れ目（句読点・助詞など）になる位置まで戻す（「こ|れ以上」→「以上」）
+        if (s < s0) {
+          const atBoundary = (t: number) => !isHan(ja[t - 1]) && !(isKana(ja[t - 1]) && !EDGE_PARTICLES.includes(ja[t - 1]))
+          let t = s
+          while (t < s0 && !atBoundary(t)) t++
+          s = t
+        }
+        let k2 = k0 + c.length
+        while (e < ja.length && k2 < meaning.length && isKana(ja[e]) && ja[e] === meaning[k2]) { e++; k2++ }
+        // 五段動詞の活用: meaning 側と同じ行のかなに変わっていたら 1 字伸ばす
+        // （急ぐ→急い(で)、許さない→許し(ません)、取る→取ろ(う)、出す→出し(た)）
+        const mk = meaning[k2] ?? '#'
+        // 知って→知ら、走って→走ら（っ は う・つ・る のどれか）／遅い→遅く（形容詞）
+        const rowChars = mk === 'っ' ? 'わいうえおたちつてとらりるれろ'
+          : mk === 'い' ? 'わいうえおっくかけ'
+          : (() => { const r = GODAN_ROWS.find(r => r.base.includes(mk)); return r ? r.base + r.extra : '' })()
+        if (rowChars && isHan(ja[e - 1]) && isKana(ja[e]) && ja[e] !== mk && rowChars.includes(ja[e])) {
+          const changed = ja[e]
+          e++
+          // 急いで / 取った / 読んだ / 出した のように音便・連用形のあとの て・で・た・だ まで含める
+          if ('いっんし'.includes(changed) && 'てでただ'.includes(ja[e] ?? '')) e++
+        }
+      }
+      // 端の助詞は光らせない（【は許】→【許】、【こっちに】→【こっち】）
+      // 助詞かどうかは隣が漢字・カタカナかで判断する（「を振り切った」の を は落とし、「できることなら」の で は残す）
+      // 左右に伸ばして付いた助詞も落とす（「のはもったいない」→「もったいない」。「もっ」の も は残す）
+      while (e - s > 1 && EDGE_PARTICLES.includes(ja[s]) && (isContent(ja[s + 1]) || (s < s0 && !'っゃゅょ'.includes(ja[s + 1] ?? '')))) s++
+      while (e - s > 1 && TAIL_PARTICLES.includes(ja[e - 1]) && isContent(ja[e - 2])) e--
+      ranges.push([s, e])
+    }
+  }
+  ranges.sort((a, b) => a[0] - b[0])
+  const meaningChars = new Set(Array.from(meaning))
+  const merged: Array<[number, number]> = []
+  for (const r of ranges) {
+    const last = merged[merged.length - 1]
+    if (last) {
+      const gap = ja.slice(last[1], r[0])
+      const bridge = r[0] <= last[1]
+        || (gap.length <= 2 && Array.from(gap).every(ch => isKana(ch) && meaningChars.has(ch)))
+      if (bridge) { last[1] = Math.max(last[1], r[1]); continue }
+    }
+    merged.push([r[0], r[1]])
+  }
+  const kept = merged.filter(([s, e]) => !(e - s === 1 && isHan(ja[s]) && (isHan(ja[s - 1]) || isHan(ja[s + 1]))))
+  // ほかに 2 字以上の一致があれば、漢字 1 字だけの一致はおまけなので出さない（「私の思い違い…、【私】たち」）
+  return kept.some(([s, e]) => e - s >= 2) ? kept.filter(([s, e]) => e - s >= 2) : kept
+}
+
+function standaloneKanji(meaning: string, k: string): boolean {
+  for (let i = meaning.indexOf(k); i >= 0; i = meaning.indexOf(k, i + 1)) {
+    if (!isHan(meaning[i - 1]) && !isHan(meaning[i + 1])) return true
+  }
+  return false
+}
+
+// 文法語だけの一致は光らせない（「危うく〜ところ【だった】」）
+const JA_RANGE_STOP = new Set(['だった', 'でした', 'ました', 'です'])
+
+// 和訳を [テキスト, 強調するか] の並びに分ける。描画側はこれを span に変えるだけでよい。
+export function splitJaHighlight(meaning: string, ja: string): Array<[string, boolean]> {
+  const out: Array<[string, boolean]> = []
+  let pos = 0
+  for (const [s, e] of jaHighlightRanges(meaning, ja)) {
+    if (s > pos) out.push([ja.slice(pos, s), false])
+    out.push([ja.slice(s, e), true])
+    pos = e
+  }
+  if (pos < ja.length) out.push([ja.slice(pos), false])
+  return out
+}

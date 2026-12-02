@@ -15,7 +15,7 @@ import { supabase } from '@/lib/supabaseClient'
 import { colors } from '@/lib/colors'
 import { readLocalizedEtymologyJa } from '@/lib/etymologyDisplay'
 import { displayPhrase, splitByPhrase } from '@/lib/phraseDisplay'
-import { jaHighlightMatches } from '@/lib/jaHighlight'
+import { splitJaHighlight } from '@/lib/jaHighlight'
 import { fetchTtsAudioUrl, useTtsAudio } from '@/lib/useTtsAudio'
 import { getPosLabel } from '@/lib/pos'
 import { WordDetailContext, type WordDetailEntry } from '@/lib/wordDetailStack'
@@ -335,15 +335,13 @@ function CardView({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [current, mode, autoPlayHeadwordAudio])
 
+  // 和訳は jaHighlightRanges で、語のまとまり・活用（急ぐ→急いで）ごとに光らせる
   const renderJaHighlighted = (ja: string) => {
     if (!card.meaning) return <>{ja}</>
-    const matches = jaHighlightMatches(card.meaning, ja)
-    if (matches.length === 0) return <>{ja}</>
-    const hiRegex = new RegExp(`(${matches.map(m => m.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})`, 'g')
     return (
       <>
-        {ja.split(hiRegex).map((p, i) =>
-          matches.includes(p) ? <span key={i} className="text-quiz-review">{p}</span> : p
+        {splitJaHighlight(card.meaning, ja).map(([t, hit], i) =>
+          hit ? <span key={i} className="text-quiz-review">{t}</span> : <span key={i}>{t}</span>
         )}
       </>
     )
