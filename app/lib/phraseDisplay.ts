@@ -221,6 +221,8 @@ const EXTRA_FORMS: Record<string, string[]> = {
 function wordForms(word: string): Set<string> {
   const w = word.toLowerCase()
   const forms = new Set<string>([w])
+  // 見出しが三単現（the penny drops）のときは原形からの活用（dropped）も許す
+  if (/^[a-z]{3,}[^s]s$/.test(w)) wordForms(w.slice(0, -1)).forEach(f => forms.add(f))
   if (ARTICLE_WORDS.includes(w) && (w === 'a' || w === 'an')) ARTICLE_WORDS.forEach(f => forms.add(f))
   if (POSS_WORDS.includes(w)) POSS_WORDS.forEach(f => forms.add(f))
   if (w === 'be') ['be', ...IRREGULAR_VERBS.be].forEach(f => forms.add(f))
@@ -244,7 +246,7 @@ function phraseElements(phrase: string): El[] {
     const t = toks[i]
     const next = toks[i + 1]
     if ((t === 'one' || t === 'someone' || t === 'somebody' || t === 'sb') && next === "'s") { els.push({ kind: 'poss' }); i++; continue }
-    if (['someone', 'somebody', 'something', 'somewhere', 'sb', 'sth', 'doing'].includes(t)) { els.push({ kind: 'any' }); continue }
+    if (['someone', 'somebody', 'something', 'somewhere', 'sb', 'sth', 'doing'].includes(t) && !(t === 'doing' && toks[i - 1] === 'nothing')) { els.push({ kind: 'any' }); continue }
     if (t === 'oneself') { els.push({ kind: 'refl' }); continue }
     // 「agree to do」「be keen to do something」の do は動詞のプレースホルダ
     if (t === 'do' && toks[i - 1] === 'to' && (next === undefined || ['someone', 'something', 'sb', 'sth'].includes(next))) { els.push({ kind: 'any' }); continue }
@@ -256,11 +258,17 @@ function phraseElements(phrase: string): El[] {
 }
 
 type Res = { cost: number; skips: number; first: number; last: number } | null
-const MAX_LIT_GAP = 2  // 同じ塊の語と語の間に挟まってよい語数（have half a mind → 've got half a mind）
+const MAX_LIT_GAP = 3  // 同じ塊の語と語の間に挟まってよい語数（have half a mind → 've got half a mind）
 const MAX_SLOT = 6     // someone / something に入る語数
-const SKIP_COST = 3    // 表現の語が例文に無い（the fat is in the fire → the fat will be in the fire）
+const SKIP_COST = 3.5  // 表現の語が例文に無い（the fat is in the fire → the fat will be in the fire）
 
 export function findPhraseSpan(phrase: string, text: string): { start: number; end: number } | null {
+  // 「-ish」のような接尾辞の見出しは、語の末尾（ten-ish の -ish）を探す
+  const suffix = phrase.trim().match(/^-([a-z]+)$/i)
+  if (suffix) {
+    const m = new RegExp(`[A-Za-z0-9](-?${suffix[1]})\\b`, 'i').exec(text)
+    return m ? { start: m.index + 1, end: m.index + m[0].length } : null
+  }
   const els = phraseElements(phrase)
   const litCount = els.filter(e => e.kind === 'lit').length
   if (litCount === 0) return null
@@ -299,9 +307,14 @@ export function findPhraseSpan(phrase: string, text: string): { start: number; e
         best = better(best, take(solve(i + 1, j + k, false), null, k * 0.01))
       }
     } else if (el.kind === 'poss') {
-      if (j < toks.length && POSS_WORDS.includes(toks[j].norm)) best = better(best, take(solve(i + 1, j + 1, false), j, 0))
-      for (let k = 1; k <= 3 && j + k < toks.length; k++) {
-        if (toks[j + k].norm === "'s") best = better(best, take(solve(i + 1, j + k + 1, false), j, k * 0.01))
+      // have someone's number → 've got his number のように、直前の語との間に 1〜2 語入ることがある
+      const maxGap = prevLit ? MAX_LIT_GAP : 0
+      for (let g = 0; g <= maxGap; g++) {
+        const jj = j + g
+        if (jj < toks.length && POSS_WORDS.includes(toks[jj].norm)) best = better(best, take(solve(i + 1, jj + 1, false), jj, g))
+        for (let k = 1; k <= 3 && jj + k < toks.length; k++) {
+          if (toks[jj + k].norm === "'s") best = better(best, take(solve(i + 1, jj + k + 1, false), jj, g + k * 0.01))
+        }
       }
       best = better(best, take(solve(i + 1, j, false), null, 2))
     } else {

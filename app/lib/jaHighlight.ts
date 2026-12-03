@@ -49,6 +49,13 @@ function kanjiKanaChunks(meaning: string): string[] {
   return out
 }
 
+const HIRA_GODAN: Array<{ base: string; past: string[] }> = [
+  { base: 'わいうえお', past: ['った', 'って'] }, { base: 'かきくけこ', past: ['いた', 'いて'] },
+  { base: 'がぎぐげご', past: ['いだ', 'いで'] }, { base: 'さしすせそ', past: ['した', 'して'] },
+  { base: 'たちつてと', past: ['った', 'って'] }, { base: 'ばびぶべぼ', past: ['んだ', 'んで'] },
+  { base: 'まみむめも', past: ['んだ', 'んで'] }, { base: 'らりるれろ', past: ['った', 'って'] },
+]
+
 /** meaning_ja に対して ja に含まれる候補のリストを長さ降順で返す */
 export function jaHighlightMatches(meaning: string, ja: string): string[] {
   if (!meaning) return []
@@ -66,8 +73,31 @@ export function jaHighlightMatches(meaning: string, ja: string): string[] {
     .flatMap(c => [trimOkurigana(c), trimTerminalVerb(trimOkurigana(c))])
     .filter(s => s.length >= 2)
   const kanjiChunks = meaning.match(/\p{Script=Han}{2,}/gu) ?? []
-  const katakanaChunks = meaning.match(/[゠-ヿー]{3,}/gu) ?? []
-  const hiraganaChunks = meaning.match(/[぀-ゟー]{3,}/gu) ?? []
+  const katakanaChunks = meaning.match(/[゠-ヿー]{2,}/gu) ?? []
+  const hiraganaRaw = meaning.match(/[぀-ゟー]{3,}/gu) ?? []
+  // ひらがなだけの言い方（へとへとで、ぐずぐずする、ふりをする）も、末尾の助詞・活用を落とした形で探す
+  const hiraganaChunks = hiraganaRaw.flatMap(h => {
+    const strip = (x: string) => x.replace(/^[をがに]/u, '').replace(/[をにがはでともへの]$/u, '')
+    const t = trimOkurigana(strip(h))
+    // 形容詞（うれしい → うれしかった、なれなれしい → なれなれしく）は語幹も入れる
+    const adj = /[^い]い$/u.test(h) && h.length >= 4 ? ['かった', 'くて', 'く', 'さ'].map(x => h.slice(0, -1) + x) : []
+    // ひらがなだけの五段動詞（さぼる → さぼった、つるむ → つるんで、ぼやく → ぼやいて）は活用形も入れる
+    const sh = strip(h)
+    const tail = h.replace(/^を/u, '').replace(/[をにがはでともへの]$/u, '')
+    const verb: string[] = []
+    for (const v of new Set([sh, tail])) {
+      if (v.length < 3) continue
+      const row = HIRA_GODAN.find(r => r.base.includes(v.slice(-1)))
+      if (row) verb.push(...row.base.split('').map(x => v.slice(0, -1) + x), ...row.past.map(x => v.slice(0, -1) + x))
+      // 一段動詞（やめる → やめて、はめる → はめられ）
+      if (/[えけげせてねべめれいきぎしちにびみり]る$/u.test(v)) {
+        verb.push(...['て', 'た', 'ない', 'られ', 'させ'].map(x => v.slice(0, -1) + x))
+      }
+    }
+    return [h, sh, t, strip(trimTerminalVerb(t)), ...adj, ...verb]
+  })
+  // 「よし」「おい」のように、読点で区切った 1 項目がひらがな 2 字だけのときはその項目も候補にする
+  const shortItems = meaning.split(/[、。／〜\s（）「」？！]+/u).filter(x => /^[぀-ゟ]{2}$/u.test(x) && !['ない', 'する', 'いる', 'なる'].includes(x))
   const singleKanji = meaning.match(/\p{Script=Han}/gu) ?? []
   const stems = base.map(trimOkurigana).filter(s => s.length >= 1)
   const verbSpans = kanjiKanaChunks(meaning)
@@ -75,13 +105,14 @@ export function jaHighlightMatches(meaning: string, ja: string): string[] {
   const candidates = Array.from(new Set([
     // 長い塊 (文節) を先に入れて、長さ降順ソート後に優先マッチさせる
     ...clauseChunks, ...clauseStems,
-    ...base, ...stems, ...kanjiChunks, ...katakanaChunks, ...hiraganaChunks, ...verbSpans, ...singleKanji,
+    ...base, ...stems, ...kanjiChunks, ...katakanaChunks, ...hiraganaChunks, ...verbSpans, ...singleKanji, ...shortItems,
   ]))
     .filter(c => {
       if (STOP.has(c)) return false
+      if (shortItems.includes(c)) return true
       if (c.length === 1 && /\p{Script=Han}/u.test(c)) return true
       if (c.length >= 2 && /\p{Script=Han}/u.test(c)) return true
-      if (c.length >= 3 && /^[゠-ヿー]+$/u.test(c)) return true
+      if (c.length >= 2 && /^[゠-ヿー]+$/u.test(c)) return true
       if (c.length >= 3 && /^[぀-ゟー]+$/u.test(c)) return true
       return false
     })
