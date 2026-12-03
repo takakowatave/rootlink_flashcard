@@ -14,8 +14,8 @@ import WordPageClient from '@/components/WordPageClient'
 import { supabase } from '@/lib/supabaseClient'
 import { colors } from '@/lib/colors'
 import { readLocalizedEtymologyJa } from '@/lib/etymologyDisplay'
-import { buildPhraseSpanRegex, displayPhrase } from '@/lib/phraseDisplay'
-import { jaHighlightMatches } from '@/lib/jaHighlight'
+import { displayPhrase, splitByPhrase } from '@/lib/phraseDisplay'
+import { splitJaHighlight } from '@/lib/jaHighlight'
 import { fetchTtsAudioUrl, useTtsAudio } from '@/lib/useTtsAudio'
 import { getPosLabel } from '@/lib/pos'
 import { WordDetailContext, type WordDetailEntry } from '@/lib/wordDetailStack'
@@ -335,15 +335,13 @@ function CardView({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [current, mode, autoPlayHeadwordAudio])
 
+  // 和訳は jaHighlightRanges で、語のまとまり・活用（急ぐ→急いで）ごとに光らせる
   const renderJaHighlighted = (ja: string) => {
     if (!card.meaning) return <>{ja}</>
-    const matches = jaHighlightMatches(card.meaning, ja)
-    if (matches.length === 0) return <>{ja}</>
-    const hiRegex = new RegExp(`(${matches.map(m => m.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})`, 'g')
     return (
       <>
-        {ja.split(hiRegex).map((p, i) =>
-          matches.includes(p) ? <span key={i} className="text-quiz-review">{p}</span> : p
+        {splitJaHighlight(card.meaning, ja).map(([t, hit], i) =>
+          hit ? <span key={i} className="text-quiz-review">{t}</span> : <span key={i}>{t}</span>
         )}
       </>
     )
@@ -357,24 +355,26 @@ function CardView({
     // フレーズはスロット語（something / somebody / one's など）で分割し、非スロット部分を
     // それぞれ \b で囲んだ alternation にする。これで例文側がスロットを具体に置き換えても
     // 残った部分がすべて強調される。
+    // フレーズは findPhraseSpan で例文中の 1 か所だけを強調する（活用形・one's→his・don't・挿入語を吸収）。
+    // 単語は従来どおり語幹の前方一致。
     const hw = card.word.toLowerCase().trim()
     const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
-    const pattern = isPhrase
-      ? buildPhraseSpanRegex(hw)
-      : hw.length <= 3
-        ? `\\b${escape(hw)}[a-z]{0,3}\\b`
-        : `\\b${escape(hw.slice(0, Math.max(4, hw.length - 2)))}[a-z]*\\b`
+    const pattern = hw.length <= 3
+      ? `\\b${escape(hw)}[a-z]{0,3}\\b`
+      : `\\b${escape(hw.slice(0, Math.max(4, hw.length - 2)))}[a-z]*\\b`
     const regex = new RegExp(`(${pattern})`, 'gi')
-    const parts = text.split(regex)
     const isMatch = (s: string) => new RegExp(`^(?:${pattern})$`, 'i').test(s)
+    const phraseParts = isPhrase ? splitByPhrase(card.word, text) : null
     return (
       <div>
         <p className="text-2xl font-bold text-gray-800 leading-relaxed">
-          {parts.map((part, i) =>
-            isMatch(part)
-              ? <span key={i} className="text-quiz-review">{part}</span>
-              : part
-          )}
+          {phraseParts
+            ? <>{phraseParts[0]}{phraseParts[1] && <span className="text-quiz-review">{phraseParts[1]}</span>}{phraseParts[2]}</>
+            : text.split(regex).map((part, i) =>
+              isMatch(part)
+                ? <span key={i} className="text-quiz-review">{part}</span>
+                : part
+            )}
         </p>
         <div className="mt-2 h-5 text-gray-400">
           <button onClick={example.play} disabled={example.loading} className="p-1 hover:text-primary-dark transition-colors disabled:opacity-50">
