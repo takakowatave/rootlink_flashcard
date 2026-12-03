@@ -213,7 +213,33 @@ export function jaHighlightRanges(meaning: string, ja: string): Array<[number, n
   }
   const kept = merged.filter(([s, e]) => !(e - s === 1 && isHan(ja[s]) && (isHan(ja[s - 1]) || isHan(ja[s + 1]))))
   // ほかに 2 字以上の一致があれば、漢字 1 字だけの一致はおまけなので出さない（「私の思い違い…、【私】たち」）
-  return kept.some(([s, e]) => e - s >= 2) ? kept.filter(([s, e]) => e - s >= 2) : kept
+  const result = kept.some(([s, e]) => e - s >= 2) ? kept.filter(([s, e]) => e - s >= 2) : kept
+  return result.length > 0 ? result : longestItemOverlap(meaning, ja)
+}
+
+// どの候補も当たらなかったときの最後の手段。meaning の各項目（〜・括弧書きを除く）と和訳の
+// 最長共通部分を光らせる（「〜したらただじゃすまない」→「ただじゃすまない」、「こうするしかない」→「しかない」）。
+// かなだけなら 3 字以上、漢字を含めば 2 字以上。
+function longestItemOverlap(meaning: string, ja: string): Array<[number, number]> {
+  const items = meaning.replace(/（[^）]*）/gu, '、').split(/[、。／\s「」？！]+/u)
+    .map(x => x.replace(/^[〜～]/u, '').replace(/[〜～]/gu, '、')).flatMap(x => x.split('、')).filter(Boolean)
+  let best: [number, number] = [0, 0]
+  for (const it of items) {
+    for (let i = 0; i < it.length; i++) {
+      for (let j = it.length; j > i + 1 && j - i > best[1] - best[0]; j--) {
+        const sub = it.slice(i, j)
+        const ok = /\p{Script=Han}/u.test(sub) ? sub.length >= 2 : sub.length >= 3
+        if (!ok || JA_RANGE_STOP.has(sub)) continue
+        const at = ja.indexOf(sub)
+        if (at >= 0) { best = [at, at + sub.length]; break }
+      }
+    }
+  }
+  if (best[1] - best[0] === 0) return []
+  let [s, e] = best
+  while (e - s > 1 && EDGE_PARTICLES.includes(ja[s]) && isContent(ja[s + 1])) s++
+  while (e - s > 1 && TAIL_PARTICLES.includes(ja[e - 1])) e--
+  return [[s, e]]
 }
 
 function standaloneKanji(meaning: string, k: string): boolean {
