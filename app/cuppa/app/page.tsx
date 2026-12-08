@@ -209,10 +209,9 @@ export default function CuppaAppLandingPage() {
               className="absolute right-0 top-0 w-[210px] rotate-3 md:w-[260px]"
               priority
             />
-            <div className="absolute bottom-6 left-1/2 w-[94%] max-w-[440px] -translate-x-1/2 rounded-2xl text-center bg-white px-4 py-2.5 shadow-[0_8px_24px_rgba(61,90,122,0.2)]">
-              <p className="text-sm font-bold text-gray-900 md:text-base">
-                🇬🇧 Fancy seeing you here! <span className="text-gray-400">→</span> 🇺🇸 Funny running into you here!
-              </p>
+            <div className="absolute bottom-6 left-1/2 w-max -translate-x-1/2 rounded-2xl text-center bg-white px-4 py-2.5 shadow-[0_8px_24px_rgba(61,90,122,0.2)]">
+              <p className="text-sm font-bold text-gray-900 md:text-base">🇬🇧 Fancy seeing you here!</p>
+              <p className="text-xs text-gray-500 md:text-sm">🇺🇸 Funny running into you here!</p>
             </div>
             <DecoImg name="cup" className="absolute -bottom-4 -left-4 w-16 -rotate-6 md:-left-10 md:w-20" priority />
             <DecoImg name="flower" className="absolute -right-3 top-2 w-10 rotate-12 md:-right-6 md:w-12" />
@@ -272,7 +271,7 @@ export default function CuppaAppLandingPage() {
       <section className="bg-white px-6 py-20">
         <div className="mx-auto max-w-[860px]">
           <div className="mb-14 text-center">
-            <DecoHeading left="books" right="heart" className="mb-4">イギリス英語も職場の英語も、これ1つで</DecoHeading>
+            <DecoHeading left="books" right="heart" className="mb-4">職場の英語も、これ1つで</DecoHeading>
             <p className="text-[15px] leading-relaxed text-gray-500">
               イギリス英語と職場の表現、2つのデッキを収録。あいさつや旅行など、シーンごとにも学べます。
             </p>
@@ -341,7 +340,7 @@ export default function CuppaAppLandingPage() {
         <div className="flex w-full max-w-[800px] flex-col items-center gap-8 px-5 md:flex-row md:items-end md:gap-12 md:px-6 lg:px-0">
           <div className="order-1 flex flex-col gap-3 text-center md:order-2 md:text-left">
             <p className="text-[34px] font-bold leading-none text-white md:text-[44px]">アプリは近日公開</p>
-            <p className="text-[28px] font-bold leading-tight text-white md:text-[34px]">iPhone / Android・{PRICE}の買い切り</p>
+            <p className="text-[20px] font-bold leading-tight text-white md:text-[26px]">iPhone / Android・{PRICE}の買い切り</p>
             <StoreBadges className="hidden flex-wrap items-center gap-4 pb-[80px] md:flex" />
           </div>
           <div className="order-2 h-[300px] w-[240px] overflow-hidden md:order-1 md:h-[360px] md:w-[270px]">
