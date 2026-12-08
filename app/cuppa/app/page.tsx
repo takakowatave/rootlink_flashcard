@@ -44,15 +44,6 @@ const GRID_BG_STRONG = {
 }
 const FEATURES_BG = { backgroundImage: 'linear-gradient(41deg, rgba(85,115,154,0.10) 5%, rgba(128,153,181,0.06) 100%)' }
 
-const FEATURES_BG = { backgroundImage: 'linear-gradient(41deg, rgba(85,115,154,0.10) 5%, rgba(128,153,181,0.06) 100%)' }
-
-const US_UK_PAIRS: { uk: string; us: string; ja: string }[] = [
-  { uk: 'knackered', us: 'beat / wiped out', ja: 'くたくたに疲れた' },
-  { uk: 'get a move on', us: 'hurry up', ja: '急いで' },
-  { uk: 'on holiday', us: 'on vacation', ja: '休暇中で' },
-  { uk: 'take the mickey', us: 'make fun of someone', ja: 'からかう' },
-]
-
 const FEATURES: { src: string; w: number; h: number; title: string; body: string }[] = [
   {
     src: '/cuppa-app/feat-us.webp',
