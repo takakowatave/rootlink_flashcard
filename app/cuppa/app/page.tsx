@@ -305,18 +305,11 @@ export default function CuppaAppLandingPage() {
         <div className="mx-auto flex max-w-[900px] flex-col items-center gap-10 md:flex-row md:gap-14">
           <div className="flex shrink-0 items-end gap-4">
             <Image
-              src="/cuppa-app/kindle-cover.webp"
-              alt="Kindle本の表紙「それ、イギリスでは何て言う？」"
-              width={375}
-              height={600}
-              className="w-[160px] rounded-md shadow-[0_14px_36px_rgba(61,90,122,0.3)] md:w-[220px]"
-            />
-            <Image
               src="/cuppa-app/kindle-expression.webp"
               alt="Kindle本の中のページ。イラストと get a move on の表現"
               width={375}
               height={600}
-              className="w-[130px] rounded-md shadow-[0_10px_28px_rgba(61,90,122,0.22)] md:w-[180px]"
+              className="w-[190px] rounded-md shadow-[0_14px_36px_rgba(61,90,122,0.3)] md:w-[240px]"
             />
           </div>
           <div className="flex flex-col gap-4 text-center md:text-left">
@@ -328,9 +321,9 @@ export default function CuppaAppLandingPage() {
               Kindle本も出ます
             </h2>
             <p className="text-[16px] leading-[30px] text-[#333] md:text-[18px]">
-              アプリの表現から24個を選んだお試し版『それ、イギリスでは何て言う？』。アプリと同じイラストで、1ページに1表現ずつ米英の違いを紹介します。音声はアプリで聞けます。
+              アプリの表現から選んで、Kindle本にまとめます。アプリと同じイラストで、1ページに1表現ずつ米英の違いを紹介します。音声はアプリで聞けます。
             </p>
-            <p className="text-sm text-gray-500">Kindle版 {PRICE}・Kindle Unlimited 対応・アプリの公開後に発売予定</p>
+            <p className="text-sm text-gray-500">Kindle Unlimited 対応・アプリの公開後に発売予定</p>
           </div>
         </div>
       </section>
