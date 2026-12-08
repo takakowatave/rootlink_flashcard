@@ -7,6 +7,15 @@ module.exports = {
   theme: {
     extend: {
       colors: {
+        // Cuppa English アプリ（cuppaenglish リポ）と同じ水色。/cuppa/app の LP で使う
+        cuppa: {
+          DEFAULT: '#55739a',
+          hover:   '#3f5b7d',
+          light:   '#dbe6f2',
+          subtle:  '#eef3f9',
+          dark:    '#3d5a7a',
+          surface: '#f5f7fa',
+        },
         primary: {
           DEFAULT: '#009689',  // teal-600 (Figma primary/default)
           hover:   '#005f5a',  // teal-800 (Figma primary/hover)

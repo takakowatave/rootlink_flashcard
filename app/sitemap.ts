@@ -30,6 +30,7 @@ async function buildMainSitemap(
     { url: `${BASE_URL}/blog`, lastModified: now, changeFrequency: "weekly", priority: 0.9 },
     { url: `${BASE_URL}/decks`, lastModified: now, changeFrequency: "weekly", priority: 0.9 },
     { url: `${BASE_URL}/cuppa`, lastModified: now, changeFrequency: "weekly", priority: 0.8 },
+    { url: `${BASE_URL}/cuppa/app`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
   ]
 
   const { data: decks } = await supabase

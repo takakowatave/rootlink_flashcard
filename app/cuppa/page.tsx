@@ -45,6 +45,17 @@ export default async function CuppaPage() {
         </section>
       )}
 
+      <section className="flex flex-col gap-3">
+        <h2 className="text-lg font-bold text-gray-950">アプリで学ぶ</h2>
+        <FeaturedDeckCard
+          title="Cuppa English（イギリス英語表現集）"
+          description="アメリカ英語との違いまで日本語で解説。イラスト・音声・英作文クイズつき"
+          imageSrc="/cuppa-app/icon.png"
+          href="/cuppa/app"
+          ctaLabel="アプリを見る"
+        />
+      </section>
+
       {posts.length > 0 && (
         <section className="flex flex-col gap-3">
           <div className="flex items-center justify-between">
