@@ -193,11 +193,11 @@ export default function CuppaAppLandingPage() {
               表現ごとに、使う場面を描いたイラストがついています。言葉と場面をセットで覚えるから、実際の会話で思い出せます。
             </p>
           </div>
-          <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+          <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
             {ILLUSTRATIONS.map((il) => (
               <li key={il.src} className="overflow-hidden rounded-2xl border border-cuppa-light bg-white">
                 <Image src={il.src} alt={`${il.phrase} のイラスト`} width={480} height={480} className="h-auto w-full" />
-                <p className="px-3 py-2 text-sm font-bold text-gray-900">{il.phrase}</p>
+                <p className="px-3 py-2 text-xs font-bold leading-snug text-gray-900">{il.phrase}</p>
               </li>
             ))}
           </ul>
