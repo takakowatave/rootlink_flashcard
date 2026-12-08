@@ -115,14 +115,24 @@ function DecoHeading({ left, right, children, className = '' }: { left: Deco; ri
   )
 }
 
-function PhoneShot({ className, priority = false }: { className: string; priority?: boolean }) {
+function PhoneShot({
+  className,
+  priority = false,
+  src = '/cuppa-app/screen-home.webp',
+  alt = 'Cuppa English のホーム画面',
+}: {
+  className: string
+  priority?: boolean
+  src?: string
+  alt?: string
+}) {
   return (
     <div
       className={`shrink-0 overflow-hidden rounded-[28px] border-[6px] border-white bg-white shadow-[0_12px_40px_rgba(61,90,122,0.25)] ${className}`}
     >
       <Image
-        src="/cuppa-app/screen-home.webp"
-        alt="Cuppa English のホーム画面"
+        src={src}
+        alt={alt}
         width={600}
         height={1298}
         priority={priority}
@@ -157,68 +167,55 @@ function StoreBadges({ className }: { className: string }) {
 export default function CuppaAppLandingPage() {
   return (
     <main>
-      {/* ── Hero。SP は縦（中央寄せ）、PC は横（左に文字、右にイラスト）。枠は Kindle 本と同じ水色の角丸 ── */}
+      {/* ── Hero。主役はアプリ画面（スマホ2台）。見出しで「アプリ」と明言する。
+             SP は縦（中央寄せ）、PC は横（左に文字、右にスマホ）。クレイ素材は脇役 ── */}
       <section className="relative overflow-hidden px-5 pb-14 pt-10 md:pb-20 md:pt-16" style={GRID_BG_LIGHT}>
-        {/* 背景に散らすクレイ素材（PC のみ） */}
-        <DecoImg name="cookie" className="absolute left-[3%] top-10 hidden w-20 -rotate-12 lg:block" />
-        <DecoImg name="heart" className="absolute bottom-16 left-[6%] hidden w-14 rotate-12 lg:block" />
-        <DecoImg name="star" className="absolute right-[4%] top-12 hidden w-16 rotate-12 lg:block" />
-        <DecoImg name="bow" className="absolute bottom-10 right-[3%] hidden w-24 -rotate-6 lg:block" />
+        <DecoImg name="cookie" className="absolute left-[3%] top-10 hidden w-16 -rotate-12 lg:block" />
+        <DecoImg name="star" className="absolute right-[4%] top-12 hidden w-14 rotate-12 lg:block" />
 
-        <div className="relative mx-auto flex max-w-[1120px] flex-col items-center gap-10 md:flex-row md:items-center md:gap-12">
+        <div className="relative mx-auto flex max-w-[1080px] flex-col items-center gap-10 md:flex-row md:items-center md:gap-10">
           <div className="flex flex-col items-center text-center md:flex-1 md:items-start md:text-left">
-            <div className="mb-5 flex items-center gap-2">
-              <Image src="/cuppa-app/icon.png" alt="" width={40} height={40} className="rounded-xl shadow-sm" priority />
-              <span className="text-base font-bold text-gray-800">Cuppa English</span>
-              <span className="text-sm text-cuppa-dark">イギリス英語表現集</span>
+            <div className="mb-5 flex items-center gap-2 rounded-full bg-white px-3 py-1.5 shadow-sm">
+              <Image src="/cuppa-app/icon.png" alt="" width={28} height={28} className="rounded-lg" priority />
+              <span className="text-sm font-bold text-gray-800">Cuppa English</span>
+              <span className="text-xs font-bold text-cuppa">iPhone / Android アプリ</span>
             </div>
-            <h1 className="mb-4 text-[36px] font-bold leading-tight tracking-tight text-gray-800 md:text-[44px] lg:text-[54px]">
-              <span className="whitespace-nowrap">
-                それ、<span className="text-cuppa">イギリスでは</span>
-              </span>
+            <p className="mb-2 text-lg font-bold text-cuppa md:text-xl">それ、イギリスでは何て言う？</p>
+            <h1 className="mb-4 text-[34px] font-bold leading-tight tracking-tight text-gray-800 md:text-[44px] lg:text-[52px]">
+              <span className="whitespace-nowrap">イギリス英語の</span>
+              <span className="whitespace-nowrap">会話表現が</span>
               <br />
-              <span className="inline-flex items-center gap-2 whitespace-nowrap">
-                何て言う？
-                <DecoImg name="flower" className="inline-block w-11 rotate-12 md:w-14" priority />
+              <span className="whitespace-nowrap">
+                身につく<span className="text-cuppa">アプリ</span>
               </span>
             </h1>
-            <p className="mb-8 text-[15px] leading-relaxed text-gray-600 md:text-lg">
-              イラストで覚える、イギリス英語の会話表現。
+            <p className="mb-7 text-[15px] leading-relaxed text-gray-600 md:text-lg">
+              アメリカ英語との違いまで日本語で解説。
               <br />
-              アメリカ英語との違いまで日本語で。
+              イラスト・音声・英作文クイズつき。
             </p>
-            <StoreBadges className="hidden flex-wrap items-center gap-3 md:flex" />
-            <p className="mt-3 hidden text-sm text-gray-500 md:block">iPhone / Android ・ {PRICE}（買い切り）・近日公開</p>
+            <StoreBadges className="flex flex-wrap items-center justify-center gap-3 md:justify-start" />
+            <p className="mt-3 text-sm font-bold text-gray-700">
+              {PRICE}・買い切り<span className="font-normal text-gray-500">（ログイン不要・近日公開）</span>
+            </p>
           </div>
 
-          <div className="relative w-full max-w-[600px] md:w-[52%] md:max-w-[580px]">
-            <div className="overflow-hidden rounded-[32px] border-[5px] border-cuppa-light bg-white shadow-[0_16px_50px_rgba(61,90,122,0.22)]">
-              <Image
-                src="/cuppa-app/hero.webp"
-                alt="カップを持った女の子と男の子が、思いがけず出会って指をさし合うイラスト"
-                width={960}
-                height={960}
-                priority
-                className="block h-auto w-full"
-                sizes="(max-width: 768px) 100vw, 580px"
-              />
+          {/* スマホ2台: 手前が表現の詳細画面、奥がホーム画面 */}
+          <div className="relative h-[460px] w-full max-w-[400px] md:h-[560px] md:w-[460px] md:max-w-none md:shrink-0">
+            <PhoneShot className="absolute left-0 top-10 w-[190px] -rotate-6 opacity-95 md:w-[230px]" />
+            <PhoneShot
+              src="/cuppa-app/screen-detail.webp"
+              alt="表現の詳細画面。イラストと音声、アメリカ英語での言い方がのっている"
+              className="absolute right-0 top-0 w-[210px] rotate-3 md:w-[260px]"
+              priority
+            />
+            <div className="absolute bottom-6 left-1/2 w-[94%] max-w-[440px] -translate-x-1/2 rounded-2xl text-center bg-white px-4 py-2.5 shadow-[0_8px_24px_rgba(61,90,122,0.2)]">
+              <p className="text-sm font-bold text-gray-900 md:text-base">
+                🇬🇧 Fancy seeing you here! <span className="text-gray-400">→</span> 🇺🇸 Funny running into you here!
+              </p>
             </div>
-            {/* 吹き出し: 同じ場面のイギリス英語とアメリカ英語 */}
-            <div className="absolute -left-1 top-4 max-w-[62%] rounded-2xl rounded-bl-sm bg-white px-4 py-3 shadow-[0_8px_24px_rgba(61,90,122,0.18)] md:-left-10 md:top-8 md:px-5 md:py-4">
-              <p className="text-[11px] font-bold text-cuppa md:text-xs">🇬🇧 イギリスでは</p>
-              <p className="text-base font-bold leading-snug text-gray-900 md:text-xl">Fancy seeing you here!</p>
-            </div>
-            <div className="absolute -right-1 bottom-6 max-w-[62%] rounded-2xl rounded-br-sm bg-white px-4 py-3 shadow-[0_8px_24px_rgba(61,90,122,0.18)] md:-right-8 md:bottom-10 md:px-5 md:py-4">
-              <p className="text-[11px] font-bold text-gray-500 md:text-xs">🇺🇸 アメリカでは</p>
-              <p className="text-base font-bold leading-snug text-gray-700 md:text-xl">Funny running into you here!</p>
-            </div>
-            <DecoImg name="cup" className="absolute -bottom-8 -left-6 w-20 -rotate-6 md:-bottom-10 md:-left-14 md:w-28" priority />
-            <DecoImg name="cookies" className="absolute -right-4 -top-6 w-16 rotate-12 md:-right-10 md:-top-8 md:w-24" priority />
-          </div>
-
-          <div className="flex flex-col items-center md:hidden">
-            <StoreBadges className="flex flex-wrap items-center justify-center gap-3" />
-            <p className="mt-3 text-sm text-gray-500">iPhone / Android ・ {PRICE}（買い切り）・近日公開</p>
+            <DecoImg name="cup" className="absolute -bottom-4 -left-4 w-16 -rotate-6 md:-left-10 md:w-20" priority />
+            <DecoImg name="flower" className="absolute -right-3 top-2 w-10 rotate-12 md:-right-6 md:w-12" />
           </div>
         </div>
       </section>
