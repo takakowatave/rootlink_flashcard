@@ -51,19 +51,25 @@ const US_UK_PAIRS: { uk: string; us: string; ja: string }[] = [
   { uk: 'take the mickey', us: 'make fun of someone', ja: 'からかう' },
 ]
 
-const FEATURES: { src: string; title: string; body: string }[] = [
+const FEATURES: { src: string; w: number; h: number; title: string; body: string }[] = [
   {
     src: '/cuppa-app/feat-us.webp',
+    w: 828,
+    h: 541,
     title: '全表現に、アメリカ英語での言い方つき',
     body: '「イギリスではこう言うけど、アメリカならこう」。どの表現にも🇺🇸アメリカ英語での言い方と例文がついていて、違いを日本語で説明しています。',
   },
   {
     src: '/cuppa-app/feat-ill.webp',
+    w: 780,
+    h: 780,
     title: '使う場面が浮かぶイラスト',
     body: '表現ごとに、使う場面を描いたイラストがついています。言葉と場面をセットで覚えるから、実際の会話で思い出せます。',
   },
   {
     src: '/cuppa-app/feat-quiz.webp',
+    w: 828,
+    h: 608,
     title: '和訳を見て答える英作文クイズ',
     body: '和訳を見て、英文の空欄を自分で言う形式です。頭文字のヒントはオン・オフでき、覚えた・まだを記録して苦手な表現だけをくり返せます。',
   },
@@ -178,25 +184,25 @@ export default function CuppaAppLandingPage() {
       {/* ── Features（LPFeatures と同じ: 3つの特徴を左右交互） ── */}
       <section className="flex w-full flex-col items-center gap-[32px] py-[42px] md:gap-[42px] md:py-[80px]" style={FEATURES_BG}>
         <h2 className="text-center text-[32px] font-bold text-cuppa md:text-[42px]">Cuppa Englishの3つの特徴</h2>
-        <div className="flex w-full max-w-[800px] flex-col gap-[24px] px-2 md:px-6 lg:px-0">
+        <div className="flex w-full max-w-[1000px] flex-col gap-[48px] px-4 md:gap-[72px] md:px-6 lg:px-0">
           {FEATURES.map((f, i) => (
             <div
               key={f.title}
-              className={`flex flex-col items-center gap-6 rounded-lg md:flex-row ${i % 2 === 1 ? 'md:flex-row-reverse' : ''}`}
+              className={`flex flex-col items-center gap-6 md:flex-row md:gap-14 ${i % 2 === 1 ? 'md:flex-row-reverse' : ''}`}
             >
-              <div className="w-full shrink-0 md:w-[358px]">
+              <div className="w-full max-w-[460px] shrink-0 md:w-[460px]">
                 <Image
                   src={f.src}
                   alt={f.title}
-                  width={716}
-                  height={580}
-                  className="h-auto w-full rounded-2xl"
-                  sizes="(max-width: 768px) 100vw, 358px"
+                  width={f.w}
+                  height={f.h}
+                  className="h-auto w-full"
+                  sizes="(max-width: 768px) 100vw, 460px"
                 />
               </div>
-              <div className="flex flex-1 flex-col items-center gap-4 px-2 text-[#333] md:items-start md:px-0">
-                <p className="w-full text-center text-[24px] font-bold leading-[34px] md:text-left md:text-[27px]">{f.title}</p>
-                <p className="text-[16px] leading-[28px] tracking-[0.64px] md:text-[18px]">{f.body}</p>
+              <div className="flex flex-1 flex-col items-center gap-4 text-[#333] md:items-start">
+                <p className="w-full text-center text-[26px] font-bold leading-[38px] md:text-left md:text-[32px] md:leading-[46px]">{f.title}</p>
+                <p className="text-[17px] leading-[30px] tracking-[0.64px] md:text-[19px] md:leading-[34px]">{f.body}</p>
               </div>
             </div>
           ))}
