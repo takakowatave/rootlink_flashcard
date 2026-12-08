@@ -172,11 +172,15 @@ export default function CuppaAppLandingPage() {
               <span className="text-base font-bold text-gray-800">Cuppa English</span>
               <span className="text-sm text-cuppa-dark">イギリス英語表現集</span>
             </div>
-            <h1 className="relative mb-4 text-[36px] font-bold leading-tight tracking-tight text-gray-800 md:text-[52px] lg:text-6xl">
-              それ、<span className="text-cuppa">イギリスでは</span>
+            <h1 className="mb-4 text-[36px] font-bold leading-tight tracking-tight text-gray-800 md:text-[44px] lg:text-[54px]">
+              <span className="whitespace-nowrap">
+                それ、<span className="text-cuppa">イギリスでは</span>
+              </span>
               <br />
-              何て言う？
-              <DecoImg name="flower" className="absolute -right-10 -top-6 w-12 rotate-12 md:-right-14 md:w-16" priority />
+              <span className="inline-flex items-center gap-2 whitespace-nowrap">
+                何て言う？
+                <DecoImg name="flower" className="inline-block w-11 rotate-12 md:w-14" priority />
+              </span>
             </h1>
             <p className="mb-8 text-[15px] leading-relaxed text-gray-600 md:text-lg">
               イラストで覚える、イギリス英語の会話表現。
