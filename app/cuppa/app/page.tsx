@@ -44,6 +44,8 @@ const GRID_BG_STRONG = {
 }
 const FEATURES_BG = { backgroundImage: 'linear-gradient(41deg, rgba(85,115,154,0.10) 5%, rgba(128,153,181,0.06) 100%)' }
 
+const FEATURES_BG = { backgroundImage: 'linear-gradient(41deg, rgba(85,115,154,0.10) 5%, rgba(128,153,181,0.06) 100%)' }
+
 const US_UK_PAIRS: { uk: string; us: string; ja: string }[] = [
   { uk: 'knackered', us: 'beat / wiped out', ja: 'くたくたに疲れた' },
   { uk: 'get a move on', us: 'hurry up', ja: '急いで' },
@@ -135,30 +137,49 @@ function StoreBadges({ className }: { className: string }) {
 export default function CuppaAppLandingPage() {
   return (
     <main>
-      {/* ── Hero（LPHero と同じ: 中央の大見出し＋デモ） ── */}
-      <section className="flex flex-col items-center px-6 pb-16 pt-14" style={GRID_BG_LIGHT}>
-        <div className="mb-6 flex items-center gap-2">
+      {/* ── Hero（LPHero と同じ中央寄せ。主役はイラスト、枠は Kindle 本と同じ水色の角丸） ── */}
+      <section className="flex flex-col items-center overflow-hidden px-5 pb-14 pt-12 md:pb-20 md:pt-16" style={GRID_BG_LIGHT}>
+        <div className="mb-5 flex items-center gap-2">
           <Image src="/cuppa-app/icon.png" alt="" width={40} height={40} className="rounded-xl shadow-sm" priority />
           <span className="text-base font-bold text-gray-800">Cuppa English</span>
           <span className="text-sm text-cuppa-dark">イギリス英語表現集</span>
         </div>
-        <h1 className="mb-8 text-center text-[34px] font-bold leading-tight tracking-tight text-gray-800 md:text-6xl">
-          イギリス英語を、
+        <h1 className="mb-3 text-center text-[36px] font-bold leading-tight tracking-tight text-gray-800 md:text-6xl">
+          それ、<span className="text-cuppa">イギリスでは</span>
           <br />
-          <span className="text-cuppa">アメリカ英語との違い</span>から。
+          何て言う？
         </h1>
-        <ul className="w-full max-w-[600px] overflow-hidden rounded-3xl border border-cuppa-light bg-white shadow-[0_8px_30px_rgba(61,90,122,0.12)]">
-          {US_UK_PAIRS.map((p) => (
-            <li
-              key={p.uk}
-              className="grid grid-cols-[1fr_auto_1fr] items-center gap-3 border-b border-cuppa-light px-5 py-4 last:border-b-0 md:px-8"
-            >
-              <span className="text-lg font-bold text-gray-900 md:text-2xl">🇬🇧 {p.uk}</span>
-              <span className="text-xs text-gray-400 md:text-sm">{p.ja}</span>
-              <span className="text-right text-base text-gray-600 md:text-xl">🇺🇸 {p.us}</span>
-            </li>
-          ))}
-        </ul>
+        <p className="mb-8 text-center text-[15px] leading-relaxed text-gray-600 md:mb-10 md:text-lg">
+          イラストで覚える、イギリス英語の会話表現。
+          <br className="md:hidden" />
+          アメリカ英語との違いまで日本語で。
+        </p>
+
+        <div className="relative w-full max-w-[640px]">
+          <div className="overflow-hidden rounded-[32px] border-[5px] border-cuppa-light bg-white shadow-[0_16px_50px_rgba(61,90,122,0.22)]">
+            <Image
+              src="/cuppa-app/hero.webp"
+              alt="カップを持った女の子と男の子が、思いがけず出会って指をさし合うイラスト"
+              width={960}
+              height={960}
+              priority
+              className="block h-auto w-full"
+              sizes="(max-width: 768px) 100vw, 640px"
+            />
+          </div>
+          {/* 吹き出し: 同じ場面のイギリス英語とアメリカ英語 */}
+          <div className="absolute -left-1 top-4 max-w-[62%] rounded-2xl rounded-bl-sm bg-white px-4 py-3 shadow-[0_8px_24px_rgba(61,90,122,0.18)] md:-left-16 md:top-10 md:px-5 md:py-4">
+            <p className="text-[11px] font-bold text-cuppa md:text-xs">🇬🇧 イギリスでは</p>
+            <p className="text-base font-bold leading-snug text-gray-900 md:text-2xl">Fancy seeing you here!</p>
+          </div>
+          <div className="absolute -right-1 bottom-6 max-w-[62%] rounded-2xl rounded-br-sm bg-white px-4 py-3 shadow-[0_8px_24px_rgba(61,90,122,0.18)] md:-right-16 md:bottom-12 md:px-5 md:py-4">
+            <p className="text-[11px] font-bold text-gray-500 md:text-xs">🇺🇸 アメリカでは</p>
+            <p className="text-base font-bold leading-snug text-gray-700 md:text-2xl">Funny running into you here!</p>
+          </div>
+        </div>
+
+        <StoreBadges className="mt-10 flex flex-wrap items-center justify-center gap-3" />
+        <p className="mt-3 text-sm text-gray-500">iPhone / Android ・ {PRICE}（買い切り）・近日公開</p>
       </section>
 
       {/* ── About（LPAbout と同じ: 中央見出し、文章＋スマホ） ── */}
@@ -238,6 +259,40 @@ export default function CuppaAppLandingPage() {
                 </div>
               ))}
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Kindle 本（近日公開）。本のページデザインをそのまま見せる ── */}
+      <section className="px-6 py-20" style={FEATURES_BG}>
+        <div className="mx-auto flex max-w-[900px] flex-col items-center gap-10 md:flex-row md:gap-14">
+          <div className="flex shrink-0 items-end gap-4">
+            <Image
+              src="/cuppa-app/kindle-cover.webp"
+              alt="Kindle本の表紙「それ、イギリスでは何て言う？」"
+              width={375}
+              height={600}
+              className="w-[160px] rounded-md shadow-[0_14px_36px_rgba(61,90,122,0.3)] md:w-[220px]"
+            />
+            <Image
+              src="/cuppa-app/kindle-expression.webp"
+              alt="Kindle本の中のページ。イラストと get a move on の表現"
+              width={375}
+              height={600}
+              className="w-[130px] rounded-md shadow-[0_10px_28px_rgba(61,90,122,0.22)] md:w-[180px]"
+            />
+          </div>
+          <div className="flex flex-col gap-4 text-center md:text-left">
+            <p className="text-sm font-bold text-cuppa">Kindle本も近日公開</p>
+            <h2 className="text-[28px] font-bold leading-snug text-gray-900 md:text-[34px]">
+              それ、イギリスでは
+              <br />
+              何て言う？
+            </h2>
+            <p className="text-[16px] leading-[30px] text-[#333] md:text-[18px]">
+              イラストで比べるイギリス英語とアメリカ英語、会話フレーズ24のお試し版です。アプリと同じイラストで、1ページに1表現。音声はアプリで聞けます。
+            </p>
+            <p className="text-sm text-gray-500">Kindle版 {PRICE}・Kindle Unlimited 対応・アプリのあとに公開予定</p>
           </div>
         </div>
       </section>
