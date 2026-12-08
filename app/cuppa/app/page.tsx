@@ -196,7 +196,7 @@ export default function CuppaAppLandingPage() {
             </p>
             <StoreBadges className="flex flex-wrap items-center justify-center gap-3 md:justify-start" />
             <p className="mt-3 text-sm font-bold text-gray-700">
-              {PRICE}・買い切り<span className="font-normal text-gray-500">（ログイン不要・近日公開）</span>
+              {PRICE}・買い切り
             </p>
           </div>
 
