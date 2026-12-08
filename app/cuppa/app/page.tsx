@@ -222,7 +222,7 @@ export default function CuppaAppLandingPage() {
 
       {/* ── About（LPAbout と同じ: 中央見出し、文章＋スマホ） ── */}
       <section className="flex w-full flex-col items-center gap-8 bg-white pb-[42px] pt-[42px] md:gap-10 md:pb-[60px] md:pt-[60px]">
-        <DecoHeading left="teabag" right="flower">Cuppa Englishとは？</DecoHeading>
+        <DecoHeading left="teabag" right="flower">米英の違いまで、日本語でわかる</DecoHeading>
         <div className="flex w-full max-w-[800px] flex-col items-center gap-8 px-4 md:flex-row-reverse md:items-start md:gap-12 md:px-6 lg:px-0">
           <div className="flex flex-col gap-5 text-center md:gap-6 md:pt-4 md:text-left">
             <p className="text-[16px] leading-[32px] tracking-[0.64px] text-[#333] md:text-[18px]">
@@ -242,7 +242,7 @@ export default function CuppaAppLandingPage() {
 
       {/* ── Features（LPFeatures と同じ: 3つの特徴を左右交互） ── */}
       <section className="flex w-full flex-col items-center gap-[32px] py-[42px] md:gap-[42px] md:py-[80px]" style={FEATURES_BG}>
-        <DecoHeading left="cookie" right="star">Cuppa Englishの3つの特徴</DecoHeading>
+        <DecoHeading left="cookie" right="star">見て、聞いて、書いて身につく</DecoHeading>
         <div className="flex w-full max-w-[1000px] flex-col gap-[48px] px-4 md:gap-[72px] md:px-6 lg:px-0">
           {FEATURES.map((f, i) => (
             <div
@@ -272,7 +272,7 @@ export default function CuppaAppLandingPage() {
       <section className="bg-white px-6 py-20">
         <div className="mx-auto max-w-[860px]">
           <div className="mb-14 text-center">
-            <DecoHeading left="books" right="heart" className="mb-4">デッキとシーンで学べる</DecoHeading>
+            <DecoHeading left="books" right="heart" className="mb-4">イギリス英語も職場の英語も、これ1つで</DecoHeading>
             <p className="text-[15px] leading-relaxed text-gray-500">
               イギリス英語と職場の表現、2つのデッキを収録。あいさつや旅行など、シーンごとにも学べます。
             </p>
@@ -323,17 +323,15 @@ export default function CuppaAppLandingPage() {
           <div className="flex flex-col gap-4 text-center md:text-left">
             <p className="flex items-center justify-center gap-2 text-sm font-bold text-cuppa md:justify-start">
               <DecoImg name="book" className="w-9" />
-              Kindle本も近日公開
+              アプリの表現を本でも
             </p>
             <h2 className="text-[28px] font-bold leading-snug text-gray-900 md:text-[34px]">
-              それ、イギリスでは
-              <br />
-              何て言う？
+              Kindle本も出ます
             </h2>
             <p className="text-[16px] leading-[30px] text-[#333] md:text-[18px]">
-              イラストで比べるイギリス英語とアメリカ英語、会話フレーズ24のお試し版です。アプリと同じイラストで、1ページに1表現。音声はアプリで聞けます。
+              アプリの表現から24個を選んだお試し版『それ、イギリスでは何て言う？』。アプリと同じイラストで、1ページに1表現ずつ米英の違いを紹介します。音声はアプリで聞けます。
             </p>
-            <p className="text-sm text-gray-500">Kindle版 {PRICE}・Kindle Unlimited 対応・アプリのあとに公開予定</p>
+            <p className="text-sm text-gray-500">Kindle版 {PRICE}・Kindle Unlimited 対応・アプリの公開後に発売予定</p>
           </div>
         </div>
       </section>
@@ -342,8 +340,8 @@ export default function CuppaAppLandingPage() {
       <section className="flex w-full flex-col items-center overflow-hidden pt-[32px] md:pt-[60px]" style={GRID_BG_STRONG}>
         <div className="flex w-full max-w-[800px] flex-col items-center gap-8 px-5 md:flex-row md:items-end md:gap-12 md:px-6 lg:px-0">
           <div className="order-1 flex flex-col gap-3 text-center md:order-2 md:text-left">
-            <p className="text-[34px] font-bold leading-none text-white md:text-[44px]">iOS / Android</p>
-            <p className="text-[28px] font-bold leading-tight text-white md:text-[34px]">{PRICE}・買い切りで近日公開</p>
+            <p className="text-[34px] font-bold leading-none text-white md:text-[44px]">アプリは近日公開</p>
+            <p className="text-[28px] font-bold leading-tight text-white md:text-[34px]">iPhone / Android・{PRICE}の買い切り</p>
             <StoreBadges className="hidden flex-wrap items-center gap-4 pb-[80px] md:flex" />
           </div>
           <div className="order-2 h-[300px] w-[240px] overflow-hidden md:order-1 md:h-[360px] md:w-[270px]">
