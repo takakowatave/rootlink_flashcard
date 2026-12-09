@@ -19,6 +19,8 @@ export type PhraseCardSense = {
   meaning_en: string | null
   example_en: string | null
   example_ja: string | null
+  // 和訳の中で光らせる部分（表現に対応する日本語）。前から順に探す。無ければ meaning からの推定
+  example_ja_highlight?: string[] | null
   explanation_ja?: string | null
   explanation_en?: string | null
 }
@@ -30,6 +32,8 @@ export type PhraseCardData = {
   meaning_en: string | null
   example_en: string | null
   example_ja: string | null
+  // 和訳の中で光らせる部分（表現に対応する日本語）。前から順に探す。無ければ meaning からの推定
+  example_ja_highlight?: string[] | null
   type: string | null
   register: string | null
   locale: string | null
@@ -84,6 +88,7 @@ export default function PhraseCard({
     : (primary?.meaning_en ?? card.meaning_en ?? card.meaning_ja ?? '')
   const example = primary?.example_en ?? card.example_en
   const exampleJa = primary?.example_ja ?? card.example_ja
+  const exampleJaHighlight = primary ? primary.example_ja_highlight : card.example_ja_highlight
 
   const typeLabel = pickLabel(TYPE_LABEL, card.type, displayLocale)
   const registerLabel = card.register && card.register !== 'neutral'
@@ -140,6 +145,7 @@ export default function PhraseCard({
             isLoading={exampleAudioLoading}
             phrase={card.phrase}
             meaning={meaning}
+            translationHighlight={displayLocale === 'ja' ? exampleJaHighlight : null}
           />
 
           {(explanation || usEquivalent) && (

@@ -15,7 +15,7 @@ import { supabase } from '@/lib/supabaseClient'
 import { colors } from '@/lib/colors'
 import { readLocalizedEtymologyJa } from '@/lib/etymologyDisplay'
 import { buildPhraseSpanRegex, displayPhrase } from '@/lib/phraseDisplay'
-import { jaHighlightMatches } from '@/lib/jaHighlight'
+import { splitJaHighlight } from '@/lib/jaHighlight'
 import { fetchTtsAudioUrl, useTtsAudio } from '@/lib/useTtsAudio'
 import { getPosLabel } from '@/lib/pos'
 import { WordDetailContext, type WordDetailEntry } from '@/lib/wordDetailStack'
@@ -37,6 +37,8 @@ export type QuizCard = {
   meaningEn: string
   example?: string
   exampleJa?: string
+  // 和訳の強調部分（phrase_cards.example_ja_highlight）。無ければ meaning から推定
+  exampleJaHighlight?: string[] | null
   senseId?: string
   pos?: string
   phrase_card_id?: string
@@ -54,6 +56,7 @@ export type QuizEntry = {
   phrase_meaning_en?: string | null
   phrase_example_en?: string | null
   phrase_example_ja?: string | null
+  phrase_example_ja_highlight?: string[] | null
   phrase_type?: string | null
 }
 
@@ -76,6 +79,7 @@ export function buildQuizCards(entries: QuizEntry[]): QuizCard[] {
         meaningEn: item.phrase_meaning_en ?? '',
         example: item.phrase_example_en ?? undefined,
         exampleJa: item.phrase_example_ja ?? undefined,
+        exampleJaHighlight: item.phrase_example_ja_highlight ?? null,
         phrase_card_id: item.phrase_card_id,
       })
       continue
@@ -335,19 +339,18 @@ function CardView({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [current, mode, autoPlayHeadwordAudio])
 
+  // 和訳はデータの強調部分（example_ja_highlight）で光らせる。無いカードだけ meaning から推定する
   const renderJaHighlighted = (ja: string) => {
-    if (!card.meaning) return <>{ja}</>
-    const matches = jaHighlightMatches(card.meaning, ja)
-    if (matches.length === 0) return <>{ja}</>
-    const hiRegex = new RegExp(`(${matches.map(m => m.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})`, 'g')
+    if (!card.meaning && !card.exampleJaHighlight) return <>{ja}</>
     return (
       <>
-        {ja.split(hiRegex).map((p, i) =>
-          matches.includes(p) ? <span key={i} className="text-quiz-review">{p}</span> : p
+        {splitJaHighlight(card.meaning, ja, card.exampleJaHighlight).map(([t, hit], i) =>
+          hit ? <span key={i} className="text-quiz-review">{t}</span> : <span key={i}>{t}</span>
         )}
       </>
     )
   }
+
 
   const renderExample = () => {
     const text = card.example

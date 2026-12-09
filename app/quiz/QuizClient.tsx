@@ -186,6 +186,7 @@ export default function QuizClient({ initialPeriodProp = null }: QuizClientProps
         phrase_meaning_en: p.meaning_en,
         phrase_example_en: p.example_en,
         phrase_example_ja: p.example_ja,
+        phrase_example_ja_highlight: p.example_ja_highlight,
         phrase_type: p.type,
       })),
     ]
@@ -286,6 +287,7 @@ export default function QuizClient({ initialPeriodProp = null }: QuizClientProps
           phrase_meaning_en: c.phrase.meaningEn,
           phrase_example_en: c.phrase.exampleEn,
           phrase_example_ja: c.phrase.exampleJa,
+          phrase_example_ja_highlight: c.phrase.exampleJaHighlight,
           phrase_type: c.phrase.type,
         })
       } else {
