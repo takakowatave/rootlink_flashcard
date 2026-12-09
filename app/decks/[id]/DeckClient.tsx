@@ -621,6 +621,7 @@ export default function DeckClient({
                       meaning_en: entry.phrase_meaning_en ?? null,
                       example_en: entry.phrase_example_en ?? null,
                       example_ja: entry.phrase_example_ja ?? null,
+                      example_ja_highlight: entry.phrase_example_ja_highlight ?? null,
                       type: entry.phrase_type ?? null,
                       register: null,
                       locale: null,

@@ -14,6 +14,7 @@ export type ReviewCandidate = {
     meaningEn: string | null
     exampleEn: string | null
     exampleJa: string | null
+    exampleJaHighlight: string[] | null
     type: string | null
   }
 }
@@ -48,7 +49,7 @@ export async function fetchReviewCandidates(
       .limit(5000),
     supabase
       .from('saved_phrase_cards')
-      .select('created_at, phrase_cards(id, phrase, meaning_ja, meaning_en, example_en, example_ja, type)')
+      .select('created_at, phrase_cards(id, phrase, meaning_ja, meaning_en, example_en, example_ja, example_ja_highlight, type)')
       .eq('user_id', userId)
       .limit(5000),
   ])
@@ -60,6 +61,7 @@ export async function fetchReviewCandidates(
     meaning_en: string | null
     example_en: string | null
     example_ja: string | null
+    example_ja_highlight: string[] | null
     type: string | null
   }
 
@@ -116,6 +118,7 @@ export async function fetchReviewCandidates(
       meaningEn: r.pc.meaning_en,
       exampleEn: r.pc.example_en,
       exampleJa: r.pc.example_ja,
+      exampleJaHighlight: r.pc.example_ja_highlight ?? null,
       type: r.pc.type,
     }
     const cur = map.get(r.pc.phrase)
