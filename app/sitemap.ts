@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next"
 import { createClient, type SupabaseClient } from "@supabase/supabase-js"
 import { applyPublishedFilter } from "@/lib/blogQueries"
+import { phrasePath } from "@/lib/phrasePath"
 
 const BASE_URL = "https://www.rootlink.app"
 
@@ -8,10 +9,10 @@ const BASE_URL = "https://www.rootlink.app"
 // 固定だと予約投稿・一括公開した記事がデプロイまでサイトマップに載らない
 export const revalidate = 3600
 
-type ShardId = "main" | "words" | "blog"
+type ShardId = "main" | "words" | "phrases" | "blog"
 
 export async function generateSitemaps(): Promise<{ id: ShardId }[]> {
-  return [{ id: "main" }, { id: "words" }, { id: "blog" }]
+  return [{ id: "main" }, { id: "words" }, { id: "phrases" }, { id: "blog" }]
 }
 
 function getSupabase(): SupabaseClient {
@@ -101,6 +102,44 @@ async function buildWordsSitemap(
     }))
 }
 
+// 熟語ページ (/word/表現_の_形)。判定に通った表現 (skip_reason が null) で意味があるものだけ。
+// URL は phrasePath でサイト内リンクと同じ _ 区切りにそろえる。/ を含む表現はパスが割れるので外す。
+async function buildPhrasesSitemap(
+  supabase: SupabaseClient
+): Promise<MetadataRoute.Sitemap> {
+  const pageSize = 1000
+  const rows: { phrase: string; created_at: string | null }[] = []
+  for (let page = 0; page < 20; page++) {
+    const from = page * pageSize
+    const { data, error } = await supabase
+      .from("phrase_cards")
+      .select("phrase, created_at")
+      .is("skip_reason", null)
+      .not("meaning_ja", "is", null)
+      .order("created_at", { ascending: true })
+      .range(from, from + pageSize - 1)
+    if (error || !data || data.length === 0) break
+    rows.push(...(data as { phrase: string; created_at: string | null }[]))
+    if (data.length < pageSize) break
+  }
+  const now = new Date()
+  const seen = new Set<string>()
+  const out: MetadataRoute.Sitemap = []
+  for (const r of rows) {
+    if (!r.phrase || r.phrase.includes("/")) continue
+    const url = `${BASE_URL}${phrasePath(r.phrase)}`
+    if (seen.has(url)) continue
+    seen.add(url)
+    out.push({
+      url,
+      lastModified: r.created_at ? new Date(r.created_at) : now,
+      changeFrequency: "monthly",
+      priority: 0.7,
+    })
+  }
+  return out
+}
+
 async function buildBlogSitemap(
   supabase: SupabaseClient
 ): Promise<MetadataRoute.Sitemap> {
@@ -136,6 +175,7 @@ export default async function sitemap({
   const supabase = getSupabase()
   if (id === "main") return buildMainSitemap(supabase)
   if (id === "words") return buildWordsSitemap(supabase)
+  if (id === "phrases") return buildPhrasesSitemap(supabase)
   if (id === "blog") return buildBlogSitemap(supabase)
   return []
 }
