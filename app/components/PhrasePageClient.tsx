@@ -17,6 +17,8 @@ import DeckScrollStrip from '@/components/DeckScrollStrip'
 import { stripPhraseParens, displayPhrase, phraseHighlightTerms } from '@/lib/phraseDisplay'
 import { useAuthReload } from '@/lib/useAuthReload'
 import Badge from '@/components/Badge'
+import PhraseDetailSections, { type PhraseExtraExample, type PhraseSimilar, type RelatedPhraseLink } from '@/components/PhraseDetailSections'
+import FeaturedDeckCard from '@/components/FeaturedDeckCard'
 
 type PhraseSense = {
   sense_id: string
@@ -46,6 +48,15 @@ type PhraseCard = {
   locale: string | null
   senses: PhraseSense[] | null
   us_equivalent?: string | null
+  us_example_en?: string | null
+  us_example_ja?: string | null
+  us_note_ja?: string | null
+  scene_ja?: string | null
+  // 解説の書き足し（未入力なら null）
+  extra_examples?: PhraseExtraExample[] | null
+  usage_note_ja?: string | null
+  similar_ja?: PhraseSimilar[] | null
+  origin_ja?: string | null
 }
 
 type ContainingDeck = {
@@ -64,7 +75,7 @@ function getComponentWords(phrase: string): string[] {
     .filter(w => /^[a-zA-Z]+$/.test(w) && !STOP_WORDS.has(w.toLowerCase()))
 }
 
-export default function PhrasePageClient({ card, containingDecks, linkableComponentWords, embedded = false }: { card: PhraseCard; containingDecks?: ContainingDeck[]; linkableComponentWords?: string[]; embedded?: boolean }) {
+export default function PhrasePageClient({ card, containingDecks, linkableComponentWords, relatedPhrases, embedded = false }: { card: PhraseCard; containingDecks?: ContainingDeck[]; linkableComponentWords?: string[]; relatedPhrases?: RelatedPhraseLink[]; embedded?: boolean }) {
   const [isSaved, setIsSaved] = useState(false)
   const [userId, setUserId] = useState<string | null>(null)
   const [showSignupModal, setShowSignupModal] = useState(false)
@@ -202,6 +213,9 @@ export default function PhrasePageClient({ card, containingDecks, linkableCompon
   const highlights = phraseHighlightTerms(card.phrase)
   // アメリカ英語での言い方はイギリス英語の表現にだけ出す
   const usEquivalent = card.locale === 'en-GB' ? (card.us_equivalent ?? null) : null
+  // 日本語表示では「アメリカではどう言う？」欄にまとめて出すので、解説ボックスの1行は出さない
+  const showDetailSections = displayLocale === 'ja' && !embedded
+  const isBritish = card.locale === 'en-GB'
 
   return (
     <div className={embedded ? 'bg-surface' : 'bg-surface min-h-screen pb-12 md:pb-16'}>
@@ -260,11 +274,28 @@ export default function PhrasePageClient({ card, containingDecks, linkableCompon
                 phrase={card.phrase}
                 translationHighlight={sense.example_ja_highlight}
                 explanation={explanation}
-                usEquivalent={idx === 0 ? usEquivalent : null}
+                usEquivalent={idx === 0 && !showDetailSections ? usEquivalent : null}
               />
             )
           })}
         </div>
+
+        {showDetailSections && (
+          <PhraseDetailSections
+            phrase={card.phrase}
+            meaningJa={senses[0]?.meaning_ja ?? card.meaning_ja}
+            extraExamples={card.extra_examples}
+            sceneJa={card.scene_ja}
+            usageNoteJa={card.usage_note_ja}
+            similar={card.similar_ja}
+            originJa={card.origin_ja}
+            usEquivalent={usEquivalent}
+            usExampleEn={isBritish ? card.us_example_en : null}
+            usExampleJa={isBritish ? card.us_example_ja : null}
+            usNoteJa={isBritish ? card.us_note_ja : null}
+            related={relatedPhrases}
+          />
+        )}
 
         {/* 構成単語リンク */}
         {componentWords.length > 0 && (
@@ -296,6 +327,19 @@ export default function PhrasePageClient({ card, containingDecks, linkableCompon
         )}
       </CardShell>
       <ReportContentLink kind="phrase" content={card.phrase} />
+
+      {/* イギリス英語の表現だけ Cuppa English アプリへ案内する */}
+      {showDetailSections && isBritish && (
+        <section className="w-full mx-auto max-w-[600px] px-4 mt-4">
+          <FeaturedDeckCard
+            title="アプリ Cuppa English"
+            description="この表現をイラスト・音声・英作文クイズで覚える"
+            imageSrc="/cuppa-app/icon.png"
+            href="/cuppa/app"
+            ctaLabel="アプリを見る"
+          />
+        </section>
+      )}
 
       {/* 収録デッキカルーセル。単語ページ (WordPageClient) と同じ見た目。該当なしなら出さない */}
       {displayLocale === 'ja' && containingDecks && containingDecks.length > 0 && (

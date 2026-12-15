@@ -1,5 +1,5 @@
 const BASE_URL = 'https://www.rootlink.app'
-const SHARDS = ['main', 'words', 'blog'] as const
+const SHARDS = ['main', 'words', 'phrases', 'blog'] as const
 
 export const dynamic = 'force-dynamic'
 

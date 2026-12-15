@@ -6,6 +6,8 @@ import PhrasePageClient from '@/components/PhrasePageClient'
 import { getPostsReferencingWord, getRootPostsForParts } from '@/lib/blog'
 import { deckCardTitle, toShortName, sortDecksByDifficulty, getDeckImage } from '@/lib/deckDisplay'
 import type { RewrittenPayload } from '@/types/Dictionary'
+import { stripPhraseParens } from '@/lib/phraseDisplay'
+import { phrasePath } from '@/lib/phrasePath'
 
 const SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL!
 const SUPABASE_ANON_KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
@@ -322,6 +324,53 @@ const getLinkableComponentWords = cache(async (phrase: string): Promise<string[]
   }
 })
 
+type RelatedRow = { id: string; phrase: string }
+
+// 文字列から決まる並び順（毎回同じ結果にしつつ、アルファベット順の偏りを避ける）
+function stableScore(seed: string, id: string): number {
+  let h = 2166136261
+  const s = seed + id
+  for (let i = 0; i < s.length; i++) {
+    h ^= s.charCodeAt(i)
+    h = Math.imul(h, 16777619)
+  }
+  return h >>> 0
+}
+
+/**
+ * 関連表現: 同じ場面 (scenes) を持つ表現。場面が無い表現は、構成単語を含む表現で代用する。
+ * 熟語ページどうしの内部リンクを作るのが目的。最大 4 件。
+ */
+const getRelatedPhrases = cache(async (card: { id: string; phrase: string; scenes?: string[] | null }): Promise<Array<{ phrase: string; href: string }>> => {
+  try {
+    let filter: string | null = null
+    const scenes = (card.scenes ?? []).filter((x) => /^[a-z_]+$/.test(x))
+    if (scenes.length > 0) {
+      filter = `scenes=ov.{${scenes.join(',')}}`
+    } else {
+      const key = stripPhraseParens(card.phrase)
+        .split(/\s+/)
+        .filter((w) => /^[a-zA-Z]{4,}$/.test(w) && !['someone', 'something', 'oneself'].includes(w.toLowerCase()))
+        .sort((a, b) => b.length - a.length)[0]
+      if (key) filter = `phrase=ilike.*${encodeURIComponent(key)}*`
+    }
+    if (!filter) return []
+    const res = await fetch(
+      `${SUPABASE_URL}/rest/v1/phrase_cards?select=id,phrase&${filter}&id=neq.${encodeURIComponent(card.id)}&skip_reason=is.null&meaning_ja=not.is.null&limit=200`,
+      { headers: SUPABASE_HEADERS, next: { revalidate: DAY } }
+    )
+    if (!res.ok) return []
+    const rows = (await res.json()) as RelatedRow[]
+    return rows
+      .filter((r) => !r.phrase.includes('/'))
+      .sort((a, b) => stableScore(card.id, a.id) - stableScore(card.id, b.id))
+      .slice(0, 4)
+      .map((r) => ({ phrase: stripPhraseParens(r.phrase), href: phrasePath(r.phrase) }))
+  } catch {
+    return []
+  }
+})
+
 const resolvePhrase = cache(async (raw: string) => {
   try {
     const res = await fetch(
@@ -376,14 +425,59 @@ function buildDescription(word: string, dictionary: MetaDictionaryWithEn | null)
   return `${word} の語源と意味を語根から解説します。RootLink で英単語を語源から理解しよう。`
 }
 
+type PhraseMetaRow = {
+  phrase: string
+  locale: string | null
+  meaning_ja: string | null
+  us_equivalent: string | null
+  senses: Array<{ meaning_ja?: string | null }> | null
+}
+
+// 熟語ページの title / description。検索は「表現 意味」「表現 使い方」が中心なので両方入れる。
+// イギリス英語の表現は「アメリカでの言い方」を売りにする。(2026-12-15 決定)
+function buildPhraseMetadata(card: PhraseMetaRow): Metadata {
+  const phrase = stripPhraseParens(card.phrase)
+  const isBritish = card.locale === 'en-GB'
+  const us = isBritish ? card.us_equivalent?.trim() || null : null
+  const meaning = (card.senses?.[0]?.meaning_ja ?? card.meaning_ja ?? '').trim()
+  const title = us
+    ? `${phrase} の意味と使い方｜イギリス英語・アメリカでの言い方`
+    : `${phrase} の意味と使い方｜例文・ニュアンス`
+  const kind = isBritish ? 'イギリス英語の表現' : '英語表現'
+  const description = [
+    meaning ? `${phrase} は「${meaning}」という意味の${kind}。` : `${phrase} の意味と使い方。`,
+    us ? `アメリカでは ${us} と言います。` : '',
+    '例文と和訳、ニュアンスや使う場面まで解説します。',
+  ].join('')
+  const path = phrasePath(card.phrase)
+  return {
+    title,
+    description,
+    alternates: { canonical: path },
+    openGraph: {
+      title: `${title} | RootLink`,
+      description,
+      url: `https://www.rootlink.app${path}`,
+      locale: 'ja_JP',
+    },
+    twitter: { card: 'summary', title: `${title} | RootLink`, description },
+  }
+}
+
 export async function generateMetadata({
   params,
 }: {
   params: { word: string }
 }): Promise<Metadata> {
-  const original = decodeURIComponent(params.word).trim()
+  const original = decodeURIComponent(params.word).replace(/_/g, ' ').trim()
   const raw = original.toLowerCase()
-  const data = await resolveWordAnyCase(original)
+
+  // 熟語ページ。本文 (Page) と同じ順で解決する: 複数語は熟語を先に、単語が無ければ熟語
+  const phraseFirst = raw.includes(' ') ? await resolvePhrase(raw) : null
+  const data = phraseFirst ? null : await resolveWordAnyCase(original)
+  const phraseCard = phraseFirst ?? (data ? null : await resolvePhrase(raw))
+  if (phraseCard) return buildPhraseMetadata(phraseCard as PhraseMetaRow)
+
   const word = data?.resolved ?? raw
   const dictionary = (data?.dictionary ?? null) as MetaDictionaryWithEn | null
   const title = buildTitle(word)
@@ -423,11 +517,12 @@ export default async function Page({
   if (raw.includes(' ')) {
     const phraseCard = await resolvePhrase(raw)
     if (phraseCard) {
-      const [containingDecks, linkableComponentWords] = await Promise.all([
+      const [containingDecks, linkableComponentWords, relatedPhrases] = await Promise.all([
         getDecksContainingPhrase(phraseCard.id),
         getLinkableComponentWords(phraseCard.phrase as string),
+        getRelatedPhrases(phraseCard),
       ])
-      return <PhrasePageClient card={phraseCard} containingDecks={containingDecks} linkableComponentWords={linkableComponentWords} />
+      return <PhrasePageClient card={phraseCard} containingDecks={containingDecks} linkableComponentWords={linkableComponentWords} relatedPhrases={relatedPhrases} />
     }
   }
 
@@ -469,11 +564,12 @@ export default async function Page({
   // 単語がなければ phrase_cards を検索
   const phraseCard = await resolvePhrase(raw)
   if (phraseCard) {
-    const [containingDecks, linkableComponentWords] = await Promise.all([
+    const [containingDecks, linkableComponentWords, relatedPhrases] = await Promise.all([
       getDecksContainingPhrase(phraseCard.id),
       getLinkableComponentWords(phraseCard.phrase as string),
+      getRelatedPhrases(phraseCard),
     ])
-    return <PhrasePageClient card={phraseCard} containingDecks={containingDecks} linkableComponentWords={linkableComponentWords} />
+    return <PhrasePageClient card={phraseCard} containingDecks={containingDecks} linkableComponentWords={linkableComponentWords} relatedPhrases={relatedPhrases} />
   }
 
   // キャッシュに無い語は 404。ここで Oxford を叩きに行かない。
