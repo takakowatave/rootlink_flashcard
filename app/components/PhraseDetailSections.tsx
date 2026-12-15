@@ -23,6 +23,8 @@ type Props = {
   usExampleJa?: string | null
   usNoteJa?: string | null
   related?: RelatedPhraseLink[] | null
+  // 関連表現の見出し（「同じ場面で使う表現」など、選び方に合わせる）
+  relatedTitle?: string | null
 }
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
@@ -47,6 +49,7 @@ export default function PhraseDetailSections({
   usExampleJa,
   usNoteJa,
   related,
+  relatedTitle,
 }: Props) {
   const examples = (extraExamples ?? []).filter((e) => e && e.en)
   const similars = (similar ?? []).filter((s) => s && s.phrase)
@@ -114,7 +117,7 @@ export default function PhraseDetailSections({
       )}
 
       {links.length > 0 && (
-        <Section title="関連表現">
+        <Section title={relatedTitle ?? '関連表現'}>
           <div className="flex flex-wrap gap-2">
             {links.map((l) => (
               <Link

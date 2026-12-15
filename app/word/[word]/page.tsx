@@ -341,9 +341,10 @@ function stableScore(seed: string, id: string): number {
  * 関連表現: 同じ場面 (scenes) を持つ表現。場面が無い表現は、構成単語を含む表現で代用する。
  * 熟語ページどうしの内部リンクを作るのが目的。最大 4 件。
  */
-const getRelatedPhrases = cache(async (card: { id: string; phrase: string; scenes?: string[] | null }): Promise<Array<{ phrase: string; href: string }>> => {
+const getRelatedPhrases = cache(async (card: { id: string; phrase: string; scenes?: string[] | null }): Promise<{ title: string; items: Array<{ phrase: string; href: string }> } | null> => {
   try {
     let filter: string | null = null
+    let title = '同じ場面で使う表現'
     const scenes = (card.scenes ?? []).filter((x) => /^[a-z_]+$/.test(x))
     if (scenes.length > 0) {
       filter = `scenes=ov.{${scenes.join(',')}}`
@@ -352,22 +353,26 @@ const getRelatedPhrases = cache(async (card: { id: string; phrase: string; scene
         .split(/\s+/)
         .filter((w) => /^[a-zA-Z]{4,}$/.test(w) && !['someone', 'something', 'oneself'].includes(w.toLowerCase()))
         .sort((a, b) => b.length - a.length)[0]
-      if (key) filter = `phrase=ilike.*${encodeURIComponent(key)}*`
+      if (key) {
+        filter = `phrase=ilike.*${encodeURIComponent(key)}*`
+        title = `${key.toLowerCase()} を使ったほかの表現`
+      }
     }
-    if (!filter) return []
+    if (!filter) return null
     const res = await fetch(
       `${SUPABASE_URL}/rest/v1/phrase_cards?select=id,phrase&${filter}&id=neq.${encodeURIComponent(card.id)}&skip_reason=is.null&meaning_ja=not.is.null&limit=200`,
       { headers: SUPABASE_HEADERS, next: { revalidate: DAY } }
     )
-    if (!res.ok) return []
+    if (!res.ok) return null
     const rows = (await res.json()) as RelatedRow[]
-    return rows
+    const items = rows
       .filter((r) => !r.phrase.includes('/'))
       .sort((a, b) => stableScore(card.id, a.id) - stableScore(card.id, b.id))
       .slice(0, 4)
       .map((r) => ({ phrase: stripPhraseParens(r.phrase), href: phrasePath(r.phrase) }))
+    return items.length > 0 ? { title, items } : null
   } catch {
-    return []
+    return null
   }
 })
 
@@ -522,7 +527,7 @@ export default async function Page({
         getLinkableComponentWords(phraseCard.phrase as string),
         getRelatedPhrases(phraseCard),
       ])
-      return <PhrasePageClient card={phraseCard} containingDecks={containingDecks} linkableComponentWords={linkableComponentWords} relatedPhrases={relatedPhrases} />
+      return <PhrasePageClient card={phraseCard} containingDecks={containingDecks} linkableComponentWords={linkableComponentWords} relatedPhrases={relatedPhrases ?? undefined} />
     }
   }
 
@@ -569,7 +574,7 @@ export default async function Page({
       getLinkableComponentWords(phraseCard.phrase as string),
       getRelatedPhrases(phraseCard),
     ])
-    return <PhrasePageClient card={phraseCard} containingDecks={containingDecks} linkableComponentWords={linkableComponentWords} relatedPhrases={relatedPhrases} />
+    return <PhrasePageClient card={phraseCard} containingDecks={containingDecks} linkableComponentWords={linkableComponentWords} relatedPhrases={relatedPhrases ?? undefined} />
   }
 
   // キャッシュに無い語は 404。ここで Oxford を叩きに行かない。
