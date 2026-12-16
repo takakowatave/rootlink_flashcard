@@ -13,6 +13,8 @@ export type RewrittenSense = {
   definition?: string
   example?: string
   patterns?: unknown
+  /** Oxford の位相ラベル（informal / derogatory / dated など） */
+  registerCodes?: string[]
 }
 
 export type RewrittenSenseGroup = {
