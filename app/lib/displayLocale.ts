@@ -36,3 +36,19 @@ export function writeLocaleCookie(locale: DisplayLocale) {
     document.cookie = `${LOCALE_COOKIE_NAME}=${locale}; path=/; max-age=${maxAge}; samesite=lax`
   } catch {}
 }
+
+// 熟語ページ用。解説が日本語でしか書かれていないので、ブラウザ言語では切り替えず日本語を基本にする。
+// 英語になるのは ?lang=en か、ユーザーが設定で英語を選んだ (localStorage) ときだけ。
+// ブラウザ言語で切り替えると、英語設定で描画する検索エンジンに日本語の解説が載らない (2026-12-16 決定)。
+export function detectPhrasePageLocale(): DisplayLocale {
+  if (typeof window === 'undefined') return 'ja'
+  try {
+    const q = new URL(window.location.href).searchParams.get('lang')?.toLowerCase()
+    if (q === 'ja' || q === 'en') return q
+  } catch {}
+  try {
+    const saved = localStorage.getItem(DISPLAY_LOCALE_STORAGE_KEY) as DisplayLocale | null
+    if (saved === 'ja' || saved === 'en') return saved
+  } catch {}
+  return 'ja'
+}

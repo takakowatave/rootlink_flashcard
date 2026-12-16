@@ -341,8 +341,24 @@ function stableScore(seed: string, id: string): number {
  * 関連表現: 同じ場面 (scenes) を持つ表現。場面が無い表現は、構成単語を含む表現で代用する。
  * 熟語ページどうしの内部リンクを作るのが目的。最大 4 件。
  */
-const getRelatedPhrases = cache(async (card: { id: string; phrase: string; scenes?: string[] | null }): Promise<{ title: string; items: Array<{ phrase: string; href: string }> } | null> => {
+const getRelatedPhrases = cache(async (card: { id: string; phrase: string; scenes?: string[] | null; related_phrases?: string[] | null }): Promise<{ title: string; items: Array<{ phrase: string; href: string }> } | null> => {
   try {
+    // 手で選んだ関連表現 (related_phrases) があればそれを優先。ページが無い表現は外し、並びは選んだ順のまま
+    const picked = (card.related_phrases ?? []).filter((x) => x && !x.includes('/'))
+    if (picked.length > 0) {
+      const inList = picked.map((x) => `"${x.replace(/"/g, '')}"`).join(',')
+      const res = await fetch(
+        `${SUPABASE_URL}/rest/v1/phrase_cards?select=phrase&phrase=in.(${encodeURIComponent(inList)})&skip_reason=is.null&meaning_ja=not.is.null&limit=20`,
+        { headers: SUPABASE_HEADERS, next: { revalidate: DAY } }
+      )
+      if (res.ok) {
+        const found = new Set(((await res.json()) as Array<{ phrase: string }>).map((r) => r.phrase))
+        const items = picked
+          .filter((x) => found.has(x))
+          .map((x) => ({ phrase: stripPhraseParens(x), href: phrasePath(x) }))
+        if (items.length > 0) return { title: '関連表現', items }
+      }
+    }
     let filter: string | null = null
     let title = '同じ場面で使う表現'
     const scenes = (card.scenes ?? []).filter((x) => /^[a-z_]+$/.test(x))
