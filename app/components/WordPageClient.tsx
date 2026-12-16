@@ -894,6 +894,20 @@ const grammarTags = useMemo<GrammarTagsBySense>(() => {
       }
     })
 
+    // 口語・軽蔑的・古風などの位相ラベル（Oxford registerCodes）を先頭に足す
+    const groups = Array.isArray(dictionary.senseGroups) ? dictionary.senseGroups : []
+    groups.forEach((group) => {
+      const groupSenses = isRecord(group) && Array.isArray(group.senses) ? group.senses : []
+      groupSenses.forEach((sense) => {
+        if (!isRecord(sense) || typeof sense.senseId !== 'string') return
+        const codes = Array.isArray(sense.registerCodes)
+          ? sense.registerCodes.filter((c): c is string => typeof c === 'string' && c.trim() !== '')
+          : []
+        if (codes.length === 0) return
+        result[sense.senseId] = [...new Set([...codes, ...(result[sense.senseId] ?? [])])]
+      })
+    })
+
     return result
   }
 

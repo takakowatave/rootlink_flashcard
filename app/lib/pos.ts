@@ -90,6 +90,7 @@ export const POS_LABEL_JA: Record<string,string> = {
     particle:'助詞',
     auxiliary:'助動詞',
     article:'冠詞',
+    determiner:'限定詞',
 
     "Phrasal verb": "句動詞",
     Idiom: "熟語",

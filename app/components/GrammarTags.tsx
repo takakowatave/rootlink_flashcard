@@ -34,6 +34,16 @@ const GRAMMAR_TAG_LABELS_JA: Record<string, string> = {
   'in plural': '複数形で',
   'with negative': '否定形で',
   'in combination': '複合語として',
+  // 位相ラベル（Oxford registerCodes）
+  'informal': '口語',
+  'slang': 'スラング',
+  'vulgar_slang': '卑俗なスラング',
+  'vulgar slang': '卑俗なスラング',
+  'derogatory': '軽蔑的',
+  'offensive': '侮蔑的',
+  'dated': '古風',
+  'archaic': '古語',
+  'formal': '改まった表現',
 }
 
 // tag の表記ゆれを吸収
@@ -47,7 +57,7 @@ function getDisplayedGrammarTag(
   displayLocale: DisplayLocale
 ): string {
   if (displayLocale === 'en') {
-    return tag
+    return tag.replace(/_/g, ' ')
   }
 
   const normalizedTag = normalizeGrammarTag(tag)
