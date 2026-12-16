@@ -68,7 +68,6 @@ export default function PhraseDetailSections({
               displayLocale="ja"
               phrase={phrase}
               meaning={meaningJa ?? undefined}
-              translationHighlight={ex.ja_highlight ?? null}
             />
           ))}
         </div>
