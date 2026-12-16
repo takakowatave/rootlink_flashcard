@@ -4,7 +4,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { supabase } from '@/lib/supabaseClient'
 import { DISPLAY_LOCALE_STORAGE_KEY, DISPLAY_LOCALE_EVENT_NAME } from '@/types/DisplayLocale'
 import type { DisplayLocale } from '@/types/DisplayLocale'
-import { detectDisplayLocale } from '@/lib/displayLocale'
+import { detectDisplayLocale, detectPhrasePageLocale } from '@/lib/displayLocale'
 import SignupRequiredModal from '@/components/SignupRequiredModal'
 import { ensureNativeGuestSession } from '@/lib/ensureNativeGuestSession'
 import Link from 'next/link'
@@ -84,7 +84,7 @@ export default function PhrasePageClient({ card, containingDecks, linkableCompon
   const [exampleAudioUrl, setExampleAudioUrl] = useState<Record<string, string>>({})
   const [exampleAudioLoading, setExampleAudioLoading] = useState<Record<string, boolean>>({})
   const [pinnedSenseId, setPinnedSenseId] = useState<string | null>(null)
-  const [displayLocale, setDisplayLocale] = useState<DisplayLocale>(detectDisplayLocale)
+  const [displayLocale, setDisplayLocale] = useState<DisplayLocale>(embedded ? detectDisplayLocale : detectPhrasePageLocale)
 
   const senses: PhraseSense[] = useMemo(() => {
     if (card.senses && card.senses.length > 0) return card.senses
