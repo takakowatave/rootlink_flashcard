@@ -1,0 +1,2052 @@
+[
+ {
+  "phrase": "fancy seeing you here",
+  "extra_examples": [
+   {
+    "en": "Well, fancy seeing you here, I thought you'd moved to Leeds!",
+    "ja": "いやあ、こんなところで会うとはね、リーズに引っ越したと思ってた！",
+    "ja_highlight": [
+     "こんなところで会うとは"
+    ]
+   },
+   {
+    "en": "Fancy seeing you here at this time of night!",
+    "ja": "こんな夜遅くに、こんなところで会うとは！",
+    "ja_highlight": [
+     "こんなところで会うとは"
+    ]
+   }
+  ],
+  "usage_note_ja": "偶然知り合いに会ったときの、明るく軽いあいさつ。友だちにも職場の人にも使える。皮肉っぽく言えば「なんでここにいるの」という含みにもなるが、ふつうは歓迎の気持ち。",
+  "similar_ja": [
+   {
+    "phrase": "what a coincidence",
+    "note_ja": "「なんて偶然」。英米どちらでも使う"
+   },
+   {
+    "phrase": "small world",
+    "note_ja": "「世間は狭いね」。共通の知り合いがわかったときにも"
+   },
+   {
+    "phrase": "long time no see",
+    "note_ja": "「久しぶり」。偶然かどうかは関係ない"
+   }
+  ],
+  "origin_ja": "fancy はここでは「想像してみて」という意味の古い命令の形で、「ここで会うなんて想像できる？」という驚きを表すとされる。",
+  "related_phrases": [
+   "you all right",
+   "cheers",
+   "mate",
+   "pop in"
+  ]
+ },
+ {
+  "phrase": "precious little",
+  "extra_examples": [
+   {
+    "en": "There's precious little we can do about it now.",
+    "ja": "今となっては、私たちにできることはほとんどない。",
+    "ja_highlight": [
+     "ほとんどない"
+    ]
+   },
+   {
+    "en": "He gets precious little sleep with a newborn baby.",
+    "ja": "赤ちゃんが生まれて、彼は睡眠がほとんどとれていない。",
+    "ja_highlight": [
+     "ほとんどとれていない"
+    ]
+   }
+  ],
+  "usage_note_ja": "失礼な言葉ではなく、職場の会話や文章でも使える。「ほんのわずか」を強めた言い方で、不満や残念な気持ちがにじむことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "very little",
+    "note_ja": "「ほとんどない」のふつうの言い方"
+   },
+   {
+    "phrase": "next to nothing",
+    "note_ja": "「ないも同然」。さらに少ない感じ"
+   },
+   {
+    "phrase": "hardly any",
+    "note_ja": "「ほとんど〜ない」。数えられるものにも使う"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "loads of",
+   "a bit",
+   "fair enough",
+   "can't be bothered to do something"
+  ]
+ },
+ {
+  "phrase": "would you care for something",
+  "extra_examples": [
+   {
+    "en": "Would you care for some more wine?",
+    "ja": "ワインをもう少しいかがですか。",
+    "ja_highlight": [
+     "いかがですか"
+    ]
+   },
+   {
+    "en": "Would you care for a biscuit with your tea?",
+    "ja": "紅茶と一緒にビスケットはいかがですか。",
+    "ja_highlight": [
+     "いかがですか"
+    ]
+   }
+  ],
+  "usage_note_ja": "とても丁寧な勧め方で、お客さんや目上の人にぴったり。友だちに使うと少しかしこまって聞こえ、冗談っぽくなることもある。",
+  "similar_ja": [
+   {
+    "phrase": "would you like something",
+    "note_ja": "丁寧な勧め方のふつうの言い方。英米どちらでも使う"
+   },
+   {
+    "phrase": "fancy something",
+    "note_ja": "「〜どう？」。友だちへのくだけた勧め方"
+   },
+   {
+    "phrase": "can I get you something",
+    "note_ja": "「何かお持ちしましょうか」。店員やホストの言い方"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "cuppa",
+   "fancy doing something",
+   "wouldn't say no to something",
+   "could do with something"
+  ]
+ },
+ {
+  "phrase": "you flatter me",
+  "extra_examples": [
+   {
+    "en": "You flatter me, I just did what anyone would do.",
+    "ja": "それは褒めすぎです、誰でもすることをしただけですよ。",
+    "ja_highlight": [
+     "褒めすぎです"
+    ]
+   },
+   {
+    "en": "Oh, you flatter me, but I'm no expert.",
+    "ja": "いやいや、買いかぶりすぎだよ、専門家なんかじゃないし。",
+    "ja_highlight": [
+     "買いかぶりすぎ"
+    ]
+   }
+  ],
+  "usage_note_ja": "褒められたときに照れながら返す言い方で、目上の人にも使える。少し古風で芝居がかった響きがあるので、冗談めかして言うことも多い。",
+  "similar_ja": [
+   {
+    "phrase": "thank you, that's very kind",
+    "note_ja": "「ありがとう、ご親切に」。素直に受け取る言い方"
+   },
+   {
+    "phrase": "I'm flattered",
+    "note_ja": "「光栄です」。うれしさを伝える"
+   },
+   {
+    "phrase": "you're too kind",
+    "note_ja": "「ご親切すぎます」。丁寧に照れる言い方"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "nice one",
+   "brilliant",
+   "chuffed",
+   "spot on"
+  ]
+ },
+ {
+  "phrase": "one's heart is in the right place",
+  "extra_examples": [
+   {
+    "en": "My dad's a bit grumpy, but his heart is in the right place.",
+    "ja": "父はちょっと気難しいけど、根はいい人なんだ。",
+    "ja_highlight": [
+     "根はいい人"
+    ]
+   },
+   {
+    "en": "Her advice was clumsy, but her heart was in the right place.",
+    "ja": "彼女のアドバイスは不器用だったけど、悪気はなかった。",
+    "ja_highlight": [
+     "悪気はなかった"
+    ]
+   }
+  ],
+  "usage_note_ja": "人をかばうときに使う温かい言い方。ただし「やり方はまずいけど」という含みがあるので、本人に面と向かって言うより、第三者について話すときによく使う。",
+  "similar_ja": [
+   {
+    "phrase": "mean well",
+    "note_ja": "「悪気はない、よかれと思っている」。英米どちらでも使う"
+   },
+   {
+    "phrase": "have a heart of gold",
+    "note_ja": "「とても心が優しい」。ほめる度合いが強い"
+   },
+   {
+    "phrase": "be well-meaning",
+    "note_ja": "「善意の」。少し改まった言い方"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "you flatter me",
+   "bloke",
+   "fair enough",
+   "mate"
+  ]
+ },
+ {
+  "phrase": "come in useful",
+  "extra_examples": [
+   {
+    "en": "A torch always comes in useful during a power cut.",
+    "ja": "停電のときは、懐中電灯がいつも役に立つ。",
+    "ja_highlight": [
+     "役に立つ"
+    ]
+   },
+   {
+    "en": "Your Spanish came in really useful on holiday.",
+    "ja": "休暇中、きみのスペイン語が本当に役に立ったよ。",
+    "ja_highlight": [
+     "役に立った"
+    ]
+   }
+  ],
+  "usage_note_ja": "誰に使っても失礼にならず、職場の会話でも自然。「いつか使えるかも」と物を取っておく話でよく出てくる。",
+  "similar_ja": [
+   {
+    "phrase": "come in handy",
+    "note_ja": "同じ意味で、アメリカでもよく使う言い方"
+   },
+   {
+    "phrase": "be useful",
+    "note_ja": "「役に立つ」のふつうの言い方"
+   },
+   {
+    "phrase": "be a lifesaver",
+    "note_ja": "「本当に助かった」。大げさに感謝するとき"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "on holiday",
+   "could do with something",
+   "loads of",
+   "have a go"
+  ]
+ },
+ {
+  "phrase": "get a move on",
+  "extra_examples": [
+   {
+    "en": "Get a move on, the film starts in ten minutes!",
+    "ja": "急いで、映画があと10分で始まるよ！",
+    "ja_highlight": [
+     "急いで"
+    ]
+   },
+   {
+    "en": "We'd better get a move on if we want to catch the bus.",
+    "ja": "バスに間に合いたいなら、早くしたほうがいい。",
+    "ja_highlight": [
+     "早くした"
+    ]
+   }
+  ],
+  "usage_note_ja": "家族や友だち、親しい同僚を急かすときのくだけた言い方。命令の形なので、目上の人やお客さんに言うと失礼になる。we'd better をつけると自分たちも含めてやわらかくなる。",
+  "similar_ja": [
+   {
+    "phrase": "hurry up",
+    "note_ja": "「急いで」のふつうの言い方。英米どちらでも"
+   },
+   {
+    "phrase": "chop chop",
+    "note_ja": "「ほらほら、急いで」。軽くおどけた言い方"
+   },
+   {
+    "phrase": "get cracking",
+    "note_ja": "「さっさと始めよう」。取りかかることに重点"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "it's getting late",
+   "out of the way",
+   "carry on",
+   "all right then"
+  ]
+ },
+ {
+  "phrase": "look after someone",
+  "extra_examples": [
+   {
+    "en": "My mum looks after the kids on Fridays.",
+    "ja": "金曜日は母が子どもたちの世話をしてくれる。",
+    "ja_highlight": [
+     "世話をしてくれる"
+    ]
+   },
+   {
+    "en": "Look after yourself, and call me when you get home.",
+    "ja": "体に気をつけて、家に着いたら電話してね。",
+    "ja_highlight": [
+     "気をつけて"
+    ]
+   }
+  ],
+  "usage_note_ja": "誰に使っても失礼にならない、とても一般的な言い方。Look after yourself. は別れぎわの「体に気をつけてね」の決まり文句。物に使うと「大事に扱う、管理する」の意味になる。",
+  "similar_ja": [
+   {
+    "phrase": "take care of someone",
+    "note_ja": "同じ意味で、アメリカで多い言い方"
+   },
+   {
+    "phrase": "babysit",
+    "note_ja": "「子守をする」。子どもの世話に限る"
+   },
+   {
+    "phrase": "keep an eye on someone",
+    "note_ja": "「目を離さないでおく、見張る」。短い間の見守り"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "cheers",
+   "carry on",
+   "mate",
+   "get a move on"
+  ]
+ },
+ {
+  "phrase": "don't you dare",
+  "extra_examples": [
+   {
+    "en": "Don't you dare eat the last biscuit!",
+    "ja": "最後のビスケット、絶対に食べないでよ！",
+    "ja_highlight": [
+     "絶対に食べないで"
+    ]
+   },
+   {
+    "en": "Don't you dare tell anyone about this.",
+    "ja": "このことは誰にも絶対に言わないで。",
+    "ja_highlight": [
+     "絶対に言わないで"
+    ]
+   }
+  ],
+  "usage_note_ja": "強い禁止で、親が子どもを叱るときや、親しい相手に冗談半分で言うときに使う。目上の人や職場では強すぎるので使わない。",
+  "similar_ja": [
+   {
+    "phrase": "don't even think about it",
+    "note_ja": "「考えるのもやめて」。同じくらい強い禁止"
+   },
+   {
+    "phrase": "I'm warning you",
+    "note_ja": "「言っておくぞ」。警告の言い方"
+   },
+   {
+    "phrase": "please don't",
+    "note_ja": "「やめてください」。ふつうのお願い"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "I'm warning you",
+   "I'm not having something",
+   "that does it",
+   "listen here"
+  ]
+ },
+ {
+  "phrase": "how's that",
+  "extra_examples": [
+   {
+    "en": "I've moved the meeting to Thursday, how's that?",
+    "ja": "打ち合わせを木曜に移したよ、これでどう？",
+    "ja_highlight": [
+     "これでどう"
+    ]
+   },
+   {
+    "en": "Let me fix your collar. How's that?",
+    "ja": "襟を直してあげる。これでどう？",
+    "ja_highlight": [
+     "これでどう"
+    ]
+   }
+  ],
+  "usage_note_ja": "何かを調整したあとに相手の意見を聞く気軽な言い方で、職場でも使える。How's that for...? の形は「〜としてはどう？すごいでしょ」と自慢する言い方になる。",
+  "similar_ja": [
+   {
+    "phrase": "how about that",
+    "note_ja": "「どう、すごいでしょ」。驚きや自慢の気持ち"
+   },
+   {
+    "phrase": "is that okay",
+    "note_ja": "「これで大丈夫？」。確認の気持ちが強い"
+   },
+   {
+    "phrase": "does that work for you",
+    "note_ja": "「それで都合はどう？」。予定の調整でよく使う"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "all right then",
+   "fair enough",
+   "spot on",
+   "now what"
+  ]
+ },
+ {
+  "phrase": "get one's money's worth",
+  "extra_examples": [
+   {
+    "en": "It was an expensive ticket, so I want to get my money's worth.",
+    "ja": "高いチケットだったから、元を取りたい。",
+    "ja_highlight": [
+     "元を取りたい"
+    ]
+   },
+   {
+    "en": "We definitely got our money's worth at that buffet.",
+    "ja": "あのビュッフェでは、しっかり払った分の元を取ったよ。",
+    "ja_highlight": [
+     "払った分の元を取った"
+    ]
+   }
+  ],
+  "usage_note_ja": "誰に使っても失礼にならない、日常的な言い方。食べ放題や高い買い物、会費の話でよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "value for money",
+    "note_ja": "「お金に見合う価値」。イギリスでよく使う"
+   },
+   {
+    "phrase": "bang for one's buck",
+    "note_ja": "「払った分の見返り」。アメリカのくだけた言い方"
+   },
+   {
+    "phrase": "worth every penny",
+    "note_ja": "「お金を払うだけの価値がある」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "what's the damage",
+   "skint",
+   "loads of",
+   "brilliant"
+  ]
+ },
+ {
+  "phrase": "all right then",
+  "extra_examples": [
+   {
+    "en": "All right then, I'll see you at eight.",
+    "ja": "じゃあ、8時に会おう。",
+    "ja_highlight": [
+     "じゃあ"
+    ]
+   },
+   {
+    "en": "\"Can we stay a bit longer?\" \"All right then, but just ten minutes.\"",
+    "ja": "「もう少しいてもいい？」「それでいいよ、でも10分だけね」",
+    "ja_highlight": [
+     "それでいい"
+    ]
+   }
+  ],
+  "usage_note_ja": "話をまとめるときや、しぶしぶ認めるときの気軽な言い方。友だちや同僚との会話で使う。会話を切り上げるあいさつとしても使える。",
+  "similar_ja": [
+   {
+    "phrase": "okay then",
+    "note_ja": "「じゃあ」。英米どちらでも使う"
+   },
+   {
+    "phrase": "right then",
+    "note_ja": "イギリスで多い「さて、じゃあ」。何かを始めるときにも"
+   },
+   {
+    "phrase": "fair enough",
+    "note_ja": "「それもそうだね」。相手の言い分を受け入れる"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "fair enough",
+   "cheers",
+   "how's that",
+   "it's getting late"
+  ]
+ },
+ {
+  "phrase": "good lord",
+  "extra_examples": [
+   {
+    "en": "Good Lord, what happened to your car?",
+    "ja": "まあ、車どうしたの？",
+    "ja_highlight": [
+     "まあ"
+    ]
+   },
+   {
+    "en": "Good Lord, I completely forgot about the meeting!",
+    "ja": "まあ、会議のことをすっかり忘れてた！",
+    "ja_highlight": [
+     "まあ"
+    ]
+   }
+  ],
+  "usage_note_ja": "驚いたときに思わず出る言葉。悪い言葉ではないが、宗教的な言葉なので気にする人もいる。少し古風で、年配の人がよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "oh my god",
+    "note_ja": "アメリカで多い驚きの声。気にする人の前では避ける"
+   },
+   {
+    "phrase": "good heavens",
+    "note_ja": "同じく古風な驚き。宗教色が弱い"
+   },
+   {
+    "phrase": "blimey",
+    "note_ja": "イギリスのくだけた「うわっ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "blimey",
+   "on earth",
+   "now what",
+   "you what"
+  ]
+ },
+ {
+  "phrase": "don't be silly",
+  "extra_examples": [
+   {
+    "en": "Don't be silly, you're not a burden at all.",
+    "ja": "ばかなこと言わないで、全然迷惑なんかじゃないよ。",
+    "ja_highlight": [
+     "ばかなこと言わないで"
+    ]
+   },
+   {
+    "en": "\"Should I pay you back?\" \"Don't be silly!\"",
+    "ja": "「お金返したほうがいい？」「ばかなこと言わないで！」",
+    "ja_highlight": [
+     "ばかなこと言わないで"
+    ]
+   }
+  ],
+  "usage_note_ja": "相手の遠慮やお礼を打ち消すときによく使う、温かい言い方。親しい相手に使う。目上の人に言うと失礼に聞こえることがある。",
+  "similar_ja": [
+   {
+    "phrase": "don't mention it",
+    "note_ja": "「どういたしまして、気にしないで」"
+   },
+   {
+    "phrase": "not at all",
+    "note_ja": "「とんでもない」。丁寧に打ち消す"
+   },
+   {
+    "phrase": "don't be daft",
+    "note_ja": "イギリスで多い、よりくだけた「ばか言わないで」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "fair enough",
+   "cheers",
+   "mate",
+   "you flatter me"
+  ]
+ },
+ {
+  "phrase": "now what",
+  "extra_examples": [
+   {
+    "en": "We've missed the last train. Now what?",
+    "ja": "終電を逃しちゃった。さて、どうする？",
+    "ja_highlight": [
+     "さて、どうする"
+    ]
+   },
+   {
+    "en": "Now what? The shop's closed.",
+    "ja": "さて、どうする？店が閉まってる。",
+    "ja_highlight": [
+     "さて、どうする"
+    ]
+   }
+  ],
+  "usage_note_ja": "困ったときや、次の手を考えるときの気軽な言い方。いらだった口調で言うと「今度は何？」という意味にもなるので、声のトーンに注意。",
+  "similar_ja": [
+   {
+    "phrase": "what now",
+    "note_ja": "語順を変えた形で、ほぼ同じ意味"
+   },
+   {
+    "phrase": "what do we do now",
+    "note_ja": "「これからどうする？」。より落ち着いた言い方"
+   },
+   {
+    "phrase": "what's next",
+    "note_ja": "「次は何？」。前向きな響き"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "on earth",
+   "good lord",
+   "how's that",
+   "that does it"
+  ]
+ },
+ {
+  "phrase": "on holiday",
+  "extra_examples": [
+   {
+    "en": "We're going on holiday to Spain next week.",
+    "ja": "来週、休暇でスペインに行くんだ。",
+    "ja_highlight": [
+     "休暇で"
+    ]
+   },
+   {
+    "en": "I'm on holiday, so I won't be checking emails.",
+    "ja": "休暇中なので、メールは見ません。",
+    "ja_highlight": [
+     "休暇中"
+    ]
+   }
+  ],
+  "usage_note_ja": "誰に使っても失礼にならず、仕事のメールや自動返信でも使える。イギリスの holiday は「祝日」だけでなく「旅行や長い休み」の意味で広く使う。",
+  "similar_ja": [
+   {
+    "phrase": "on vacation",
+    "note_ja": "アメリカでの言い方"
+   },
+   {
+    "phrase": "on leave",
+    "note_ja": "「休暇中、休職中」。仕事の制度としての休み"
+   },
+   {
+    "phrase": "bank holiday",
+    "note_ja": "イギリスの「祝日」。銀行が休む日から"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "come in useful",
+   "cheers",
+   "it's getting late",
+   "budge up"
+  ]
+ },
+ {
+  "phrase": "funny business",
+  "extra_examples": [
+   {
+    "en": "I'll be watching you, so no funny business.",
+    "ja": "見てるからね、妙なまねはしないでよ。",
+    "ja_highlight": [
+     "妙なまね"
+    ]
+   },
+   {
+    "en": "The police suspected some funny business with the accounts.",
+    "ja": "警察は帳簿に何か妙なまねがあったと疑っていた。",
+    "ja_highlight": [
+     "妙なまね"
+    ]
+   }
+  ],
+  "usage_note_ja": "相手に「ずるいことや怪しいことはするな」と釘をさす、くだけた言い方。冗談っぽく言うことも多いが、本気で言うと相手を疑っていることになるので注意。",
+  "similar_ja": [
+   {
+    "phrase": "monkey business",
+    "note_ja": "同じ意味で、アメリカでも使う「いたずら、ずる」"
+   },
+   {
+    "phrase": "hanky-panky",
+    "note_ja": "「いかがわしいこと」。古風でおどけた言い方"
+   },
+   {
+    "phrase": "foul play",
+    "note_ja": "「不正、犯罪」。深刻な場面で使う"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "I'm warning you",
+   "don't you dare",
+   "listen here",
+   "muck about"
+  ]
+ },
+ {
+  "phrase": "I'm warning you",
+  "extra_examples": [
+   {
+    "en": "I'm warning you, if you're late again, I'm leaving without you.",
+    "ja": "言っておくけど、また遅れたら置いていくからね。",
+    "ja_highlight": [
+     "言っておく"
+    ]
+   },
+   {
+    "en": "Stop it, I'm warning you!",
+    "ja": "やめて、言っておくぞ！",
+    "ja_highlight": [
+     "言っておくぞ"
+    ]
+   }
+  ],
+  "usage_note_ja": "最後通告のような強い言い方。親が子どもに言ったり、友だちに冗談半分で言ったりする。職場や目上の人には使わない。",
+  "similar_ja": [
+   {
+    "phrase": "don't you dare",
+    "note_ja": "「絶対に〜しないで」。禁止に重点"
+   },
+   {
+    "phrase": "you've been warned",
+    "note_ja": "「警告はしたからね」。少し冗談っぽくも使える"
+   },
+   {
+    "phrase": "I'm telling you",
+    "note_ja": "「本当だってば」。警告ではなく念押し"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "don't you dare",
+   "that does it",
+   "listen here",
+   "I'm not having something"
+  ]
+ },
+ {
+  "phrase": "out of the way",
+  "extra_examples": [
+   {
+    "en": "Get out of the way, there's a car coming!",
+    "ja": "どいて、車が来るよ！",
+    "ja_highlight": [
+     "どいて"
+    ]
+   },
+   {
+    "en": "Can you move your bag out of the way, please?",
+    "ja": "かばんをどけてもらえますか？",
+    "ja_highlight": [
+     "どけて"
+    ]
+   }
+  ],
+  "usage_note_ja": "Out of the way! だけだと命令なので、急いでいるときや危ないとき以外は失礼になる。ふつうは Excuse me. や Sorry, can I get past? と言う。「片づいた、済んだ」の意味もある（例 Let's get the paperwork out of the way first.）。",
+  "similar_ja": [
+   {
+    "phrase": "excuse me",
+    "note_ja": "「すみません、通してください」。丁寧な言い方"
+   },
+   {
+    "phrase": "move",
+    "note_ja": "「どいて」。ぶっきらぼう"
+   },
+   {
+    "phrase": "budge up",
+    "note_ja": "「詰めて」。座っている人に"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "budge up",
+   "get a move on",
+   "don't you dare",
+   "that does it"
+  ]
+ },
+ {
+  "phrase": "stamp something out",
+  "extra_examples": [
+   {
+    "en": "The government has promised to stamp out fraud.",
+    "ja": "政府は詐欺の根絶を約束した。",
+    "ja_highlight": [
+     "根絶"
+    ]
+   },
+   {
+    "en": "We need to stamp out these bad habits early.",
+    "ja": "こうした悪い習慣は早めに根絶しないといけない。",
+    "ja_highlight": [
+     "根絶しない"
+    ]
+   }
+  ],
+  "usage_note_ja": "ニュースや職場の会話で使う、やや固めの言い方。失礼さはない。差別やいじめ、不正など悪いものに使う。",
+  "similar_ja": [
+   {
+    "phrase": "put a stop to something",
+    "note_ja": "「〜をやめさせる」。一つの行為を止める"
+   },
+   {
+    "phrase": "eradicate",
+    "note_ja": "「根絶する」。より改まった言い方"
+   },
+   {
+    "phrase": "crack down on something",
+    "note_ja": "「〜を厳しく取り締まる」"
+   }
+  ],
+  "origin_ja": "火を足で踏みつけて消す動きから来たとされる。",
+  "related_phrases": [
+   "put a stop to something",
+   "I'm not having something",
+   "carry on",
+   "that does it"
+  ]
+ },
+ {
+  "phrase": "I'm not having something",
+  "extra_examples": [
+   {
+    "en": "I'm not having you talk to your sister like that.",
+    "ja": "妹にそんな口のきき方をするのは許さないよ。",
+    "ja_highlight": [
+     "許さない"
+    ]
+   },
+   {
+    "en": "He wanted to pay, but I wasn't having it.",
+    "ja": "彼が払いたがったけど、私は許さなかった。",
+    "ja_highlight": [
+     "許さなかった"
+    ]
+   }
+  ],
+  "usage_note_ja": "家族や親しい相手に強く「だめ」と言うときのくだけた言い方。I'm not having it. は、相手のおごりを断るような軽い場面でも使う。職場では強く聞こえる。",
+  "similar_ja": [
+   {
+    "phrase": "I won't put up with something",
+    "note_ja": "「〜は我慢しない」。英米どちらでも"
+   },
+   {
+    "phrase": "I won't stand for something",
+    "note_ja": "「〜は黙っていない」。少し改まった言い方"
+   },
+   {
+    "phrase": "that's not on",
+    "note_ja": "イギリスで多い「それはないよ、許されない」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "don't you dare",
+   "I'm warning you",
+   "that does it",
+   "listen here"
+  ]
+ },
+ {
+  "phrase": "on earth",
+  "extra_examples": [
+   {
+    "en": "Where on earth have you been?",
+    "ja": "いったいどこに行ってたの？",
+    "ja_highlight": [
+     "いったい"
+    ]
+   },
+   {
+    "en": "Why on earth would anyone do that?",
+    "ja": "いったいなんでそんなことをするんだろう？",
+    "ja_highlight": [
+     "いったい"
+    ]
+   }
+  ],
+  "usage_note_ja": "疑問詞の後ろにつけて驚きやいらだちを強める。悪い言葉ではないので、職場の会話でも使える。強く言うと相手を責める響きになる。",
+  "similar_ja": [
+   {
+    "phrase": "the hell",
+    "note_ja": "アメリカで多い強めの言い方。下品なので注意"
+   },
+   {
+    "phrase": "in the world",
+    "note_ja": "「いったい」。on earth とほぼ同じ"
+   },
+   {
+    "phrase": "ever",
+    "note_ja": "Who ever...? のように驚きを強める"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "good lord",
+   "blimey",
+   "now what",
+   "what are you on about"
+  ]
+ },
+ {
+  "phrase": "that does it",
+  "extra_examples": [
+   {
+    "en": "That does it, I'm going to bed.",
+    "ja": "もう我慢の限界だ、寝るよ。",
+    "ja_highlight": [
+     "もう我慢の限界だ"
+    ]
+   },
+   {
+    "en": "Right, that does it, no more TV tonight!",
+    "ja": "よし、もう我慢の限界、今夜はテレビなし！",
+    "ja_highlight": [
+     "もう我慢の限界"
+    ]
+   }
+  ],
+  "usage_note_ja": "怒りが限界に達して、何かを決めるときの言い方。親が子どもに言うことが多い。強い言い方なので、職場では使わない。",
+  "similar_ja": [
+   {
+    "phrase": "that's it",
+    "note_ja": "「もうおしまい、限界」。同じように使う"
+   },
+   {
+    "phrase": "I've had enough",
+    "note_ja": "「もうたくさん」。うんざりした気持ち"
+   },
+   {
+    "phrase": "that's the last straw",
+    "note_ja": "「堪忍袋の緒が切れた」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "I'm not having something",
+   "I'm warning you",
+   "don't you dare",
+   "go spare"
+  ]
+ },
+ {
+  "phrase": "shake someone off",
+  "extra_examples": [
+   {
+    "en": "I tried to shake him off, but he kept following me.",
+    "ja": "彼を振り切ろうとしたけど、ずっとついてきた。",
+    "ja_highlight": [
+     "振り切ろう"
+    ]
+   },
+   {
+    "en": "The runner shook off the others in the final lap.",
+    "ja": "そのランナーは最後の1周でほかの選手を振り切った。",
+    "ja_highlight": [
+     "振り切った"
+    ]
+   }
+  ],
+  "usage_note_ja": "誰に使っても失礼にならない一般的な言い方。人だけでなく、風邪や悪いイメージを「振り払う」にも使う（例 I can't shake off this cold.）。",
+  "similar_ja": [
+   {
+    "phrase": "get rid of someone",
+    "note_ja": "「〜を追い払う」。英米どちらでも"
+   },
+   {
+    "phrase": "lose someone",
+    "note_ja": "「〜をまく」。追ってくる人から逃れる"
+   },
+   {
+    "phrase": "give someone the slip",
+    "note_ja": "「〜からこっそり逃げる」。くだけた言い方"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "out of the way",
+   "get a move on",
+   "go mad",
+   "carry on"
+  ]
+ },
+ {
+  "phrase": "go mad",
+  "extra_examples": [
+   {
+    "en": "I'd go mad if I had to work there.",
+    "ja": "あそこで働いたら、おかしくなっちゃうよ。",
+    "ja_highlight": [
+     "おかしくなっちゃう"
+    ]
+   },
+   {
+    "en": "I'm going mad stuck at home all day.",
+    "ja": "一日じゅう家に閉じこもって、頭がおかしくなりそう。",
+    "ja_highlight": [
+     "おかしくなりそう"
+    ]
+   }
+  ],
+  "usage_note_ja": "くだけた口語。イギリスでは「すごく怒る」の意味でもよく使う（例 Mum will go mad.）。ほかに「熱狂する、大はしゃぎする」の意味もある（例 The crowd went mad.）。相手を本当に精神的におかしいと言うのは失礼なので注意。",
+  "similar_ja": [
+   {
+    "phrase": "go crazy",
+    "note_ja": "アメリカで多い「おかしくなる」"
+   },
+   {
+    "phrase": "go spare",
+    "note_ja": "イギリス英語で「カンカンに怒る」"
+   },
+   {
+    "phrase": "lose it",
+    "note_ja": "「キレる、取り乱す」。くだけた言い方"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "go spare",
+   "lose one's temper",
+   "that does it",
+   "knackered"
+  ]
+ },
+ {
+  "phrase": "could do with something",
+  "extra_examples": [
+   {
+    "en": "This room could do with a good clean.",
+    "ja": "この部屋は、しっかり掃除してあるとありがたいね。",
+    "ja_highlight": [
+     "あるとありがたい"
+    ]
+   },
+   {
+    "en": "I could do with some help in the kitchen.",
+    "ja": "台所を手伝ってもらえるとありがたいな。",
+    "ja_highlight": [
+     "もらえるとありがたい"
+    ]
+   }
+  ],
+  "usage_note_ja": "欲しいものや必要なことを遠回しに言う、やわらかい言い方。命令に聞こえないので、職場でも家族にも使える。物について言うと「〜が必要だ」という指摘になる。",
+  "similar_ja": [
+   {
+    "phrase": "could use something",
+    "note_ja": "アメリカでの言い方"
+   },
+   {
+    "phrase": "need something",
+    "note_ja": "「〜が必要」。はっきりした言い方"
+   },
+   {
+    "phrase": "wouldn't say no to something",
+    "note_ja": "「〜があるなら喜んで」。勧められたときに"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "wouldn't say no to something",
+   "cuppa",
+   "would you care for something",
+   "knackered"
+  ]
+ },
+ {
+  "phrase": "budge up",
+  "extra_examples": [
+   {
+    "en": "Budge up, there's room for one more.",
+    "ja": "詰めて座って、もう1人座れるよ。",
+    "ja_highlight": [
+     "詰めて座って"
+    ]
+   },
+   {
+    "en": "We all budged up to make room for Grandma.",
+    "ja": "おばあちゃんが座れるように、みんなで詰めて座った。",
+    "ja_highlight": [
+     "詰めて座った"
+    ]
+   }
+  ],
+  "usage_note_ja": "家族や友だちに使うくだけた言い方。知らない人に言うとなれなれしいので、Could you move along a bit? などにする。",
+  "similar_ja": [
+   {
+    "phrase": "scoot over",
+    "note_ja": "アメリカでの言い方"
+   },
+   {
+    "phrase": "move up",
+    "note_ja": "「詰めて」。イギリスでも使うふつうの言い方"
+   },
+   {
+    "phrase": "make room",
+    "note_ja": "「場所を空ける」。英米どちらでも"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "out of the way",
+   "mate",
+   "get a move on",
+   "cuppa"
+  ]
+ },
+ {
+  "phrase": "wouldn't say no to something",
+  "extra_examples": [
+   {
+    "en": "I wouldn't say no to a cup of tea.",
+    "ja": "紅茶があるなら喜んで。",
+    "ja_highlight": [
+     "あるなら喜んで"
+    ]
+   },
+   {
+    "en": "\"Want some help?\" \"I wouldn't say no.\"",
+    "ja": "「手伝おうか？」「手伝ってもらえるなら喜んで」",
+    "ja_highlight": [
+     "もらえるなら喜んで"
+    ]
+   }
+  ],
+  "usage_note_ja": "勧められたものを控えめに受けるときや、欲しいものを遠回しに言うときの言い方。やわらかい響きで、職場でも使える。",
+  "similar_ja": [
+   {
+    "phrase": "yes, please",
+    "note_ja": "「はい、お願いします」。いちばん素直な言い方"
+   },
+   {
+    "phrase": "could do with something",
+    "note_ja": "「〜があるとありがたい」。自分から言うとき"
+   },
+   {
+    "phrase": "I'd love some",
+    "note_ja": "「ぜひいただきたい」。うれしさが強い"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "could do with something",
+   "would you care for something",
+   "cuppa",
+   "fancy doing something"
+  ]
+ },
+ {
+  "phrase": "breaking and entering",
+  "extra_examples": [
+   {
+    "en": "He has a previous conviction for breaking and entering.",
+    "ja": "彼には不法侵入の前科がある。",
+    "ja_highlight": [
+     "不法侵入"
+    ]
+   },
+   {
+    "en": "Technically, climbing through your own window isn't breaking and entering.",
+    "ja": "厳密には、自分の家の窓から入るのは不法侵入にはならない。",
+    "ja_highlight": [
+     "不法侵入"
+    ]
+   }
+  ],
+  "usage_note_ja": "ニュースや法律の話で使う言葉で、日常会話では冗談めかして使うこともある。イギリスの正式な罪名は burglary で、breaking and entering は口語的な言い方。",
+  "similar_ja": [
+   {
+    "phrase": "burglary",
+    "note_ja": "「住居侵入、空き巣」。イギリスの正式な罪名"
+   },
+   {
+    "phrase": "trespassing",
+    "note_ja": "「不法立ち入り」。盗む目的がなくても"
+   },
+   {
+    "phrase": "break in",
+    "note_ja": "「押し入る」。動詞として使う"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "strictly speaking",
+   "funny business",
+   "stamp something out",
+   "on earth"
+  ]
+ },
+ {
+  "phrase": "do you mean to tell me",
+  "extra_examples": [
+   {
+    "en": "Do you mean to tell me you lost the keys again?",
+    "ja": "まさか、また鍵をなくしたって言うの？",
+    "ja_highlight": [
+     "まさか"
+    ]
+   },
+   {
+    "en": "Do you mean to tell me nobody checked?",
+    "ja": "まさか誰も確認しなかったって言うの？",
+    "ja_highlight": [
+     "まさか"
+    ]
+   }
+  ],
+  "usage_note_ja": "信じられないことを聞き返す言い方で、驚きやあきれた気持ちが強い。強く言うと相手を責める響きになるので、目上の人には使わない。",
+  "similar_ja": [
+   {
+    "phrase": "are you telling me",
+    "note_ja": "「〜ってこと？」。同じように驚いて聞き返す"
+   },
+   {
+    "phrase": "you're joking",
+    "note_ja": "「冗談でしょ」。くだけた言い方"
+   },
+   {
+    "phrase": "seriously",
+    "note_ja": "「本気で？」。短い驚き"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "what are you on about",
+   "you what",
+   "on earth",
+   "be having a laugh"
+  ]
+ },
+ {
+  "phrase": "and stuff",
+  "extra_examples": [
+   {
+    "en": "I've been busy with exams and stuff.",
+    "ja": "試験とかで忙しかったんだ。",
+    "ja_highlight": [
+     "とか"
+    ]
+   },
+   {
+    "en": "She likes painting and stuff like that.",
+    "ja": "彼女は絵を描くこととかが好きなんだ。",
+    "ja_highlight": [
+     "とか"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話でとてもよく使う、くだけた言い方。英米どちらでも使う。文章や改まった場では etc. や and so on にする。",
+  "similar_ja": [
+   {
+    "phrase": "and that",
+    "note_ja": "イギリスのくだけた「〜とか」"
+   },
+   {
+    "phrase": "and so on",
+    "note_ja": "「〜など」。少し改まった言い方"
+   },
+   {
+    "phrase": "or something",
+    "note_ja": "「〜か何か」。はっきりしないとき"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "and that",
+   "loads of",
+   "reckon",
+   "a bit"
+  ]
+ },
+ {
+  "phrase": "keep something from someone",
+  "extra_examples": [
+   {
+    "en": "I'd never keep anything from you.",
+    "ja": "あなたに何かを隠したりしないよ。",
+    "ja_highlight": [
+     "隠したりしない"
+    ]
+   },
+   {
+    "en": "Why did you keep it from me?",
+    "ja": "どうしてそれを私に隠してたの？",
+    "ja_highlight": [
+     "隠してた"
+    ]
+   }
+  ],
+  "usage_note_ja": "誰に使っても失礼にはならないが、Why did you keep it from me? は相手を責める言い方になる。悪い知らせや秘密について使うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "hide something from someone",
+    "note_ja": "「〜を隠す」。英米どちらでも"
+   },
+   {
+    "phrase": "keep something quiet",
+    "note_ja": "「〜を黙っておく」"
+   },
+   {
+    "phrase": "keep someone in the dark",
+    "note_ja": "「〜に知らせないでおく」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "don't you dare",
+   "do you mean to tell me",
+   "look after someone",
+   "that reminds me"
+  ]
+ },
+ {
+  "phrase": "go boil your head",
+  "extra_examples": [
+   {
+    "en": "He told me to go boil my head when I asked for a refund.",
+    "ja": "返金を頼んだら、あっち行けと言われた。",
+    "ja_highlight": [
+     "あっち行け"
+    ]
+   },
+   {
+    "en": "If they want more money, they can go boil their heads.",
+    "ja": "もっと金をよこせって言うなら、あっち行けって感じ。",
+    "ja_highlight": [
+     "あっち行け"
+    ]
+   }
+  ],
+  "usage_note_ja": "相手を追い払う失礼な言い方。ただし下品な言葉ではなく、少しおどけた古風な響きがあるので、親しい相手への冗談に使われることもある。知らない人や職場では使わない。",
+  "similar_ja": [
+   {
+    "phrase": "get lost",
+    "note_ja": "「消えろ、あっち行け」。英米どちらでも"
+   },
+   {
+    "phrase": "go jump in the lake",
+    "note_ja": "アメリカの古風な「あっち行け」"
+   },
+   {
+    "phrase": "on your bike",
+    "note_ja": "イギリスで多い「さっさと出ていけ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "listen here",
+   "I'm warning you",
+   "that does it",
+   "go spare"
+  ]
+ },
+ {
+  "phrase": "put a stop to something",
+  "extra_examples": [
+   {
+    "en": "We need to put a stop to all this arguing.",
+    "ja": "この言い争いは全部やめさせないと。",
+    "ja_highlight": [
+     "やめさせない"
+    ]
+   },
+   {
+    "en": "Her parents put a stop to the party at midnight.",
+    "ja": "夜中の12時に、彼女の両親がパーティーをやめさせた。",
+    "ja_highlight": [
+     "やめさせた"
+    ]
+   }
+  ],
+  "usage_note_ja": "誰に使っても失礼にならず、職場でも家庭でも使える。悪いことや問題のある行為を止めるときに使う。",
+  "similar_ja": [
+   {
+    "phrase": "stamp something out",
+    "note_ja": "「〜を根絶する」。広く根づいたものに"
+   },
+   {
+    "phrase": "put an end to something",
+    "note_ja": "「〜を終わらせる」。ほぼ同じ意味"
+   },
+   {
+    "phrase": "call a halt to something",
+    "note_ja": "「〜に待ったをかける」。少し改まった言い方"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "stamp something out",
+   "I'm not having something",
+   "that does it",
+   "carry on"
+  ]
+ },
+ {
+  "phrase": "where was I",
+  "extra_examples": [
+   {
+    "en": "Sorry about that. Where was I?",
+    "ja": "ごめんね。どこまで話したっけ？",
+    "ja_highlight": [
+     "どこまで話したっけ"
+    ]
+   },
+   {
+    "en": "Where was I? Oh yes, the hotel.",
+    "ja": "どこまで話したっけ？そうそう、ホテルの話。",
+    "ja_highlight": [
+     "どこまで話したっけ"
+    ]
+   }
+  ],
+  "usage_note_ja": "話がそれたり、じゃまが入ったりしたあとに使う気軽な言い方。会議やプレゼンでも使える。本や作業について言うと「どこまで読んだ・やったっけ」の意味になる。",
+  "similar_ja": [
+   {
+    "phrase": "where were we",
+    "note_ja": "「どこまで話してたっけ」。みんなで話していたとき"
+   },
+   {
+    "phrase": "as I was saying",
+    "note_ja": "「さっきも言ったように」。話を戻す"
+   },
+   {
+    "phrase": "anyway",
+    "note_ja": "「とにかく」。話を戻すときの一言"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "that reminds me",
+   "carry on",
+   "now what",
+   "all right then"
+  ]
+ },
+ {
+  "phrase": "that reminds me",
+  "extra_examples": [
+   {
+    "en": "That reminds me, did you pay the gas bill?",
+    "ja": "それで思い出した、ガス代払った？",
+    "ja_highlight": [
+     "それで思い出した"
+    ]
+   },
+   {
+    "en": "Oh, that reminds me, I've got your book.",
+    "ja": "あ、それで思い出した、きみの本を預かってるんだった。",
+    "ja_highlight": [
+     "それで思い出した"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話の中で関連することを思い出したときの自然な言い方。職場でも友だちとも使える。",
+  "similar_ja": [
+   {
+    "phrase": "speaking of which",
+    "note_ja": "「そういえば」。話題に関係があるとき"
+   },
+   {
+    "phrase": "by the way",
+    "note_ja": "「ところで」。話題を変えるとき"
+   },
+   {
+    "phrase": "before I forget",
+    "note_ja": "「忘れないうちに」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "where was I",
+   "cheers",
+   "fancy seeing you here",
+   "now what"
+  ]
+ },
+ {
+  "phrase": "if I can help it",
+  "extra_examples": [
+   {
+    "en": "I won't be working late if I can help it.",
+    "ja": "できることなら残業はしたくない。",
+    "ja_highlight": [
+     "できることなら"
+    ]
+   },
+   {
+    "en": "I don't fly if I can help it.",
+    "ja": "できることなら飛行機には乗りたくない。",
+    "ja_highlight": [
+     "できることなら"
+    ]
+   }
+  ],
+  "usage_note_ja": "否定の文と一緒に使い、「避けられるなら避けたい」という気持ちを表す。誰に使っても失礼にならない。",
+  "similar_ja": [
+   {
+    "phrase": "if I can avoid it",
+    "note_ja": "「避けられるなら」。ほぼ同じ意味"
+   },
+   {
+    "phrase": "not if I can help it",
+    "note_ja": "返事として「できればお断り」"
+   },
+   {
+    "phrase": "if possible",
+    "note_ja": "「できれば」。肯定の希望にも使う"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "can't be bothered to do something",
+   "not fussed",
+   "fancy doing something",
+   "could do with something"
+  ]
+ },
+ {
+  "phrase": "come to a sticky end",
+  "extra_examples": [
+   {
+    "en": "The villain comes to a sticky end in the final chapter.",
+    "ja": "悪役は最終章でろくな目にあわない。",
+    "ja_highlight": [
+     "ろくな目にあわない"
+    ]
+   },
+   {
+    "en": "People who cheat usually come to a sticky end.",
+    "ja": "ずるをする人は、たいていろくな目にあわない。",
+    "ja_highlight": [
+     "ろくな目にあわない"
+    ]
+   }
+  ],
+  "usage_note_ja": "悪いことをした人の末路を言う、やや古風でおどけた言い方。冗談めかして使うことが多い。本人に向かって言うと脅しのように聞こえるので注意。",
+  "similar_ja": [
+   {
+    "phrase": "come to a bad end",
+    "note_ja": "アメリカでも使う「ろくな死に方をしない」"
+   },
+   {
+    "phrase": "get one's comeuppance",
+    "note_ja": "「当然の報いを受ける」"
+   },
+   {
+    "phrase": "what goes around comes around",
+    "note_ja": "「因果応報」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "I'm warning you",
+   "funny business",
+   "get mixed up with someone",
+   "go mad"
+  ]
+ },
+ {
+  "phrase": "get mixed up with someone",
+  "extra_examples": [
+   {
+    "en": "I don't want you getting mixed up with people like that.",
+    "ja": "あなたにはああいう人たちと関わり合ってほしくない。",
+    "ja_highlight": [
+     "関わり合って"
+    ]
+   },
+   {
+    "en": "How did you get mixed up with them in the first place?",
+    "ja": "そもそも、どうして彼らと関わり合うことになったの？",
+    "ja_highlight": [
+     "関わり合う"
+    ]
+   }
+  ],
+  "usage_note_ja": "悪い仲間や面倒なことに巻き込まれるときに使う。誰に使っても失礼ではないが、相手の交友関係を批判するニュアンスになる。in something の形で「〜に巻き込まれる」にもなる。",
+  "similar_ja": [
+   {
+    "phrase": "get involved with someone",
+    "note_ja": "「〜と関わる」。中立的な言い方"
+   },
+   {
+    "phrase": "fall in with someone",
+    "note_ja": "「〜と付き合うようになる」。悪い仲間に多い"
+   },
+   {
+    "phrase": "get caught up in something",
+    "note_ja": "「〜に巻き込まれる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "come to a sticky end",
+   "be better off without someone",
+   "funny business",
+   "keep something from someone"
+  ]
+ },
+ {
+  "phrase": "be better off without someone",
+  "extra_examples": [
+   {
+    "en": "Honestly, the team is better off without him.",
+    "ja": "正直、チームは彼がいないほうがいいよ。",
+    "ja_highlight": [
+     "いないほうがいい"
+    ]
+   },
+   {
+    "en": "I'm better off without my car in the city.",
+    "ja": "街中では、車がないほうがいい。",
+    "ja_highlight": [
+     "ないほうがいい"
+    ]
+   }
+  ],
+  "usage_note_ja": "別れた相手を慰めるときによく使う。本人に You're better off without me. と言うのは重い言い方になる。物について言うと「〜なしのほうが楽」の意味。",
+  "similar_ja": [
+   {
+    "phrase": "be better off doing something",
+    "note_ja": "「〜したほうがいい」。助言に使う"
+   },
+   {
+    "phrase": "good riddance",
+    "note_ja": "「いなくなってせいせいする」。きつい言い方"
+   },
+   {
+    "phrase": "plenty more fish in the sea",
+    "note_ja": "「相手はほかにもいる」。失恋の慰め"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "get mixed up with someone",
+   "fair enough",
+   "mate",
+   "bloke"
+  ]
+ },
+ {
+  "phrase": "listen here",
+  "extra_examples": [
+   {
+    "en": "Listen here, young man, you're not going anywhere.",
+    "ja": "いいか、よく聞け、どこにも行かせないぞ。",
+    "ja_highlight": [
+     "いいか、よく聞け"
+    ]
+   },
+   {
+    "en": "Now listen here, I've had enough of your excuses.",
+    "ja": "いいか、よく聞け、言い訳はもうたくさんだ。",
+    "ja_highlight": [
+     "いいか、よく聞け"
+    ]
+   }
+  ],
+  "usage_note_ja": "相手を叱ったり、強く言い聞かせたりするときの言い方。上から目線に聞こえるので、目上の人や職場では使わない。",
+  "similar_ja": [
+   {
+    "phrase": "listen to me",
+    "note_ja": "「私の話を聞いて」。ふつうの言い方"
+   },
+   {
+    "phrase": "look",
+    "note_ja": "「いいか」。話を切り出す強い言い方"
+   },
+   {
+    "phrase": "now see here",
+    "note_ja": "古風な「いいかね」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "I'm warning you",
+   "don't you dare",
+   "that does it",
+   "I'm not having something"
+  ]
+ },
+ {
+  "phrase": "a load of old tosh",
+  "extra_examples": [
+   {
+    "en": "His excuse was a load of old tosh.",
+    "ja": "彼の言い訳はでたらめばかりだった。",
+    "ja_highlight": [
+     "でたらめばかり"
+    ]
+   },
+   {
+    "en": "Don't believe that rumour, it's a load of old tosh.",
+    "ja": "あのうわさは信じないで、でたらめばかりだから。",
+    "ja_highlight": [
+     "でたらめばかり"
+    ]
+   }
+  ],
+  "usage_note_ja": "くだけた口語で、ばかにする響きがある。下品ではないが、相手の話に面と向かって言うと失礼になる。",
+  "similar_ja": [
+   {
+    "phrase": "a load of rubbish",
+    "note_ja": "イギリスで多い「くだらない、でたらめ」"
+   },
+   {
+    "phrase": "nonsense",
+    "note_ja": "「ばかげたこと」のふつうの言い方"
+   },
+   {
+    "phrase": "baloney",
+    "note_ja": "アメリカの口語で「でたらめ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "what are you on about",
+   "be having a laugh",
+   "do you mean to tell me",
+   "take the mickey"
+  ]
+ },
+ {
+  "phrase": "there's no denying something",
+  "extra_examples": [
+   {
+    "en": "There's no denying the new system is faster.",
+    "ja": "新しいシステムのほうが速いのは否定できない。",
+    "ja_highlight": [
+     "否定できない"
+    ]
+   },
+   {
+    "en": "There's no denying he worked hard.",
+    "ja": "彼がよく頑張ったのは否定できない。",
+    "ja_highlight": [
+     "否定できない"
+    ]
+   }
+  ],
+  "usage_note_ja": "誰に使っても失礼にならず、仕事の会話や文章でも使える。「認めざるをえない」という気持ちを表し、後ろに but が続くことも多い。",
+  "similar_ja": [
+   {
+    "phrase": "it can't be denied",
+    "note_ja": "「否定できない」。少し改まった言い方"
+   },
+   {
+    "phrase": "admittedly",
+    "note_ja": "「たしかに」。一部を認める副詞"
+   },
+   {
+    "phrase": "there's no doubt",
+    "note_ja": "「間違いない」。確信が強い"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "strictly speaking",
+   "fair enough",
+   "count on something",
+   "reckon"
+  ]
+ },
+ {
+  "phrase": "carry on",
+  "extra_examples": [
+   {
+    "en": "Sorry to interrupt, please carry on.",
+    "ja": "じゃましてごめんなさい、どうぞ続けて。",
+    "ja_highlight": [
+     "続けて"
+    ]
+   },
+   {
+    "en": "If you carry on like this, you'll get ill.",
+    "ja": "このまま続けたら、体を壊すよ。",
+    "ja_highlight": [
+     "続けたら"
+    ]
+   }
+  ],
+  "usage_note_ja": "とてもよく使う一般的な言い方で、誰に使っても失礼にならない。イギリスでは「騒ぐ、取り乱す」の意味もある（例 Stop carrying on!）。",
+  "similar_ja": [
+   {
+    "phrase": "keep going",
+    "note_ja": "アメリカで多い「続けて」"
+   },
+   {
+    "phrase": "go on",
+    "note_ja": "「続けて、さあ」。相手を促す"
+   },
+   {
+    "phrase": "continue",
+    "note_ja": "「続ける」の改まった言い方"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "where was I",
+   "get a move on",
+   "all right then",
+   "look after someone"
+  ]
+ },
+ {
+  "phrase": "count on something",
+  "extra_examples": [
+   {
+    "en": "Don't count on getting a refund.",
+    "ja": "返金されるのを当てにしないほうがいい。",
+    "ja_highlight": [
+     "当てにしない"
+    ]
+   },
+   {
+    "en": "I didn't count on it raining all weekend.",
+    "ja": "週末ずっと雨になるとは予想していなかった。",
+    "ja_highlight": [
+     "予想していなかった"
+    ]
+   }
+  ],
+  "usage_note_ja": "誰に使っても失礼にならない。人について You can count on me. と言うと「任せて、頼りにして」の意味になる。",
+  "similar_ja": [
+   {
+    "phrase": "rely on something",
+    "note_ja": "「〜に頼る」。英米どちらでも"
+   },
+   {
+    "phrase": "bank on something",
+    "note_ja": "「〜を当てにする」。くだけた言い方"
+   },
+   {
+    "phrase": "expect something",
+    "note_ja": "「〜を予想する、期待する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "there's no denying something",
+   "strictly speaking",
+   "carry on",
+   "fair enough"
+  ]
+ },
+ {
+  "phrase": "strictly speaking",
+  "extra_examples": [
+   {
+    "en": "Strictly speaking, we're not allowed to park here.",
+    "ja": "厳密に言えば、ここに車を停めてはいけないんだ。",
+    "ja_highlight": [
+     "厳密に言えば"
+    ]
+   },
+   {
+    "en": "It's not, strictly speaking, my job.",
+    "ja": "厳密に言えば、それは私の仕事じゃない。",
+    "ja_highlight": [
+     "厳密に言えば"
+    ]
+   }
+  ],
+  "usage_note_ja": "誰に使っても失礼にならず、仕事の会話でも自然。細かい事実を正しく言うときや、ルールをやんわり伝えるときに使う。",
+  "similar_ja": [
+   {
+    "phrase": "technically",
+    "note_ja": "「厳密には、建前では」。会話でとても多い"
+   },
+   {
+    "phrase": "to be precise",
+    "note_ja": "「正確に言うと」"
+   },
+   {
+    "phrase": "in theory",
+    "note_ja": "「理屈の上では」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "there's no denying something",
+   "count on something",
+   "breaking and entering",
+   "fair enough"
+  ]
+ },
+ {
+  "phrase": "and that",
+  "extra_examples": [
+   {
+    "en": "We had a chat about the kids and that.",
+    "ja": "子どものこととかを話したよ。",
+    "ja_highlight": [
+     "とか"
+    ]
+   },
+   {
+    "en": "He's into football and that.",
+    "ja": "彼はサッカーとかにはまってる。",
+    "ja_highlight": [
+     "とか"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた口語で、特に若者や地方でよく使う。改まった場では使わない。",
+  "similar_ja": [
+   {
+    "phrase": "and stuff",
+    "note_ja": "「〜とか」。英米どちらでも"
+   },
+   {
+    "phrase": "and all that",
+    "note_ja": "「〜やら何やら」"
+   },
+   {
+    "phrase": "and so on",
+    "note_ja": "「〜など」。少し改まった言い方"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "and stuff",
+   "reckon",
+   "mate",
+   "loads of"
+  ]
+ },
+ {
+  "phrase": "lose one's temper",
+  "extra_examples": [
+   {
+    "en": "Try not to lose your temper with the kids.",
+    "ja": "子どもにカッとならないようにね。",
+    "ja_highlight": [
+     "カッとならない"
+    ]
+   },
+   {
+    "en": "He rarely loses his temper.",
+    "ja": "彼はめったにカッとならない。",
+    "ja_highlight": [
+     "カッとならない"
+    ]
+   }
+  ],
+  "usage_note_ja": "誰に使っても失礼にならない一般的な言い方。謝るときの I'm sorry I lost my temper. は定番の言い回し。",
+  "similar_ja": [
+   {
+    "phrase": "lose it",
+    "note_ja": "「キレる」。くだけた言い方"
+   },
+   {
+    "phrase": "fly off the handle",
+    "note_ja": "「かっとなる」。英米どちらでも"
+   },
+   {
+    "phrase": "go spare",
+    "note_ja": "イギリス英語の「カンカンに怒る」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "go mad",
+   "go spare",
+   "that does it",
+   "I'm warning you"
+  ]
+ },
+ {
+  "phrase": "it's getting late",
+  "extra_examples": [
+   {
+    "en": "It's getting late, we should probably call it a night.",
+    "ja": "もう遅くなってきたし、今日はこれくらいにしよう。",
+    "ja_highlight": [
+     "もう遅くなってきた"
+    ]
+   },
+   {
+    "en": "Is that the time? It's getting late.",
+    "ja": "もうこんな時間？遅くなってきたね。",
+    "ja_highlight": [
+     "遅くなってきた"
+    ]
+   }
+  ],
+  "usage_note_ja": "誰に使っても失礼にならない。帰りたいとき、相手に帰ってほしいときの遠回しな合図として使うことも多い。",
+  "similar_ja": [
+   {
+    "phrase": "I'd better be off",
+    "note_ja": "「そろそろ失礼します」。イギリスで多い"
+   },
+   {
+    "phrase": "time flies",
+    "note_ja": "「時間がたつのは早い」"
+   },
+   {
+    "phrase": "call it a night",
+    "note_ja": "「今日はこれでお開き」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "get a move on",
+   "all right then",
+   "cheers",
+   "good lord"
+  ]
+ },
+ {
+  "phrase": "be keen to do something",
+  "extra_examples": [
+   {
+    "en": "I'm keen to hear what you think.",
+    "ja": "あなたの意見を聞きたくてたまらない。",
+    "ja_highlight": [
+     "聞きたくてたまらない"
+    ]
+   },
+   {
+    "en": "He wasn't keen to talk about it.",
+    "ja": "彼はその話をしたくてたまらない様子ではなかった。",
+    "ja_highlight": [
+     "したくてたまらない"
+    ]
+   }
+  ],
+  "usage_note_ja": "職場の会話やメールでもよく使う、前向きな言い方。イギリスでよく使い、be keen on something で「〜が好き」の意味にもなる。",
+  "similar_ja": [
+   {
+    "phrase": "be eager to do something",
+    "note_ja": "アメリカで多い「〜したくてたまらない」"
+   },
+   {
+    "phrase": "can't wait to do something",
+    "note_ja": "「〜するのが待ちきれない」。くだけた言い方"
+   },
+   {
+    "phrase": "be keen on something",
+    "note_ja": "「〜が好き、乗り気」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "fancy doing something",
+   "have a go",
+   "chuffed",
+   "on holiday"
+  ]
+ }
+]

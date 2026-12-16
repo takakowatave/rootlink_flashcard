@@ -1,0 +1,822 @@
+[
+ {
+  "phrase": "fair enough",
+  "extra_examples": [
+   {
+    "en": "\"I'd rather stay in tonight.\" \"Fair enough.\"",
+    "ja": "「今夜は家にいたいな」「それもそうだね」",
+    "ja_highlight": [
+     "それもそうだね"
+    ]
+   },
+   {
+    "en": "Fair enough, but we still need to finish it by Friday.",
+    "ja": "それもそうだけど、金曜までには終わらせないといけないよ。",
+    "ja_highlight": [
+     "それもそう"
+    ]
+   }
+  ],
+  "usage_note_ja": "友だちにも同僚にも使える。失礼な言葉ではないが、心から賛成というより「理屈は通っているから受け入れる」という引いた響きがある。目上の人の提案に Fair enough. だけで返すと、しぶしぶ認めたように聞こえることがあるので、That makes sense. などを添えると丁寧になる。",
+  "similar_ja": [
+   {
+    "phrase": "that makes sense",
+    "note_ja": "「なるほど、筋が通っている」。納得の度合いがより素直"
+   },
+   {
+    "phrase": "I see",
+    "note_ja": "「そうなんだ」と聞いたことを受け止めるだけ。賛成の意味は弱い"
+   },
+   {
+    "phrase": "fair play",
+    "note_ja": "イギリス英語で「やるじゃん、えらい」。相手をほめる言い方で意味が別"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "not fussed",
+   "reckon",
+   "spot on",
+   "nice one"
+  ]
+ },
+ {
+  "phrase": "cheers",
+  "extra_examples": [
+   {
+    "en": "Cheers, mate, I owe you one.",
+    "ja": "ありがとな、借りができたよ。",
+    "ja_highlight": [
+     "ありがと"
+    ]
+   },
+   {
+    "en": "Right, cheers then, see you tomorrow.",
+    "ja": "じゃあね、また明日。",
+    "ja_highlight": [
+     "じゃあね"
+    ]
+   }
+  ],
+  "usage_note_ja": "お店の人、同僚、友だちに気軽に使える。メールの結びにも使うが、取引先や目上の人への改まったメールでは Kind regards などにするのが無難。",
+  "similar_ja": [
+   {
+    "phrase": "thanks",
+    "note_ja": "英米どちらでも使うふつうのお礼"
+   },
+   {
+    "phrase": "ta",
+    "note_ja": "もっと短くくだけた「ありがと」。家族や店員に"
+   },
+   {
+    "phrase": "cheerio",
+    "note_ja": "「じゃあね」だけの意味で、お礼には使わない。やや古風"
+   }
+  ],
+  "origin_ja": "もとは「顔、表情」を意味する古いフランス語から来た cheer（元気、上機嫌）。乾杯の掛け声として広まり、のちにイギリスで「ありがとう」「じゃあね」の意味でも使われるようになったとされる。",
+  "related_phrases": [
+   "ta",
+   "mate",
+   "you all right",
+   "nice one"
+  ]
+ },
+ {
+  "phrase": "knackered",
+  "extra_examples": [
+   {
+    "en": "The kids were knackered after a day at the beach.",
+    "ja": "子どもたちは海で一日遊んでくたくただった。",
+    "ja_highlight": [
+     "くたくた"
+    ]
+   },
+   {
+    "en": "I'm too knackered to cook tonight.",
+    "ja": "くたくたで今夜はごはんを作る気になれない。",
+    "ja_highlight": [
+     "くたくた"
+    ]
+   }
+  ],
+  "usage_note_ja": "友だちや家族、仲のいい同僚との雑談で使うくだけた言葉。失礼な悪口ではないが、上司やお客さんの前では tired や exhausted にする。物に使うと「壊れた、使い物にならない」の意味になる。（例 My laptop is knackered.）",
+  "similar_ja": [
+   {
+    "phrase": "exhausted",
+    "note_ja": "「疲れきった」のふつうの言い方。どんな場面でも使える"
+   },
+   {
+    "phrase": "shattered",
+    "note_ja": "同じくイギリス英語のくだけた「へとへと」"
+   },
+   {
+    "phrase": "worn out",
+    "note_ja": "英米どちらでも使う「くたびれた」"
+   }
+  ],
+  "origin_ja": "knacker は年老いて働けなくなった馬を引き取る業者のこと。そこから「使い物にならないほど疲れた」という意味になったとされる。",
+  "related_phrases": [
+   "can't be bothered to do something",
+   "skint",
+   "be having a laugh",
+   "go spare"
+  ]
+ },
+ {
+  "phrase": "take the mickey",
+  "extra_examples": [
+   {
+    "en": "Stop taking the mickey, I'm being serious.",
+    "ja": "からかうのはやめてよ、真剣なんだから。",
+    "ja_highlight": [
+     "からかう"
+    ]
+   },
+   {
+    "en": "They charged us ten pounds for a coffee, which is taking the mickey a bit.",
+    "ja": "コーヒー1杯で10ポンドも取られたけど、ちょっと人をばかにしてるよね。",
+    "ja_highlight": [
+     "人をばかにしてる"
+    ]
+   }
+  ],
+  "usage_note_ja": "仲のいい相手との冗談でよく使う。悪口ではないが、Are you taking the mickey? と強く言うと「ふざけてるの？」と相手を責める言い方になる。仕事の場では避けた方がいい。",
+  "similar_ja": [
+   {
+    "phrase": "wind someone up",
+    "note_ja": "うそを言ってかつぐ、からかう。だます要素が強い"
+   },
+   {
+    "phrase": "make fun of someone",
+    "note_ja": "英米どちらでも使う「ばかにする」"
+   },
+   {
+    "phrase": "take the piss",
+    "note_ja": "意味は同じだが下品な言い方。親しい間柄だけ"
+   }
+  ],
+  "origin_ja": "take the piss の piss を避けた言い換えで、ロンドンの押韻スラングで piss を Mickey Bliss と言ったことから来たとされる。",
+  "related_phrases": [
+   "wind someone up",
+   "be having a laugh",
+   "what are you on about",
+   "muck about"
+  ]
+ },
+ {
+  "phrase": "can't be bothered to do something",
+  "extra_examples": [
+   {
+    "en": "I can't be bothered to go out, let's just order a pizza.",
+    "ja": "出かけるのは面倒だから、ピザでも頼もうよ。",
+    "ja_highlight": [
+     "出かけるのは面倒"
+    ]
+   },
+   {
+    "en": "I couldn't be bothered to iron my shirt this morning.",
+    "ja": "今朝はシャツにアイロンをかけるのが面倒だった。",
+    "ja_highlight": [
+     "かけるのが面倒だった"
+    ]
+   }
+  ],
+  "usage_note_ja": "自分のことを言うなら友だちや家族との会話で気軽に使える。ただし He couldn't be bothered to... のように他人について言うと「やる気がない、無関心だ」という強い批判になるので、本人や目上の人について使うときは注意。",
+  "similar_ja": [
+   {
+    "phrase": "don't feel like doing something",
+    "note_ja": "「〜する気分じゃない」。英米どちらでも使い、角が立たない"
+   },
+   {
+    "phrase": "too lazy to do something",
+    "note_ja": "「面倒でやらない」と自分の怠けを認める言い方"
+   },
+   {
+    "phrase": "not bother to do something",
+    "note_ja": "「わざわざ〜しない」。気分より行動に注目した言い方"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "not fussed",
+   "knackered",
+   "fancy doing something",
+   "have a go"
+  ]
+ },
+ {
+  "phrase": "fancy doing something",
+  "extra_examples": [
+   {
+    "en": "Do you fancy going for a drink after work?",
+    "ja": "仕事のあと、一杯飲みに行きたくない？",
+    "ja_highlight": [
+     "行きたくない"
+    ]
+   },
+   {
+    "en": "I don't fancy walking home in this rain.",
+    "ja": "この雨の中を歩いて帰りたい気分じゃないな。",
+    "ja_highlight": [
+     "帰りたい気分じゃない"
+    ]
+   }
+  ],
+  "usage_note_ja": "友だちや同僚を気軽に誘うときにぴったりで、失礼さはない。目上の人や改まった場面では Would you like to...? の方が丁寧。人に対して I fancy him. と言うと「彼が気になる、好き」という意味になるので注意。",
+  "similar_ja": [
+   {
+    "phrase": "feel like doing something",
+    "note_ja": "「〜したい気分」。英米どちらでも使う"
+   },
+   {
+    "phrase": "would you like to",
+    "note_ja": "丁寧な誘い方。仕事の場でも使える"
+   },
+   {
+    "phrase": "fancy someone",
+    "note_ja": "人が目的語だと「〜に気がある」で意味が変わる"
+   }
+  ],
+  "origin_ja": "fancy はもともと fantasy（空想）が縮まった語で、「思い描く」から「〜したいと思う」の意味になったとされる。",
+  "related_phrases": [
+   "cuppa",
+   "have a go",
+   "can't be bothered to do something",
+   "not fussed"
+  ]
+ },
+ {
+  "phrase": "brilliant",
+  "extra_examples": [
+   {
+    "en": "The concert last night was brilliant.",
+    "ja": "昨日のコンサートは最高だった。",
+    "ja_highlight": [
+     "最高"
+    ]
+   },
+   {
+    "en": "Oh brilliant, the train's been cancelled.",
+    "ja": "あーあ最高、電車が運休だって。",
+    "ja_highlight": [
+     "最高"
+    ]
+   }
+  ],
+  "usage_note_ja": "ほめ言葉なので誰に使っても失礼にはならず、仕事の場でも That's brilliant. のように使える。ただし悪いことに Oh, brilliant. と言うと皮肉になるので、言い方と状況で意味が変わる。",
+  "similar_ja": [
+   {
+    "phrase": "great",
+    "note_ja": "英米どちらでも使う「いいね」。brilliant より軽い"
+   },
+   {
+    "phrase": "lovely",
+    "note_ja": "イギリスで多い「すてき、ありがとう」。やわらかい響き"
+   },
+   {
+    "phrase": "awesome",
+    "note_ja": "アメリカで多い「最高」。イギリスでは若者っぽい"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "nice one",
+   "spot on",
+   "chuffed",
+   "over the moon"
+  ]
+ },
+ {
+  "phrase": "mate",
+  "extra_examples": [
+   {
+    "en": "Are you coming to the pub tonight, mate?",
+    "ja": "きみも今夜パブに来る？",
+    "ja_highlight": [
+     "きみ"
+    ]
+   },
+   {
+    "en": "He's been my mate since school.",
+    "ja": "彼は学生時代からの相棒だ。",
+    "ja_highlight": [
+     "相棒"
+    ]
+   }
+  ],
+  "usage_note_ja": "友だちのほか、店員や知らない人への気さくな呼びかけにも使う。主に男性どうしで使われるが、女性に使うこともある。仕事の改まった場面や目上の人には使わない。Look, mate. のように強く言うと、けんか腰に聞こえることもある。",
+  "similar_ja": [
+   {
+    "phrase": "friend",
+    "note_ja": "「友だち」のふつうの言い方"
+   },
+   {
+    "phrase": "buddy",
+    "note_ja": "アメリカで多い気さくな呼びかけ"
+   },
+   {
+    "phrase": "pal",
+    "note_ja": "英米どちらでも使うが、やや古めかしく皮肉っぽくもなる"
+   }
+  ],
+  "origin_ja": "中世の低地ドイツ語で「同じ食卓でごはんを食べる仲間」を意味した語から来たとされる。",
+  "related_phrases": [
+   "bloke",
+   "cheers",
+   "you all right",
+   "nice one"
+  ]
+ },
+ {
+  "phrase": "bloke",
+  "extra_examples": [
+   {
+    "en": "He's a really nice bloke once you get to know him.",
+    "ja": "仲良くなってみると、彼は本当にいいやつだよ。",
+    "ja_highlight": [
+     "いいやつ"
+    ]
+   },
+   {
+    "en": "Some bloke on the train was talking loudly on his phone.",
+    "ja": "電車でどこかの男が大声で電話してた。",
+    "ja_highlight": [
+     "男"
+    ]
+   }
+  ],
+  "usage_note_ja": "くだけた口語だが、見下す言葉ではない。本人の前で That bloke... と指して言うと失礼に聞こえるので、目の前の人には使わない。仕事の場では man や guy の方が無難。",
+  "similar_ja": [
+   {
+    "phrase": "guy",
+    "note_ja": "アメリカで多い「やつ、男の人」。イギリスでも通じる"
+   },
+   {
+    "phrase": "chap",
+    "note_ja": "イギリス英語で、やや上品で古風な「男の人」"
+   },
+   {
+    "phrase": "lad",
+    "note_ja": "若い男、男の子。仲間うちの呼び方にも"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "mate",
+   "cheers",
+   "reckon",
+   "knackered"
+  ]
+ },
+ {
+  "phrase": "reckon",
+  "extra_examples": [
+   {
+    "en": "What do you reckon, should we leave now?",
+    "ja": "どう思う、もう出た方がいいかな？",
+    "ja_highlight": [
+     "どう思う"
+    ]
+   },
+   {
+    "en": "I reckon he's going to be late again.",
+    "ja": "彼はまた遅れてくると思うよ。",
+    "ja_highlight": [
+     "思う"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話でとてもよく使う、くだけすぎない口語。同僚との会話でも問題ないが、正式な文書や発表では think や believe にする。",
+  "similar_ja": [
+   {
+    "phrase": "think",
+    "note_ja": "どんな場面でも使える「思う」"
+   },
+   {
+    "phrase": "guess",
+    "note_ja": "アメリカで多い「〜かな、〜だろう」"
+   },
+   {
+    "phrase": "figure",
+    "note_ja": "アメリカ英語の口語で「〜と見当をつける」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "fair enough",
+   "not fussed",
+   "spot on",
+   "you all right"
+  ]
+ },
+ {
+  "phrase": "skint",
+  "extra_examples": [
+   {
+    "en": "I'm always skint by the end of the month.",
+    "ja": "月末になるといつも金欠なんだ。",
+    "ja_highlight": [
+     "金欠"
+    ]
+   },
+   {
+    "en": "Can you lend me a fiver? I'm completely skint.",
+    "ja": "5ポンド貸してくれない？完全に一文なしなんだ。",
+    "ja_highlight": [
+     "一文なし"
+    ]
+   }
+  ],
+  "usage_note_ja": "自分のことを冗談っぽく言うくだけた言葉。他人について He's skint. と言うと少し失礼になることもある。仕事の場では使わない。",
+  "similar_ja": [
+   {
+    "phrase": "broke",
+    "note_ja": "英米どちらでも使う「金欠」"
+   },
+   {
+    "phrase": "hard up",
+    "note_ja": "「お金に困っている」。少し深刻な響き"
+   },
+   {
+    "phrase": "strapped for cash",
+    "note_ja": "「手元のお金が足りない」。一時的な金欠"
+   }
+  ],
+  "origin_ja": "skinned（皮をはがれた）が変化した形で、「身ぐるみはがされた」ことから一文なしの意味になったとされる。",
+  "related_phrases": [
+   "what's the damage",
+   "knackered",
+   "can't be bothered to do something",
+   "go spare"
+  ]
+ },
+ {
+  "phrase": "chuffed",
+  "extra_examples": [
+   {
+    "en": "She was well chuffed with her exam results.",
+    "ja": "彼女は試験の結果にすごくうれしそうだった。",
+    "ja_highlight": [
+     "うれしそう"
+    ]
+   },
+   {
+    "en": "I'm dead chuffed you could come.",
+    "ja": "来てくれて本当にうれしいよ。",
+    "ja_highlight": [
+     "本当にうれしい"
+    ]
+   }
+  ],
+  "usage_note_ja": "うれしい気持ちを素直に言う明るい口語で、失礼さはない。くだけた言葉なので、職場でも親しい同僚どうしなら使えるが、改まったスピーチやメールでは delighted にする。",
+  "similar_ja": [
+   {
+    "phrase": "over the moon",
+    "note_ja": "「天にも昇る気持ち」。chuffed より大げさ"
+   },
+   {
+    "phrase": "pleased",
+    "note_ja": "「うれしい、満足している」のふつうの言い方"
+   },
+   {
+    "phrase": "stoked",
+    "note_ja": "アメリカの若者言葉で「めっちゃうれしい」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "over the moon",
+   "brilliant",
+   "nice one",
+   "spot on"
+  ]
+ },
+ {
+  "phrase": "over the moon",
+  "extra_examples": [
+   {
+    "en": "We were over the moon when the baby was born.",
+    "ja": "赤ちゃんが生まれたとき、私たちは大喜びした。",
+    "ja_highlight": [
+     "大喜びした"
+    ]
+   },
+   {
+    "en": "I wouldn't say I'm over the moon about the new rules.",
+    "ja": "新しいルールに大喜びってわけではないかな。",
+    "ja_highlight": [
+     "大喜び"
+    ]
+   }
+  ],
+  "usage_note_ja": "誰に使っても失礼にならず、職場の会話でも使える。決まり文句なので、大げさすぎると感じる人もいる。",
+  "similar_ja": [
+   {
+    "phrase": "chuffed",
+    "note_ja": "イギリス英語のくだけた「うれしい」"
+   },
+   {
+    "phrase": "on cloud nine",
+    "note_ja": "アメリカで多い「最高に幸せ」"
+   },
+   {
+    "phrase": "thrilled",
+    "note_ja": "英米どちらでも使う「わくわくするほどうれしい」"
+   }
+  ],
+  "origin_ja": "童謡『ヘイ・ディドル・ディドル』で、牛が月を飛び越える場面から来たとされる。",
+  "related_phrases": [
+   "chuffed",
+   "brilliant",
+   "nice one",
+   "spot on"
+  ]
+ },
+ {
+  "phrase": "nice one",
+  "extra_examples": [
+   {
+    "en": "\"I fixed the printer.\" \"Nice one, thanks!\"",
+    "ja": "「プリンター直したよ」「やるじゃん、ありがとう！」",
+    "ja_highlight": [
+     "やるじゃん"
+    ]
+   },
+   {
+    "en": "You locked the keys in the car? Nice one.",
+    "ja": "鍵を車の中に閉じ込めたの？やるじゃん。",
+    "ja_highlight": [
+     "やるじゃん"
+    ]
+   }
+  ],
+  "usage_note_ja": "友だちや同僚との軽いやりとりで使う。上司が部下に言うのは自然だが、部下が上司に言うと少しなれなれしい。失敗した人に言うと皮肉になる。",
+  "similar_ja": [
+   {
+    "phrase": "well done",
+    "note_ja": "「よくやった」のふつうの言い方。目上から目下へ"
+   },
+   {
+    "phrase": "good job",
+    "note_ja": "アメリカで多い「よくやった」"
+   },
+   {
+    "phrase": "cheers",
+    "note_ja": "「ありがとう」。ほめる意味はない"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "brilliant",
+   "spot on",
+   "cheers",
+   "fair enough"
+  ]
+ },
+ {
+  "phrase": "spot on",
+  "extra_examples": [
+   {
+    "en": "You were spot on about the traffic, it took us two hours.",
+    "ja": "渋滞の予想は大正解だったね、2時間かかったよ。",
+    "ja_highlight": [
+     "大正解"
+    ]
+   },
+   {
+    "en": "The timing was spot on.",
+    "ja": "タイミングはぴったりだった。",
+    "ja_highlight": [
+     "ぴったり"
+    ]
+   }
+  ],
+  "usage_note_ja": "ほめ言葉として職場でも使える。くだけすぎず、上司が部下の仕事をほめるときにもよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "exactly right",
+    "note_ja": "「まったくその通り」のふつうの言い方"
+   },
+   {
+    "phrase": "dead on",
+    "note_ja": "アメリカでも使う「ぴったり」"
+   },
+   {
+    "phrase": "bang on",
+    "note_ja": "イギリス英語で同じ意味の、よりくだけた言い方"
+   }
+  ],
+  "origin_ja": "的の中心の点（spot）にぴたりと当たる、というイメージから来たとされる。",
+  "related_phrases": [
+   "nice one",
+   "brilliant",
+   "fair enough",
+   "reckon"
+  ]
+ },
+ {
+  "phrase": "blimey",
+  "extra_examples": [
+   {
+    "en": "Blimey, you've grown since I last saw you!",
+    "ja": "うわっ、この前会ったときより大きくなったね！",
+    "ja_highlight": [
+     "うわっ"
+    ]
+   },
+   {
+    "en": "Blimey, it's freezing out there.",
+    "ja": "うわっ、外はめちゃくちゃ寒いよ。",
+    "ja_highlight": [
+     "うわっ"
+    ]
+   }
+  ],
+  "usage_note_ja": "驚いたときに思わず出る口語。悪い言葉ではないが、くだけた響きなので改まった場では使わない。少し古風に聞こえることもある。",
+  "similar_ja": [
+   {
+    "phrase": "wow",
+    "note_ja": "英米どちらでも使う「わあ」"
+   },
+   {
+    "phrase": "crikey",
+    "note_ja": "イギリス英語で同じような驚きの声。さらに古風"
+   },
+   {
+    "phrase": "gosh",
+    "note_ja": "やわらかい驚き。アメリカでも使う"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "you what",
+   "go spare",
+   "what are you on about",
+   "be having a laugh"
+  ]
+ },
+ {
+  "phrase": "cuppa",
+  "extra_examples": [
+   {
+    "en": "I'm gasping for a cuppa.",
+    "ja": "お茶が飲みたくてたまらない。",
+    "ja_highlight": [
+     "お茶"
+    ]
+   },
+   {
+    "en": "Let's have a quick cuppa and then get back to work.",
+    "ja": "ちょっとお茶を飲んでから仕事に戻ろう。",
+    "ja_highlight": [
+     "お茶"
+    ]
+   }
+  ],
+  "usage_note_ja": "家族や友だち、職場の同僚に気軽に使える。お客さんに出すときは Would you like a cup of tea? の方が丁寧。",
+  "similar_ja": [
+   {
+    "phrase": "a cup of tea",
+    "note_ja": "省略しない形。どんな場面でも使える"
+   },
+   {
+    "phrase": "brew",
+    "note_ja": "イギリス北部などで多い「お茶」の口語"
+   },
+   {
+    "phrase": "fancy a cuppa",
+    "note_ja": "「お茶でもどう？」と誘う決まり文句"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "fancy doing something",
+   "cheers",
+   "pop in",
+   "you all right"
+  ]
+ },
+ {
+  "phrase": "loads of",
+  "extra_examples": [
+   {
+    "en": "We've got loads of time before the film starts.",
+    "ja": "映画が始まるまで時間はたくさんあるよ。",
+    "ja_highlight": [
+     "たくさん"
+    ]
+   },
+   {
+    "en": "There were loads of people at the party.",
+    "ja": "パーティーにはたくさんの人がいた。",
+    "ja_highlight": [
+     "たくさんの"
+    ]
+   }
+  ],
+  "usage_note_ja": "失礼さはないが、くだけた話し言葉。メールや報告書では a lot of や many にする。",
+  "similar_ja": [
+   {
+    "phrase": "a lot of",
+    "note_ja": "どんな場面でも使える「たくさんの」"
+   },
+   {
+    "phrase": "tons of",
+    "note_ja": "アメリカで多い、くだけた「山ほどの」"
+   },
+   {
+    "phrase": "plenty of",
+    "note_ja": "「十分すぎるほど」。足りている感じが強い"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "a bit",
+   "a bit much",
+   "brilliant",
+   "reckon"
+  ]
+ },
+ {
+  "phrase": "have a go",
+  "extra_examples": [
+   {
+    "en": "I've never tried surfing, but I'd love to have a go.",
+    "ja": "サーフィンはしたことないけど、ぜひやってみたい。",
+    "ja_highlight": [
+     "やってみたい"
+    ]
+   },
+   {
+    "en": "Let me have a go at fixing it.",
+    "ja": "私が試しに直してみるよ。",
+    "ja_highlight": [
+     "試しに直してみる"
+    ]
+   }
+  ],
+  "usage_note_ja": "誰に使っても失礼にならない。ただし have a go at someone の形にすると「〜を責める、文句を言う」という意味になるので注意。",
+  "similar_ja": [
+   {
+    "phrase": "give it a try",
+    "note_ja": "英米どちらでも使う「やってみる」"
+   },
+   {
+    "phrase": "have a go at someone",
+    "note_ja": "人が目的語だと「〜を責める」で意味が別"
+   },
+   {
+    "phrase": "have a crack at something",
+    "note_ja": "イギリス英語のくだけた「挑戦してみる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "fancy doing something",
+   "can't be bothered to do something",
+   "brilliant",
+   "nice one"
+  ]
+ },
+ {
+  "phrase": "you all right",
+  "extra_examples": [
+   {
+    "en": "\"You all right?\" \"Yeah, not bad, you?\"",
+    "ja": "「元気？」「うん、まあまあ、そっちは？」",
+    "ja_highlight": [
+     "元気"
+    ]
+   },
+   {
+    "en": "You all right there? Need any help?",
+    "ja": "大丈夫ですか？何かお手伝いしましょうか？",
+    "ja_highlight": [
+     "大丈夫ですか"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスではあいさつとして「元気？」の意味でよく使い、本当に心配しているわけではないことが多い。Yeah, you? と軽く返せばいい。お店の店員が言うと「何かお探しですか？」の意味になる。",
+  "similar_ja": [
+   {
+    "phrase": "how are you",
+    "note_ja": "英米どちらでも使うふつうのあいさつ"
+   },
+   {
+    "phrase": "how's it going",
+    "note_ja": "アメリカで多いくだけたあいさつ"
+   },
+   {
+    "phrase": "are you okay",
+    "note_ja": "本当に心配しているときの「大丈夫？」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "cheers",
+   "mate",
+   "fancy seeing you here",
+   "cuppa"
+  ]
+ }
+]
