@@ -17,6 +17,7 @@ import DeckScrollStrip from '@/components/DeckScrollStrip'
 import { stripPhraseParens, displayPhrase, phraseHighlightTerms } from '@/lib/phraseDisplay'
 import { useAuthReload } from '@/lib/useAuthReload'
 import Badge from '@/components/Badge'
+import WordTopBar from '@/components/WordTopBar'
 import PhraseDetailSections, { type PhraseExtraExample, type PhraseSimilar, type RelatedPhraseLink } from '@/components/PhraseDetailSections'
 import FeaturedDeckCard from '@/components/FeaturedDeckCard'
 
@@ -220,6 +221,7 @@ export default function PhrasePageClient({ card, containingDecks, linkableCompon
   return (
     <div className={embedded ? 'bg-surface' : 'bg-surface min-h-screen pb-12 md:pb-16'}>
       {showSignupModal && <SignupRequiredModal onClose={() => setShowSignupModal(false)} />}
+      {!embedded && <WordTopBar query={displayPhrase(card.phrase)} displayLocale={displayLocale} />}
       <CardShell>
         {/* タイトル + 再生 + ブックマーク */}
         <CardHeader
