@@ -69,9 +69,9 @@ export default function SenseRow({
         )}
 
         {(registerLabels.length > 0 || note) && (
-          <div className="mt-2 rounded-lg bg-gray-100 px-3 py-2">
+          <div className="mt-2 rounded-lg bg-surface px-3 py-2">
             {registerLabels.length > 0 && (
-              <p className="text-xs font-semibold text-gray-500">{registerLabels.join('・')}</p>
+              <p className="text-xs font-semibold text-muted">{registerLabels.join('・')}</p>
             )}
             {note && <p className="mt-0.5 text-sm leading-relaxed text-gray-800">{note}</p>}
           </div>
