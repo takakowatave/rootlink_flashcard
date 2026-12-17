@@ -3,7 +3,7 @@ import SenseExample from '@/components/SenseExample'
 import DetailSection from '@/components/DetailSection'
 
 // 熟語ページの「詳しい解説」部分。データがある欄だけ出す（無い欄は見出しごと出さない）。
-// 順番: 追加の例文 → 使う場面 → 失礼にならない？ → 似た表現との違い → 起源 → アメリカでは → 関連表現
+// 順番: 追加の例文 → 使う場面 → 失礼にならない？ → 似た表現との違い → 起源 → アメリカでは → 似た意味の表現
 // 中身は日本語だけなので、日本語表示のときだけ使う。
 
 export type PhraseExtraExample = { en: string; ja: string; ja_highlight?: string[] | null }
@@ -18,13 +18,15 @@ type Props = {
   sceneJa?: string | null
   usageNoteJa?: string | null
   similar?: PhraseSimilar[] | null
+  // 似た表現のうちページがあるもののリンク先（表現名 → href）
+  similarHrefs?: Record<string, string> | null
   originJa?: string | null
   usEquivalent?: string | null
   usExampleEn?: string | null
   usExampleJa?: string | null
   usNoteJa?: string | null
   related?: RelatedPhraseLink[] | null
-  // 関連表現の見出し（「同じ場面で使う表現」など、選び方に合わせる）
+  // 関連表現の見出し（「似た意味の表現」）
   relatedTitle?: string | null
 }
 
@@ -36,6 +38,7 @@ export default function PhraseDetailSections({
   sceneJa,
   usageNoteJa,
   similar,
+  similarHrefs,
   originJa,
   usEquivalent,
   usExampleEn,
@@ -84,7 +87,13 @@ export default function PhraseDetailSections({
           <dl className="text-sm">
             {similars.map((s) => (
               <div key={s.phrase} className="flex gap-3 border-t border-line py-2">
-                <dt className="w-2/5 shrink-0 font-semibold text-primary">{s.phrase}</dt>
+                <dt className="w-2/5 shrink-0 font-semibold text-primary">
+                  {similarHrefs?.[s.phrase] ? (
+                    <Link href={similarHrefs[s.phrase]} className="hover:underline">{s.phrase}</Link>
+                  ) : (
+                    s.phrase
+                  )}
+                </dt>
                 <dd className="leading-relaxed text-gray-800">{s.note_ja}</dd>
               </div>
             ))}

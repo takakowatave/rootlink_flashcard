@@ -76,7 +76,7 @@ function getComponentWords(phrase: string): string[] {
     .filter(w => /^[a-zA-Z]+$/.test(w) && !STOP_WORDS.has(w.toLowerCase()))
 }
 
-export default function PhrasePageClient({ card, containingDecks, linkableComponentWords, relatedPhrases, embedded = false }: { card: PhraseCard; containingDecks?: ContainingDeck[]; linkableComponentWords?: string[]; relatedPhrases?: { title: string; items: RelatedPhraseLink[] }; embedded?: boolean }) {
+export default function PhrasePageClient({ card, containingDecks, linkableComponentWords, relatedPhrases, embedded = false }: { card: PhraseCard; containingDecks?: ContainingDeck[]; linkableComponentWords?: string[]; relatedPhrases?: { title: string; items: RelatedPhraseLink[]; similarHrefs?: Record<string, string> }; embedded?: boolean }) {
   const [isSaved, setIsSaved] = useState(false)
   const [userId, setUserId] = useState<string | null>(null)
   const [showSignupModal, setShowSignupModal] = useState(false)
@@ -290,6 +290,7 @@ export default function PhrasePageClient({ card, containingDecks, linkableCompon
             sceneJa={card.scene_ja}
             usageNoteJa={card.usage_note_ja}
             similar={card.similar_ja}
+            similarHrefs={relatedPhrases?.similarHrefs}
             originJa={card.origin_ja}
             usEquivalent={usEquivalent}
             usExampleEn={isBritish ? card.us_example_en : null}
