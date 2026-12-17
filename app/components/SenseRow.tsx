@@ -3,9 +3,8 @@
 import type { DisplayLocale } from '@/types/DisplayLocale'
 import SenseExample from '@/components/SenseExample'
 import SensePinButton from '@/components/SensePinButton'
-import GrammarTags from '@/components/GrammarTags'
+import GrammarTags, { isRegisterTag } from '@/components/GrammarTags'
 import PhraseNotes from '@/components/PhraseNotes'
-import DetailSection from '@/components/DetailSection'
 
 type Props = {
   meaning: string
@@ -52,6 +51,9 @@ export default function SenseRow({
   note,
   usEquivalent,
 }: Props) {
+  // 補足がある意味は、口語などのラベルを補足の囲みの見出しに回す
+  const registerTags = note ? (grammarTags ?? []).filter(isRegisterTag) : []
+  const inlineTags = note ? (grammarTags ?? []).filter((t) => !isRegisterTag(t)) : grammarTags
   return (
     <div className="group flex items-start gap-2 rounded-xl -mx-3 px-3 py-2">
       <div className="flex-1 min-w-0">
@@ -62,9 +64,9 @@ export default function SenseRow({
           {meaning}
         </p>
 
-        {grammarTags && grammarTags.length > 0 && (
+        {inlineTags && inlineTags.length > 0 && (
           <div className="mt-1 flex flex-wrap gap-2">
-            <GrammarTags tags={grammarTags} displayLocale={displayLocale} />
+            <GrammarTags tags={inlineTags} displayLocale={displayLocale} />
           </div>
         )}
 
@@ -84,9 +86,14 @@ export default function SenseRow({
         />
 
         {note && (
-          <DetailSection title={displayLocale === 'ja' ? '補足' : 'Note'} spacing="sm">
+          <div className="mt-2 rounded-lg bg-gray-100 px-3 py-2">
+            {registerTags.length > 0 && (
+              <div className="mb-1 flex flex-wrap gap-2">
+                <GrammarTags tags={registerTags} displayLocale={displayLocale} />
+              </div>
+            )}
             <p className="text-sm leading-relaxed text-gray-800">{note}</p>
-          </DetailSection>
+          </div>
         )}
 
         {(explanation || usEquivalent) && (

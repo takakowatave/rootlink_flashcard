@@ -46,6 +46,15 @@ const GRAMMAR_TAG_LABELS_JA: Record<string, string> = {
   'formal': '改まった表現',
 }
 
+// 位相ラベル（口語・軽蔑的など）のコード。補足がある意味では、補足の囲みの見出しとして使う
+export const REGISTER_TAGS = new Set([
+  'informal', 'slang', 'vulgar_slang', 'vulgar slang', 'derogatory', 'offensive', 'dated', 'archaic', 'formal',
+])
+
+export function isRegisterTag(tag: string): boolean {
+  return REGISTER_TAGS.has(tag.trim().toLowerCase())
+}
+
 // tag の表記ゆれを吸収
 function normalizeGrammarTag(tag: string): string {
   return tag.trim().toLowerCase()

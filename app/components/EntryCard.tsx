@@ -272,7 +272,8 @@ export default function EntryCard({
             }
 
             return allEntries.map(([pos, items]) => (
-              <div key={pos}>
+              // 品詞ごとのまとまりを線で区切る（どこまでが1つの品詞か分かるように）
+              <div key={pos} className="border-t border-gray-200 pt-4 first:border-t-0 first:pt-0">
                 <Badge>
                   {getPosLabel(pos, displayLocale)}
                 </Badge>
