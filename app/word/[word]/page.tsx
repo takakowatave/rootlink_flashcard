@@ -324,69 +324,37 @@ const getLinkableComponentWords = cache(async (phrase: string): Promise<string[]
   }
 })
 
-type RelatedRow = { id: string; phrase: string }
-
-// 文字列から決まる並び順（毎回同じ結果にしつつ、アルファベット順の偏りを避ける）
-function stableScore(seed: string, id: string): number {
-  let h = 2166136261
-  const s = seed + id
-  for (let i = 0; i < s.length; i++) {
-    h ^= s.charCodeAt(i)
-    h = Math.imul(h, 16777619)
-  }
-  return h >>> 0
-}
-
 /**
- * 関連表現: 同じ場面 (scenes) を持つ表現。場面が無い表現は、構成単語を含む表現で代用する。
- * 熟語ページどうしの内部リンクを作るのが目的。最大 4 件。
+ * 似た意味の表現: 手で選んだ related_phrases だけを出す（場面などでの自動選出はしない。
+ * 意味が無関係な表現が並ぶと「似た意味」と誤読されるため）。
+ * あわせて「似た表現との違い」(similar_ja) の表現のうちページがあるものへのリンクを返す。
+ * similar_ja に載っている表現は「似た意味の表現」には重ねて出さない。
  */
-const getRelatedPhrases = cache(async (card: { id: string; phrase: string; scenes?: string[] | null; related_phrases?: string[] | null }): Promise<{ title: string; items: Array<{ phrase: string; href: string }> } | null> => {
+const getRelatedPhrases = cache(async (card: { phrase: string; related_phrases?: string[] | null; similar_ja?: Array<{ phrase?: string | null }> | null }): Promise<{ title: string; items: Array<{ phrase: string; href: string }>; similarHrefs: Record<string, string> } | null> => {
   try {
-    // 手で選んだ関連表現 (related_phrases) があればそれを優先。ページが無い表現は外し、並びは選んだ順のまま
-    const picked = (card.related_phrases ?? []).filter((x) => x && !x.includes('/'))
-    if (picked.length > 0) {
-      const inList = picked.map((x) => `"${x.replace(/"/g, '')}"`).join(',')
-      const res = await fetch(
-        `${SUPABASE_URL}/rest/v1/phrase_cards?select=phrase&phrase=in.(${encodeURIComponent(inList)})&skip_reason=is.null&meaning_ja=not.is.null&limit=20`,
-        { headers: SUPABASE_HEADERS, next: { revalidate: DAY } }
-      )
-      if (res.ok) {
-        const found = new Set(((await res.json()) as Array<{ phrase: string }>).map((r) => r.phrase))
-        const items = picked
-          .filter((x) => found.has(x))
-          .map((x) => ({ phrase: stripPhraseParens(x), href: phrasePath(x) }))
-        if (items.length > 0) return { title: '関連表現', items }
-      }
-    }
-    let filter: string | null = null
-    let title = '同じ場面で使う表現'
-    const scenes = (card.scenes ?? []).filter((x) => /^[a-z_]+$/.test(x))
-    if (scenes.length > 0) {
-      filter = `scenes=ov.{${scenes.join(',')}}`
-    } else {
-      const key = stripPhraseParens(card.phrase)
-        .split(/\s+/)
-        .filter((w) => /^[a-zA-Z]{4,}$/.test(w) && !['someone', 'something', 'oneself'].includes(w.toLowerCase()))
-        .sort((a, b) => b.length - a.length)[0]
-      if (key) {
-        filter = `phrase=ilike.*${encodeURIComponent(key)}*`
-        title = `${key.toLowerCase()} を使ったほかの表現`
-      }
-    }
-    if (!filter) return null
+    const norm = (x: string) => x.trim().toLowerCase()
+    const similarNames = (card.similar_ja ?? []).map((x) => x?.phrase ?? '').filter((x) => x && !x.includes('/'))
+    const similarSet = new Set(similarNames.map(norm))
+    const picked = (card.related_phrases ?? [])
+      .filter((x) => x && !x.includes('/') && !similarSet.has(norm(x)) && norm(x) !== norm(card.phrase))
+    const candidates = [...new Set([...picked, ...similarNames.map(norm)])]
+    if (candidates.length === 0) return null
+    const inList = candidates.map((x) => `"${x.replace(/"/g, '')}"`).join(',')
     const res = await fetch(
-      `${SUPABASE_URL}/rest/v1/phrase_cards?select=id,phrase&${filter}&id=neq.${encodeURIComponent(card.id)}&skip_reason=is.null&meaning_ja=not.is.null&limit=200`,
+      `${SUPABASE_URL}/rest/v1/phrase_cards?select=phrase&phrase=in.(${encodeURIComponent(inList)})&skip_reason=is.null&meaning_ja=not.is.null&limit=40`,
       { headers: SUPABASE_HEADERS, next: { revalidate: DAY } }
     )
     if (!res.ok) return null
-    const rows = (await res.json()) as RelatedRow[]
-    const items = rows
-      .filter((r) => !r.phrase.includes('/'))
-      .sort((a, b) => stableScore(card.id, a.id) - stableScore(card.id, b.id))
-      .slice(0, 4)
-      .map((r) => ({ phrase: stripPhraseParens(r.phrase), href: phrasePath(r.phrase) }))
-    return items.length > 0 ? { title, items } : null
+    const found = new Set(((await res.json()) as Array<{ phrase: string }>).map((r) => r.phrase))
+    // 並びは選んだ順のまま
+    const items = picked
+      .filter((x) => found.has(x))
+      .map((x) => ({ phrase: stripPhraseParens(x), href: phrasePath(x) }))
+    const similarHrefs: Record<string, string> = {}
+    for (const name of similarNames) {
+      if (found.has(norm(name))) similarHrefs[name] = phrasePath(norm(name))
+    }
+    return { title: '似た意味の表現', items, similarHrefs }
   } catch {
     return null
   }
