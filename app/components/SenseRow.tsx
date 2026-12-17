@@ -3,6 +3,7 @@
 import type { DisplayLocale } from '@/types/DisplayLocale'
 import SenseExample from '@/components/SenseExample'
 import SensePinButton from '@/components/SensePinButton'
+import Badge from '@/components/Badge'
 import GrammarTags, { isRegisterTag, getDisplayedGrammarTag } from '@/components/GrammarTags'
 import PhraseNotes from '@/components/PhraseNotes'
 
@@ -74,9 +75,13 @@ export default function SenseRow({
         {(registerLabels.length > 0 || note) && (
           <div className="mt-2 rounded-lg bg-surface px-3 py-2">
             {registerLabels.length > 0 && (
-              <p className="text-xs text-muted">{registerLabels.join('・')}</p>
+              <div className="flex flex-wrap gap-1">
+                {registerLabels.map((label) => (
+                  <Badge key={label} shape="square">{label}</Badge>
+                ))}
+              </div>
             )}
-            {note && <p className="mt-0.5 text-sm leading-relaxed text-gray-800">{note}</p>}
+            {note && <p className="mt-1 text-sm leading-relaxed text-gray-800">{note}</p>}
           </div>
         )}
 

@@ -31,3 +31,8 @@ export const PhraseMeta: Story = {
     </div>
   ),
 }
+
+// 口語・スラングなどのレジスター。品詞（丸）と見分けるため角丸2px
+export const Register: Story = {
+  args: { children: '口語', shape: 'square' },
+}
