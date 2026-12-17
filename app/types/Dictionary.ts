@@ -43,6 +43,10 @@ export type RewrittenPayload = {
           meaning?: string | null
           exampleTranslation?: string | null
           grammarTags?: string[] | null
+          /** 意味の補足（見出しの（）に詰めず別欄に出す） */
+          note?: string | null
+          /** 似た意味をまとめるために隠す sense */
+          hidden?: boolean | null
         }
       >
       etymology?: {

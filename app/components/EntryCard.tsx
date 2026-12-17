@@ -26,6 +26,7 @@ type SenseItem = {
   meaning: string
   example?: string
   exampleTranslation?: string
+  note?: string
 }
 
 type Props = {
@@ -287,6 +288,7 @@ export default function EntryCard({
                       meaning={sense.meaning}
                       example={sense.example}
                       translation={sense.exampleTranslation}
+                      note={sense.note}
                       displayLocale={displayLocale}
                       onPlayExample={() => playExampleAudio(sense.senseId)}
                       exampleLoading={!!exampleAudioLoading[sense.senseId]}

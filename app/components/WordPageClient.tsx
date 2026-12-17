@@ -52,6 +52,8 @@ type ParsedLocalizedSenseItem = {
   senseId: string
   meaning: LocalizedText
   example?: LocalizedExample
+  noteJa?: string
+  hidden?: boolean
 }
 
 // EntryCard に渡す表示用 sense shape
@@ -60,6 +62,7 @@ type DisplaySenseItem = {
   meaning: string
   example?: string
   exampleTranslation?: string
+  note?: string
 }
 
 // このコンポーネント内で扱う辞書データ shape
@@ -405,6 +408,8 @@ function readJaLocaleSenseMap(
   {
     meaning?: string
     exampleTranslation?: string
+    note?: string
+    hidden?: boolean
   }
 > {
   if (!isRecord(value)) return {}
@@ -431,6 +436,11 @@ function readJaLocaleSenseMap(
             typeof safeSense.exampleTranslation === 'string'
               ? safeSense.exampleTranslation
               : undefined,
+          note:
+            typeof safeSense.note === 'string' && safeSense.note.trim()
+              ? safeSense.note
+              : undefined,
+          hidden: safeSense.hidden === true,
         },
       ]
     })
@@ -784,12 +794,14 @@ export default function WordPageClient({
                 ja: jaLocaleSense?.meaning,
               },
               example,
+              noteJa: jaLocaleSense?.note,
+              hidden: jaLocaleSense?.hidden === true,
             }
           }
         )
 
         const validItems = items.filter(
-          (sense) => Boolean(sense.senseId && sense.meaning.en)
+          (sense) => Boolean(sense.senseId && sense.meaning.en) && !sense.hidden
         )
 
         if (validItems.length === 0) return
@@ -853,6 +865,7 @@ export default function WordPageClient({
           // 日本語モードのときだけ和訳を別フィールドで渡す
           exampleTranslation:
             displayLocale === 'ja' ? sense.example?.ja : undefined,
+          note: displayLocale === 'ja' ? sense.noteJa : undefined,
         })),
       ])
     ) as Record<string, DisplaySenseItem[]>
