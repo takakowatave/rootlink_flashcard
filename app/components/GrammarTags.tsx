@@ -61,7 +61,7 @@ function normalizeGrammarTag(tag: string): string {
 }
 
 // locale に応じて表示文言を決定
-function getDisplayedGrammarTag(
+export function getDisplayedGrammarTag(
   tag: string,
   displayLocale: DisplayLocale
 ): string {
