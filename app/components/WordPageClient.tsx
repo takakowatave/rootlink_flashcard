@@ -5,10 +5,7 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react'
 import Link from 'next/link'
-import { useRouter } from 'next/navigation'
 import toast from 'react-hot-toast'
-import { MdIosShare, MdArrowBackIosNew } from 'react-icons/md'
-import { HiSearch } from 'react-icons/hi'
 import EntryCard from '@/components/EntryCard'
 import DeckScrollStrip from '@/components/DeckScrollStrip'
 import ReportContentLink from '@/components/ReportContentLink'
@@ -19,6 +16,7 @@ import { decidePaywallVariant, type PaywallVariant } from '@/lib/paywall'
 import SignupRequiredModal from '@/components/SignupRequiredModal'
 import { ensureNativeGuestSession } from '@/lib/ensureNativeGuestSession'
 import ShareMenu from '@/components/ShareMenu'
+import WordTopBar from '@/components/WordTopBar'
 import { buildShareText } from '@/lib/shareText'
 import { shareViaClipboardAndX, prefetchShareImage } from '@/lib/shareToX'
 import { toggleSaveStatus, fetchWordlists, updatePinnedSense, fetchWordsByEtymologyPart } from '@/lib/supabaseApi'
@@ -703,7 +701,6 @@ export default function WordPageClient({
   /** そのうち dictionary_cache を持つ語。これだけ <a href> にする */
   etymologyLinkableWords?: string[]
 }) {
-  const router = useRouter()
   // pin は /word/[word]/page.tsx を ISR 化したため searchParams を server で読まない。
   // URL (?pin=senseId) はマウント後に拾う。`useSearchParams()` は静的ページで
   // Suspense 境界を要求するので、ここでは window.location を直接見る。
@@ -1202,47 +1199,16 @@ const grammarTags = useMemo<GrammarTagsBySense>(() => {
     <div className={noCard ? 'bg-white' : 'min-h-screen bg-[#f8fafc] pb-12 md:pb-16'}>
     {/* SP top bar — 戻る + 検索バー + 共有 (Figma xe5UwVx38JWu5doqwXczQu / 2897:6526 準拠)
         外側の sticky 帯は幅 100% (ロゴ Header と同じ)、中身だけ max-w-[600px] mx-auto。 */}
-    {dictionary && (
-      <div className={`${noCard ? 'hidden' : ''} md:hidden sticky top-0 z-30 bg-white border-b border-line pt-[env(safe-area-inset-top)]`}>
-        <div className="max-w-[600px] mx-auto h-14 flex items-center gap-2 px-2">
-          <button
-            type="button"
-            onClick={() => {
-              if (typeof window !== 'undefined' && window.history.length > 1) {
-                router.back()
-              } else {
-                router.push('/dashboard')
-              }
-            }}
-            className="p-2 rounded-full hover:bg-primary-subtle text-muted shrink-0"
-            aria-label={tWord.back}
-          >
-            <MdArrowBackIosNew className="size-6" />
-          </button>
-          <button
-            type="button"
-            onClick={() => window.dispatchEvent(new CustomEvent('open-mobile-search', { detail: { initialValue: word } }))}
-            className="flex-1 min-w-0 h-[33px] flex items-center gap-2 bg-white border border-line rounded-full pl-4 pr-3 text-left"
-            aria-label={tWord.openSearch}
-          >
-            {/* 見ている単語をフォームに表示する (元仕様)。空検索窓には戻さない。 */}
-            <span className="flex-1 min-w-0 truncate text-sm text-black">{word}</span>
-            <HiSearch className="size-5 text-muted shrink-0" />
-          </button>
-          <button
-            ref={shareBtnRef}
-            type="button"
-            onClick={() => {
-              prefetchShareImage(`/word/${encodeURIComponent(word)}/card.png`)
-              setShowShareMenu(true)
-            }}
-            className="p-2 rounded-full hover:bg-primary-subtle text-muted shrink-0"
-            aria-label={tWord.share}
-          >
-            <MdIosShare className="size-6" />
-          </button>
-        </div>
-      </div>
+    {dictionary && !noCard && (
+      <WordTopBar
+        query={word}
+        displayLocale={displayLocale}
+        shareBtnRef={shareBtnRef}
+        onShare={() => {
+          prefetchShareImage(`/word/${encodeURIComponent(word)}/card.png`)
+          setShowShareMenu(true)
+        }}
+      />
     )}
     {dictionary && (
       <ShareMenu
