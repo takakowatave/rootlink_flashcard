@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import SenseExample from '@/components/SenseExample'
+import DetailSection from '@/components/DetailSection'
 
 // 熟語ページの「詳しい解説」部分。データがある欄だけ出す（無い欄は見出しごと出さない）。
 // 順番: 追加の例文 → 使う場面 → 失礼にならない？ → 似た表現との違い → 起源 → アメリカでは → 関連表現
@@ -27,14 +28,6 @@ type Props = {
   relatedTitle?: string | null
 }
 
-function Section({ title, children }: { title: string; children: React.ReactNode }) {
-  return (
-    <section className="mt-5">
-      <h2 className="mb-1 text-xs font-semibold text-muted">{title}</h2>
-      {children}
-    </section>
-  )
-}
 
 export default function PhraseDetailSections({
   phrase,
@@ -74,19 +67,19 @@ export default function PhraseDetailSections({
       )}
 
       {sceneJa && (
-        <Section title="使う場面">
+        <DetailSection title="使う場面">
           <p className="text-sm leading-relaxed text-gray-800">{sceneJa}</p>
-        </Section>
+        </DetailSection>
       )}
 
       {usageNoteJa && (
-        <Section title="失礼にならない？ 誰に使う？">
+        <DetailSection title="失礼にならない？ 誰に使う？">
           <p className="text-sm leading-relaxed text-gray-800">{usageNoteJa}</p>
-        </Section>
+        </DetailSection>
       )}
 
       {similars.length > 0 && (
-        <Section title="似た表現との違い">
+        <DetailSection title="似た表現との違い">
           <dl className="text-sm">
             {similars.map((s) => (
               <div key={s.phrase} className="flex gap-3 border-t border-line py-2">
@@ -95,28 +88,28 @@ export default function PhraseDetailSections({
               </div>
             ))}
           </dl>
-        </Section>
+        </DetailSection>
       )}
 
       {originJa && (
-        <Section title="起源・由来">
+        <DetailSection title="起源・由来">
           <p className="text-sm leading-relaxed text-gray-800">{originJa}</p>
-        </Section>
+        </DetailSection>
       )}
 
       {hasUs && (
-        <Section title="アメリカではどう言う？">
+        <DetailSection title="アメリカではどう言う？">
           <div className="rounded bg-primary-subtle px-3 py-2.5 text-sm text-gray-800">
             {usEquivalent && <p className="text-base font-semibold text-primary-dark">{usEquivalent}</p>}
             {usExampleEn && <p className="mt-1 leading-relaxed">{usExampleEn}</p>}
             {usExampleJa && <p className="leading-relaxed text-gray-500">{usExampleJa}</p>}
             {usNoteJa && <p className="mt-2 leading-relaxed">{usNoteJa}</p>}
           </div>
-        </Section>
+        </DetailSection>
       )}
 
       {links.length > 0 && (
-        <Section title={relatedTitle ?? '関連表現'}>
+        <DetailSection title={relatedTitle ?? '関連表現'}>
           <div className="flex flex-wrap gap-2">
             {links.map((l) => (
               <Link
@@ -128,7 +121,7 @@ export default function PhraseDetailSections({
               </Link>
             ))}
           </div>
-        </Section>
+        </DetailSection>
       )}
     </div>
   )

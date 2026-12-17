@@ -5,6 +5,7 @@ import SenseExample from '@/components/SenseExample'
 import SensePinButton from '@/components/SensePinButton'
 import GrammarTags from '@/components/GrammarTags'
 import PhraseNotes from '@/components/PhraseNotes'
+import DetailSection from '@/components/DetailSection'
 
 type Props = {
   meaning: string
@@ -25,6 +26,8 @@ type Props = {
   phrase?: string | null
   explanation?: string | null
   usEquivalent?: string | null
+  // 単語の意味ごとの補足（dictionary_cache の locales.ja.senses[].note）
+  note?: string | null
 }
 
 export default function SenseRow({
@@ -43,6 +46,7 @@ export default function SenseRow({
   highlights,
   phrase,
   explanation,
+  note,
   usEquivalent,
 }: Props) {
   return (
@@ -74,6 +78,12 @@ export default function SenseRow({
           // 緑に染まるため、phrase が無ければ渡さない。
           meaning={phrase ? meaning : undefined}
         />
+
+        {note && (
+          <DetailSection title={displayLocale === 'ja' ? '補足' : 'Note'} spacing="sm">
+            <p className="text-sm leading-relaxed text-gray-800">{note}</p>
+          </DetailSection>
+        )}
 
         {(explanation || usEquivalent) && (
           <div className="mt-2">
