@@ -1,0 +1,1667 @@
+[
+ {
+  "phrase": "same time next week",
+  "extra_examples": [
+   {
+    "en": "Great session, same time next week?",
+    "ja": "いい練習だったね、また来週の同じ時間に？",
+    "ja_highlight": [
+     "来週の同じ時間に"
+    ]
+   },
+   {
+    "en": "See you same time next week.",
+    "ja": "また来週の同じ時間にね。",
+    "ja_highlight": [
+     "来週の同じ時間に"
+    ]
+   }
+  ],
+  "usage_note_ja": "習いごとや定例の集まりで、次回の約束を軽く確認する言い方。",
+  "similar_ja": [
+   {
+    "phrase": "see you next week",
+    "note_ja": "「また来週」"
+   },
+   {
+    "phrase": "same place, same time",
+    "note_ja": "「同じ場所、同じ時間で」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "see you in a bit"
+  ]
+ },
+ {
+  "phrase": "keep something at bay",
+  "extra_examples": [
+   {
+    "en": "She keeps her nerves at bay with deep breaths.",
+    "ja": "彼女は深呼吸で緊張を寄せつけないようにしている。",
+    "ja_highlight": [
+     "寄せつけない"
+    ]
+   },
+   {
+    "en": "The fence keeps the foxes at bay.",
+    "ja": "柵でキツネを寄せつけないようにしている。",
+    "ja_highlight": [
+     "寄せつけない"
+    ]
+   }
+  ],
+  "usage_note_ja": "病気、不安、敵など、望まないものを近づけないこと。",
+  "similar_ja": [
+   {
+    "phrase": "ward something off",
+    "note_ja": "「〜を防ぐ、追い払う」"
+   },
+   {
+    "phrase": "hold something off",
+    "note_ja": "「〜を食い止める」"
+   }
+  ],
+  "origin_ja": "追いつめられた獲物が猟犬に向き直り、吠える（bay）犬を一定の距離に止めておく様子から、とされる。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "put in an appearance",
+  "extra_examples": [
+   {
+    "en": "The boss put in an appearance at the Christmas party.",
+    "ja": "上司はクリスマスパーティーにちょっとだけ顔を出した。",
+    "ja_highlight": [
+     "ちょっとだけ顔を出した"
+    ]
+   },
+   {
+    "en": "I should at least put in an appearance at the wedding.",
+    "ja": "結婚式にはせめて顔を出すべきだね。",
+    "ja_highlight": [
+     "顔を出す"
+    ]
+   }
+  ],
+  "usage_note_ja": "義理で少しだけ出席するニュアンス。長くはいないことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "show one's face",
+    "note_ja": "「顔を出す」"
+   },
+   {
+    "phrase": "drop by",
+    "note_ja": "「ちょっと立ち寄る」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "come round"
+  ]
+ },
+ {
+  "phrase": "out of the running",
+  "extra_examples": [
+   {
+    "en": "I'm out of the running for the promotion.",
+    "ja": "私は昇進の候補から脱落した。",
+    "ja_highlight": [
+     "脱落した"
+    ]
+   },
+   {
+    "en": "With that injury, he's out of the running for the final.",
+    "ja": "あのけがで、彼は決勝に勝ち目がなくなった。",
+    "ja_highlight": [
+     "勝ち目がなくなった"
+    ]
+   }
+  ],
+  "usage_note_ja": "競争や選考で勝てる見込みがなくなったこと。反対は in the running。",
+  "similar_ja": [
+   {
+    "phrase": "out of contention",
+    "note_ja": "「優勝争いから脱落して」"
+   },
+   {
+    "phrase": "no longer in the race",
+    "note_ja": "「もう競争に残っていない」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "snuff it",
+  "extra_examples": [
+   {
+    "en": "My old car finally snuffed it on the motorway.",
+    "ja": "古い車がついに高速道路でお陀仏になった。",
+    "ja_highlight": [
+     "お陀仏になった"
+    ]
+   },
+   {
+    "en": "The goldfish snuffed it last week.",
+    "ja": "金魚が先週くたばった。",
+    "ja_highlight": [
+     "くたばった"
+    ]
+   }
+  ],
+  "usage_note_ja": "死ぬことや物が壊れることを冗談めかして言うイギリスのスラング。人の死について真面目な場面では使わない。",
+  "similar_ja": [
+   {
+    "phrase": "pop one's clogs",
+    "note_ja": "イギリスの「くたばる」"
+   },
+   {
+    "phrase": "kick the bucket",
+    "note_ja": "「くたばる」英米どちらでも"
+   }
+  ],
+  "origin_ja": "ろうそくの火を消す（snuff）ことから。",
+  "related_phrases": [
+   "pop one's clogs"
+  ]
+ },
+ {
+  "phrase": "one's finest hour",
+  "extra_examples": [
+   {
+    "en": "Winning the cup was the club's finest hour.",
+    "ja": "優勝カップを取ったのがクラブの最高の見せ場だった。",
+    "ja_highlight": [
+     "最高の見せ場"
+    ]
+   },
+   {
+    "en": "That speech wasn't exactly my finest hour.",
+    "ja": "あのスピーチは私の最高の見せ場とは言えなかった。",
+    "ja_highlight": [
+     "最高の見せ場"
+    ]
+   }
+  ],
+  "usage_note_ja": "人や組織がいちばん輝いた瞬間。自分の失敗を皮肉って not my finest hour と言うことも多い。",
+  "similar_ja": [
+   {
+    "phrase": "one's heyday",
+    "note_ja": "「全盛期」"
+   },
+   {
+    "phrase": "one's moment of glory",
+    "note_ja": "「栄光の瞬間」"
+   }
+  ],
+  "origin_ja": "第二次世界大戦中のチャーチルの演説の一節「This was their finest hour」で広く知られるようになった。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "do one's nut",
+  "extra_examples": [
+   {
+    "en": "She'll do her nut when she finds out.",
+    "ja": "彼女が知ったらカンカンに怒るよ。",
+    "ja_highlight": [
+     "カンカンに怒る"
+    ]
+   },
+   {
+    "en": "The coach did his nut at half-time.",
+    "ja": "ハーフタイムにコーチがブチ切れた。",
+    "ja_highlight": [
+     "ブチ切れた"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方。誰かが激しく怒ることを大げさに言う。",
+  "similar_ja": [
+   {
+    "phrase": "go spare",
+    "note_ja": "イギリスの「かんかんに怒る」"
+   },
+   {
+    "phrase": "blow one's top",
+    "note_ja": "「かっとなる」"
+   }
+  ],
+  "origin_ja": "nut は「頭」を表す俗語。",
+  "related_phrases": [
+   "go mad",
+   "have a fit",
+   "lose one's temper"
+  ]
+ },
+ {
+  "phrase": "turn in",
+  "extra_examples": [
+   {
+    "en": "I'm exhausted, I'm going to turn in.",
+    "ja": "くたくただから、もう寝るね。",
+    "ja_highlight": [
+     "寝る"
+    ]
+   },
+   {
+    "en": "We turned in early because of the flight.",
+    "ja": "飛行機に乗るので早めに床についた。",
+    "ja_highlight": [
+     "床についた"
+    ]
+   }
+  ],
+  "usage_note_ja": "「寝る」のくだけた言い方。宿泊先などで夜を切り上げるときによく使う。",
+  "similar_ja": [
+   {
+    "phrase": "hit the sack",
+    "note_ja": "「寝る」くだけた"
+   },
+   {
+    "phrase": "go to bed",
+    "note_ja": "「寝る」ふつうの言い方"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "have a bet on",
+  "extra_examples": [
+   {
+    "en": "We've got a bet on whether it'll snow at Christmas.",
+    "ja": "クリスマスに雪が降るか賭けをしている。",
+    "ja_highlight": [
+     "賭けをしている"
+    ]
+   },
+   {
+    "en": "Have you got a bet on the race?",
+    "ja": "そのレースに賭けてる？",
+    "ja_highlight": [
+     "賭けてる"
+    ]
+   }
+  ],
+  "usage_note_ja": "友だちどうしの軽い賭けにも、ブックメーカーでの賭けにも使う。イギリスでは賭けが身近な話題。",
+  "similar_ja": [
+   {
+    "phrase": "place a bet",
+    "note_ja": "「賭ける」"
+   },
+   {
+    "phrase": "have a flutter",
+    "note_ja": "イギリスの「ちょっと賭ける」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "i bet",
+   "what's the betting"
+  ]
+ },
+ {
+  "phrase": "be no match for someone",
+  "extra_examples": [
+   {
+    "en": "Our team was no match for theirs.",
+    "ja": "うちのチームは相手にまったくかなわなかった。",
+    "ja_highlight": [
+     "まったくかなわなかった"
+    ]
+   },
+   {
+    "en": "The tiny umbrella was no match for the wind.",
+    "ja": "小さな傘では風にまったくかなわなかった。",
+    "ja_highlight": [
+     "まったくかなわなかった"
+    ]
+   }
+  ],
+  "usage_note_ja": "力の差がはっきりしているときに使う。人にも物にも使える。",
+  "similar_ja": [
+   {
+    "phrase": "be outclassed",
+    "note_ja": "「格が違う」"
+   },
+   {
+    "phrase": "not stand a chance",
+    "note_ja": "「勝ち目がない」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "out of the running"
+  ]
+ },
+ {
+  "phrase": "give someone a fright",
+  "extra_examples": [
+   {
+    "en": "The fireworks gave the dog a fright.",
+    "ja": "花火で犬がびっくりした。",
+    "ja_highlight": [
+     "びっくりした"
+    ]
+   },
+   {
+    "en": "Sorry, I didn't mean to give you a fright.",
+    "ja": "ごめん、びっくりさせるつもりはなかったの。",
+    "ja_highlight": [
+     "びっくりさせる"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスでよく使うやわらかい言い方。scare よりも軽い驚きにも使える。",
+  "similar_ja": [
+   {
+    "phrase": "give someone a scare",
+    "note_ja": "アメリカで多い同じ意味の形"
+   },
+   {
+    "phrase": "make someone jump",
+    "note_ja": "「〜をびくっとさせる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "scare the living daylights out of someone",
+   "jump out of one's skin"
+  ]
+ },
+ {
+  "phrase": "enough's enough",
+  "extra_examples": [
+   {
+    "en": "Enough's enough, I'm calling the police.",
+    "ja": "もういいかげんにして、警察を呼ぶよ。",
+    "ja_highlight": [
+     "もういいかげんにして"
+    ]
+   },
+   {
+    "en": "I've waited two hours, enough's enough.",
+    "ja": "2時間も待ったんだから、もういいかげんにして。",
+    "ja_highlight": [
+     "もういいかげんにして"
+    ]
+   }
+  ],
+  "usage_note_ja": "我慢の限界に来て、何かを終わらせると宣言するときに使う。",
+  "similar_ja": [
+   {
+    "phrase": "that's enough",
+    "note_ja": "「もうたくさんだ」"
+   },
+   {
+    "phrase": "I've had it",
+    "note_ja": "「もう限界だ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "that does it",
+   "be at the end of one's tether",
+   "have had enough of something"
+  ]
+ },
+ {
+  "phrase": "i expected better of you",
+  "extra_examples": [
+   {
+    "en": "Cheating on a test? I expected better of you.",
+    "ja": "テストでカンニング？もっとちゃんとしてると思ってた。",
+    "ja_highlight": [
+     "もっとちゃんとしてると思ってた"
+    ]
+   },
+   {
+    "en": "I expected better of you, to be honest.",
+    "ja": "正直、あなたには失望した。",
+    "ja_highlight": [
+     "あなたには失望した"
+    ]
+   }
+  ],
+  "usage_note_ja": "信頼していた相手をたしなめる言い方で、怒鳴るより重く響く。親や先生が使うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "I'm disappointed in you",
+    "note_ja": "「あなたにはがっかりだ」"
+   },
+   {
+    "phrase": "you should know better",
+    "note_ja": "「わかっているはずでしょ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "a fair few",
+  "extra_examples": [
+   {
+    "en": "There were a fair few people at the gig.",
+    "ja": "ライブにはかなりの数の人がいた。",
+    "ja_highlight": [
+     "かなりの数の"
+    ]
+   },
+   {
+    "en": "I've made a fair few mistakes in my time.",
+    "ja": "これまでけっこう何回も失敗してきた。",
+    "ja_highlight": [
+     "けっこう何回も"
+    ]
+   }
+  ],
+  "usage_note_ja": "「少しどころかけっこう多い」という控えめなイギリスの言い方。",
+  "similar_ja": [
+   {
+    "phrase": "quite a few",
+    "note_ja": "「かなりたくさん」英米どちらでも"
+   },
+   {
+    "phrase": "a good few",
+    "note_ja": "同じ意味のイギリスの形"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "loads of",
+   "a lot"
+  ]
+ },
+ {
+  "phrase": "go through a rough time",
+  "extra_examples": [
+   {
+    "en": "The company is going through a rough time.",
+    "ja": "その会社はつらい時期を過ごしている。",
+    "ja_highlight": [
+     "つらい時期を過ごしている"
+    ]
+   },
+   {
+    "en": "He went through a rough time after losing his job.",
+    "ja": "彼は仕事を失ってからつらい時期を過ごした。",
+    "ja_highlight": [
+     "つらい時期を過ごした"
+    ]
+   }
+  ],
+  "usage_note_ja": "病気、失恋、仕事など、しばらく続く困難について使う。",
+  "similar_ja": [
+   {
+    "phrase": "have a hard time",
+    "note_ja": "「大変な思いをする」"
+   },
+   {
+    "phrase": "go through hell",
+    "note_ja": "「地獄を見る」強め"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "go through the mill"
+  ]
+ },
+ {
+  "phrase": "won't hear a word against someone",
+  "extra_examples": [
+   {
+    "en": "She won't hear a word against her son.",
+    "ja": "彼女は息子の悪口は一言も聞こうとしない。",
+    "ja_highlight": [
+     "悪口は一言も聞こうとしない"
+    ]
+   },
+   {
+    "en": "The fans won't hear a word against the manager.",
+    "ja": "ファンは監督の悪口を一言も聞こうとしない。",
+    "ja_highlight": [
+     "悪口を一言も聞こうとしない"
+    ]
+   }
+  ],
+  "usage_note_ja": "大好きな人や物をかばう強い気持ちを表す。",
+  "similar_ja": [
+   {
+    "phrase": "defend someone to the hilt",
+    "note_ja": "「〜を徹底的にかばう」"
+   },
+   {
+    "phrase": "be blind to someone's faults",
+    "note_ja": "「〜の欠点が見えていない」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "stick up for someone"
+  ]
+ },
+ {
+  "phrase": "a law unto oneself",
+  "extra_examples": [
+   {
+    "en": "My teenage son is a law unto himself these days.",
+    "ja": "10代の息子は最近自由気ままにふるまっている。",
+    "ja_highlight": [
+     "自由気ままにふるまって"
+    ]
+   },
+   {
+    "en": "The weather here is a law unto itself.",
+    "ja": "ここの天気は決まりに従わない。",
+    "ja_highlight": [
+     "決まりに従わない"
+    ]
+   }
+  ],
+  "usage_note_ja": "人にも動物にも天気や機械にも使う。困った響きと、ほめるような響きのどちらもある。",
+  "similar_ja": [
+   {
+    "phrase": "do one's own thing",
+    "note_ja": "「好きなようにやる」"
+   },
+   {
+    "phrase": "a free spirit",
+    "note_ja": "「自由人」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "set store by something",
+  "extra_examples": [
+   {
+    "en": "I don't set much store by horoscopes.",
+    "ja": "星占いはあまり重んじていない。",
+    "ja_highlight": [
+     "重んじていない"
+    ]
+   },
+   {
+    "en": "They set great store by good manners.",
+    "ja": "彼らは礼儀を大事に考えている。",
+    "ja_highlight": [
+     "大事に考えている"
+    ]
+   }
+  ],
+  "usage_note_ja": "少しかたい言い方。great / much / little などで程度を言う。",
+  "similar_ja": [
+   {
+    "phrase": "value something",
+    "note_ja": "「〜を大切にする」"
+   },
+   {
+    "phrase": "put stock in something",
+    "note_ja": "アメリカで多い「〜を信用する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "get cold feet",
+  "extra_examples": [
+   {
+    "en": "The buyer got cold feet and pulled out of the deal.",
+    "ja": "買い手は土壇場で尻込みして取引から手を引いた。",
+    "ja_highlight": [
+     "土壇場で尻込みして"
+    ]
+   },
+   {
+    "en": "I hope she doesn't get cold feet before the wedding.",
+    "ja": "彼女が結婚式の前におじけづかないといいけど。",
+    "ja_highlight": [
+     "おじけづかない"
+    ]
+   }
+  ],
+  "usage_note_ja": "結婚や大きな決断の直前に不安になることによく使う。",
+  "similar_ja": [
+   {
+    "phrase": "lose one's nerve",
+    "note_ja": "「おじけづく」"
+   },
+   {
+    "phrase": "chicken out",
+    "note_ja": "「おじけづいてやめる」からかう響き"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "lose one's nerve",
+   "chicken out"
+  ]
+ },
+ {
+  "phrase": "save one's own skin",
+  "extra_examples": [
+   {
+    "en": "He lied to save his own skin.",
+    "ja": "彼は自分の身を守るためにうそをついた。",
+    "ja_highlight": [
+     "自分の身を守る"
+    ]
+   },
+   {
+    "en": "Everyone was trying to save their own skin.",
+    "ja": "みんな保身に走っていた。",
+    "ja_highlight": [
+     "保身に走っていた"
+    ]
+   }
+  ],
+  "usage_note_ja": "他人を犠牲にしてでも自分だけ助かろうとする様子を責める言い方。",
+  "similar_ja": [
+   {
+    "phrase": "cover one's back",
+    "note_ja": "「自分の身を守る」"
+   },
+   {
+    "phrase": "look out for number one",
+    "note_ja": "「自分のことしか考えない」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "turn out one's pockets",
+  "extra_examples": [
+   {
+    "en": "The guard asked me to turn out my pockets.",
+    "ja": "警備員にポケットの中身を全部出すよう言われた。",
+    "ja_highlight": [
+     "ポケットの中身を全部出す"
+    ]
+   },
+   {
+    "en": "I turned out my pockets and found an old bus ticket.",
+    "ja": "ポケットの中身を全部出したら古いバスの切符が出てきた。",
+    "ja_highlight": [
+     "ポケットの中身を全部出した"
+    ]
+   }
+  ],
+  "usage_note_ja": "探し物をするときや、検査で中身を見せるときに使う。",
+  "similar_ja": [
+   {
+    "phrase": "empty one's pockets",
+    "note_ja": "「ポケットを空にする」"
+   },
+   {
+    "phrase": "go through one's pockets",
+    "note_ja": "「ポケットを探る」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "cover up for someone",
+  "extra_examples": [
+   {
+    "en": "She covered up for her brother when he broke the vase.",
+    "ja": "弟が花瓶を割ったとき、彼女はかばってやった。",
+    "ja_highlight": [
+     "かばって"
+    ]
+   },
+   {
+    "en": "Stop covering up for him, he needs to take responsibility.",
+    "ja": "彼をかばうのはやめて、責任を取らせないと。",
+    "ja_highlight": [
+     "かばう"
+    ]
+   }
+  ],
+  "usage_note_ja": "相手の失敗や悪事を隠してやること。cover for someone だと「〜の代わりをする」意味にもなる。",
+  "similar_ja": [
+   {
+    "phrase": "cover for someone",
+    "note_ja": "「〜をかばう、〜の代わりをする」"
+   },
+   {
+    "phrase": "make excuses for someone",
+    "note_ja": "「〜の言い訳をしてやる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "stick up for someone"
+  ]
+ },
+ {
+  "phrase": "tell on someone",
+  "extra_examples": [
+   {
+    "en": "If you tell on me, I'll never speak to you again.",
+    "ja": "告げ口したら、もう二度と口きかないからね。",
+    "ja_highlight": [
+     "告げ口"
+    ]
+   },
+   {
+    "en": "Someone told on us to the teacher.",
+    "ja": "誰かが先生に私たちのことを告げ口した。",
+    "ja_highlight": [
+     "告げ口"
+    ]
+   }
+  ],
+  "usage_note_ja": "子どもどうしの言い方で、大人の会話では冗談めかして使う。",
+  "similar_ja": [
+   {
+    "phrase": "grass on someone",
+    "note_ja": "イギリスのスラング「密告する」"
+   },
+   {
+    "phrase": "snitch on someone",
+    "note_ja": "「〜を告げ口する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "grass on someone"
+  ]
+ },
+ {
+  "phrase": "say one's bit",
+  "extra_examples": [
+   {
+    "en": "Let me say my bit and then I'll leave.",
+    "ja": "言いたいことを言ったら帰るから。",
+    "ja_highlight": [
+     "言いたいことを言った"
+    ]
+   },
+   {
+    "en": "She said her bit and sat down.",
+    "ja": "彼女は自分の意見を述べて座った。",
+    "ja_highlight": [
+     "自分の意見を述べて"
+    ]
+   }
+  ],
+  "usage_note_ja": "会議や話し合いで自分の発言をすること。have one's say とほぼ同じ。",
+  "similar_ja": [
+   {
+    "phrase": "have one's say",
+    "note_ja": "「言いたいことを言う」"
+   },
+   {
+    "phrase": "speak one's mind",
+    "note_ja": "「思ったことを率直に言う」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "have one's say",
+   "speak one's mind"
+  ]
+ },
+ {
+  "phrase": "crack up",
+  "extra_examples": [
+   {
+    "en": "If I don't get a holiday soon, I'll crack up.",
+    "ja": "早く休みを取らないと、参ってしまいそうだ。",
+    "ja_highlight": [
+     "参ってしまい"
+    ]
+   },
+   {
+    "en": "He cracked up under the pressure.",
+    "ja": "彼はプレッシャーでおかしくなった。",
+    "ja_highlight": [
+     "おかしくなった"
+    ]
+   }
+  ],
+  "usage_note_ja": "ストレスで心が折れる意味のほか、「大笑いする」の意味でも使うので場面で判断する。",
+  "similar_ja": [
+   {
+    "phrase": "go to pieces",
+    "note_ja": "「取り乱す、ボロボロになる」"
+   },
+   {
+    "phrase": "have a breakdown",
+    "note_ja": "「心が折れる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "go to pieces",
+   "go round the twist"
+  ]
+ },
+ {
+  "phrase": "to speak of",
+  "extra_examples": [
+   {
+    "en": "We didn't have any rain to speak of.",
+    "ja": "これといった雨は降らなかった。",
+    "ja_highlight": [
+     "これといった"
+    ]
+   },
+   {
+    "en": "He has no savings to speak of.",
+    "ja": "彼にはこれといった貯金がない。",
+    "ja_highlight": [
+     "これといった"
+    ]
+   }
+  ],
+  "usage_note_ja": "否定文で「言うほどの〜はない」と言うときに使う。",
+  "similar_ja": [
+   {
+    "phrase": "worth mentioning",
+    "note_ja": "「言うほどの」"
+   },
+   {
+    "phrase": "much of a",
+    "note_ja": "「たいした〜」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "not much of a"
+  ]
+ },
+ {
+  "phrase": "tell it like it is",
+  "extra_examples": [
+   {
+    "en": "My grandmother always tells it like it is.",
+    "ja": "祖母はいつも歯に衣着せずに言う。",
+    "ja_highlight": [
+     "歯に衣着せずに言う"
+    ]
+   },
+   {
+    "en": "I'm going to tell it like it is, the plan won't work.",
+    "ja": "ありのままを言うよ、その計画はうまくいかない。",
+    "ja_highlight": [
+     "ありのままを言う"
+    ]
+   }
+  ],
+  "usage_note_ja": "遠回しにせず本当のことを言う人をほめるときに多い。",
+  "similar_ja": [
+   {
+    "phrase": "not mince one's words",
+    "note_ja": "「歯に衣着せない」"
+   },
+   {
+    "phrase": "be straight with someone",
+    "note_ja": "「〜に正直に話す」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "speak one's mind"
+  ]
+ },
+ {
+  "phrase": "cooped up",
+  "extra_examples": [
+   {
+    "en": "I've been cooped up in the office all day.",
+    "ja": "一日中オフィスに閉じこめられていた。",
+    "ja_highlight": [
+     "閉じこめられていた"
+    ]
+   },
+   {
+    "en": "The dog hates being cooped up in the flat.",
+    "ja": "犬はアパートに閉じこめられるのが大嫌いだ。",
+    "ja_highlight": [
+     "閉じこめられる"
+    ]
+   }
+  ],
+  "usage_note_ja": "狭いところに長くいて、外に出られず息苦しい感じを表す。",
+  "similar_ja": [
+   {
+    "phrase": "stuck indoors",
+    "note_ja": "「家にこもりっきりで」"
+   },
+   {
+    "phrase": "shut in",
+    "note_ja": "「閉じこめられて」"
+   }
+  ],
+  "origin_ja": "coop はニワトリ小屋のこと。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "keep one's head",
+  "extra_examples": [
+   {
+    "en": "Keep your head and you'll pass the test.",
+    "ja": "冷静さを保てば試験に受かるよ。",
+    "ja_highlight": [
+     "冷静さを保てば"
+    ]
+   },
+   {
+    "en": "The pilot kept her head during the emergency.",
+    "ja": "パイロットは緊急時も冷静さを保った。",
+    "ja_highlight": [
+     "冷静さを保った"
+    ]
+   }
+  ],
+  "usage_note_ja": "緊急時やトラブルのときに落ち着いていられること。反対は lose one's head。",
+  "similar_ja": [
+   {
+    "phrase": "keep calm",
+    "note_ja": "「落ち着いている」"
+   },
+   {
+    "phrase": "keep one's cool",
+    "note_ja": "「冷静でいる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "keep one's hair on"
+  ]
+ },
+ {
+  "phrase": "a right old something",
+  "extra_examples": [
+   {
+    "en": "We had a right old laugh at the pub.",
+    "ja": "パブでまったくもって大笑いした。",
+    "ja_highlight": [
+     "まったくもって"
+    ]
+   },
+   {
+    "en": "There was a right old row next door last night.",
+    "ja": "昨日の夜、隣でとんだ口論があった。",
+    "ja_highlight": [
+     "とんだ"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた強調。mess（散らかり）や row（けんか）のような困ったものに多いが、laugh など楽しいことにも使う。",
+  "similar_ja": [
+   {
+    "phrase": "a real something",
+    "note_ja": "「本当にひどい〜」"
+   },
+   {
+    "phrase": "a proper something",
+    "note_ja": "イギリスの「本格的な〜」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "have the makings of something",
+  "extra_examples": [
+   {
+    "en": "This idea has the makings of a great business.",
+    "ja": "このアイデアはすばらしい事業になる素質がある。",
+    "ja_highlight": [
+     "素質がある"
+    ]
+   },
+   {
+    "en": "She has the makings of a fine teacher.",
+    "ja": "彼女にはいい先生になる素質がある。",
+    "ja_highlight": [
+     "素質がある"
+    ]
+   }
+  ],
+  "usage_note_ja": "まだ完成していないが、育てばそうなりそうだと見込むときに使う。",
+  "similar_ja": [
+   {
+    "phrase": "show promise",
+    "note_ja": "「将来が楽しみだ」"
+   },
+   {
+    "phrase": "have what it takes",
+    "note_ja": "「必要な力がある」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "go soft",
+  "extra_examples": [
+   {
+    "en": "You've gone soft since you had kids.",
+    "ja": "子どもができてから甘くなったね。",
+    "ja_highlight": [
+     "甘くなった"
+    ]
+   },
+   {
+    "en": "Don't go soft on them now.",
+    "ja": "今さらあいつらに甘くならないで。",
+    "ja_highlight": [
+     "甘くならないで"
+    ]
+   }
+  ],
+  "usage_note_ja": "厳しかった人が優しくなったことを、からかうように言う。go soft on someone で「〜に甘くなる」。",
+  "similar_ja": [
+   {
+    "phrase": "mellow",
+    "note_ja": "「丸くなる」"
+   },
+   {
+    "phrase": "be a soft touch",
+    "note_ja": "「甘い人だ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "get the better of someone",
+  "extra_examples": [
+   {
+    "en": "Her nerves got the better of her in the final.",
+    "ja": "決勝では緊張に負けてしまった。",
+    "ja_highlight": [
+     "緊張に負けて"
+    ]
+   },
+   {
+    "en": "He always gets the better of me in arguments.",
+    "ja": "言い合いではいつも彼に打ち負かされる。",
+    "ja_highlight": [
+     "打ち負かされる"
+    ]
+   }
+  ],
+  "usage_note_ja": "人を打ち負かす意味と、感情や好奇心が人に勝ってしまう意味がある。",
+  "similar_ja": [
+   {
+    "phrase": "get one over on someone",
+    "note_ja": "イギリスの「〜を出し抜く」"
+   },
+   {
+    "phrase": "overcome someone",
+    "note_ja": "「〜に打ち勝つ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "get one over on someone"
+  ]
+ },
+ {
+  "phrase": "hear someone out",
+  "extra_examples": [
+   {
+    "en": "Just hear me out before you decide.",
+    "ja": "決める前に最後まで聞いて。",
+    "ja_highlight": [
+     "最後まで聞いて"
+    ]
+   },
+   {
+    "en": "She heard him out and then said no.",
+    "ja": "彼女は彼の話を最後まで聞いてから断った。",
+    "ja_highlight": [
+     "最後まで聞いて"
+    ]
+   }
+  ],
+  "usage_note_ja": "反対しそうな相手に「途中でさえぎらずに最後まで聞いて」と頼むときに使う。",
+  "similar_ja": [
+   {
+    "phrase": "let someone finish",
+    "note_ja": "「最後まで言わせて」"
+   },
+   {
+    "phrase": "give someone a hearing",
+    "note_ja": "「〜の言い分を聞く」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "keep tabs on someone",
+  "extra_examples": [
+   {
+    "en": "The police are keeping tabs on him.",
+    "ja": "警察は彼を見張っている。",
+    "ja_highlight": [
+     "見張っている"
+    ]
+   },
+   {
+    "en": "I use an app to keep tabs on my spending.",
+    "ja": "出費を把握しておくためにアプリを使っている。",
+    "ja_highlight": [
+     "把握しておく"
+    ]
+   }
+  ],
+  "usage_note_ja": "人だけでなく、お金や進み具合など物事の把握にも使う。",
+  "similar_ja": [
+   {
+    "phrase": "keep an eye on someone",
+    "note_ja": "「〜から目を離さない」"
+   },
+   {
+    "phrase": "keep track of something",
+    "note_ja": "「〜を把握しておく」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "keep an eye on something"
+  ]
+ },
+ {
+  "phrase": "the best part of something",
+  "extra_examples": [
+   {
+    "en": "It took the best part of a day to fix.",
+    "ja": "直すのに1日近くかかった。",
+    "ja_highlight": [
+     "1日近く"
+    ]
+   },
+   {
+    "en": "I've lived here for the best part of ten years.",
+    "ja": "ここに10年近く住んでいる。",
+    "ja_highlight": [
+     "10年近く"
+    ]
+   }
+  ],
+  "usage_note_ja": "時間や量について「ほぼ〜」と言うイギリスの言い方。「いちばんいい部分」と勘違いしやすい。",
+  "similar_ja": [
+   {
+    "phrase": "almost",
+    "note_ja": "「ほぼ」"
+   },
+   {
+    "phrase": "the better part of something",
+    "note_ja": "アメリカで多い同じ意味の形"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "give someone the slip",
+  "extra_examples": [
+   {
+    "en": "The suspect gave the police the slip.",
+    "ja": "容疑者は警察をうまくまいた。",
+    "ja_highlight": [
+     "うまくまいた"
+    ]
+   },
+   {
+    "en": "I gave my little brother the slip and went to the cinema.",
+    "ja": "弟をまいて映画に行った。",
+    "ja_highlight": [
+     "まいて"
+    ]
+   }
+  ],
+  "usage_note_ja": "追ってくる人やついてくる人からうまく逃げることを言う、くだけた表現。",
+  "similar_ja": [
+   {
+    "phrase": "shake someone off",
+    "note_ja": "「〜を振り切る」"
+   },
+   {
+    "phrase": "lose someone",
+    "note_ja": "「〜をまく」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "shake someone off"
+  ]
+ },
+ {
+  "phrase": "be in on something",
+  "extra_examples": [
+   {
+    "en": "Are you in on the joke?",
+    "ja": "その冗談の意味、知ってる？",
+    "ja_highlight": [
+     "知ってる"
+    ]
+   },
+   {
+    "en": "Only the manager was in on the plan.",
+    "ja": "その計画に一枚かんでいたのは店長だけだった。",
+    "ja_highlight": [
+     "一枚かんでいた"
+    ]
+   }
+  ],
+  "usage_note_ja": "秘密や計画、冗談などを内側から知っている、関わっていることを言う。",
+  "similar_ja": [
+   {
+    "phrase": "be in the know",
+    "note_ja": "「事情に通じている」"
+   },
+   {
+    "phrase": "be part of something",
+    "note_ja": "「〜に加わっている」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "have the nerve to do something",
+  "extra_examples": [
+   {
+    "en": "He had the nerve to ask me for money again.",
+    "ja": "彼はずうずうしくもまたお金を貸してと言ってきた。",
+    "ja_highlight": [
+     "ずうずうしくも"
+    ]
+   },
+   {
+    "en": "I can't believe she had the nerve to say that.",
+    "ja": "彼女がずうずうしくもそんなことを言うなんて信じられない。",
+    "ja_highlight": [
+     "ずうずうしくも"
+    ]
+   }
+  ],
+  "usage_note_ja": "あきれや怒りを込めて言うことが多いが、「勇気がある」意味で使うこともある。",
+  "similar_ja": [
+   {
+    "phrase": "have the cheek to do something",
+    "note_ja": "イギリスの「図々しくも〜する」"
+   },
+   {
+    "phrase": "have the gall to do something",
+    "note_ja": "「厚かましくも〜する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "have the cheek to do something"
+  ]
+ },
+ {
+  "phrase": "hold one's tongue",
+  "extra_examples": [
+   {
+    "en": "Hold your tongue, you're not helping.",
+    "ja": "黙っていて、あなたが口を出すと悪くなるから。",
+    "ja_highlight": [
+     "黙っていて"
+    ]
+   },
+   {
+    "en": "It was hard to hold my tongue during the argument.",
+    "ja": "言い合いの最中に口をつぐむのは大変だった。",
+    "ja_highlight": [
+     "口をつぐむ"
+    ]
+   }
+  ],
+  "usage_note_ja": "言いたいことを我慢すること。命令形で言うと少し古風で強い響き。",
+  "similar_ja": [
+   {
+    "phrase": "keep one's mouth shut",
+    "note_ja": "「黙っている」"
+   },
+   {
+    "phrase": "bite one's tongue",
+    "note_ja": "「言いたいことをこらえる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "keep shtum",
+   "keep one's mouth shut"
+  ]
+ },
+ {
+  "phrase": "the joke's on someone",
+  "extra_examples": [
+   {
+    "en": "They tried to trick me, but the joke's on them.",
+    "ja": "彼らは私をだまそうとしたけど、笑われるのは彼らの方だ。",
+    "ja_highlight": [
+     "笑われるのは彼らの方だ"
+    ]
+   },
+   {
+    "en": "I thought I'd saved money, but the joke's on me.",
+    "ja": "お金を節約したつもりだったけど、笑われるのは私の方だった。",
+    "ja_highlight": [
+     "笑われるのは私の方だった"
+    ]
+   }
+  ],
+  "usage_note_ja": "人をばかにした人が、逆に恥をかく立場になったときに使う。",
+  "similar_ja": [
+   {
+    "phrase": "have the last laugh",
+    "note_ja": "「最後に笑う」"
+   },
+   {
+    "phrase": "backfire",
+    "note_ja": "「裏目に出る」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "come quietly",
+  "extra_examples": [
+   {
+    "en": "Will you come quietly, or do we have to drag you?",
+    "ja": "おとなしくついてくる？それとも引きずって行かないとだめ？",
+    "ja_highlight": [
+     "おとなしくついてくる"
+    ]
+   },
+   {
+    "en": "The kids came quietly when I mentioned ice cream.",
+    "ja": "アイスの話をしたら子どもたちはおとなしくついてきた。",
+    "ja_highlight": [
+     "おとなしくついてきた"
+    ]
+   }
+  ],
+  "usage_note_ja": "もとは警察が逮捕するときの言い方。日常では冗談めかしてよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "go along with it",
+    "note_ja": "「おとなしく従う」"
+   },
+   {
+    "phrase": "give in",
+    "note_ja": "「降参する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "like father, like son",
+  "extra_examples": [
+   {
+    "en": "He's a terrible cook, like father, like son.",
+    "ja": "彼は料理が下手だ、この親にしてこの子ありだね。",
+    "ja_highlight": [
+     "この親にしてこの子あり"
+    ]
+   },
+   {
+    "en": "Like father, like son, they both love football.",
+    "ja": "父親そっくりで、二人ともサッカーが大好きだ。",
+    "ja_highlight": [
+     "父親そっくり"
+    ]
+   }
+  ],
+  "usage_note_ja": "よいところにも悪いところにも使う。母と娘なら like mother, like daughter。",
+  "similar_ja": [
+   {
+    "phrase": "the apple doesn't fall far from the tree",
+    "note_ja": "「りんごは木から遠くに落ちない」"
+   },
+   {
+    "phrase": "a chip off the old block",
+    "note_ja": "「親にそっくりな子」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "on the loose",
+  "extra_examples": [
+   {
+    "en": "A lion is on the loose from the zoo.",
+    "ja": "動物園からライオンが逃げ出している。",
+    "ja_highlight": [
+     "逃げ出して"
+    ]
+   },
+   {
+    "en": "The prisoner is still on the loose.",
+    "ja": "その囚人はまだ野放しになっている。",
+    "ja_highlight": [
+     "野放し"
+    ]
+   }
+  ],
+  "usage_note_ja": "危険な人や動物が逃げて自由に動き回っている状態。冗談で子どもや酔っ払いに使うことも。",
+  "similar_ja": [
+   {
+    "phrase": "at large",
+    "note_ja": "「逃走中で」かたい"
+   },
+   {
+    "phrase": "on the run",
+    "note_ja": "「逃亡中で」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "bide one's time",
+  "extra_examples": [
+   {
+    "en": "He's biding his time before asking for a pay rise.",
+    "ja": "彼は昇給を頼む好機を待っている。",
+    "ja_highlight": [
+     "好機を待っている"
+    ]
+   },
+   {
+    "en": "Bide your time, the right house will come along.",
+    "ja": "好機を待って、いい家がきっと見つかるから。",
+    "ja_highlight": [
+     "好機を待って"
+    ]
+   }
+  ],
+  "usage_note_ja": "あせらずにじっと機会をうかがう様子。",
+  "similar_ja": [
+   {
+    "phrase": "wait for the right moment",
+    "note_ja": "「いいタイミングを待つ」"
+   },
+   {
+    "phrase": "play the waiting game",
+    "note_ja": "「様子見をする」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "see the error of one's ways",
+  "extra_examples": [
+   {
+    "en": "He's seen the error of his ways and stopped smoking.",
+    "ja": "彼は自分の過ちに気づいてたばこをやめた。",
+    "ja_highlight": [
+     "自分の過ちに気づいて"
+    ]
+   },
+   {
+    "en": "I hope she sees the error of her ways.",
+    "ja": "彼女が反省してくれるといいけど。",
+    "ja_highlight": [
+     "反省して"
+    ]
+   }
+  ],
+  "usage_note_ja": "悪い習慣や態度を改めるときに使う、少し大げさでユーモラスな言い方。",
+  "similar_ja": [
+   {
+    "phrase": "learn one's lesson",
+    "note_ja": "「懲りる、教訓を得る」"
+   },
+   {
+    "phrase": "turn over a new leaf",
+    "note_ja": "「心を入れ替える」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "see sense"
+  ]
+ },
+ {
+  "phrase": "keep an ear out",
+  "extra_examples": [
+   {
+    "en": "Keep an ear out for the baby, will you?",
+    "ja": "赤ちゃんの声に耳をすませておいてくれる？",
+    "ja_highlight": [
+     "耳をすませておいて"
+    ]
+   },
+   {
+    "en": "I'll keep an ear out for any job openings.",
+    "ja": "求人の知らせに注意しておくね。",
+    "ja_highlight": [
+     "注意しておく"
+    ]
+   }
+  ],
+  "usage_note_ja": "音や知らせを聞きのがさないようにすること。keep an ear out for something の形が多い。",
+  "similar_ja": [
+   {
+    "phrase": "listen out for something",
+    "note_ja": "イギリスの「〜を聞きのがさないようにする」"
+   },
+   {
+    "phrase": "keep one's ears open",
+    "note_ja": "「耳をそばだてる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "keep an eye on something"
+  ]
+ },
+ {
+  "phrase": "without turning a hair",
+  "extra_examples": [
+   {
+    "en": "He lied without turning a hair.",
+    "ja": "彼は顔色ひとつ変えずにうそをついた。",
+    "ja_highlight": [
+     "顔色ひとつ変えずに"
+    ]
+   },
+   {
+    "en": "She jumped into the cold sea without turning a hair.",
+    "ja": "彼女は平然と冷たい海に飛び込んだ。",
+    "ja_highlight": [
+     "平然と"
+    ]
+   }
+  ],
+  "usage_note_ja": "普通なら動揺する場面でまったく平気な様子。ほめるときにも、あきれるときにも使う。",
+  "similar_ja": [
+   {
+    "phrase": "without batting an eyelid",
+    "note_ja": "「まばたきひとつせず」"
+   },
+   {
+    "phrase": "as cool as a cucumber",
+    "note_ja": "「落ち着きはらって」"
+   }
+  ],
+  "origin_ja": "馬が汗をかくと毛が逆立つ（turn）ことから、汗ひとつかかず平然としている、の意味になったとされる。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "out cold",
+  "extra_examples": [
+   {
+    "en": "He hit his head and was out cold.",
+    "ja": "彼は頭を打って気を失っていた。",
+    "ja_highlight": [
+     "気を失っていた"
+    ]
+   },
+   {
+    "en": "The kids were out cold by eight o'clock.",
+    "ja": "子どもたちは8時にはぐっすり眠っていた。",
+    "ja_highlight": [
+     "ぐっすり眠っていた"
+    ]
+   }
+  ],
+  "usage_note_ja": "気絶している状態と、ぐっすり寝ている状態の両方に使う。",
+  "similar_ja": [
+   {
+    "phrase": "knocked out",
+    "note_ja": "「気絶して」"
+   },
+   {
+    "phrase": "dead to the world",
+    "note_ja": "「ぐっすり眠って」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "knock someone out"
+  ]
+ },
+ {
+  "phrase": "clear one's name",
+  "extra_examples": [
+   {
+    "en": "She fought for years to clear her name.",
+    "ja": "彼女は汚名をすすぐために何年も戦った。",
+    "ja_highlight": [
+     "汚名をすすぐ"
+    ]
+   },
+   {
+    "en": "New evidence helped clear his name.",
+    "ja": "新しい証拠で彼の潔白が証明された。",
+    "ja_highlight": [
+     "潔白が証明された"
+    ]
+   }
+  ],
+  "usage_note_ja": "無実の罪や疑いをかけられた人が、自分の正しさを証明すること。",
+  "similar_ja": [
+   {
+    "phrase": "prove one's innocence",
+    "note_ja": "「無実を証明する」"
+   },
+   {
+    "phrase": "be cleared",
+    "note_ja": "「疑いが晴れる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ }
+]
