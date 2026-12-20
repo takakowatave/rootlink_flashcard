@@ -39,7 +39,7 @@ export const BLOG_AUTHORS: Record<string, BlogAuthor> = {
   // Cuppa English シリーズの記事。著者名とアイコンは Cuppa English、SNS リンク付き (2026-10-19 kiko 指定)
   'cuppa-english': {
     name: 'Cuppa English',
-    bio: 'ハリポタ原作の会話表現を、毎日のショート動画と毎週のブログで紐解いていくシリーズです。',
+    bio: 'イギリス英語を中心に、日常で使える会話表現をショート動画とブログでひとつずつ紹介しています。',
     avatarSrc: '/authors/cuppa-english.webp',
     seriesHref: '/cuppa',
     links: [
