@@ -198,10 +198,16 @@ export function jaHighlightRanges(meaning: string, ja: string): Array<[number, n
       ranges.push([s, e])
     }
   }
-  ranges.sort((a, b) => a[0] - b[0])
+  // 熟語の途中で切れる漢字 1 字だけの一致は、つなぐ前に捨てる（「大きな|大岩」が「大きな大」とつながらないように）。
+  // 隣の漢字もほかの一致で光る場合（賠償|金、定|足|数）は熟語ごと光るので残す
+  const covered = new Set<number>()
+  for (const [s, e] of ranges) for (let i = s; i < e; i++) covered.add(i)
+  const cutsCompound = (i: number) => isHan(ja[i]) && !covered.has(i)
+  const solo = ranges.filter(([s, e]) => !(e - s === 1 && isHan(ja[s]) && (cutsCompound(s - 1) || cutsCompound(s + 1))))
+  solo.sort((a, b) => a[0] - b[0])
   const meaningChars = new Set(Array.from(meaning))
   const merged: Array<[number, number]> = []
-  for (const r of ranges) {
+  for (const r of solo) {
     const last = merged[merged.length - 1]
     if (last) {
       const gap = ja.slice(last[1], r[0])
@@ -221,7 +227,7 @@ export function jaHighlightRanges(meaning: string, ja: string): Array<[number, n
 // 最長共通部分を光らせる（「〜したらただじゃすまない」→「ただじゃすまない」、「こうするしかない」→「しかない」）。
 // かなだけなら 3 字以上、漢字を含めば 2 字以上。
 function longestItemOverlap(meaning: string, ja: string): Array<[number, number]> {
-  const items = meaning.replace(/（[^）]*）/gu, '、').split(/[、。／\s「」？！]+/u)
+  const items = meaning.replace(/（[^）]*）/gu, '、').split(/[、。／・\s「」？！]+/u)
     .map(x => x.replace(/^[〜～]/u, '').replace(/[〜～]/gu, '、')).flatMap(x => x.split('、')).filter(Boolean)
   let best: [number, number] = [0, 0]
   for (const it of items) {
@@ -235,7 +241,18 @@ function longestItemOverlap(meaning: string, ja: string): Array<[number, number]
       }
     }
   }
-  if (best[1] - best[0] === 0) return []
+  if (best[1] - best[0] === 0) {
+    // 漢字 1 字の訳語（腺・根・局・船・階）が和訳では熟語の中にあるとき（甲状腺・平方根・統計局・漁船・最上階）、
+    // ひらがな 2 字の副詞（ほぼ・よく・ただ）のときは、それをそのまま光らせる
+    for (const it of items) {
+      const core = it.replace(/[のなに]$/u, '')
+      const ok = (core.length === 1 && isHan(core)) || (/^[ぁ-ゟ]{2}$/u.test(core) && !['ない', 'する', 'いる', 'なる', 'ある'].includes(core))
+      if (!ok || JA_RANGE_STOP.has(core)) continue
+      const at = ja.indexOf(core)
+      if (at >= 0) return [[at, at + core.length]]
+    }
+    return []
+  }
   let [s, e] = best
   while (e - s > 1 && EDGE_PARTICLES.includes(ja[s]) && isContent(ja[s + 1])) s++
   while (e - s > 1 && TAIL_PARTICLES.includes(ja[e - 1])) e--

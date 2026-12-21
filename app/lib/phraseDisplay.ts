@@ -15,7 +15,7 @@ export function displayPhrase(phrase: string): string {
 
 // 例文の強調用に、phrase から目的語スロット（someone / something / one's など）を外した形を返す
 // 例: 'could do with something' -> 'could do with'。スロットが途中にある場合は先頭側だけを返す
-const SLOT_WORDS = new Set(['someone', "someone's", 'something', "one's", 'oneself', 'sb', 'sth', 'doing'])
+const SLOT_WORDS = new Set(['someone', "someone's", 'something', 'somewhere', "one's", 'oneself', 'sb', 'sth', 'doing'])
 export function phraseHighlightTerm(phrase: string): string {
   const words = stripPhraseParens(phrase).split(/\s+/).filter(Boolean)
   const cut = words.findIndex(w => SLOT_WORDS.has(w.toLowerCase()))
@@ -29,7 +29,7 @@ export function phraseHighlightTerm(phrase: string): string {
 // 例: "take one's time"               -> ["take", "time"]
 // 例: "put on"                        -> ["put on"]
 // 例文側でスロット語が別の節に置き換わっていても、残った部分がそれぞれ個別に強調される。
-const SLOT_PATTERN = /\b(?:someone(?:'s)?|somebody(?:'s)?|something|one's|oneself|sb(?:'s)?|sth|doing)\b/gi
+const SLOT_PATTERN = /\b(?:someone(?:'s)?|somebody(?:'s)?|something|somewhere|one's|oneself|sb(?:'s)?|sth|doing)\b/gi
 export function phraseHighlightTerms(phrase: string): string[] {
   const stripped = stripPhraseParens(phrase)
   return stripped
@@ -132,9 +132,22 @@ function phraseWordPattern(word: string, isFirst: boolean, isLast: boolean): str
   return escapeRe(word)
 }
 
-const PHRASE_SLOT_PATTERN = /\b(?:someone(?:'s)?|somebody(?:'s)?|something|one's|oneself|sb(?:'s)?|sth|doing)\b(?:\/\w+)?/gi
+const PHRASE_SLOT_PATTERN = /\b(?:someone(?:'s)?|somebody(?:'s)?|something|somewhere|one's|oneself|sb(?:'s)?|sth|doing)\b(?:\/\w+)?/gi
+
+// 先頭の not / be は例文で n't・never・got・seemed などに変わりやすいので、
+// 全体で当たらないときは外した形でも探す（「be fed up with」→「got fed up with」の fed up with、
+// 「not stand for」→「won't stand for」の stand for）。
+const LEADING_LOOSE = /^(?:not\s+)?(?:be\s+)?/i
 
 export function buildPhraseSpanRegex(phrase: string): string {
+  const full = buildPhraseSpanRegexStrict(phrase)
+  const stripped = stripPhraseParens(phrase)
+  const loose = stripped.replace(LEADING_LOOSE, '')
+  if (loose === stripped || !/\S/.test(loose)) return full
+  return `(?:${full}|${buildPhraseSpanRegexStrict(loose)})`
+}
+
+function buildPhraseSpanRegexStrict(phrase: string): string {
   const stripped = stripPhraseParens(phrase)
   const parts0 = stripped.split(PHRASE_SLOT_PATTERN).map(p => p.trim()).filter(Boolean)
   // 末尾の "do" (「agree to do」等の不定詞プレースホルダ) を落とす
