@@ -1,0 +1,1887 @@
+[
+ {
+  "phrase": "have had it",
+  "extra_examples": [
+   {
+    "en": "My phone has had it, the screen won't turn on.",
+    "ja": "私のスマホはもう寿命だ、画面がつかない。",
+    "ja_highlight": [
+     "もう寿命"
+    ]
+   },
+   {
+    "en": "I've had it with his excuses.",
+    "ja": "彼の言い訳にはもう我慢の限界だ。",
+    "ja_highlight": [
+     "もう我慢の限界"
+    ]
+   }
+  ],
+  "usage_note_ja": "物が壊れて使えなくなったときと、人がうんざりして我慢できないときの両方に使う。I've had it with ... で「〜にはもううんざり」。",
+  "similar_ja": [
+   {
+    "phrase": "be fed up with",
+    "note_ja": "「〜にうんざりしている」"
+   },
+   {
+    "phrase": "be done for",
+    "note_ja": "「もうだめだ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "be fed up",
+   "be done for",
+   "have had enough"
+  ]
+ },
+ {
+  "phrase": "come again",
+  "extra_examples": [
+   {
+    "en": "Come again? I didn't catch that.",
+    "ja": "え、もう一回言って？聞き取れなかった。",
+    "ja_highlight": [
+     "もう一回言って"
+    ]
+   },
+   {
+    "en": "Come again, he said what about me?",
+    "ja": "え、もう一回言って、彼が私について何て言ったって？",
+    "ja_highlight": [
+     "もう一回言って"
+    ]
+   }
+  ],
+  "usage_note_ja": "聞き取れなかったときや、驚いて聞き返すときのくだけた言い方。目上の人には pardon? や sorry? のほうが無難。",
+  "similar_ja": [
+   {
+    "phrase": "pardon?",
+    "note_ja": "「もう一度お願いします」ていねい"
+   },
+   {
+    "phrase": "sorry?",
+    "note_ja": "イギリスでよく使う聞き返し"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "pardon",
+   "you what"
+  ]
+ },
+ {
+  "phrase": "up to scratch",
+  "extra_examples": [
+   {
+    "en": "His English isn't quite up to scratch for the job.",
+    "ja": "彼の英語はその仕事に求められる基準にまだ達していない。",
+    "ja_highlight": [
+     "基準にまだ達していない"
+    ]
+   },
+   {
+    "en": "We check every product to make sure it's up to scratch.",
+    "ja": "基準に達しているか、すべての製品を確認している。",
+    "ja_highlight": [
+     "基準に達している"
+    ]
+   }
+  ],
+  "usage_note_ja": "仕事・品質・能力が求められる水準にあるかを言う。否定文で「まだ足りない」の意味で使うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "up to standard",
+    "note_ja": "「基準に合っている」"
+   },
+   {
+    "phrase": "good enough",
+    "note_ja": "「十分な」"
+   }
+  ],
+  "origin_ja": "昔のボクシングで、地面に引いた線（scratch）まで出てこられる選手は試合を続けられたことからとされる。",
+  "related_phrases": [
+   "up to snuff"
+  ]
+ },
+ {
+  "phrase": "tuck in",
+  "extra_examples": [
+   {
+    "en": "Tuck in, there's plenty more in the kitchen.",
+    "ja": "たっぷり食べてね、台所にまだたくさんあるから。",
+    "ja_highlight": [
+     "たっぷり食べて"
+    ]
+   },
+   {
+    "en": "The kids tucked into their ice cream.",
+    "ja": "子どもたちはアイスクリームをたっぷり食べた。",
+    "ja_highlight": [
+     "たっぷり食べた"
+    ]
+   }
+  ],
+  "usage_note_ja": "食事を勧めるときの「さあどうぞ」と、勢いよく食べ始める様子に使う。tuck into something で「〜をもりもり食べる」。",
+  "similar_ja": [
+   {
+    "phrase": "dig in",
+    "note_ja": "アメリカで多い「さあ食べて」"
+   },
+   {
+    "phrase": "help yourself",
+    "note_ja": "「ご自由にどうぞ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "get stuck in",
+   "dig in"
+  ]
+ },
+ {
+  "phrase": "hacked off",
+  "extra_examples": [
+   {
+    "en": "I'm hacked off with waiting for the plumber.",
+    "ja": "配管工を待つのにうんざりしている。",
+    "ja_highlight": [
+     "うんざりしている"
+    ]
+   },
+   {
+    "en": "He gets hacked off when people interrupt him.",
+    "ja": "彼は話をさえぎられるとむかつく。",
+    "ja_highlight": [
+     "むかつく"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方。強い怒りというより、いらいらしてうんざりした気持ち。",
+  "similar_ja": [
+   {
+    "phrase": "fed up",
+    "note_ja": "「うんざりして」"
+   },
+   {
+    "phrase": "cheesed off",
+    "note_ja": "イギリスの「むかついて」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "cheesed off",
+   "brassed off",
+   "fed up",
+   "narked"
+  ]
+ },
+ {
+  "phrase": "go in for something",
+  "extra_examples": [
+   {
+    "en": "Are you going in for the marathon this year?",
+    "ja": "今年はマラソンに出るの？",
+    "ja_highlight": [
+     "出る"
+    ]
+   },
+   {
+    "en": "I don't really go in for team sports.",
+    "ja": "チームスポーツはあまり好きじゃない。",
+    "ja_highlight": [
+     "好きじゃない"
+    ]
+   }
+  ],
+  "usage_note_ja": "競技や試験に「出る」のほか、否定文で「〜は好まない、やらない」の意味でもよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "enter",
+    "note_ja": "「（大会などに）出る」"
+   },
+   {
+    "phrase": "take part in",
+    "note_ja": "「参加する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "have a go"
+  ]
+ },
+ {
+  "phrase": "get stuffed",
+  "extra_examples": [
+   {
+    "en": "He told me to get stuffed when I asked for help.",
+    "ja": "手伝ってと頼んだら、うるさいと言われた。",
+    "ja_highlight": [
+     "うるさい"
+    ]
+   },
+   {
+    "en": "If they want more money, they can get stuffed.",
+    "ja": "もっとお金をよこせと言うなら、くたばれだ。",
+    "ja_highlight": [
+     "くたばれ"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのかなり乱暴な断り方。親しい友だちとの冗談以外では使わないほうがいい。",
+  "similar_ja": [
+   {
+    "phrase": "get lost",
+    "note_ja": "「消えうせろ」"
+   },
+   {
+    "phrase": "sod off",
+    "note_ja": "イギリスの「失せろ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "sod off",
+   "naff off",
+   "push off"
+  ]
+ },
+ {
+  "phrase": "bully for someone",
+  "extra_examples": [
+   {
+    "en": "You got a pay rise? Well, bully for you.",
+    "ja": "昇給したって？それはおめでたいことで。",
+    "ja_highlight": [
+     "おめでたいことで"
+    ]
+   },
+   {
+    "en": "Bully for them, they can afford a holiday.",
+    "ja": "よかったね、あの人たちは旅行に行く余裕があって。",
+    "ja_highlight": [
+     "よかったね"
+    ]
+   }
+  ],
+  "usage_note_ja": "今はほぼ皮肉で、相手の自慢話に「ふーん、よかったね」と冷めた気持ちを表す。本気で祝うときには使わない。",
+  "similar_ja": [
+   {
+    "phrase": "good for you",
+    "note_ja": "「よかったね」（皮肉にも）"
+   },
+   {
+    "phrase": "lucky you",
+    "note_ja": "「いいなあ」"
+   }
+  ],
+  "origin_ja": "bully はもともと「すばらしい」という意味の古い言葉。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "know someone of old",
+  "extra_examples": [
+   {
+    "en": "I know her of old, she always keeps her promises.",
+    "ja": "彼女のことは昔から知っている、いつも約束を守る人だ。",
+    "ja_highlight": [
+     "昔から知っている"
+    ]
+   },
+   {
+    "en": "We know each other of old from university.",
+    "ja": "私たちは大学時代から昔なじみだ。",
+    "ja_highlight": [
+     "昔なじみ"
+    ]
+   }
+  ],
+  "usage_note_ja": "少しかしこまった、やや古風な言い方。相手の性格をよく分かっているというニュアンスがある。",
+  "similar_ja": [
+   {
+    "phrase": "know someone well",
+    "note_ja": "「よく知っている」"
+   },
+   {
+    "phrase": "go way back",
+    "note_ja": "「昔からの付き合いだ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "old bat",
+  "extra_examples": [
+   {
+    "en": "Some old bat shouted at me for parking there.",
+    "ja": "どこかの嫌なばあさんに、そこに車をとめるなと怒鳴られた。",
+    "ja_highlight": [
+     "嫌なばあさん"
+    ]
+   },
+   {
+    "en": "Don't call your aunt an old bat!",
+    "ja": "おばさんのことを嫌なばあさんなんて呼ばないの！",
+    "ja_highlight": [
+     "嫌なばあさん"
+    ]
+   }
+  ],
+  "usage_note_ja": "年配の女性を悪く言う失礼な言葉。陰口や冗談で使われるので、本人の前では使わない。",
+  "similar_ja": [
+   {
+    "phrase": "old bag",
+    "note_ja": "「嫌なばばあ」"
+   },
+   {
+    "phrase": "battleaxe",
+    "note_ja": "「口うるさい女性」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "old bag",
+   "battleaxe"
+  ]
+ },
+ {
+  "phrase": "lap something up",
+  "extra_examples": [
+   {
+    "en": "She lapped up all the attention at the party.",
+    "ja": "彼女はパーティーで注目を浴びて大喜びだった。",
+    "ja_highlight": [
+     "大喜び"
+    ]
+   },
+   {
+    "en": "Don't just lap up everything you read online.",
+    "ja": "ネットで読んだことを何でもうのみにしないで。",
+    "ja_highlight": [
+     "うのみにしない"
+    ]
+   }
+  ],
+  "usage_note_ja": "ほめ言葉や注目を喜んで受け取るときと、話を疑わずに信じ込むときの両方に使う。",
+  "similar_ja": [
+   {
+    "phrase": "eat something up",
+    "note_ja": "「大喜びで受け入れる」"
+   },
+   {
+    "phrase": "swallow",
+    "note_ja": "「うのみにする」"
+   }
+  ],
+  "origin_ja": "猫や犬が舌でミルクをぺろぺろ飲む（lap）様子から。",
+  "related_phrases": [
+   "take something as gospel"
+  ]
+ },
+ {
+  "phrase": "come off worst",
+  "extra_examples": [
+   {
+    "en": "The car came off worst in the crash with the lorry.",
+    "ja": "トラックとの衝突で、車のほうがひどい目にあった。",
+    "ja_highlight": [
+     "ひどい目にあった"
+    ]
+   },
+   {
+    "en": "Whenever my brothers fight, I come off worst.",
+    "ja": "兄たちがけんかすると、いつも私が一番ひどい目にあう。",
+    "ja_highlight": [
+     "一番ひどい目にあう"
+    ]
+   }
+  ],
+  "usage_note_ja": "けんか・争い・事故などで、関わった中で一番損をする側になること。",
+  "similar_ja": [
+   {
+    "phrase": "lose out",
+    "note_ja": "「損をする」"
+   },
+   {
+    "phrase": "come off second best",
+    "note_ja": "「負ける」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "come off second best"
+  ]
+ },
+ {
+  "phrase": "funny you should ask",
+  "extra_examples": [
+   {
+    "en": "Funny you should ask, I was just thinking about that.",
+    "ja": "ちょうどその話をしようと思ってたんだ、さっきそのことを考えていた。",
+    "ja_highlight": [
+     "ちょうどその話をしようと思ってた"
+    ]
+   },
+   {
+    "en": "Funny you should ask, I've got some news.",
+    "ja": "ちょうどその話をしようと思ってたんだ、知らせがあるの。",
+    "ja_highlight": [
+     "ちょうどその話をしようと思ってた"
+    ]
+   }
+  ],
+  "usage_note_ja": "相手の質問がちょうど話したかった話題だったときの前置き。少しもったいぶった響きがある。",
+  "similar_ja": [
+   {
+    "phrase": "speak of the devil",
+    "note_ja": "「噂をすれば」"
+   },
+   {
+    "phrase": "now that you mention it",
+    "note_ja": "「そう言われてみれば」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "speak of the devil"
+  ]
+ },
+ {
+  "phrase": "get shot of someone",
+  "extra_examples": [
+   {
+    "en": "We finally got shot of our noisy neighbours.",
+    "ja": "やっとうるさい隣人を厄介払いできた。",
+    "ja_highlight": [
+     "厄介払いできた"
+    ]
+   },
+   {
+    "en": "I need to get shot of all these old clothes.",
+    "ja": "この古い服を全部処分しないと。",
+    "ja_highlight": [
+     "処分しない"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方。人にも物にも使い、「やっと手放せてすっきりした」という気持ちがこもる。",
+  "similar_ja": [
+   {
+    "phrase": "get rid of",
+    "note_ja": "「処分する」"
+   },
+   {
+    "phrase": "see the back of",
+    "note_ja": "イギリスの「〜がいなくなってせいせいする」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "see the back of someone",
+   "get rid of"
+  ]
+ },
+ {
+  "phrase": "fine by me",
+  "extra_examples": [
+   {
+    "en": "\"Shall we leave at six?\" \"Fine by me.\"",
+    "ja": "「6時に出る？」「私はそれでいいよ」",
+    "ja_highlight": [
+     "私はそれでいいよ"
+    ]
+   },
+   {
+    "en": "If he wants to drive, that's fine by me.",
+    "ja": "彼が運転したいなら、私はそれでいいよ。",
+    "ja_highlight": [
+     "私はそれでいいよ"
+    ]
+   }
+  ],
+  "usage_note_ja": "相手の提案に気軽に同意するくだけた言い方。どちらでもかまわないという軽さがある。",
+  "similar_ja": [
+   {
+    "phrase": "suits me",
+    "note_ja": "イギリスの「それでいい」"
+   },
+   {
+    "phrase": "works for me",
+    "note_ja": "アメリカで多い「それでいい」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "suits me",
+   "i'm easy",
+   "fair enough"
+  ]
+ },
+ {
+  "phrase": "on form",
+  "extra_examples": [
+   {
+    "en": "You're on form today, that's your third goal!",
+    "ja": "今日は絶好調だね、それで3点目だ！",
+    "ja_highlight": [
+     "絶好調"
+    ]
+   },
+   {
+    "en": "The comedian was on top form last night.",
+    "ja": "そのコメディアンは昨夜絶好調だった。",
+    "ja_highlight": [
+     "絶好調"
+    ]
+   }
+  ],
+  "usage_note_ja": "スポーツ選手や芸人などの調子の良さに使う。on top form で「最高の調子」、off form で「不調」。",
+  "similar_ja": [
+   {
+    "phrase": "in form",
+    "note_ja": "「好調で」"
+   },
+   {
+    "phrase": "on a roll",
+    "note_ja": "「波に乗って」"
+   }
+  ],
+  "origin_ja": "競馬で馬の調子や成績（form）を言ったことから。",
+  "related_phrases": [
+   "on a roll"
+  ]
+ },
+ {
+  "phrase": "be laughing",
+  "extra_examples": [
+   {
+    "en": "If the weather holds, we're laughing.",
+    "ja": "天気がもてば、もう安心だ。",
+    "ja_highlight": [
+     "もう安心"
+    ]
+   },
+   {
+    "en": "Get this contract signed and you're laughing.",
+    "ja": "この契約にサインをもらえば、楽勝だよ。",
+    "ja_highlight": [
+     "楽勝"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方。「〜さえすれば、あとはうまくいく」という条件の形でよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "be home and dry",
+    "note_ja": "イギリスの「もう大丈夫だ」"
+   },
+   {
+    "phrase": "be sitting pretty",
+    "note_ja": "「楽な立場にいる」"
+   }
+  ],
+  "origin_ja": "笑っていられるほど心配がない、ということから。",
+  "related_phrases": [
+   "home and dry",
+   "bob's your uncle"
+  ]
+ },
+ {
+  "phrase": "what's someone like",
+  "extra_examples": [
+   {
+    "en": "She's locked herself out again, what's she like?",
+    "ja": "彼女、またしめ出されたんだって、ほんとにもう。",
+    "ja_highlight": [
+     "ほんとにもう"
+    ]
+   },
+   {
+    "en": "I put salt in my tea, what am I like?",
+    "ja": "紅茶に塩を入れちゃった、ほんとにもう、私ったら。",
+    "ja_highlight": [
+     "ほんとにもう"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方。人の困った行動にあきれつつ、愛情をこめて笑うときに使う。自分に向けて what am I like? とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "typical",
+    "note_ja": "「いかにも〜らしい」"
+   },
+   {
+    "phrase": "honestly",
+    "note_ja": "「まったくもう」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "typical"
+  ]
+ },
+ {
+  "phrase": "have one's work cut out",
+  "extra_examples": [
+   {
+    "en": "She's got her work cut out raising three kids alone.",
+    "ja": "彼女は一人で子どもを3人育てていて大変だ。",
+    "ja_highlight": [
+     "大変"
+    ]
+   },
+   {
+    "en": "You'll have your work cut out persuading him.",
+    "ja": "彼を説得するのは大変だよ。",
+    "ja_highlight": [
+     "大変"
+    ]
+   }
+  ],
+  "usage_note_ja": "これから大変な仕事や難しいことが待っているときに使う。アメリカでは最後に for one をつけることが多い。",
+  "similar_ja": [
+   {
+    "phrase": "have a lot on one's plate",
+    "note_ja": "「やることが山ほどある」"
+   },
+   {
+    "phrase": "be up against it",
+    "note_ja": "「苦しい状況にある」"
+   }
+  ],
+  "origin_ja": "仕立て屋で布があらかじめ裁断（cut out）されていて、あとは大量に縫うだけという状態からとされる。",
+  "related_phrases": [
+   "have a lot on one's plate",
+   "up against it"
+  ]
+ },
+ {
+  "phrase": "nothing doing",
+  "extra_examples": [
+   {
+    "en": "I asked for a discount, but nothing doing.",
+    "ja": "値引きを頼んだけど、だめだった。",
+    "ja_highlight": [
+     "だめだった"
+    ]
+   },
+   {
+    "en": "\"Can I stay up late?\" \"Nothing doing.\"",
+    "ja": "「夜ふかししていい？」「だめだ」",
+    "ja_highlight": [
+     "だめだ"
+    ]
+   }
+  ],
+  "usage_note_ja": "頼みをきっぱり断るときのくだけた言い方。「頼んだけれど何も起きなかった」の意味でも使う。",
+  "similar_ja": [
+   {
+    "phrase": "no way",
+    "note_ja": "「絶対だめ」"
+   },
+   {
+    "phrase": "not a chance",
+    "note_ja": "「ありえない」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "no way",
+   "not on your life",
+   "no chance"
+  ]
+ },
+ {
+  "phrase": "know something back to front",
+  "extra_examples": [
+   {
+    "en": "I've read that book so often I know it back to front.",
+    "ja": "その本は何度も読んだので隅々まで知り尽くしている。",
+    "ja_highlight": [
+     "隅々まで知り尽くしている"
+    ]
+   },
+   {
+    "en": "He knows this city back to front.",
+    "ja": "彼はこの街を隅々まで知り尽くしている。",
+    "ja_highlight": [
+     "隅々まで知り尽くしている"
+    ]
+   }
+  ],
+  "usage_note_ja": "場所・本・仕事などを完全に知っていることのイギリス的な言い方。",
+  "similar_ja": [
+   {
+    "phrase": "know something inside out",
+    "note_ja": "「〜を知り尽くしている」"
+   },
+   {
+    "phrase": "know something like the back of one's hand",
+    "note_ja": "「〜を熟知している」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "know something inside out"
+  ]
+ },
+ {
+  "phrase": "crack on",
+  "extra_examples": [
+   {
+    "en": "Right, let's crack on with the next task.",
+    "ja": "よし、次の作業をどんどん進めよう。",
+    "ja_highlight": [
+     "どんどん進めよう"
+    ]
+   },
+   {
+    "en": "I'll leave you to crack on.",
+    "ja": "じゃあ、続けてね。",
+    "ja_highlight": [
+     "続けて"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方。休憩や中断のあとに作業を再開するとき、急いで進めるときに使う。",
+  "similar_ja": [
+   {
+    "phrase": "get on with it",
+    "note_ja": "「さっさとやる」"
+   },
+   {
+    "phrase": "press on",
+    "note_ja": "「どんどん進む」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "get on with it",
+   "get cracking",
+   "get stuck in"
+  ]
+ },
+ {
+  "phrase": "do the honours",
+  "extra_examples": [
+   {
+    "en": "Would you do the honours and pour the wine?",
+    "ja": "ワインを注ぐ役目をお願いできますか？",
+    "ja_highlight": [
+     "注ぐ役目"
+    ]
+   },
+   {
+    "en": "The mayor did the honours and opened the new library.",
+    "ja": "市長が役目を務めて新しい図書館の開館を宣言した。",
+    "ja_highlight": [
+     "役目を務めて"
+    ]
+   }
+  ],
+  "usage_note_ja": "乾杯の音頭・ケーキを切る・飲み物を注ぐなど、場を代表してする役目を頼むときの少しおどけた言い方。",
+  "similar_ja": [
+   {
+    "phrase": "take charge of",
+    "note_ja": "「〜を担当する」"
+   },
+   {
+    "phrase": "say a few words",
+    "note_ja": "「ひとこと述べる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "have kittens",
+  "extra_examples": [
+   {
+    "en": "She nearly had kittens when she saw the bill.",
+    "ja": "請求書を見て彼女はひどく取り乱しそうになった。",
+    "ja_highlight": [
+     "ひどく取り乱し"
+    ]
+   },
+   {
+    "en": "Don't have kittens, I'll be back by ten.",
+    "ja": "そんなに気をもまないで、10時までには帰るから。",
+    "ja_highlight": [
+     "気をもまないで"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方。心配や怒りで大騒ぎする様子を大げさに、ユーモラスに言う。",
+  "similar_ja": [
+   {
+    "phrase": "have a fit",
+    "note_ja": "「かんかんになる」"
+   },
+   {
+    "phrase": "freak out",
+    "note_ja": "「パニックになる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "throw a wobbly",
+   "go spare",
+   "do one's nut"
+  ]
+ },
+ {
+  "phrase": "in floods of tears",
+  "extra_examples": [
+   {
+    "en": "He was in floods of tears when his dog died.",
+    "ja": "飼い犬が死んだとき、彼は泣き崩れていた。",
+    "ja_highlight": [
+     "泣き崩れていた"
+    ]
+   },
+   {
+    "en": "I found her in floods of tears in the kitchen.",
+    "ja": "台所で泣き崩れている彼女を見つけた。",
+    "ja_highlight": [
+     "泣き崩れている"
+    ]
+   }
+  ],
+  "usage_note_ja": "涙が止まらないほど激しく泣いている様子。悲しいときにもうれしいときにも使う。",
+  "similar_ja": [
+   {
+    "phrase": "in tears",
+    "note_ja": "「泣いて」"
+   },
+   {
+    "phrase": "cry one's eyes out",
+    "note_ja": "「泣きはらす」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "cry one's eyes out"
+  ]
+ },
+ {
+  "phrase": "come in for something",
+  "extra_examples": [
+   {
+    "en": "The referee came in for some harsh words after the match.",
+    "ja": "試合後、審判は厳しい言葉を浴びた。",
+    "ja_highlight": [
+     "厳しい言葉を浴びた"
+    ]
+   },
+   {
+    "en": "The hotel came in for praise from guests.",
+    "ja": "そのホテルは宿泊客から称賛を受けた。",
+    "ja_highlight": [
+     "称賛を受けた"
+    ]
+   }
+  ],
+  "usage_note_ja": "criticism・praise・blame などと一緒に使い、非難やほめ言葉の的になること。非難に使うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "be subjected to",
+    "note_ja": "「〜を受ける」"
+   },
+   {
+    "phrase": "attract criticism",
+    "note_ja": "「批判を集める」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "catch someone up",
+  "extra_examples": [
+   {
+    "en": "Walk slowly so I can catch you up.",
+    "ja": "追いつけるようにゆっくり歩いて。",
+    "ja_highlight": [
+     "追いつける"
+    ]
+   },
+   {
+    "en": "If you miss a week, it's hard to catch the others up.",
+    "ja": "1週間休むと、ほかの人に追いつくのが大変だ。",
+    "ja_highlight": [
+     "追いつく"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスでは catch someone up と人を直接続けて言える。アメリカでは catch up with someone が自然。",
+  "similar_ja": [
+   {
+    "phrase": "catch up with someone",
+    "note_ja": "アメリカでの言い方"
+   },
+   {
+    "phrase": "keep up with",
+    "note_ja": "「遅れずについていく」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "a fat lot of good",
+  "extra_examples": [
+   {
+    "en": "A fat lot of good that advice was!",
+    "ja": "あのアドバイスは何の役にも立たなかった！",
+    "ja_highlight": [
+     "何の役にも立たなかった"
+    ]
+   },
+   {
+    "en": "A fat lot of good it'll do you to complain now.",
+    "ja": "今さら文句を言っても何の役にも立たないよ。",
+    "ja_highlight": [
+     "何の役にも立たない"
+    ]
+   }
+  ],
+  "usage_note_ja": "皮肉な言い方で、fat lot（たっぷり）と言いながら「全然〜ない」を表す。不満やいらだちを込める。",
+  "similar_ja": [
+   {
+    "phrase": "no use",
+    "note_ja": "「役に立たない」"
+   },
+   {
+    "phrase": "a waste of time",
+    "note_ja": "「時間のむだ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "for all the good it did"
+  ]
+ },
+ {
+  "phrase": "think any the worse of someone",
+  "extra_examples": [
+   {
+    "en": "I don't think any the worse of him for crying.",
+    "ja": "泣いたからといって彼を見損なったりしない。",
+    "ja_highlight": [
+     "見損なったりしない"
+    ]
+   },
+   {
+    "en": "Would you think any the worse of me if I left early?",
+    "ja": "早く帰ったら、私のことを見損なう？",
+    "ja_highlight": [
+     "見損なう"
+    ]
+   }
+  ],
+  "usage_note_ja": "ほぼ否定文や疑問文で使う、少しかしこまった言い方。「〜したからといって評価は変わらない」と相手を安心させる。",
+  "similar_ja": [
+   {
+    "phrase": "think less of someone",
+    "note_ja": "「〜を見下す」"
+   },
+   {
+    "phrase": "look down on someone",
+    "note_ja": "「〜を軽蔑する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "do someone in",
+  "extra_examples": [
+   {
+    "en": "Moving house has completely done me in.",
+    "ja": "引っ越しで完全にくたくたになった。",
+    "ja_highlight": [
+     "くたくたになった"
+    ]
+   },
+   {
+    "en": "In the film, the butler did him in.",
+    "ja": "映画では、執事が彼を殺した。",
+    "ja_highlight": [
+     "殺した"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方。日常では「くたくたにさせる」、推理小説などでは「殺す」の意味で使う。",
+  "similar_ja": [
+   {
+    "phrase": "wear someone out",
+    "note_ja": "「くたくたにさせる」"
+   },
+   {
+    "phrase": "knacker",
+    "note_ja": "イギリスの「へとへとにする」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "knackered",
+   "dead on one's feet",
+   "shattered"
+  ]
+ },
+ {
+  "phrase": "great scott",
+  "extra_examples": [
+   {
+    "en": "Great Scott, you've grown so tall!",
+    "ja": "まあ驚いた、ずいぶん背が伸びたね！",
+    "ja_highlight": [
+     "まあ驚いた"
+    ]
+   },
+   {
+    "en": "Great Scott, who left all this mess?",
+    "ja": "なんてこった、誰がこんなに散らかしたの？",
+    "ja_highlight": [
+     "なんてこった"
+    ]
+   }
+  ],
+  "usage_note_ja": "古風な驚きの言葉で、今は冗談めかして使う。書くときは Great Scott と大文字が多い。",
+  "similar_ja": [
+   {
+    "phrase": "good heavens",
+    "note_ja": "「おやまあ」"
+   },
+   {
+    "phrase": "good grief",
+    "note_ja": "「やれやれ」"
+   }
+  ],
+  "origin_ja": "19世紀のアメリカの将軍 Winfield Scott の名前からという説があるが、はっきりしない。",
+  "related_phrases": [
+   "good heavens",
+   "blimey",
+   "crikey",
+   "good grief"
+  ]
+ },
+ {
+  "phrase": "a ray of sunshine",
+  "extra_examples": [
+   {
+    "en": "Her smile is a ray of sunshine on a grey day.",
+    "ja": "どんよりした日に、彼女の笑顔は明るい光だ。",
+    "ja_highlight": [
+     "明るい光"
+    ]
+   },
+   {
+    "en": "Oh, aren't you a ray of sunshine today?",
+    "ja": "今日はずいぶんご機嫌ななめだね。",
+    "ja_highlight": [
+     "ご機嫌ななめ"
+    ]
+   }
+  ],
+  "usage_note_ja": "本来は周りを明るくする人のこと。イギリスでは不機嫌な人に皮肉で言うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "a bundle of joy",
+    "note_ja": "「喜びのかたまり」"
+   },
+   {
+    "phrase": "a misery guts",
+    "note_ja": "イギリスの「不機嫌な人」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "misery guts"
+  ]
+ },
+ {
+  "phrase": "shut it",
+  "extra_examples": [
+   {
+    "en": "Shut it, I'm trying to watch the film.",
+    "ja": "黙って、映画を見てるんだから。",
+    "ja_highlight": [
+     "黙って"
+    ]
+   },
+   {
+    "en": "Oi, shut it, the pair of you!",
+    "ja": "おい、二人とも黙れ！",
+    "ja_highlight": [
+     "黙れ"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのかなり乱暴な言い方。shut your mouth の短い形で、親しい間でもきつく聞こえる。",
+  "similar_ja": [
+   {
+    "phrase": "shut up",
+    "note_ja": "「黙れ」"
+   },
+   {
+    "phrase": "pipe down",
+    "note_ja": "「静かにして」少しやわらかい"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "pipe down",
+   "put a sock in it",
+   "belt up"
+  ]
+ },
+ {
+  "phrase": "play someone up",
+  "extra_examples": [
+   {
+    "en": "My knee's been playing me up all week.",
+    "ja": "今週ずっとひざが痛くて手を焼いている。",
+    "ja_highlight": [
+     "手を焼いている"
+    ]
+   },
+   {
+    "en": "The printer is playing up again.",
+    "ja": "プリンターがまた調子が悪い。",
+    "ja_highlight": [
+     "調子が悪い"
+    ]
+   }
+  ],
+  "usage_note_ja": "子どもが言うことを聞かないとき、体や機械が調子悪くて困らせるときに使う。",
+  "similar_ja": [
+   {
+    "phrase": "act up",
+    "note_ja": "アメリカで多い「調子が悪い、言うことを聞かない」"
+   },
+   {
+    "phrase": "misbehave",
+    "note_ja": "「行儀悪くする」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "on the blink"
+  ]
+ },
+ {
+  "phrase": "well spotted",
+  "extra_examples": [
+   {
+    "en": "Well spotted, I didn't notice the price had changed.",
+    "ja": "よく気づいたね、値段が変わってたなんて気づかなかった。",
+    "ja_highlight": [
+     "よく気づいたね"
+    ]
+   },
+   {
+    "en": "\"Your shoelace is undone.\" \"Oh, well spotted!\"",
+    "ja": "「靴ひもほどけてるよ」「あ、よく気づいたね！」",
+    "ja_highlight": [
+     "よく気づいたね"
+    ]
+   }
+  ],
+  "usage_note_ja": "相手が間違いや小さな変化に気づいたときにほめる言い方。職場でもよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "good catch",
+    "note_ja": "アメリカで多い「よく気づいたね」"
+   },
+   {
+    "phrase": "good eye",
+    "note_ja": "「目ざといね」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "nice one"
+  ]
+ },
+ {
+  "phrase": "on first-name terms",
+  "extra_examples": [
+   {
+    "en": "We're on first-name terms with all our neighbours.",
+    "ja": "近所の人とは全員名前で呼び合う仲だ。",
+    "ja_highlight": [
+     "名前で呼び合う仲"
+    ]
+   },
+   {
+    "en": "Are you on first-name terms with the boss yet?",
+    "ja": "もう上司と名前で呼び合う仲なの？",
+    "ja_highlight": [
+     "名前で呼び合う仲"
+    ]
+   }
+  ],
+  "usage_note_ja": "Mr や Ms をつけずに名前で呼び合う、打ち解けた関係のこと。アメリカでは on a first-name basis と言う。",
+  "similar_ja": [
+   {
+    "phrase": "on a first-name basis",
+    "note_ja": "アメリカでの言い方"
+   },
+   {
+    "phrase": "on good terms",
+    "note_ja": "「仲がいい」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "never you mind",
+  "extra_examples": [
+   {
+    "en": "Never you mind where I've been.",
+    "ja": "どこに行ってたかなんて、あなたには関係ない。",
+    "ja_highlight": [
+     "あなたには関係ない"
+    ]
+   },
+   {
+    "en": "Never you mind about the money, I'll sort it out.",
+    "ja": "お金のことは気にしなくていいよ、私がなんとかするから。",
+    "ja_highlight": [
+     "気にしなくていい"
+    ]
+   }
+  ],
+  "usage_note_ja": "相手の質問をかわすくだけた言い方。冷たく突き放すことも、「心配しないで」とやさしく言うこともある。",
+  "similar_ja": [
+   {
+    "phrase": "mind your own business",
+    "note_ja": "「余計なお世話」"
+   },
+   {
+    "phrase": "don't worry about it",
+    "note_ja": "「気にしないで」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "mind your own business"
+  ]
+ },
+ {
+  "phrase": "make a nice change",
+  "extra_examples": [
+   {
+    "en": "A quiet weekend at home makes a nice change.",
+    "ja": "家で静かに過ごす週末はいい気分転換になる。",
+    "ja_highlight": [
+     "いい気分転換になる"
+    ]
+   },
+   {
+    "en": "It makes a nice change to see you smiling.",
+    "ja": "君が笑っているのを見るのは久しぶりでいいね。",
+    "ja_highlight": [
+     "久しぶりでいい"
+    ]
+   }
+  ],
+  "usage_note_ja": "いつもと違うことが気分転換になってうれしいときに使う。皮肉で「たまには〜してくれてうれしいよ」という使い方もある。",
+  "similar_ja": [
+   {
+    "phrase": "be a breath of fresh air",
+    "note_ja": "「新鮮だ」"
+   },
+   {
+    "phrase": "for a change",
+    "note_ja": "「たまには」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "must dash",
+  "extra_examples": [
+   {
+    "en": "Sorry, must dash, my train leaves in five minutes.",
+    "ja": "ごめん、もう行かなきゃ、電車があと5分で出るの。",
+    "ja_highlight": [
+     "もう行かなきゃ"
+    ]
+   },
+   {
+    "en": "Must dash, speak soon!",
+    "ja": "もう行かなきゃ、またね！",
+    "ja_highlight": [
+     "もう行かなきゃ"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方で、別れ際に急いでいることを伝える。I must dash の I を省いた形。",
+  "similar_ja": [
+   {
+    "phrase": "got to go",
+    "note_ja": "「もう行かなきゃ」"
+   },
+   {
+    "phrase": "I'm off",
+    "note_ja": "イギリスの「行くね」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "i'm off",
+   "love you and leave you",
+   "must be off"
+  ]
+ },
+ {
+  "phrase": "make someone's hair curl",
+  "extra_examples": [
+   {
+    "en": "The price of that house would make your hair curl.",
+    "ja": "あの家の値段を聞いたらびっくりするよ。",
+    "ja_highlight": [
+     "びっくりする"
+    ]
+   },
+   {
+    "en": "Some of the language in that film made my hair curl.",
+    "ja": "あの映画の言葉づかいにはぞっとした。",
+    "ja_highlight": [
+     "ぞっとした"
+    ]
+   }
+  ],
+  "usage_note_ja": "話の内容や値段がひどすぎて、聞いた人が驚いたりあきれたりすることを大げさに言う。",
+  "similar_ja": [
+   {
+    "phrase": "make one's hair stand on end",
+    "note_ja": "「身の毛がよだつ」"
+   },
+   {
+    "phrase": "make one's jaw drop",
+    "note_ja": "「あぜんとさせる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "act the hero",
+  "extra_examples": [
+   {
+    "en": "He tried to act the hero and got hurt.",
+    "ja": "彼はヒーロー気取りをしてけがをした。",
+    "ja_highlight": [
+     "ヒーロー気取り"
+    ]
+   },
+   {
+    "en": "There's no need to act the hero, let the firefighters handle it.",
+    "ja": "ヒーロー気取りはいらない、消防士にまかせて。",
+    "ja_highlight": [
+     "ヒーロー気取り"
+    ]
+   }
+  ],
+  "usage_note_ja": "無理に勇敢にふるまおうとすることを、たしなめる気持ちで言う。act the fool（ばかなふりをする）と同じ形。",
+  "similar_ja": [
+   {
+    "phrase": "play the hero",
+    "note_ja": "「ヒーローを演じる」"
+   },
+   {
+    "phrase": "show off",
+    "note_ja": "「格好をつける」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "act the goat"
+  ]
+ },
+ {
+  "phrase": "talking point",
+  "extra_examples": [
+   {
+    "en": "The new stadium has become a big talking point in the town.",
+    "ja": "新しいスタジアムは町で大きな話題になっている。",
+    "ja_highlight": [
+     "大きな話題"
+    ]
+   },
+   {
+    "en": "The referee's decision was the main talking point after the game.",
+    "ja": "試合後は審判の判定が一番の話題だった。",
+    "ja_highlight": [
+     "一番の話題"
+    ]
+   }
+  ],
+  "usage_note_ja": "人々が話し合う話題のこと。アメリカでは「（政治家などの）論点、決まり文句」の意味でも使う。",
+  "similar_ja": [
+   {
+    "phrase": "topic of conversation",
+    "note_ja": "「話題」"
+   },
+   {
+    "phrase": "buzz",
+    "note_ja": "「評判」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "scarlet woman",
+  "extra_examples": [
+   {
+    "en": "In the novel, she is treated as a scarlet woman by the village.",
+    "ja": "その小説で、彼女は村人からふしだらな女として扱われる。",
+    "ja_highlight": [
+     "ふしだらな女"
+    ]
+   },
+   {
+    "en": "Back then, a divorced woman might be called a scarlet woman.",
+    "ja": "当時は離婚した女性がふしだらな女と呼ばれることもあった。",
+    "ja_highlight": [
+     "ふしだらな女"
+    ]
+   }
+  ],
+  "usage_note_ja": "古風で差別的な言い方。今は小説や歴史の話、または冗談めかした文脈でしか使わない。",
+  "similar_ja": [
+   {
+    "phrase": "loose woman",
+    "note_ja": "「ふしだらな女」"
+   },
+   {
+    "phrase": "hussy",
+    "note_ja": "古風な「あばずれ」"
+   }
+  ],
+  "origin_ja": "聖書の『ヨハネの黙示録』に出てくる、緋色（scarlet）の衣を着た女から。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "be tipped for something",
+  "extra_examples": [
+   {
+    "en": "The film is tipped for an award this year.",
+    "ja": "その映画は今年の賞の最有力候補と見られている。",
+    "ja_highlight": [
+     "最有力候補と見られている"
+    ]
+   },
+   {
+    "en": "He's tipped to become the next captain.",
+    "ja": "彼は次のキャプテンになると有力視されている。",
+    "ja_highlight": [
+     "有力視されている"
+    ]
+   }
+  ],
+  "usage_note_ja": "賞や役職、勝利の候補として予想されていること。新聞の見出しでよく使う。be tipped to do の形もある。",
+  "similar_ja": [
+   {
+    "phrase": "be favourite for",
+    "note_ja": "「〜の本命だ」"
+   },
+   {
+    "phrase": "be expected to",
+    "note_ja": "「〜すると見られている」"
+   }
+  ],
+  "origin_ja": "競馬などで予想屋が勝ち馬を tip（こっそり教える）することから。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "begging your pardon",
+  "extra_examples": [
+   {
+    "en": "Begging your pardon, madam, is this your bag?",
+    "ja": "恐れ入りますが、こちらはお客様のかばんですか？",
+    "ja_highlight": [
+     "恐れ入りますが"
+    ]
+   },
+   {
+    "en": "Begging your pardon, but I think you're wrong.",
+    "ja": "失礼ですが、あなたは間違っていると思います。",
+    "ja_highlight": [
+     "失礼ですが"
+    ]
+   }
+  ],
+  "usage_note_ja": "とても古風でていねいな言い方。使用人や店員のせりふに多い。今は冗談めかして使うこともある。",
+  "similar_ja": [
+   {
+    "phrase": "excuse me",
+    "note_ja": "「すみません」"
+   },
+   {
+    "phrase": "I beg your pardon",
+    "note_ja": "「失礼ですが」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "if you please",
+   "pardon"
+  ]
+ },
+ {
+  "phrase": "give it a rest",
+  "extra_examples": [
+   {
+    "en": "Give it a rest, will you? I'm trying to sleep.",
+    "ja": "いい加減にして、寝ようとしてるんだから。",
+    "ja_highlight": [
+     "いい加減にして"
+    ]
+   },
+   {
+    "en": "He never gives it a rest about his diet.",
+    "ja": "彼はダイエットの話をやめようとしない。",
+    "ja_highlight": [
+     "やめようとしない"
+    ]
+   }
+  ],
+  "usage_note_ja": "同じ話や文句をくり返す相手に、うんざりして「もうやめて」と言うくだけた表現。",
+  "similar_ja": [
+   {
+    "phrase": "drop it",
+    "note_ja": "「その話はもうやめて」"
+   },
+   {
+    "phrase": "change the record",
+    "note_ja": "イギリスの「同じ話ばかりしないで」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "put a sock in it",
+   "pack it in",
+   "leave it out"
+  ]
+ },
+ {
+  "phrase": "what's the betting",
+  "extra_examples": [
+   {
+    "en": "What's the betting it rains on our wedding day?",
+    "ja": "どうせ結婚式の日に雨が降るよ、賭けてもいい。",
+    "ja_highlight": [
+     "賭けてもいい"
+    ]
+   },
+   {
+    "en": "What's the betting she's forgotten the tickets?",
+    "ja": "きっと彼女はチケットを忘れてるよ。",
+    "ja_highlight": [
+     "きっと"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方。悪い予想が当たりそうだと思うときに、あきらめ半分で使うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "I bet",
+    "note_ja": "「きっと〜だ」"
+   },
+   {
+    "phrase": "ten to one",
+    "note_ja": "「十中八九」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "i bet"
+  ]
+ },
+ {
+  "phrase": "in with a fighting chance",
+  "extra_examples": [
+   {
+    "en": "With two good players back, we're in with a fighting chance.",
+    "ja": "いい選手が二人戻ってきたから、勝ち目はある。",
+    "ja_highlight": [
+     "勝ち目はある"
+    ]
+   },
+   {
+    "en": "If you apply early, you're in with a fighting chance.",
+    "ja": "早めに応募すれば、勝ち目はあるよ。",
+    "ja_highlight": [
+     "勝ち目はある"
+    ]
+   }
+  ],
+  "usage_note_ja": "楽ではないが、がんばれば勝てる・成功できる見込みがあること。",
+  "similar_ja": [
+   {
+    "phrase": "stand a chance",
+    "note_ja": "「見込みがある」"
+   },
+   {
+    "phrase": "be in with a shout",
+    "note_ja": "イギリスの「チャンスがある」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "in with a shout"
+  ]
+ },
+ {
+  "phrase": "get back in someone's good books",
+  "extra_examples": [
+   {
+    "en": "I washed the car to get back in Dad's good books.",
+    "ja": "父の機嫌を取り戻そうと車を洗った。",
+    "ja_highlight": [
+     "機嫌を取り戻そう"
+    ]
+   },
+   {
+    "en": "She's trying hard to get back in the teacher's good books.",
+    "ja": "彼女は先生にまた気に入られようと必死だ。",
+    "ja_highlight": [
+     "また気に入られよう"
+    ]
+   }
+  ],
+  "usage_note_ja": "怒らせた相手との関係を元に戻そうとすることのくだけた言い方。反対は in someone's bad books（〜に嫌われて）。",
+  "similar_ja": [
+   {
+    "phrase": "make it up to someone",
+    "note_ja": "「〜に埋め合わせをする」"
+   },
+   {
+    "phrase": "win someone back",
+    "note_ja": "「〜の気持ちを取り戻す」"
+   }
+  ],
+  "origin_ja": "昔、気に入った人の名前を書き留めておく帳簿（good books）があったという言い方から。",
+  "related_phrases": [
+   "in someone's good books"
+  ]
+ },
+ {
+  "phrase": "do a runner",
+  "extra_examples": [
+   {
+    "en": "The builder took our money and did a runner.",
+    "ja": "業者は私たちのお金を受け取ってずらかった。",
+    "ja_highlight": [
+     "ずらかった"
+    ]
+   },
+   {
+    "en": "When the police arrived, the thief did a runner.",
+    "ja": "警察が来ると、泥棒は逃げた。",
+    "ja_highlight": [
+     "逃げた"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方。支払い・責任・問題から急にいなくなることに使う。",
+  "similar_ja": [
+   {
+    "phrase": "run off",
+    "note_ja": "「逃げる」"
+   },
+   {
+    "phrase": "leg it",
+    "note_ja": "イギリスの「走って逃げる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "leg it",
+   "scarper",
+   "make oneself scarce"
+  ]
+ },
+ {
+  "phrase": "under one's own steam",
+  "extra_examples": [
+   {
+    "en": "The injured player left the pitch under his own steam.",
+    "ja": "けがをした選手は自力でピッチを出た。",
+    "ja_highlight": [
+     "自力で"
+    ]
+   },
+   {
+    "en": "She built the business up under her own steam.",
+    "ja": "彼女は自力で事業を大きくした。",
+    "ja_highlight": [
+     "自力で"
+    ]
+   }
+  ],
+  "usage_note_ja": "人の助けや乗り物を借りずに、自分の力で移動したり何かを成し遂げたりすること。",
+  "similar_ja": [
+   {
+    "phrase": "on one's own",
+    "note_ja": "「一人で」"
+   },
+   {
+    "phrase": "off one's own bat",
+    "note_ja": "イギリスの「自分の判断で」"
+   }
+  ],
+  "origin_ja": "蒸気機関車が自分の蒸気（steam）で走ることから。",
+  "related_phrases": [
+   "off one's own bat"
+  ]
+ },
+ {
+  "phrase": "right up someone's street",
+  "extra_examples": [
+   {
+    "en": "A job in a bookshop would be right up her street.",
+    "ja": "本屋の仕事はまさに彼女の好みだろう。",
+    "ja_highlight": [
+     "まさに彼女の好み"
+    ]
+   },
+   {
+    "en": "Fixing computers is right up his street.",
+    "ja": "パソコンの修理はまさに彼の得意分野だ。",
+    "ja_highlight": [
+     "まさに彼の得意分野"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスの言い方。人の趣味や得意なことにぴったり合うこと。アメリカでは street の代わりに alley と言う。",
+  "similar_ja": [
+   {
+    "phrase": "right up someone's alley",
+    "note_ja": "アメリカでの言い方"
+   },
+   {
+    "phrase": "someone's cup of tea",
+    "note_ja": "イギリスの「〜の好み」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "one's cup of tea",
+   "just the ticket"
+  ]
+ },
+ {
+  "phrase": "polish someone off",
+  "extra_examples": [
+   {
+    "en": "We polished off two bottles of wine.",
+    "ja": "私たちはワインを2本空けた。",
+    "ja_highlight": [
+     "空けた"
+    ]
+   },
+   {
+    "en": "I polished off my homework before dinner.",
+    "ja": "夕食前に宿題をさっさと片づけた。",
+    "ja_highlight": [
+     "さっさと片づけた"
+    ]
+   }
+  ],
+  "usage_note_ja": "食べ物や飲み物を平らげる、仕事をさっさと終わらせるときによく使う。人に使うと「やっつける」の意味になる。",
+  "similar_ja": [
+   {
+    "phrase": "finish off",
+    "note_ja": "「〜を終わらせる」"
+   },
+   {
+    "phrase": "wolf down",
+    "note_ja": "「がつがつ食べる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "scoff",
+   "make short work of"
+  ]
+ },
+ {
+  "phrase": "mark you",
+  "extra_examples": [
+   {
+    "en": "It was a great holiday, expensive, mark you.",
+    "ja": "すばらしい旅行だった、ただし高かったけどね。",
+    "ja_highlight": [
+     "ただし"
+    ]
+   },
+   {
+    "en": "Mark you, I'm not saying he's wrong.",
+    "ja": "いいかね、彼が間違っているとは言っていないよ。",
+    "ja_highlight": [
+     "いいかね"
+    ]
+   }
+  ],
+  "usage_note_ja": "話に補足や注意を加えるときの古風な言い方。今は mind you のほうがずっと一般的。",
+  "similar_ja": [
+   {
+    "phrase": "mind you",
+    "note_ja": "イギリスの「ただし」"
+   },
+   {
+    "phrase": "having said that",
+    "note_ja": "「そうは言っても」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "mind you"
+  ]
+ },
+ {
+  "phrase": "you never spoke a truer word",
+  "extra_examples": [
+   {
+    "en": "\"This weather is awful.\" \"You never spoke a truer word.\"",
+    "ja": "「ひどい天気だね」「まさにその通り」",
+    "ja_highlight": [
+     "まさにその通り"
+    ]
+   },
+   {
+    "en": "You said he'd be trouble, and you never spoke a truer word.",
+    "ja": "彼は厄介だって言ってたけど、まさにその通りだったよ。",
+    "ja_highlight": [
+     "まさにその通り"
+    ]
+   }
+  ],
+  "usage_note_ja": "相手の言葉に強く同意する、少し古風でおどけた言い方。",
+  "similar_ja": [
+   {
+    "phrase": "you can say that again",
+    "note_ja": "「まったくだ」"
+   },
+   {
+    "phrase": "too right",
+    "note_ja": "イギリスの「その通り」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "too right",
+   "you can say that again",
+   "you're telling me"
+  ]
+ }
+]

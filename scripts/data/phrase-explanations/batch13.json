@@ -1,0 +1,1643 @@
+[
+ {
+  "phrase": "do a deal",
+  "extra_examples": [
+   {
+    "en": "We did a deal with the landlord to lower the rent.",
+    "ja": "大家と話をつけて家賃を下げてもらった。",
+    "ja_highlight": [
+     "話をつけて"
+    ]
+   },
+   {
+    "en": "I'll do you a deal, two for ten pounds.",
+    "ja": "取引しよう、2つで10ポンドでどう？",
+    "ja_highlight": [
+     "取引しよう"
+    ]
+   }
+  ],
+  "usage_note_ja": "商売の取引にも、日常のちょっとした「話をつける」にも使う。I'll do you a deal は店の人が値引きを持ちかけるときの決まり文句。",
+  "similar_ja": [
+   {
+    "phrase": "make a deal",
+    "note_ja": "アメリカで多い「取引する」"
+   },
+   {
+    "phrase": "strike a deal",
+    "note_ja": "「取引をまとめる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "strike a bargain"
+  ]
+ },
+ {
+  "phrase": "go off someone",
+  "extra_examples": [
+   {
+    "en": "I've gone off spicy food lately.",
+    "ja": "最近、辛い食べ物が嫌いになった。",
+    "ja_highlight": [
+     "嫌いになった"
+    ]
+   },
+   {
+    "en": "She went off him when she saw how rude he was.",
+    "ja": "彼がどれだけ失礼かを見て、彼女は彼を嫌いになった。",
+    "ja_highlight": [
+     "嫌いになった"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方。前は好きだった人や物を、だんだん好きでなくなること。食べ物が go off すると「腐る」の意味になる。",
+  "similar_ja": [
+   {
+    "phrase": "lose interest in",
+    "note_ja": "「〜に興味を失う」"
+   },
+   {
+    "phrase": "go off the idea",
+    "note_ja": "「その考えに乗り気でなくなる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "be on (number) points",
+  "extra_examples": [
+   {
+    "en": "Liverpool are on 40 points after 20 games.",
+    "ja": "リバプールは20試合を終えて40点だ。",
+    "ja_highlight": [
+     "40点"
+    ]
+   },
+   {
+    "en": "We're on six points, two behind the leaders.",
+    "ja": "うちは6点で、首位と2点差だ。",
+    "ja_highlight": [
+     "6点"
+    ]
+   }
+  ],
+  "usage_note_ja": "サッカーなどのリーグ戦で、勝ち点の合計を言うイギリスの言い方。アメリカでは have (number) points が多い。",
+  "similar_ja": [
+   {
+    "phrase": "have (number) points",
+    "note_ja": "「〜点を持っている」"
+   },
+   {
+    "phrase": "be level on points",
+    "note_ja": "「勝ち点で並んでいる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "a spot of something",
+  "extra_examples": [
+   {
+    "en": "Would you like a spot of tea?",
+    "ja": "ちょっとお茶でもいかが？",
+    "ja_highlight": [
+     "ちょっとお茶"
+    ]
+   },
+   {
+    "en": "We're having a spot of bother with the car.",
+    "ja": "車でちょっとした面倒が起きている。",
+    "ja_highlight": [
+     "ちょっとした面倒"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスの少し古風でていねいな言い方。a spot of lunch・a spot of bother など、控えめに言いたいときに使う。",
+  "similar_ja": [
+   {
+    "phrase": "a bit of",
+    "note_ja": "「ちょっとの」"
+   },
+   {
+    "phrase": "a little",
+    "note_ja": "「少しの」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "a bit of"
+  ]
+ },
+ {
+  "phrase": "have a funny turn",
+  "extra_examples": [
+   {
+    "en": "She had a funny turn on the bus and had to sit down.",
+    "ja": "彼女はバスでめまいがして座りこんだ。",
+    "ja_highlight": [
+     "めまいがして"
+    ]
+   },
+   {
+    "en": "If you have another funny turn, see a doctor.",
+    "ja": "また急に具合が悪くなったら、医者に診てもらって。",
+    "ja_highlight": [
+     "急に具合が悪くなったら"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方。特にお年寄りが一時的にふらついたり気分が悪くなったりすることを、やわらかく言う。",
+  "similar_ja": [
+   {
+    "phrase": "feel faint",
+    "note_ja": "「気が遠くなる」"
+   },
+   {
+    "phrase": "come over all dizzy",
+    "note_ja": "イギリスの「急にめまいがする」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "under the weather",
+   "come over all something",
+   "off colour"
+  ]
+ },
+ {
+  "phrase": "right in one",
+  "extra_examples": [
+   {
+    "en": "\"Is it his birthday?\" \"Right in one.\"",
+    "ja": "「彼の誕生日なの？」「一発で正解」",
+    "ja_highlight": [
+     "一発で正解"
+    ]
+   },
+   {
+    "en": "You guessed my age right in one.",
+    "ja": "私の年齢を一発で当てたね。",
+    "ja_highlight": [
+     "一発で"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方。相手が1回で正しく当てたときに使う。",
+  "similar_ja": [
+   {
+    "phrase": "spot on",
+    "note_ja": "イギリスの「ぴったり正解」"
+   },
+   {
+    "phrase": "bang on",
+    "note_ja": "イギリスの「その通り」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "spot on",
+   "bang on",
+   "got it in one"
+  ]
+ },
+ {
+  "phrase": "matron",
+  "extra_examples": [
+   {
+    "en": "Go and see matron if you feel ill.",
+    "ja": "気分が悪いなら保健の先生のところに行きなさい。",
+    "ja_highlight": [
+     "保健の先生"
+    ]
+   },
+   {
+    "en": "The matron checked every room before lights out.",
+    "ja": "寮母は消灯前に部屋を全部見回った。",
+    "ja_highlight": [
+     "寮母"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスの寄宿学校で、生徒の健康や寮の生活を見る女性。昔は病院の看護師長も指した。呼びかけでは冠詞をつけずに Matron とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "school nurse",
+    "note_ja": "「保健の先生」"
+   },
+   {
+    "phrase": "housemother",
+    "note_ja": "アメリカの「寮母」"
+   }
+  ],
+  "origin_ja": "ラテン語 mater（母）から。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "swotty",
+  "extra_examples": [
+   {
+    "en": "Don't be so swotty, come out with us tonight.",
+    "ja": "そんなにガリ勉しないで、今夜は一緒に出かけようよ。",
+    "ja_highlight": [
+     "ガリ勉"
+    ]
+   },
+   {
+    "en": "The swotty kids sat at the front.",
+    "ja": "ガリ勉の子たちは前の席に座っていた。",
+    "ja_highlight": [
+     "ガリ勉"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言葉で、勉強ばかりしている人を少しからかう。名詞は swot（ガリ勉）。",
+  "similar_ja": [
+   {
+    "phrase": "nerdy",
+    "note_ja": "「オタクっぽい」"
+   },
+   {
+    "phrase": "bookish",
+    "note_ja": "「本好きの、学者肌の」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "swot"
+  ]
+ },
+ {
+  "phrase": "row",
+  "extra_examples": [
+   {
+    "en": "We had a row about money.",
+    "ja": "お金のことで口げんかした。",
+    "ja_highlight": [
+     "口げんか"
+    ]
+   },
+   {
+    "en": "There's been a row over the new parking rules.",
+    "ja": "新しい駐車規則をめぐって言い争いになっている。",
+    "ja_highlight": [
+     "言い争い"
+    ]
+   }
+  ],
+  "usage_note_ja": "「口げんか」の意味では row は［ラウ］と発音する（「列」の row［ロウ］とは別）。家族や恋人の言い争い、公の論争にも使う。",
+  "similar_ja": [
+   {
+    "phrase": "argument",
+    "note_ja": "「言い争い」"
+   },
+   {
+    "phrase": "fight",
+    "note_ja": "アメリカで多い「けんか」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "barney",
+   "ding-dong",
+   "set-to"
+  ]
+ },
+ {
+  "phrase": "brew",
+  "extra_examples": [
+   {
+    "en": "Fancy a brew?",
+    "ja": "お茶どう？",
+    "ja_highlight": [
+     "お茶"
+    ]
+   },
+   {
+    "en": "I can't start work without a brew.",
+    "ja": "お茶を飲まないと仕事が始められない。",
+    "ja_highlight": [
+     "お茶"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方で、いれたての紅茶のこと。北イングランドでよく使う。アメリカでは brew はビールを指すことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "cuppa",
+    "note_ja": "イギリスの「お茶」"
+   },
+   {
+    "phrase": "cup of tea",
+    "note_ja": "「紅茶」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "cuppa",
+   "put the kettle on"
+  ]
+ },
+ {
+  "phrase": "pocket money",
+  "extra_examples": [
+   {
+    "en": "I get five pounds pocket money a week.",
+    "ja": "おこづかいは週に5ポンドもらっている。",
+    "ja_highlight": [
+     "おこづかい"
+    ]
+   },
+   {
+    "en": "She saved her pocket money to buy a bike.",
+    "ja": "彼女はおこづかいを貯めて自転車を買った。",
+    "ja_highlight": [
+     "おこづかい"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスでは子どもが親からもらうおこづかい。アメリカでは allowance と言うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "allowance",
+    "note_ja": "アメリカでの言い方"
+   },
+   {
+    "phrase": "spending money",
+    "note_ja": "「使えるお金」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "penfriend",
+  "extra_examples": [
+   {
+    "en": "I still write to my penfriend in Spain.",
+    "ja": "今もスペインの文通相手に手紙を書いている。",
+    "ja_highlight": [
+     "文通相手"
+    ]
+   },
+   {
+    "en": "Our class got penfriends from a school in Japan.",
+    "ja": "うちのクラスは日本の学校の生徒と文通相手になった。",
+    "ja_highlight": [
+     "文通相手"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスでは penfriend、アメリカでは pen pal が一般的。今はネットの友だちにも使う。",
+  "similar_ja": [
+   {
+    "phrase": "pen pal",
+    "note_ja": "アメリカでの言い方"
+   },
+   {
+    "phrase": "online friend",
+    "note_ja": "「ネットの友だち」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "blighter",
+  "extra_examples": [
+   {
+    "en": "The little blighter ate all the biscuits!",
+    "ja": "あのちびすけ、ビスケットを全部食べた！",
+    "ja_highlight": [
+     "ちびすけ"
+    ]
+   },
+   {
+    "en": "You lucky blighter, a week in Spain!",
+    "ja": "運のいいやつだな、スペインで1週間なんて！",
+    "ja_highlight": [
+     "運のいいやつ"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスの古風でくだけた言葉。lucky blighter（運のいいやつ）のように、軽いうらやみや親しみを込めて使うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "so-and-so",
+    "note_ja": "「あいつ」"
+   },
+   {
+    "phrase": "beggar",
+    "note_ja": "イギリスの「やつ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "beggar",
+   "rotter"
+  ]
+ },
+ {
+  "phrase": "cadge",
+  "extra_examples": [
+   {
+    "en": "Can I cadge a cigarette off you?",
+    "ja": "たばこ1本もらえない？",
+    "ja_highlight": [
+     "もらえない"
+    ]
+   },
+   {
+    "en": "He's always cadging free meals.",
+    "ja": "彼はいつもただ飯にたかっている。",
+    "ja_highlight": [
+     "たかっている"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言葉。お金を払わずに人から物をもらうこと。cadge something off/from someone の形が多い。",
+  "similar_ja": [
+   {
+    "phrase": "scrounge",
+    "note_ja": "「せしめる」"
+   },
+   {
+    "phrase": "bum",
+    "note_ja": "アメリカの「たかる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "scrounge",
+   "ponce"
+  ]
+ },
+ {
+  "phrase": "knickers",
+  "extra_examples": [
+   {
+    "en": "She hung her knickers on the line to dry.",
+    "ja": "彼女はショーツを物干しに干した。",
+    "ja_highlight": [
+     "ショーツ"
+    ]
+   },
+   {
+    "en": "I need to buy some new knickers.",
+    "ja": "新しいショーツを買わないと。",
+    "ja_highlight": [
+     "ショーツ"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスで女性用の下着のパンツ。アメリカでは panties。Don't get your knickers in a twist で「そんなに取り乱さないで」という決まり文句になる。",
+  "similar_ja": [
+   {
+    "phrase": "panties",
+    "note_ja": "アメリカでの言い方"
+   },
+   {
+    "phrase": "pants",
+    "note_ja": "イギリスでは「下着のパンツ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "pillock",
+  "extra_examples": [
+   {
+    "en": "Some pillock has parked across my drive.",
+    "ja": "どこかのまぬけが私の家の車庫の前に車をとめた。",
+    "ja_highlight": [
+     "まぬけ"
+    ]
+   },
+   {
+    "en": "Don't be such a pillock.",
+    "ja": "そんなばかなことしないで。",
+    "ja_highlight": [
+     "ばか"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた悪口。きつすぎず、友だち同士の冗談でも使う。",
+  "similar_ja": [
+   {
+    "phrase": "prat",
+    "note_ja": "イギリスの「まぬけ」"
+   },
+   {
+    "phrase": "idiot",
+    "note_ja": "「ばか」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "prat",
+   "plonker",
+   "wally",
+   "berk"
+  ]
+ },
+ {
+  "phrase": "bung",
+  "extra_examples": [
+   {
+    "en": "Just bung it in the oven for twenty minutes.",
+    "ja": "オーブンに放り込んで20分焼くだけでいいよ。",
+    "ja_highlight": [
+     "放り込んで"
+    ]
+   },
+   {
+    "en": "Bung us the remote, will you?",
+    "ja": "リモコンぽいと渡してくれる？",
+    "ja_highlight": [
+     "ぽいと渡して"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方。物を雑に置く・入れる・投げ渡すときに使う。名詞では「わいろ」の意味もある。",
+  "similar_ja": [
+   {
+    "phrase": "chuck",
+    "note_ja": "イギリスの「ぽいと投げる」"
+   },
+   {
+    "phrase": "stick",
+    "note_ja": "「（ひょいと）置く」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "chuck"
+  ]
+ },
+ {
+  "phrase": "starkers",
+  "extra_examples": [
+   {
+    "en": "He ran into the sea starkers.",
+    "ja": "彼は素っ裸で海に駆け込んだ。",
+    "ja_highlight": [
+     "素っ裸"
+    ]
+   },
+   {
+    "en": "I answered the door almost starkers.",
+    "ja": "ほとんどすっぽんぽんで玄関に出てしまった。",
+    "ja_highlight": [
+     "すっぽんぽん"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言葉で、おどけた響きがある。",
+  "similar_ja": [
+   {
+    "phrase": "stark naked",
+    "note_ja": "「素っ裸の」"
+   },
+   {
+    "phrase": "in the buff",
+    "note_ja": "「裸で」"
+   }
+  ],
+  "origin_ja": "stark naked に、イギリスの俗語でよくつく -ers をつけた形。",
+  "related_phrases": [
+   "in the altogether"
+  ]
+ },
+ {
+  "phrase": "en suite",
+  "extra_examples": [
+   {
+    "en": "Does the room have an en suite?",
+    "ja": "その部屋に専用バスルームはついていますか？",
+    "ja_highlight": [
+     "専用バスルーム"
+    ]
+   },
+   {
+    "en": "We booked an en suite room with a sea view.",
+    "ja": "海の見える専用バスルーム付きの部屋を予約した。",
+    "ja_highlight": [
+     "専用バスルーム付き"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスで、寝室に直接つながった専用のバスルーム（またはその部屋）のこと。物件広告やホテルでよく見る。",
+  "similar_ja": [
+   {
+    "phrase": "private bathroom",
+    "note_ja": "「専用バスルーム」"
+   },
+   {
+    "phrase": "master bath",
+    "note_ja": "アメリカの「主寝室のバスルーム」"
+   }
+  ],
+  "origin_ja": "フランス語で「続きになって」という意味。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "dustbin",
+  "extra_examples": [
+   {
+    "en": "The fox knocked over the dustbin again.",
+    "ja": "キツネがまたごみ箱をひっくり返した。",
+    "ja_highlight": [
+     "ごみ箱"
+    ]
+   },
+   {
+    "en": "That idea belongs in the dustbin.",
+    "ja": "その考えはごみ箱行きだ。",
+    "ja_highlight": [
+     "ごみ箱"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスで家の外に置く大きなごみ箱。家の中の小さいものは bin とも言う。アメリカでは garbage can / trash can。",
+  "similar_ja": [
+   {
+    "phrase": "bin",
+    "note_ja": "イギリスの「ごみ箱」"
+   },
+   {
+    "phrase": "trash can",
+    "note_ja": "アメリカでの言い方"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "bin"
+  ]
+ },
+ {
+  "phrase": "squirt",
+  "extra_examples": [
+   {
+    "en": "Get lost, you little squirt!",
+    "ja": "あっちに行け、このちび！",
+    "ja_highlight": [
+     "ちび"
+    ]
+   },
+   {
+    "en": "When I was a squirt, I wanted to be a pilot.",
+    "ja": "ちびだったころは、パイロットになりたかった。",
+    "ja_highlight": [
+     "ちび"
+    ]
+   }
+  ],
+  "usage_note_ja": "体の小さい子どもや、生意気な若者をばかにする言葉。自分の子ども時代を冗談で言うこともある。",
+  "similar_ja": [
+   {
+    "phrase": "brat",
+    "note_ja": "「ガキ」"
+   },
+   {
+    "phrase": "whippersnapper",
+    "note_ja": "古風な「生意気な若造」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "whippersnapper"
+  ]
+ },
+ {
+  "phrase": "hiya",
+  "extra_examples": [
+   {
+    "en": "Hiya, love, what can I get you?",
+    "ja": "いらっしゃい、何にする？",
+    "ja_highlight": [
+     "いらっしゃい"
+    ]
+   },
+   {
+    "en": "Hiya, long time no see!",
+    "ja": "やあ、久しぶり！",
+    "ja_highlight": [
+     "やあ"
+    ]
+   }
+  ],
+  "usage_note_ja": "hi you が縮まった、明るくくだけたあいさつ。イギリスで友だちや店員とのやりとりでよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "hi",
+    "note_ja": "「やあ」"
+   },
+   {
+    "phrase": "all right?",
+    "note_ja": "イギリスの「元気？」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "all right",
+   "you all right"
+  ]
+ },
+ {
+  "phrase": "treacle tart",
+  "extra_examples": [
+   {
+    "en": "Treacle tart is best served warm with custard.",
+    "ja": "トリークルタルトは温めてカスタードをかけるのが一番だ。",
+    "ja_highlight": [
+     "トリークルタルト"
+    ]
+   },
+   {
+    "en": "Could I have another slice of treacle tart?",
+    "ja": "トリークルタルトをもう一切れもらえる？",
+    "ja_highlight": [
+     "トリークルタルト"
+    ]
+   }
+  ],
+  "usage_note_ja": "ゴールデンシロップとパン粉を詰めて焼く、昔ながらのイギリスの甘いタルト。",
+  "similar_ja": [
+   {
+    "phrase": "pecan pie",
+    "note_ja": "アメリカの甘いパイ"
+   },
+   {
+    "phrase": "golden syrup",
+    "note_ja": "中に使う甘いシロップ"
+   }
+  ],
+  "origin_ja": "treacle はイギリスで「糖蜜」のこと。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "spotted dick",
+  "extra_examples": [
+   {
+    "en": "My grandad's favourite pudding is spotted dick.",
+    "ja": "祖父の好きなデザートはスポッテッド・ディックだ。",
+    "ja_highlight": [
+     "スポッテッド・ディック"
+    ]
+   },
+   {
+    "en": "We had spotted dick and custard after Sunday lunch.",
+    "ja": "日曜の昼食のあとにスポッテッド・ディックのカスタードがけを食べた。",
+    "ja_highlight": [
+     "スポッテッド・ディック"
+    ]
+   }
+  ],
+  "usage_note_ja": "干しぶどうを入れたイギリスの伝統的な蒸しプディング。名前が下ネタに聞こえるので、冗談の種にもなる。",
+  "similar_ja": [
+   {
+    "phrase": "suet pudding",
+    "note_ja": "牛脂を使った蒸しプディング"
+   },
+   {
+    "phrase": "steamed pudding",
+    "note_ja": "「蒸しプディング」"
+   }
+  ],
+  "origin_ja": "spotted は干しぶどうの「ぶつぶつ」。dick の由来ははっきりしない。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "balderdash",
+  "extra_examples": [
+   {
+    "en": "Balderdash! I never said that.",
+    "ja": "ばかばかしい！そんなこと言ってない。",
+    "ja_highlight": [
+     "ばかばかしい"
+    ]
+   },
+   {
+    "en": "His excuse was complete balderdash.",
+    "ja": "彼の言い訳はまったくのたわごとだった。",
+    "ja_highlight": [
+     "たわごと"
+    ]
+   }
+  ],
+  "usage_note_ja": "古風な言葉で、今はおどけて使うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "nonsense",
+    "note_ja": "「ばかげたこと」"
+   },
+   {
+    "phrase": "rubbish",
+    "note_ja": "イギリスの「くだらない」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "poppycock",
+   "codswallop",
+   "tosh",
+   "rubbish"
+  ]
+ },
+ {
+  "phrase": "camp bed",
+  "extra_examples": [
+   {
+    "en": "The kids slept on camp beds in the living room.",
+    "ja": "子どもたちは居間の簡易ベッドで寝た。",
+    "ja_highlight": [
+     "簡易ベッド"
+    ]
+   },
+   {
+    "en": "I'll put up the camp bed for you.",
+    "ja": "簡易ベッドを出してあげるね。",
+    "ja_highlight": [
+     "簡易ベッド"
+    ]
+   }
+  ],
+  "usage_note_ja": "来客用やキャンプ用の折りたたみベッド。アメリカでは cot と言う。",
+  "similar_ja": [
+   {
+    "phrase": "cot",
+    "note_ja": "アメリカでの言い方"
+   },
+   {
+    "phrase": "sofa bed",
+    "note_ja": "「ソファーベッド」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "nip",
+  "extra_examples": [
+   {
+    "en": "I'm just nipping out for a sandwich.",
+    "ja": "ちょっとサンドイッチを買いに出てくるね。",
+    "ja_highlight": [
+     "ちょっと"
+    ]
+   },
+   {
+    "en": "Can you nip upstairs and get my glasses?",
+    "ja": "ちょっと2階に行ってめがねを取ってきてくれる？",
+    "ja_highlight": [
+     "ちょっと2階に行って"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方。nip out・nip to the shop などの形で、すぐ戻るつもりの短い外出に使う。",
+  "similar_ja": [
+   {
+    "phrase": "pop",
+    "note_ja": "イギリスの「ちょっと行く」"
+   },
+   {
+    "phrase": "run out",
+    "note_ja": "アメリカで多い「さっと出かける」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "pop out",
+   "pop in"
+  ]
+ },
+ {
+  "phrase": "prat",
+  "extra_examples": [
+   {
+    "en": "I felt a right prat when I fell over.",
+    "ja": "転んで本当にまぬけな気分だった。",
+    "ja_highlight": [
+     "まぬけ"
+    ]
+   },
+   {
+    "en": "Stop being a prat and help me.",
+    "ja": "ばかなことしてないで手伝って。",
+    "ja_highlight": [
+     "ばか"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた悪口。a right prat（大まぬけ）の形がよく使われる。",
+  "similar_ja": [
+   {
+    "phrase": "pillock",
+    "note_ja": "イギリスの「まぬけ」"
+   },
+   {
+    "phrase": "fool",
+    "note_ja": "「ばか」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "pillock",
+   "plonker",
+   "wally",
+   "berk"
+  ]
+ },
+ {
+  "phrase": "good-o",
+  "extra_examples": [
+   {
+    "en": "\"I've booked the table.\" \"Good-o.\"",
+    "ja": "「席を予約したよ」「よし、いいぞ」",
+    "ja_highlight": [
+     "よし、いいぞ"
+    ]
+   },
+   {
+    "en": "Good-o, we're all here, let's start.",
+    "ja": "よし、全員そろったから始めよう。",
+    "ja_highlight": [
+     "よし"
+    ]
+   }
+  ],
+  "usage_note_ja": "古風で明るい「よしよし」。イギリスやオーストラリアで使うが、今はややおどけた響き。",
+  "similar_ja": [
+   {
+    "phrase": "great",
+    "note_ja": "「いいね」"
+   },
+   {
+    "phrase": "jolly good",
+    "note_ja": "イギリスの「よろしい」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "jolly good",
+   "lovely",
+   "cracking"
+  ]
+ },
+ {
+  "phrase": "custard cream",
+  "extra_examples": [
+   {
+    "en": "I always dunk my custard creams in my tea.",
+    "ja": "私はいつもカスタードクリームを紅茶にひたす。",
+    "ja_highlight": [
+     "カスタードクリーム"
+    ]
+   },
+   {
+    "en": "Who's eaten all the custard creams?",
+    "ja": "カスタードクリームを全部食べたのは誰？",
+    "ja_highlight": [
+     "カスタードクリーム"
+    ]
+   }
+  ],
+  "usage_note_ja": "バニラ風味のクリームを2枚のビスケットではさんだ、イギリスの定番のお菓子。紅茶のおともの代表。",
+  "similar_ja": [
+   {
+    "phrase": "bourbon",
+    "note_ja": "チョコクリームをはさんだビスケット"
+   },
+   {
+    "phrase": "digestive",
+    "note_ja": "イギリスの全粒粉ビスケット"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "biscuit"
+  ]
+ },
+ {
+  "phrase": "jam tart",
+  "extra_examples": [
+   {
+    "en": "She brought a plate of jam tarts to the picnic.",
+    "ja": "彼女はピクニックにジャムタルトをひと皿持ってきた。",
+    "ja_highlight": [
+     "ジャムタルト"
+    ]
+   },
+   {
+    "en": "Careful, the jam tarts are still hot.",
+    "ja": "気をつけて、ジャムタルトはまだ熱いよ。",
+    "ja_highlight": [
+     "ジャムタルト"
+    ]
+   }
+  ],
+  "usage_note_ja": "小さなタルト生地にジャムを入れて焼いた、イギリスの家庭的なお菓子。子どもの誕生日会の定番。",
+  "similar_ja": [
+   {
+    "phrase": "treacle tart",
+    "note_ja": "糖蜜のタルト"
+   },
+   {
+    "phrase": "bakewell tart",
+    "note_ja": "アーモンド入りのタルト"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "treacle tart"
+  ]
+ },
+ {
+  "phrase": "peckish",
+  "extra_examples": [
+   {
+    "en": "I'm feeling a bit peckish, is there any cake left?",
+    "ja": "ちょっと小腹がすいたんだけど、ケーキ残ってる？",
+    "ja_highlight": [
+     "小腹がすいた"
+    ]
+   },
+   {
+    "en": "Bring some snacks in case you get peckish.",
+    "ja": "小腹がすいたときのためにおやつを持っていって。",
+    "ja_highlight": [
+     "小腹がすいた"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言葉。ひどくおなかがすいているのではなく、少し何か食べたい程度。",
+  "similar_ja": [
+   {
+    "phrase": "hungry",
+    "note_ja": "「おなかがすいた」"
+   },
+   {
+    "phrase": "starving",
+    "note_ja": "「おなかがぺこぺこ」"
+   }
+  ],
+  "origin_ja": "鳥がえさをつつく（peck）ことから。",
+  "related_phrases": [
+   "starving"
+  ]
+ },
+ {
+  "phrase": "barmy",
+  "extra_examples": [
+   {
+    "en": "You're barmy if you think he'll pay you back.",
+    "ja": "彼がお金を返してくれると思うなんて、いかれてるよ。",
+    "ja_highlight": [
+     "いかれてる"
+    ]
+   },
+   {
+    "en": "My neighbour is a bit barmy but very kind.",
+    "ja": "隣の人はちょっといかれてるけど、とても親切だ。",
+    "ja_highlight": [
+     "いかれてる"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言葉。人の考えや行動が「どうかしている」と軽く言う。",
+  "similar_ja": [
+   {
+    "phrase": "bonkers",
+    "note_ja": "イギリスの「いかれた」"
+   },
+   {
+    "phrase": "crazy",
+    "note_ja": "「どうかしている」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "bonkers",
+   "barking mad",
+   "daft",
+   "potty"
+  ]
+ },
+ {
+  "phrase": "codger",
+  "extra_examples": [
+   {
+    "en": "An old codger was feeding the pigeons in the park.",
+    "ja": "公園でじいさんがハトにえさをやっていた。",
+    "ja_highlight": [
+     "じいさん"
+    ]
+   },
+   {
+    "en": "He's a funny old codger, but I like him.",
+    "ja": "彼は変わり者のじいさんだけど、好きだよ。",
+    "ja_highlight": [
+     "じいさん"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言葉で、old codger の形が多い。少しからかう響きだが、親しみを込めることもある。",
+  "similar_ja": [
+   {
+    "phrase": "old timer",
+    "note_ja": "アメリカの「年寄り」"
+   },
+   {
+    "phrase": "geezer",
+    "note_ja": "「じいさん、やつ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "old boy",
+   "geezer"
+  ]
+ },
+ {
+  "phrase": "tea cosy",
+  "extra_examples": [
+   {
+    "en": "Put the tea cosy on so the tea stays hot.",
+    "ja": "お茶が冷めないようにティーコージーをかぶせて。",
+    "ja_highlight": [
+     "ティーコージー"
+    ]
+   },
+   {
+    "en": "She wore a hat that looked like a tea cosy.",
+    "ja": "彼女はティーコージーみたいな帽子をかぶっていた。",
+    "ja_highlight": [
+     "ティーコージー"
+    ]
+   }
+  ],
+  "usage_note_ja": "ティーポットにかぶせる保温カバー。イギリスの家庭的な紅茶文化の象徴で、手編みのものも多い。",
+  "similar_ja": [
+   {
+    "phrase": "teapot",
+    "note_ja": "「ティーポット」"
+   },
+   {
+    "phrase": "tea towel",
+    "note_ja": "イギリスの「ふきん」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "teapot"
+  ]
+ },
+ {
+  "phrase": "do",
+  "extra_examples": [
+   {
+    "en": "We're having a little do for Mum's birthday.",
+    "ja": "母の誕生日にちょっとしたパーティーを開く。",
+    "ja_highlight": [
+     "ちょっとしたパーティー"
+    ]
+   },
+   {
+    "en": "It was a posh do at a big hotel.",
+    "ja": "大きなホテルでの豪華な催しだった。",
+    "ja_highlight": [
+     "催し"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方で、パーティーや集まりのこと。a leaving do（送別会）、a works do（会社の飲み会）などと言う。",
+  "similar_ja": [
+   {
+    "phrase": "party",
+    "note_ja": "「パーティー」"
+   },
+   {
+    "phrase": "bash",
+    "note_ja": "「にぎやかなパーティー」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "knees-up",
+   "bash"
+  ]
+ },
+ {
+  "phrase": "oi",
+  "extra_examples": [
+   {
+    "en": "Oi, get off my bike!",
+    "ja": "おい、私の自転車から降りて！",
+    "ja_highlight": [
+     "おい"
+    ]
+   },
+   {
+    "en": "Oi, you two, keep the noise down!",
+    "ja": "ちょっと、二人とも静かにして！",
+    "ja_highlight": [
+     "ちょっと"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた呼びかけで、強く注意を引くときに使う。ぶっきらぼうなので、知らない人や目上の人には失礼。",
+  "similar_ja": [
+   {
+    "phrase": "hey",
+    "note_ja": "「ねえ、おい」"
+   },
+   {
+    "phrase": "excuse me",
+    "note_ja": "「すみません」ていねい"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "shut it"
+  ]
+ },
+ {
+  "phrase": "fairy lights",
+  "extra_examples": [
+   {
+    "en": "The café was decorated with fairy lights.",
+    "ja": "カフェは電飾で飾られていた。",
+    "ja_highlight": [
+     "電飾"
+    ]
+   },
+   {
+    "en": "Can you help me untangle these fairy lights?",
+    "ja": "この電飾のからまりをほどくのを手伝ってくれる？",
+    "ja_highlight": [
+     "電飾"
+    ]
+   }
+  ],
+  "usage_note_ja": "クリスマスツリーや部屋に飾る小さな電球の連なり。アメリカでは string lights や Christmas lights と言う。",
+  "similar_ja": [
+   {
+    "phrase": "string lights",
+    "note_ja": "アメリカでの言い方"
+   },
+   {
+    "phrase": "Christmas lights",
+    "note_ja": "「クリスマスの電飾」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "weeny",
+  "extra_examples": [
+   {
+    "en": "There's a weeny spider in the bath.",
+    "ja": "お風呂にちっちゃいクモがいる。",
+    "ja_highlight": [
+     "ちっちゃい"
+    ]
+   },
+   {
+    "en": "I'm just a weeny bit nervous.",
+    "ja": "ほんのちょっとだけ緊張している。",
+    "ja_highlight": [
+     "ほんのちょっと"
+    ]
+   }
+  ],
+  "usage_note_ja": "子どもっぽくかわいらしい言い方。teeny-weeny（ちっちゃな）とくり返して強めることも多い。",
+  "similar_ja": [
+   {
+    "phrase": "tiny",
+    "note_ja": "「とても小さい」"
+   },
+   {
+    "phrase": "teeny",
+    "note_ja": "「ちっちゃい」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "titchy",
+   "a smidgen"
+  ]
+ },
+ {
+  "phrase": "brace",
+  "extra_examples": [
+   {
+    "en": "I had to wear a brace when I was twelve.",
+    "ja": "12歳のとき歯列矯正器具をつけなければならなかった。",
+    "ja_highlight": [
+     "歯列矯正器具"
+    ]
+   },
+   {
+    "en": "She's getting her brace off next month.",
+    "ja": "彼女は来月歯列矯正器具を外す。",
+    "ja_highlight": [
+     "歯列矯正器具"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスでは歯の矯正器具は brace（単数）、アメリカでは braces と言う。イギリスで braces と言うと「ズボンつり」になる。",
+  "similar_ja": [
+   {
+    "phrase": "braces",
+    "note_ja": "アメリカでの言い方"
+   },
+   {
+    "phrase": "retainer",
+    "note_ja": "「（矯正後の）保定装置」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "scrounge",
+  "extra_examples": [
+   {
+    "en": "He's always scrounging money off his parents.",
+    "ja": "彼はいつも親にお金をせしめている。",
+    "ja_highlight": [
+     "せしめている"
+    ]
+   },
+   {
+    "en": "I scrounged some boxes from the supermarket for the move.",
+    "ja": "引っ越しのためにスーパーから箱をかき集めた。",
+    "ja_highlight": [
+     "かき集めた"
+    ]
+   }
+  ],
+  "usage_note_ja": "人にねだったり、あちこちから集めたりして、お金を使わずに手に入れること。scrounger は「たかり屋」。",
+  "similar_ja": [
+   {
+    "phrase": "cadge",
+    "note_ja": "イギリスの「たかる」"
+   },
+   {
+    "phrase": "mooch",
+    "note_ja": "アメリカの「たかる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "cadge",
+   "wangle"
+  ]
+ },
+ {
+  "phrase": "sherbet lemon",
+  "extra_examples": [
+   {
+    "en": "A sherbet lemon fizzes on your tongue.",
+    "ja": "シャーベットレモンは舌の上でシュワシュワする。",
+    "ja_highlight": [
+     "シャーベットレモン"
+    ]
+   },
+   {
+    "en": "Have a sherbet lemon for the journey.",
+    "ja": "道中にシャーベットレモンをどうぞ。",
+    "ja_highlight": [
+     "シャーベットレモン"
+    ]
+   }
+  ],
+  "usage_note_ja": "黄色いレモン味の固い飴で、中にシュワっとする粉（sherbet）が入っている、昔ながらのイギリスのお菓子。",
+  "similar_ja": [
+   {
+    "phrase": "pear drop",
+    "note_ja": "洋梨風味の飴"
+   },
+   {
+    "phrase": "boiled sweet",
+    "note_ja": "イギリスの「固い飴」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "pear drop"
+  ]
+ },
+ {
+  "phrase": "pear drop",
+  "extra_examples": [
+   {
+    "en": "Pear drops always remind me of my grandmother.",
+    "ja": "ペアドロップを見るといつも祖母を思い出す。",
+    "ja_highlight": [
+     "ペアドロップ"
+    ]
+   },
+   {
+    "en": "He bought a bag of pear drops at the seaside.",
+    "ja": "彼は海辺でペアドロップを一袋買った。",
+    "ja_highlight": [
+     "ペアドロップ"
+    ]
+   }
+  ],
+  "usage_note_ja": "洋梨のような甘酸っぱい香りの、ピンクと黄色の昔ながらのイギリスの飴。",
+  "similar_ja": [
+   {
+    "phrase": "sherbet lemon",
+    "note_ja": "レモン味のシュワっとする飴"
+   },
+   {
+    "phrase": "boiled sweet",
+    "note_ja": "イギリスの「固い飴」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "sherbet lemon"
+  ]
+ },
+ {
+  "phrase": "boiling",
+  "extra_examples": [
+   {
+    "en": "It's boiling outside, let's stay in the shade.",
+    "ja": "外はものすごく暑いから、日陰にいよう。",
+    "ja_highlight": [
+     "ものすごく暑い"
+    ]
+   },
+   {
+    "en": "I'm boiling in this jumper.",
+    "ja": "このセーターだとものすごく暑い。",
+    "ja_highlight": [
+     "ものすごく暑い"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方で、天気や体がとても暑いこと。反対は freezing（ものすごく寒い）。boiling hot とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "roasting",
+    "note_ja": "イギリスの「焼けるように暑い」"
+   },
+   {
+    "phrase": "scorching",
+    "note_ja": "「焼けつくように暑い」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "roasting",
+   "sweltering",
+   "freezing"
+  ]
+ },
+ {
+  "phrase": "prise",
+  "extra_examples": [
+   {
+    "en": "I prised the lid off the paint tin.",
+    "ja": "ペンキ缶のふたをこじ開けた。",
+    "ja_highlight": [
+     "こじ開けた"
+    ]
+   },
+   {
+    "en": "She prised the phone out of his hand.",
+    "ja": "彼女は彼の手からスマホを引きはがした。",
+    "ja_highlight": [
+     "引きはがした"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのつづりで、アメリカでは pry や prize と書く。道具や力でこじ開ける、取り上げるときに使う。",
+  "similar_ja": [
+   {
+    "phrase": "pry",
+    "note_ja": "アメリカでの言い方"
+   },
+   {
+    "phrase": "lever",
+    "note_ja": "「てこで動かす」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "biscuit",
+  "extra_examples": [
+   {
+    "en": "Do you want a biscuit with your tea?",
+    "ja": "紅茶と一緒にビスケットはいかが？",
+    "ja_highlight": [
+     "ビスケット"
+    ]
+   },
+   {
+    "en": "These biscuits have gone soft.",
+    "ja": "このビスケット、しけちゃった。",
+    "ja_highlight": [
+     "ビスケット"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスでは甘いクッキー全般のこと。アメリカの biscuit はスコーンに似たパンを指す。That takes the biscuit は「あきれた、ひどすぎる」。",
+  "similar_ja": [
+   {
+    "phrase": "cookie",
+    "note_ja": "アメリカでの言い方"
+   },
+   {
+    "phrase": "digestive",
+    "note_ja": "イギリスの定番ビスケット"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "custard cream",
+   "take the biscuit"
+  ]
+ },
+ {
+  "phrase": "bang on about something",
+  "extra_examples": [
+   {
+    "en": "She's always banging on about her diet.",
+    "ja": "彼女はいつもダイエットの話ばかりくどくどしている。",
+    "ja_highlight": [
+     "くどくど"
+    ]
+   },
+   {
+    "en": "Stop banging on about it, I said I'm sorry.",
+    "ja": "くどくど言わないで、ごめんって言ったでしょ。",
+    "ja_highlight": [
+     "くどくど"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方。同じ話をしつこくくり返す人へのいらだちを込める。",
+  "similar_ja": [
+   {
+    "phrase": "go on about",
+    "note_ja": "イギリスの「〜の話ばかりする」"
+   },
+   {
+    "phrase": "harp on about",
+    "note_ja": "「〜のことをしつこく言う」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "go on about something",
+   "rabbit on",
+   "witter on"
+  ]
+ },
+ {
+  "phrase": "cheek someone",
+  "extra_examples": [
+   {
+    "en": "Don't you cheek me, young man!",
+    "ja": "生意気な口をきくんじゃない！",
+    "ja_highlight": [
+     "生意気な口をきく"
+    ]
+   },
+   {
+    "en": "He got detention for cheeking his teacher.",
+    "ja": "彼は先生に生意気な口をきいて居残りになった。",
+    "ja_highlight": [
+     "生意気な口をきいて"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方で、子どもが大人に口答えすることに使う。名詞の cheek は「ずうずうしさ」。",
+  "similar_ja": [
+   {
+    "phrase": "talk back to someone",
+    "note_ja": "アメリカで多い「口答えする」"
+   },
+   {
+    "phrase": "answer back",
+    "note_ja": "イギリスの「口答えする」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "cheeky",
+   "what a cheek"
+  ]
+ }
+]
