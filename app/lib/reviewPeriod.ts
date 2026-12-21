@@ -44,7 +44,9 @@ export async function fetchReviewCandidates(
       .limit(5000),
     supabase
       .from('saved_words')
-      .select('word, created_at')
+      // saved_words に word 列は無い（word_id だけ）。words 経由で見出し語を取る。
+      // 以前は 'word, created_at' を選んでいてエラーになり、保存しただけの単語が復習に出ていなかった
+      .select('created_at, words(word)')
       .eq('user_id', userId)
       .limit(5000),
     supabase
@@ -67,7 +69,12 @@ export async function fetchReviewCandidates(
 
   const qr = ((qrRes.data ?? []) as { word: string; correct: boolean; answered_at: string }[])
     .filter((r) => r.word)
-  const sw = ((swRes.data ?? []) as { word: string; created_at: string }[])
+  type WordRef = { word: string } | { word: string }[] | null
+  const sw = ((swRes.data ?? []) as unknown as { created_at: string; words: WordRef }[])
+    .map((r) => {
+      const w = Array.isArray(r.words) ? r.words[0] : r.words
+      return { word: w?.word ?? '', created_at: r.created_at }
+    })
     .filter((r) => r.word)
   const sp = ((spRes.data ?? []) as unknown as {
     created_at: string
