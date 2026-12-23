@@ -1,0 +1,1779 @@
+[
+ {
+  "phrase": "knock something up",
+  "extra_examples": [
+   {
+    "en": "I'll knock up some sandwiches for the trip.",
+    "ja": "旅行用にさっとサンドイッチを作るよ。",
+    "ja_highlight": [
+     "さっと"
+    ]
+   },
+   {
+    "en": "He knocked up a shelf out of old boxes.",
+    "ja": "彼は古い箱で棚をさっとこしらえた。",
+    "ja_highlight": [
+     "さっとこしらえた"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方で、料理や簡単な物を手早く作ること。アメリカでは knock up が「妊娠させる」という下品な意味になるので注意。",
+  "similar_ja": [
+   {
+    "phrase": "whip up",
+    "note_ja": "「手早く作る」"
+   },
+   {
+    "phrase": "throw together",
+    "note_ja": "「ありあわせで作る」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "rustle something up",
+   "whip something up"
+  ]
+ },
+ {
+  "phrase": "talk someone round",
+  "extra_examples": [
+   {
+    "en": "She didn't want a dog, but we talked her round.",
+    "ja": "彼女は犬を飼いたがらなかったけど、説得して考えを変えてもらった。",
+    "ja_highlight": [
+     "説得して考えを変えて"
+    ]
+   },
+   {
+    "en": "I'll try to talk him round before the meeting.",
+    "ja": "会議の前に彼を説得してみる。",
+    "ja_highlight": [
+     "説得して"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスの言い方で、最初は反対している人を話し合って納得させること。アメリカでは talk someone around。",
+  "similar_ja": [
+   {
+    "phrase": "talk someone around",
+    "note_ja": "アメリカでの言い方"
+   },
+   {
+    "phrase": "win someone over",
+    "note_ja": "「〜を味方につける」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "bring someone round",
+   "win someone over"
+  ]
+ },
+ {
+  "phrase": "tea and sympathy",
+  "extra_examples": [
+   {
+    "en": "After the break-up, I went to my sister's for tea and sympathy.",
+    "ja": "別れたあと、なぐさめてもらいに姉の家に行った。",
+    "ja_highlight": [
+     "なぐさめて"
+    ]
+   },
+   {
+    "en": "He doesn't need tea and sympathy, he needs a plan.",
+    "ja": "彼に必要なのはやさしいなぐさめじゃなくて、計画だ。",
+    "ja_highlight": [
+     "やさしいなぐさめ"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスらしい言い方。紅茶をいれて話を聞いてあげるような、温かい気づかいのこと。少し皮肉に「なぐさめだけでは足りない」と言うこともある。",
+  "similar_ja": [
+   {
+    "phrase": "a shoulder to cry on",
+    "note_ja": "「頼れる相手」"
+   },
+   {
+    "phrase": "moral support",
+    "note_ja": "「心の支え」"
+   }
+  ],
+  "origin_ja": "イギリスでは落ち込んだ人にまず紅茶をいれる習慣があることから。",
+  "related_phrases": [
+   "a shoulder to cry on"
+  ]
+ },
+ {
+  "phrase": "buck up one's ideas",
+  "extra_examples": [
+   {
+    "en": "You'll have to buck up your ideas if you want to keep this job.",
+    "ja": "この仕事を続けたいなら、心を入れ替えてしっかりしないと。",
+    "ja_highlight": [
+     "心を入れ替えてしっかりしない"
+    ]
+   },
+   {
+    "en": "The coach told the team to buck up their ideas.",
+    "ja": "監督はチームに心を入れ替えろと言った。",
+    "ja_highlight": [
+     "心を入れ替えろ"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスの言い方。だらけている人に、もっと真剣にやるよう注意するときに使う。",
+  "similar_ja": [
+   {
+    "phrase": "pull one's socks up",
+    "note_ja": "イギリスの「気を引き締める」"
+   },
+   {
+    "phrase": "shape up",
+    "note_ja": "「しっかりする」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "pull one's socks up",
+   "pull one's finger out",
+   "get one's act together"
+  ]
+ },
+ {
+  "phrase": "hooter",
+  "extra_examples": [
+   {
+    "en": "The ship's hooter sounded as it left the port.",
+    "ja": "船は港を出るときに汽笛を鳴らした。",
+    "ja_highlight": [
+     "汽笛"
+    ]
+   },
+   {
+    "en": "Don't press the hooter, the baby's asleep.",
+    "ja": "クラクションを鳴らさないで、赤ちゃんが寝てるから。",
+    "ja_highlight": [
+     "クラクション"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスの少し古いくだけた言葉で、車のクラクションや工場・船の警笛のこと。冗談で「大きな鼻」の意味にもなる。",
+  "similar_ja": [
+   {
+    "phrase": "horn",
+    "note_ja": "「クラクション」ふつうの言い方"
+   },
+   {
+    "phrase": "siren",
+    "note_ja": "「サイレン」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "money-spinner",
+  "extra_examples": [
+   {
+    "en": "The café has become a real money-spinner.",
+    "ja": "そのカフェはすっかりドル箱になった。",
+    "ja_highlight": [
+     "ドル箱"
+    ]
+   },
+   {
+    "en": "Christmas is a money-spinner for toy shops.",
+    "ja": "クリスマスはおもちゃ屋にとってもうかる時期だ。",
+    "ja_highlight": [
+     "もうかる"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方。思ったよりたくさんお金を生む商品や商売のこと。",
+  "similar_ja": [
+   {
+    "phrase": "cash cow",
+    "note_ja": "「金のなる木」"
+   },
+   {
+    "phrase": "gold mine",
+    "note_ja": "「宝の山」"
+   }
+  ],
+  "origin_ja": "お金を紡ぎ出す（spin）、という発想から。",
+  "related_phrases": [
+   "cash cow"
+  ]
+ },
+ {
+  "phrase": "pants",
+  "extra_examples": [
+   {
+    "en": "I forgot to pack any clean pants.",
+    "ja": "きれいな下着のパンツを入れ忘れた。",
+    "ja_highlight": [
+     "下着のパンツ"
+    ]
+   },
+   {
+    "en": "The film was pants, don't bother seeing it.",
+    "ja": "その映画はひどかった、見なくていいよ。",
+    "ja_highlight": [
+     "ひどかった"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスでは pants は下着のパンツ。ズボンは trousers と言う。アメリカの pants はズボンなので注意。くだけて「ひどい、最悪」の意味にもなる。",
+  "similar_ja": [
+   {
+    "phrase": "underwear",
+    "note_ja": "「下着」"
+   },
+   {
+    "phrase": "trousers",
+    "note_ja": "イギリスの「ズボン」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "knickers"
+  ]
+ },
+ {
+  "phrase": "tell tales",
+  "extra_examples": [
+   {
+    "en": "Don't tell tales on your brother.",
+    "ja": "お兄ちゃんのことを告げ口しないの。",
+    "ja_highlight": [
+     "告げ口しない"
+    ]
+   },
+   {
+    "en": "She got in trouble for telling tales to the teacher.",
+    "ja": "彼女は先生に告げ口して怒られた。",
+    "ja_highlight": [
+     "告げ口して"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスで子どもに使うことが多い言い方。tell tales on someone の形。告げ口する子は telltale と言う。",
+  "similar_ja": [
+   {
+    "phrase": "snitch",
+    "note_ja": "「チクる」"
+   },
+   {
+    "phrase": "dob someone in",
+    "note_ja": "オーストラリアやイギリスの「告げ口する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "grass someone up",
+   "snitch"
+  ]
+ },
+ {
+  "phrase": "pip pip",
+  "extra_examples": [
+   {
+    "en": "Right, pip pip, see you tomorrow.",
+    "ja": "さて、じゃあね、また明日。",
+    "ja_highlight": [
+     "じゃあね"
+    ]
+   },
+   {
+    "en": "Pip pip, old chap!",
+    "ja": "さようなら、きみ！",
+    "ja_highlight": [
+     "さようなら"
+    ]
+   }
+  ],
+  "usage_note_ja": "とても古風な上流階級風のあいさつ。今はふざけてイギリス紳士のまねをするときに使う。",
+  "similar_ja": [
+   {
+    "phrase": "cheerio",
+    "note_ja": "イギリスの「じゃあね」"
+   },
+   {
+    "phrase": "toodle-oo",
+    "note_ja": "古風な「さようなら」"
+   }
+  ],
+  "origin_ja": "車のクラクションの音をまねたものとされる。",
+  "related_phrases": [
+   "cheerio",
+   "toodle-oo",
+   "ta-ta"
+  ]
+ },
+ {
+  "phrase": "train someone up",
+  "extra_examples": [
+   {
+    "en": "We need to train up more nurses.",
+    "ja": "看護師をもっと一人前に育てる必要がある。",
+    "ja_highlight": [
+     "一人前に育てる"
+    ]
+   },
+   {
+    "en": "It took six months to train him up.",
+    "ja": "彼を一人前に育てるのに半年かかった。",
+    "ja_highlight": [
+     "一人前に育てる"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスで多い言い方で、仕事ができるように人を一から教えること。",
+  "similar_ja": [
+   {
+    "phrase": "train",
+    "note_ja": "「訓練する」"
+   },
+   {
+    "phrase": "show someone the ropes",
+    "note_ja": "「〜にコツを教える」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "show someone the ropes"
+  ]
+ },
+ {
+  "phrase": "dab hand",
+  "extra_examples": [
+   {
+    "en": "She's a dab hand at baking.",
+    "ja": "彼女はお菓子作りの名人だ。",
+    "ja_highlight": [
+     "名人"
+    ]
+   },
+   {
+    "en": "My dad is a dab hand with a paintbrush.",
+    "ja": "父はペンキ塗りが得意だ。",
+    "ja_highlight": [
+     "得意"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方。be a dab hand at / with something の形で、何かがとても上手な人を言う。",
+  "similar_ja": [
+   {
+    "phrase": "a natural",
+    "note_ja": "「生まれつきうまい人」"
+   },
+   {
+    "phrase": "whizz",
+    "note_ja": "「達人」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "dead good at",
+   "dab hand at"
+  ]
+ },
+ {
+  "phrase": "different to",
+  "extra_examples": [
+   {
+    "en": "My new job is very different to my old one.",
+    "ja": "新しい仕事は前の仕事とずいぶん違う。",
+    "ja_highlight": [
+     "違う"
+    ]
+   },
+   {
+    "en": "Her accent is different to mine.",
+    "ja": "彼女のなまりは私のとは違う。",
+    "ja_highlight": [
+     "違う"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスでよく使う形。different from はどちらでも使い、アメリカでは different than も多い。",
+  "similar_ja": [
+   {
+    "phrase": "different from",
+    "note_ja": "英米どちらでも使う形"
+   },
+   {
+    "phrase": "different than",
+    "note_ja": "アメリカで多い形"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "doss",
+  "extra_examples": [
+   {
+    "en": "This course is a total doss.",
+    "ja": "この講座は完全に楽勝だ。",
+    "ja_highlight": [
+     "楽勝"
+    ]
+   },
+   {
+    "en": "We dossed around all afternoon.",
+    "ja": "午後はずっとだらだら過ごした。",
+    "ja_highlight": [
+     "だらだら過ごした"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言葉。名詞で「楽勝なもの」、動詞で「だらだら過ごす」。doss down は「（床などで）ごろ寝する」。",
+  "similar_ja": [
+   {
+    "phrase": "a breeze",
+    "note_ja": "「楽勝」"
+   },
+   {
+    "phrase": "a walk in the park",
+    "note_ja": "「簡単なこと」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "a piece of cake",
+   "doddle"
+  ]
+ },
+ {
+  "phrase": "old lag",
+  "extra_examples": [
+   {
+    "en": "The old lag showed the new prisoner how things worked.",
+    "ja": "前科者の男は新入りに刑務所のしきたりを教えた。",
+    "ja_highlight": [
+     "前科者"
+    ]
+   },
+   {
+    "en": "He's an old lag who has been in and out of prison.",
+    "ja": "彼は刑務所を出たり入ったりしている前科者だ。",
+    "ja_highlight": [
+     "前科者"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方で、何度も刑務所に入った人のこと。小説やドラマでよく出る。",
+  "similar_ja": [
+   {
+    "phrase": "ex-con",
+    "note_ja": "アメリカの「前科者」"
+   },
+   {
+    "phrase": "jailbird",
+    "note_ja": "「常習犯」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "soft option",
+  "extra_examples": [
+   {
+    "en": "Teaching is not a soft option.",
+    "ja": "教えることは楽な道じゃない。",
+    "ja_highlight": [
+     "楽な道"
+    ]
+   },
+   {
+    "en": "He took the soft option and said nothing.",
+    "ja": "彼は安易な選択をして何も言わなかった。",
+    "ja_highlight": [
+     "安易な選択"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスの言い方。手間や苦労が少ない選び方を、少し批判的に言うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "easy way out",
+    "note_ja": "「安易な逃げ道」"
+   },
+   {
+    "phrase": "cop-out",
+    "note_ja": "「逃げ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "take the easy way out"
+  ]
+ },
+ {
+  "phrase": "bleeding",
+  "extra_examples": [
+   {
+    "en": "Turn that bleeding music down!",
+    "ja": "そのいまいましい音楽を小さくしろ！",
+    "ja_highlight": [
+     "いまいましい"
+    ]
+   },
+   {
+    "en": "It's bleeding freezing out there.",
+    "ja": "外はひどく寒い。",
+    "ja_highlight": [
+     "ひどく"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた強調語。bloody より少しやわらかいが、ていねいな場では使わない。",
+  "similar_ja": [
+   {
+    "phrase": "bloody",
+    "note_ja": "イギリスの「いまいましい」"
+   },
+   {
+    "phrase": "flipping",
+    "note_ja": "やわらかい「いまいましい」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "bloody",
+   "flipping",
+   "blooming"
+  ]
+ },
+ {
+  "phrase": "chat someone up",
+  "extra_examples": [
+   {
+    "en": "He tried to chat me up at the bus stop.",
+    "ja": "彼はバス停で私をナンパしようとした。",
+    "ja_highlight": [
+     "ナンパしよう"
+    ]
+   },
+   {
+    "en": "Are you chatting up my sister?",
+    "ja": "私の妹を口説いてるの？",
+    "ja_highlight": [
+     "口説いてる"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方。好意を持った相手に話しかけて気を引こうとすること。chat-up line は「口説き文句」。",
+  "similar_ja": [
+   {
+    "phrase": "hit on someone",
+    "note_ja": "アメリカの「ナンパする」"
+   },
+   {
+    "phrase": "flirt with",
+    "note_ja": "「いちゃつく」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "get off with someone",
+   "fancy"
+  ]
+ },
+ {
+  "phrase": "fanciable",
+  "extra_examples": [
+   {
+    "en": "He's quite fanciable in that suit.",
+    "ja": "あのスーツを着た彼はなかなか魅力的だ。",
+    "ja_highlight": [
+     "魅力的"
+    ]
+   },
+   {
+    "en": "Who's the most fanciable actor?",
+    "ja": "一番モテそうな俳優は誰？",
+    "ja_highlight": [
+     "モテそうな"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言葉で、fancy（好きになる）から。恋愛的な魅力について使う。",
+  "similar_ja": [
+   {
+    "phrase": "attractive",
+    "note_ja": "「魅力的な」"
+   },
+   {
+    "phrase": "dishy",
+    "note_ja": "イギリスの古風な「いい男・いい女の」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "fit",
+   "dishy"
+  ]
+ },
+ {
+  "phrase": "for a bet",
+  "extra_examples": [
+   {
+    "en": "She ate a whole chilli for a bet.",
+    "ja": "彼女は賭けで唐辛子を丸ごと1本食べた。",
+    "ja_highlight": [
+     "賭けで"
+    ]
+   },
+   {
+    "en": "Did you really swim in the lake for a bet?",
+    "ja": "賭けに負けて本当に湖で泳いだの？",
+    "ja_highlight": [
+     "賭けに負けて"
+    ]
+   }
+  ],
+  "usage_note_ja": "ばかげたことを賭けのためにすること。do something for a dare（度胸試しで）と似た使い方。",
+  "similar_ja": [
+   {
+    "phrase": "on a dare",
+    "note_ja": "「度胸試しで」"
+   },
+   {
+    "phrase": "for a laugh",
+    "note_ja": "「面白半分で」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "for a laugh"
+  ]
+ },
+ {
+  "phrase": "gormless",
+  "extra_examples": [
+   {
+    "en": "He gave me a gormless look.",
+    "ja": "彼はぼーっとした顔で私を見た。",
+    "ja_highlight": [
+     "ぼーっとした"
+    ]
+   },
+   {
+    "en": "Don't be so gormless, read the sign!",
+    "ja": "そんなまぬけなことしないで、看板を読んで！",
+    "ja_highlight": [
+     "まぬけ"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言葉。頭の回りが鈍そう、気が利かなそうな様子を言う。",
+  "similar_ja": [
+   {
+    "phrase": "dopey",
+    "note_ja": "「ぼーっとした」"
+   },
+   {
+    "phrase": "clueless",
+    "note_ja": "「何も分かっていない」"
+   }
+  ],
+  "origin_ja": "古い方言 gaum（注意、理解）が無い、という意味から。",
+  "related_phrases": [
+   "dozy",
+   "dim",
+   "thick"
+  ]
+ },
+ {
+  "phrase": "pinny",
+  "extra_examples": [
+   {
+    "en": "Put your pinny on before you start painting.",
+    "ja": "絵の具を使う前にエプロンを着けなさい。",
+    "ja_highlight": [
+     "エプロン"
+    ]
+   },
+   {
+    "en": "Grandma always wore a flowery pinny.",
+    "ja": "祖母はいつも花柄のエプロンを着けていた。",
+    "ja_highlight": [
+     "エプロン"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言葉で pinafore の略。家庭的で、少し懐かしい響きがある。",
+  "similar_ja": [
+   {
+    "phrase": "apron",
+    "note_ja": "「エプロン」ふつうの言い方"
+   },
+   {
+    "phrase": "pinafore",
+    "note_ja": "「エプロン、ジャンパースカート」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "summat",
+  "extra_examples": [
+   {
+    "en": "There's summat wrong with the car.",
+    "ja": "車がどこか変だ。",
+    "ja_highlight": [
+     "どこか"
+    ]
+   },
+   {
+    "en": "I've got summat for you.",
+    "ja": "おまえに渡すものがある。",
+    "ja_highlight": [
+     "もの"
+    ]
+   }
+  ],
+  "usage_note_ja": "北イングランドの方言で something のこと。発音どおりに書いた形で、登場人物の話し方を表すのに使われる。",
+  "similar_ja": [
+   {
+    "phrase": "something",
+    "note_ja": "「何か」ふつうの言い方"
+   },
+   {
+    "phrase": "nowt",
+    "note_ja": "北イングランドの「何もない」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "owt",
+   "nowt"
+  ]
+ },
+ {
+  "phrase": "quieten",
+  "extra_examples": [
+   {
+    "en": "The baby finally quietened down.",
+    "ja": "赤ちゃんがやっと静かになった。",
+    "ja_highlight": [
+     "静かになった"
+    ]
+   },
+   {
+    "en": "She tried to quieten his fears.",
+    "ja": "彼女は彼の不安を落ち着かせようとした。",
+    "ja_highlight": [
+     "落ち着かせよう"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスで使う形。アメリカでは quiet を動詞として使うことが多い。quieten down の形もよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "quiet",
+    "note_ja": "アメリカで多い「静かにさせる」"
+   },
+   {
+    "phrase": "calm down",
+    "note_ja": "「落ち着かせる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "pipe down",
+   "settle down"
+  ]
+ },
+ {
+  "phrase": "go to ground",
+  "extra_examples": [
+   {
+    "en": "After the robbery, the gang went to ground.",
+    "ja": "強盗のあと、一味は姿をくらました。",
+    "ja_highlight": [
+     "姿をくらました"
+    ]
+   },
+   {
+    "en": "He goes to ground whenever he owes money.",
+    "ja": "彼は借金があるといつも身を隠す。",
+    "ja_highlight": [
+     "身を隠す"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスの言い方で、人目を避けて身を隠すこと。報道や犯罪の話でよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "lie low",
+    "note_ja": "「身をひそめる」"
+   },
+   {
+    "phrase": "go into hiding",
+    "note_ja": "「潜伏する」"
+   }
+  ],
+  "origin_ja": "狩りで追われたキツネが巣穴（ground）にもぐることから。",
+  "related_phrases": [
+   "lie low",
+   "make oneself scarce"
+  ]
+ },
+ {
+  "phrase": "i'm jiggered",
+  "extra_examples": [
+   {
+    "en": "Well, I'm jiggered, it's actually working!",
+    "ja": "いやあ驚いた、本当に動いてる！",
+    "ja_highlight": [
+     "驚いた"
+    ]
+   },
+   {
+    "en": "I'm jiggered if I know where he's gone.",
+    "ja": "彼がどこに行ったかなんて、さっぱりわからない。",
+    "ja_highlight": [
+     "さっぱりわからない"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスの古風な驚きの言葉。I'm jiggered if ... で「〜なんて知るものか」。北イングランドでは「くたくたに疲れた」の意味でも使う。",
+  "similar_ja": [
+   {
+    "phrase": "well, I never",
+    "note_ja": "イギリスの「まあ驚いた」"
+   },
+   {
+    "phrase": "I'm blowed",
+    "note_ja": "イギリスの古風な「驚いた」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "well i never",
+   "blow me",
+   "beats me"
+  ]
+ },
+ {
+  "phrase": "in one",
+  "extra_examples": [
+   {
+    "en": "Can you drink that pint in one?",
+    "ja": "そのビールを一気に飲める？",
+    "ja_highlight": [
+     "一気に"
+    ]
+   },
+   {
+    "en": "He finished the whole bottle of water in one.",
+    "ja": "彼は水を1本一気に飲み干した。",
+    "ja_highlight": [
+     "一気に"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方。主に飲み物を息継ぎせずに飲み干すことに使う。got it in one は「一発で当てた」。",
+  "similar_ja": [
+   {
+    "phrase": "in one go",
+    "note_ja": "「一回で」"
+   },
+   {
+    "phrase": "chug",
+    "note_ja": "アメリカの「一気飲みする」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "right in one"
+  ]
+ },
+ {
+  "phrase": "near enough",
+  "extra_examples": [
+   {
+    "en": "It's ten o'clock, near enough.",
+    "ja": "ほぼ10時だ。",
+    "ja_highlight": [
+     "ほぼ"
+    ]
+   },
+   {
+    "en": "We've near enough finished the painting.",
+    "ja": "ペンキ塗りはほとんど終わった。",
+    "ja_highlight": [
+     "ほとんど"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方。数や状態がほぼそのとおりであること。文の最後にも置ける。",
+  "similar_ja": [
+   {
+    "phrase": "more or less",
+    "note_ja": "「だいたい」"
+   },
+   {
+    "phrase": "pretty much",
+    "note_ja": "「ほとんど」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "more or less",
+   "give or take"
+  ]
+ },
+ {
+  "phrase": "see the back of someone",
+  "extra_examples": [
+   {
+    "en": "I'll be glad to see the back of this job.",
+    "ja": "この仕事が終わったらせいせいする。",
+    "ja_highlight": [
+     "せいせいする"
+    ]
+   },
+   {
+    "en": "The neighbours were happy to see the back of him.",
+    "ja": "近所の人たちは彼がいなくなってほっとした。",
+    "ja_highlight": [
+     "いなくなってほっとした"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスの言い方。嫌な人や物、つらい時期が去ってほっとする気持ちを表す。",
+  "similar_ja": [
+   {
+    "phrase": "good riddance",
+    "note_ja": "「やっかい払いだ」"
+   },
+   {
+    "phrase": "get shot of",
+    "note_ja": "イギリスの「厄介払いする」"
+   }
+  ],
+  "origin_ja": "去っていく人の背中（back）を見る、ということから。",
+  "related_phrases": [
+   "get shot of someone",
+   "good riddance"
+  ]
+ },
+ {
+  "phrase": "get off with someone",
+  "extra_examples": [
+   {
+    "en": "Did you get off with anyone at the party?",
+    "ja": "パーティーで誰かといい感じになった？",
+    "ja_highlight": [
+     "いい感じになった"
+    ]
+   },
+   {
+    "en": "He got off with her at the school disco.",
+    "ja": "彼は学校のダンスパーティーで彼女とキスした。",
+    "ja_highlight": [
+     "キスした"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方。会ったばかりの相手とキスしたり、いい仲になったりすること。",
+  "similar_ja": [
+   {
+    "phrase": "hook up with",
+    "note_ja": "アメリカの「〜といい仲になる」"
+   },
+   {
+    "phrase": "snog",
+    "note_ja": "イギリスの「キスする」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "snog",
+   "chat someone up"
+  ]
+ },
+ {
+  "phrase": "secateurs",
+  "extra_examples": [
+   {
+    "en": "Can you pass me the secateurs?",
+    "ja": "剪定ばさみを取ってくれる？",
+    "ja_highlight": [
+     "剪定ばさみ"
+    ]
+   },
+   {
+    "en": "He cut the roses with a pair of secateurs.",
+    "ja": "彼は剪定ばさみでバラを切った。",
+    "ja_highlight": [
+     "剪定ばさみ"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスの言い方で、庭の枝や花を切る小さなはさみ。a pair of secateurs と数える。アメリカでは pruning shears。",
+  "similar_ja": [
+   {
+    "phrase": "pruning shears",
+    "note_ja": "アメリカでの言い方"
+   },
+   {
+    "phrase": "garden shears",
+    "note_ja": "「刈り込みばさみ」"
+   }
+  ],
+  "origin_ja": "フランス語の sécateur から。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "aeroplane",
+  "extra_examples": [
+   {
+    "en": "The aeroplane landed safely in the storm.",
+    "ja": "飛行機は嵐の中無事に着陸した。",
+    "ja_highlight": [
+     "飛行機"
+    ]
+   },
+   {
+    "en": "My son wants to be an aeroplane pilot.",
+    "ja": "息子は飛行機のパイロットになりたがっている。",
+    "ja_highlight": [
+     "飛行機"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのつづり。アメリカでは airplane。ふだんの会話では英米とも plane と言うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "airplane",
+    "note_ja": "アメリカでの言い方"
+   },
+   {
+    "phrase": "plane",
+    "note_ja": "「飛行機」ふだんの言い方"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "two and a bit",
+  "extra_examples": [
+   {
+    "en": "I've been waiting two and a bit hours.",
+    "ja": "2時間ちょっと待っている。",
+    "ja_highlight": [
+     "2時間ちょっと"
+    ]
+   },
+   {
+    "en": "She's two and a bit, so she talks a lot now.",
+    "ja": "彼女は2歳ちょっとだから、もうよくしゃべる。",
+    "ja_highlight": [
+     "2歳ちょっと"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方で、数を「〜と少し」とざっくり言う。three and a bit なども同じ。",
+  "similar_ja": [
+   {
+    "phrase": "two-ish",
+    "note_ja": "「2くらい」"
+   },
+   {
+    "phrase": "just over two",
+    "note_ja": "「2を少し超える」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "near enough"
+  ]
+ },
+ {
+  "phrase": "whoops-a-daisy",
+  "extra_examples": [
+   {
+    "en": "Whoops-a-daisy, I nearly dropped the cups!",
+    "ja": "おっとっと、カップを落とすところだった！",
+    "ja_highlight": [
+     "おっとっと"
+    ]
+   },
+   {
+    "en": "Whoops-a-daisy, up you get!",
+    "ja": "おっとっと、はい起きて！",
+    "ja_highlight": [
+     "おっとっと"
+    ]
+   }
+  ],
+  "usage_note_ja": "かわいらしい言い方で、小さな子どもが転んだときや、ちょっとした失敗のときに使う。oops-a-daisy とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "whoops",
+    "note_ja": "「おっと」"
+   },
+   {
+    "phrase": "oops",
+    "note_ja": "「あっ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "oops-a-daisy",
+   "whoops"
+  ]
+ },
+ {
+  "phrase": "get round something",
+  "extra_examples": [
+   {
+    "en": "There's always a way to get round the rules.",
+    "ja": "規則をうまくかわす方法はいつもある。",
+    "ja_highlight": [
+     "うまくかわす"
+    ]
+   },
+   {
+    "en": "We got round the problem by working from home.",
+    "ja": "在宅勤務にして問題を切り抜けた。",
+    "ja_highlight": [
+     "切り抜けた"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスの言い方で、問題や規則を正面から解決せずに、うまく避けて通ること。アメリカでは get around。",
+  "similar_ja": [
+   {
+    "phrase": "get around",
+    "note_ja": "アメリカでの言い方"
+   },
+   {
+    "phrase": "work around",
+    "note_ja": "「回避する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "get around something"
+  ]
+ },
+ {
+  "phrase": "go off",
+  "extra_examples": [
+   {
+    "en": "Put the milk in the fridge or it'll go off.",
+    "ja": "牛乳を冷蔵庫に入れないと傷むよ。",
+    "ja_highlight": [
+     "傷む"
+    ]
+   },
+   {
+    "en": "This cheese has gone off.",
+    "ja": "このチーズ、悪くなってる。",
+    "ja_highlight": [
+     "悪くなってる"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスで多い言い方で、食べ物や飲み物が古くなってだめになること。アメリカでは go bad が多い。",
+  "similar_ja": [
+   {
+    "phrase": "go bad",
+    "note_ja": "アメリカで多い言い方"
+   },
+   {
+    "phrase": "spoil",
+    "note_ja": "「腐る」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "off"
+  ]
+ },
+ {
+  "phrase": "innit",
+  "extra_examples": [
+   {
+    "en": "It's a nice day, innit?",
+    "ja": "いい天気だよね？",
+    "ja_highlight": [
+     "よね"
+    ]
+   },
+   {
+    "en": "That's mad, innit.",
+    "ja": "それ、やばいよね。",
+    "ja_highlight": [
+     "よね"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスの若者や都市部でよく使う、とてもくだけた言い方。isn't it が縮まった形だが、主語や動詞に関係なく文の終わりに付けられる。",
+  "similar_ja": [
+   {
+    "phrase": "isn't it",
+    "note_ja": "「〜ですよね」"
+   },
+   {
+    "phrase": "right?",
+    "note_ja": "アメリカで多い「だよね？」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "you know"
+  ]
+ },
+ {
+  "phrase": "look sharp",
+  "extra_examples": [
+   {
+    "en": "Look sharp, the taxi's waiting.",
+    "ja": "急いで、タクシーが待ってるよ。",
+    "ja_highlight": [
+     "急いで"
+    ]
+   },
+   {
+    "en": "You'd better look sharp or you'll miss the train.",
+    "ja": "さっさとしないと電車に乗り遅れるよ。",
+    "ja_highlight": [
+     "さっさとしない"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスの少し古風な言い方で、急ぐよう命令口調で促す。「おしゃれに見える」の意味ではない。",
+  "similar_ja": [
+   {
+    "phrase": "hurry up",
+    "note_ja": "「急いで」"
+   },
+   {
+    "phrase": "get a move on",
+    "note_ja": "「さっさとして」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "get a move on",
+   "chop chop",
+   "sharpish"
+  ]
+ },
+ {
+  "phrase": "over the way",
+  "extra_examples": [
+   {
+    "en": "The new people over the way seem friendly.",
+    "ja": "通りの向こう側に越してきた人たちは感じがよさそうだ。",
+    "ja_highlight": [
+     "通りの向こう側"
+    ]
+   },
+   {
+    "en": "There's a pub over the way.",
+    "ja": "通りの向こう側にパブがある。",
+    "ja_highlight": [
+     "通りの向こう側"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスの少し古風な言い方で、道をはさんだ向かい側のこと。",
+  "similar_ja": [
+   {
+    "phrase": "across the road",
+    "note_ja": "イギリスの「道の向かいに」"
+   },
+   {
+    "phrase": "across the street",
+    "note_ja": "アメリカの「通りの向かいに」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "lurgy",
+  "extra_examples": [
+   {
+    "en": "I think I've got the lurgy.",
+    "ja": "変な風邪をひいたかも。",
+    "ja_highlight": [
+     "風邪"
+    ]
+   },
+   {
+    "en": "Stay away, I don't want your lurgy!",
+    "ja": "近寄らないで、病気をうつされたくない！",
+    "ja_highlight": [
+     "病気"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた、冗談っぽい言葉。正式な病名ではなく、ちょっとしたうつる病気をおどけて言う。the dreaded lurgy の形がよく使われる。",
+  "similar_ja": [
+   {
+    "phrase": "bug",
+    "note_ja": "「ちょっとした病気」"
+   },
+   {
+    "phrase": "cold",
+    "note_ja": "「風邪」"
+   }
+  ],
+  "origin_ja": "1950年代のイギリスのラジオ番組 The Goon Show の冗談から広まった。",
+  "related_phrases": [
+   "under the weather",
+   "bug"
+  ]
+ },
+ {
+  "phrase": "plaster",
+  "extra_examples": [
+   {
+    "en": "Put a plaster on that cut.",
+    "ja": "その切り傷にばんそうこうを貼って。",
+    "ja_highlight": [
+     "ばんそうこう"
+    ]
+   },
+   {
+    "en": "The plaster won't stick to my wet finger.",
+    "ja": "ぬれた指にばんそうこうがくっつかない。",
+    "ja_highlight": [
+     "ばんそうこう"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスでは plaster（sticking plaster）、アメリカでは商品名の Band-Aid が一般的。",
+  "similar_ja": [
+   {
+    "phrase": "Band-Aid",
+    "note_ja": "アメリカでの言い方"
+   },
+   {
+    "phrase": "bandage",
+    "note_ja": "「包帯」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "pot plant",
+  "extra_examples": [
+   {
+    "en": "I water my pot plants every Sunday.",
+    "ja": "毎週日曜に鉢植えに水をやる。",
+    "ja_highlight": [
+     "鉢植え"
+    ]
+   },
+   {
+    "en": "A pot plant would make a nice gift.",
+    "ja": "鉢植えの植物はいい贈り物になる。",
+    "ja_highlight": [
+     "鉢植えの植物"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスの言い方。アメリカでは potted plant や houseplant と言う。アメリカで pot plant と言うと大麻を連想されることがある。",
+  "similar_ja": [
+   {
+    "phrase": "potted plant",
+    "note_ja": "アメリカでの言い方"
+   },
+   {
+    "phrase": "houseplant",
+    "note_ja": "「室内用の観葉植物」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "brainwave",
+  "extra_examples": [
+   {
+    "en": "I've had a brainwave, let's go camping!",
+    "ja": "名案を思いついた、キャンプに行こう！",
+    "ja_highlight": [
+     "名案"
+    ]
+   },
+   {
+    "en": "Her brainwave saved the company money.",
+    "ja": "彼女のひらめきで会社はお金を節約できた。",
+    "ja_highlight": [
+     "ひらめき"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスの言い方で、急に思いついたいい考えのこと。have a brainwave の形が多い。アメリカでは brainstorm と言うことがある。",
+  "similar_ja": [
+   {
+    "phrase": "brainstorm",
+    "note_ja": "アメリカの「ひらめき」"
+   },
+   {
+    "phrase": "bright idea",
+    "note_ja": "「名案」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "get out of it",
+  "extra_examples": [
+   {
+    "en": "Get out of it, that's my seat!",
+    "ja": "よせよ、そこは私の席だぞ！",
+    "ja_highlight": [
+     "よせよ"
+    ]
+   },
+   {
+    "en": "\"You look ten years younger.\" \"Get out of it!\"",
+    "ja": "「10歳若く見えるよ」「よしてよ！」",
+    "ja_highlight": [
+     "よしてよ"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方。邪魔な人を追い払うときと、相手の言葉を「まさか、よしてよ」と信じないときに使う。",
+  "similar_ja": [
+   {
+    "phrase": "get lost",
+    "note_ja": "「消えて」"
+   },
+   {
+    "phrase": "get away",
+    "note_ja": "イギリスの「まさか」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "get away",
+   "leave it out",
+   "clear off"
+  ]
+ },
+ {
+  "phrase": "go funny",
+  "extra_examples": [
+   {
+    "en": "The TV has gone funny again.",
+    "ja": "テレビの調子がまたおかしくなった。",
+    "ja_highlight": [
+     "調子がまたおかしくなった"
+    ]
+   },
+   {
+    "en": "He went all funny when I mentioned his ex.",
+    "ja": "元カノの話をしたら、彼は急に様子がおかしくなった。",
+    "ja_highlight": [
+     "様子がおかしくなった"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方。機械の調子や人の態度・体調がいつもと違って変になること。",
+  "similar_ja": [
+   {
+    "phrase": "act up",
+    "note_ja": "「調子が悪くなる」"
+   },
+   {
+    "phrase": "play up",
+    "note_ja": "イギリスの「調子が悪い」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "play someone up",
+   "on the blink"
+  ]
+ },
+ {
+  "phrase": "open one's book at page",
+  "extra_examples": [
+   {
+    "en": "Open your books at page 12.",
+    "ja": "教科書の12ページを開いてください。",
+    "ja_highlight": [
+     "12ページを開いて"
+    ]
+   },
+   {
+    "en": "She opened her book at page 50 and started reading.",
+    "ja": "彼女は本の50ページを開いて読み始めた。",
+    "ja_highlight": [
+     "50ページを開いて"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスでは at page、アメリカでは to page と言うのがふつう。授業でよく聞く言い方。",
+  "similar_ja": [
+   {
+    "phrase": "open one's book to page",
+    "note_ja": "アメリカでの言い方"
+   },
+   {
+    "phrase": "turn to page",
+    "note_ja": "「〜ページを開く」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "tell someone to stuff it",
+  "extra_examples": [
+   {
+    "en": "When they offered me less money, I told them to stuff it.",
+    "ja": "報酬を減らすと言われたので、勝手にしろと突っぱねた。",
+    "ja_highlight": [
+     "勝手にしろと突っぱねた"
+    ]
+   },
+   {
+    "en": "If he complains again, tell him to stuff it.",
+    "ja": "彼がまた文句を言ったら、勝手にしろと言ってやれ。",
+    "ja_highlight": [
+     "勝手にしろ"
+    ]
+   }
+  ],
+  "usage_note_ja": "かなり乱暴なくだけた言い方。相手の申し出や要求をきっぱり拒むこと。",
+  "similar_ja": [
+   {
+    "phrase": "tell someone where to go",
+    "note_ja": "「〜を突っぱねる」"
+   },
+   {
+    "phrase": "tell someone to get lost",
+    "note_ja": "「〜に消えろと言う」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "get stuffed",
+   "sod off"
+  ]
+ },
+ {
+  "phrase": "dead",
+  "extra_examples": [
+   {
+    "en": "That film was dead funny.",
+    "ja": "あの映画はめちゃくちゃ面白かった。",
+    "ja_highlight": [
+     "めちゃくちゃ"
+    ]
+   },
+   {
+    "en": "I'm dead tired after work.",
+    "ja": "仕事のあとはすごく疲れている。",
+    "ja_highlight": [
+     "すごく"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた強調語で、形容詞の前に置く。dead good・dead easy・dead funny などと言う。",
+  "similar_ja": [
+   {
+    "phrase": "really",
+    "note_ja": "「とても」"
+   },
+   {
+    "phrase": "well",
+    "note_ja": "イギリスの「とても」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "well",
+   "proper",
+   "mega"
+  ]
+ },
+ {
+  "phrase": "no joy",
+  "extra_examples": [
+   {
+    "en": "I looked everywhere for my keys, but no joy.",
+    "ja": "鍵を探し回ったけど、だめだった。",
+    "ja_highlight": [
+     "だめだった"
+    ]
+   },
+   {
+    "en": "Any joy with the job applications?",
+    "ja": "仕事の応募、うまくいった？",
+    "ja_highlight": [
+     "うまくいった"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方。探し物や問い合わせがうまくいかなかったこと。疑問文の Any joy? は「うまくいった？」。",
+  "similar_ja": [
+   {
+    "phrase": "no luck",
+    "note_ja": "「だめだった」"
+   },
+   {
+    "phrase": "nothing doing",
+    "note_ja": "「だめだ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "no luck",
+   "nothing doing"
+  ]
+ },
+ {
+  "phrase": "that's never something",
+  "extra_examples": [
+   {
+    "en": "That's never your car! It's huge!",
+    "ja": "まさかそれ、あなたの車じゃないよね！でっかい！",
+    "ja_highlight": [
+     "まさか"
+    ]
+   },
+   {
+    "en": "That's never the time already?",
+    "ja": "まさかもうこんな時間じゃないよね？",
+    "ja_highlight": [
+     "まさか"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方。never が「まさか、信じられない」という驚きを表す。ふつうの否定の意味ではない。",
+  "similar_ja": [
+   {
+    "phrase": "surely that's not",
+    "note_ja": "「まさか〜じゃないよね」"
+   },
+   {
+    "phrase": "no way is that",
+    "note_ja": "「〜なんてありえない」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "get away",
+   "you're kidding"
+  ]
+ },
+ {
+  "phrase": "third time lucky",
+  "extra_examples": [
+   {
+    "en": "I failed twice, but third time lucky.",
+    "ja": "2回失敗したけど、三度目の正直だ。",
+    "ja_highlight": [
+     "三度目の正直"
+    ]
+   },
+   {
+    "en": "It was third time lucky for the team in the final.",
+    "ja": "チームは決勝で三度目の正直を果たした。",
+    "ja_highlight": [
+     "三度目の正直"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスの言い方で、2回失敗したあとの3回目に成功を願う・成功したとき使う。アメリカでは third time's the charm。",
+  "similar_ja": [
+   {
+    "phrase": "third time's the charm",
+    "note_ja": "アメリカでの言い方"
+   },
+   {
+    "phrase": "try, try again",
+    "note_ja": "「何度でも挑戦しろ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "be hard pushed to do something",
+  "extra_examples": [
+   {
+    "en": "You'd be hard pushed to find a better teacher.",
+    "ja": "これ以上いい先生を見つけるのは難しいよ。",
+    "ja_highlight": [
+     "難しい"
+    ]
+   },
+   {
+    "en": "I'm hard pushed to finish this by Friday.",
+    "ja": "金曜までにこれを終わらせるのは難しい。",
+    "ja_highlight": [
+     "難しい"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのくだけた言い方で、be hard put to と同じ意味。you'd be hard pushed to ... で「〜はまず無理」と強調する。",
+  "similar_ja": [
+   {
+    "phrase": "be hard put to",
+    "note_ja": "同じ意味の少しかしこまった言い方"
+   },
+   {
+    "phrase": "struggle to",
+    "note_ja": "「〜するのに苦労する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "be hard put to do something"
+  ]
+ },
+ {
+  "phrase": "what sort of time do you call this",
+  "extra_examples": [
+   {
+    "en": "What sort of time do you call this? You said you'd be home at ten!",
+    "ja": "今何時だと思ってるの？10時に帰るって言ったでしょ！",
+    "ja_highlight": [
+     "今何時だと思ってるの"
+    ]
+   },
+   {
+    "en": "What sort of time do you call this? The meeting started an hour ago.",
+    "ja": "今何時だと思ってるんだ？会議は1時間前に始まったぞ。",
+    "ja_highlight": [
+     "今何時だと思ってるんだ"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスの言い方で、遅れて来た人を親や上司が叱るときの決まり文句。what time do you call this? とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "where have you been",
+    "note_ja": "「どこに行ってたの」"
+   },
+   {
+    "phrase": "do you know what time it is",
+    "note_ja": "「今何時か分かってる？」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ }
+]
