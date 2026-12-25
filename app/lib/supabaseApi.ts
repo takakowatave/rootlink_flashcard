@@ -1,6 +1,8 @@
 import { supabase } from "./supabaseClient";
 import type { WordInfo } from "@/types/WordInfo";
 import type { SavedWordDictionary } from "@/types/Dictionary";
+import type { SpeakingInfo } from "@/types/Speaking";
+import { SPEAKING_KEY_PATTERN } from "./speaking";
 import { applyDeckOverridesToDictionary } from "./dictionaryRender";
 
 type SavedWordQueryRow = {
@@ -462,6 +464,7 @@ export const fetchRecentQuizWords = async (
     .from('quiz_results')
     .select('word, correct, answered_at')
     .eq('user_id', userId)
+    .not('word', 'like', SPEAKING_KEY_PATTERN)
     .order('answered_at', { ascending: false })
     .limit(500)
   const qr = ((qrRows ?? []) as { word: string; correct: boolean; answered_at: string }[])
@@ -525,6 +528,7 @@ export const fetchHardQuizWords = async (
     .from('quiz_results')
     .select('word, correct, answered_at')
     .eq('user_id', userId)
+    .not('word', 'like', SPEAKING_KEY_PATTERN)
     .order('answered_at', { ascending: false })
     .limit(5000)
   const qr = ((qrRows ?? []) as { word: string; correct: boolean; answered_at: string }[])
@@ -678,6 +682,9 @@ export type DeckWordEntry = {
   phrase_example_ja?: string | null
   phrase_example_ja_highlight?: string[] | null
   phrase_type?: string | null
+  // 瞬間英作文の行だけに入る
+  speaking?: SpeakingInfo | null
+  audio_url?: string | null
 }
 
 type DeckWordRow = {
@@ -895,3 +902,44 @@ export function calcStreak(dates: string[]): number {
   return streak
 }
 
+/* =========================================
+ 本人だけに見えるデッキ（decks.owner_user_id）
+========================================= */
+export type OwnedDeckData = {
+  deck: {
+    id: string
+    slug: string | null
+    name: string
+    label: string
+    description: string | null
+    is_premium: boolean
+  }
+  entries: DeckWordEntry[]
+}
+
+export const fetchOwnedDeck = async (slug: string, userId: string): Promise<OwnedDeckData | null> => {
+  const { data: deck, error } = await supabase
+    .from('decks')
+    .select('id, slug, name, label, description, is_premium')
+    .eq('slug', slug)
+    .eq('owner_user_id', userId)
+    .limit(1)
+    .maybeSingle()
+  if (error) throw error
+  if (!deck) return null
+
+  // Supabase は 1 回に 1,000 件までしか返さない
+  const PAGE_SIZE = 1000
+  const entries: DeckWordEntry[] = []
+  for (let from = 0; ; from += PAGE_SIZE) {
+    const { data, error: wordsError } = await supabase
+      .from('deck_words')
+      .select('word, position, meaning, example, example_translation, rank, pinned_sense_id, speaking, audio_url')
+      .eq('deck_id', deck.id)
+      .order('position')
+      .range(from, from + PAGE_SIZE - 1)
+    if (wordsError) throw wordsError
+    entries.push(...data.map(row => ({ ...row, dictionary: null })))
+    if (data.length < PAGE_SIZE) return { deck, entries }
+  }
+}

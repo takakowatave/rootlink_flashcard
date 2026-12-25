@@ -40,6 +40,7 @@ type Deck = {
   label: string
   word_count: number
   is_premium: boolean
+  owner_user_id: string | null
 }
 
 function getWeekDates(
@@ -518,7 +519,7 @@ export default function Dashboard() {
       const [savedData, quizData, decksData, dates, profileData] = await Promise.all([
         supabase.from('saved_words').select('id', { count: 'exact', head: true }).eq('user_id', user.id),
         supabase.from('quiz_results').select('word, correct, answered_at').eq('user_id', user.id).gte('answered_at', oneYearAgo).order('answered_at', { ascending: false }).limit(5000),
-        supabase.from('decks').select('id, slug, name, label, word_count, is_premium').order('label').order('name').limit(100),
+        supabase.from('decks').select('id, slug, name, label, word_count, is_premium, owner_user_id').order('label').order('name').limit(100),
         getActivityLog(user.id),
         supabase.from('profiles').select('acquisition_source').eq('id', user.id).maybeSingle(),
       ])
@@ -629,9 +630,11 @@ export default function Dashboard() {
         imageSrc: getDeckImage(d.label, shortName),
         wordCount: d.word_count,
         isPremium: d.is_premium && plan === 'free',
-        href: `/decks/${d.slug ?? d.id}`,
+        href: `${d.owner_user_id ? '/my-decks' : '/decks'}/${d.slug ?? d.id}`,
       }
     })
+  // 本人だけに見えるデッキ（瞬間英作文）。ほかの人には RLS で返ってこない
+  const ownDecks = decks.filter(d => d.owner_user_id)
   const historyItems = activeDeckItems.slice(0, 5)
   const examItems: DeckItem[] = LABEL_ORDER.flatMap(label =>
     sortDecksByDifficulty(decks.filter(d => d.label === label))
@@ -747,10 +750,20 @@ export default function Dashboard() {
               )}
             </section>
 
-            {/* 復習 (期間別4枚固定) */}
+            {/* 復習 (本人だけのデッキがあれば先頭、続けて期間別4枚固定) */}
             <section className="flex flex-col gap-3">
               <h2 className="text-xl font-bold text-gray-950">{d.reviewTitle}</h2>
               <div className="flex gap-2 overflow-x-auto pb-1 -mx-4 px-4">
+                {ownDecks.map((deck) => (
+                  <SharedDeckCard
+                    key={deck.id}
+                    title={deck.name}
+                    imageSrc={getDeckImage(deck.label, toShortName(deck.name, deck.label))}
+                    wordCount={deck.word_count}
+                    href={`/my-decks/${deck.slug ?? deck.id}`}
+                    className="shrink-0 w-[146px] sm:w-[180px]"
+                  />
+                ))}
                 {REVIEW_PERIODS.map((period) => (
                   <SharedDeckCard
                     key={period}

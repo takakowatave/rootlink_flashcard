@@ -37,6 +37,7 @@ const DECK_IMAGES: Record<string, string> = {
   'TOEFL-100': '/deck-covers/toefl-100.png',
   '英検-準1級': '/deck-covers/eiken-jun1.png',
   '英検-1級': '/deck-covers/eiken-1.png',
+  '英会話-瞬間英作文': '/dashboard/hard-words.png',
   '英会話-Cuppa English｜イギリス英語の会話表現': '/authors/cuppa-english.webp',
 }
 

@@ -6,6 +6,7 @@ import { HiX } from 'react-icons/hi'
 import { HiSpeakerWave } from 'react-icons/hi2'
 import Button from '@/components/Button'
 import EntryDetailModal from '@/components/EntryDetailModal'
+import SpeakingCardBody, { HighlightedSentence } from '@/components/SpeakingCardBody'
 import EtymologyBlock from '@/components/EtymologyBlock'
 import LearnedPartWords from '@/components/LearnedPartWords'
 import { colors } from '@/lib/colors'
@@ -14,9 +15,11 @@ import { buildPhraseSpanRegex, displayPhrase } from '@/lib/phraseDisplay'
 import { splitJaHighlight } from '@/lib/jaHighlight'
 import { fetchTtsAudioUrl, useTtsAudio } from '@/lib/useTtsAudio'
 import { getPosLabel } from '@/lib/pos'
+import { speakingDetailEntry } from '@/lib/speaking'
 import { WordDetailContext, type WordDetailEntry } from '@/lib/wordDetailStack'
 import type { SavedWordDictionary, SavedWordSense, SavedWordSenseGroup } from '@/types/Dictionary'
 import type { EtymologyData, LocalizedEtymologyJa } from '@/types/Etymology'
+import type { SpeakingInfo } from '@/types/Speaking'
 import { useDisplayLocale } from '@/lib/useDisplayLocale'
 import { messages } from '@/lib/i18n/messages'
 import Badge from '@/components/Badge'
@@ -41,6 +44,9 @@ export type QuizCard = {
   etymology?: string
   etymologyData?: EtymologyData | null
   localizedEtymologyJa?: LocalizedEtymologyJa | null
+  /** 瞬間英作文。exampleJa を見せて example を言わせる */
+  speaking?: SpeakingInfo
+  speakingAudioUrl?: string | null
 }
 
 export type QuizEntry = {
@@ -54,6 +60,12 @@ export type QuizEntry = {
   phrase_example_ja?: string | null
   phrase_example_ja_highlight?: string[] | null
   phrase_type?: string | null
+  // 瞬間英作文（deck_words の行がそのまま 1 文）
+  speaking?: SpeakingInfo | null
+  meaning?: string | null
+  example?: string | null
+  example_translation?: string | null
+  audio_url?: string | null
 }
 
 // ─── buildQuizCards ───────────────────────────────────────────────────────────
@@ -64,6 +76,21 @@ export function buildQuizCards(entries: QuizEntry[]): QuizCard[] {
 
   for (const item of entries) {
     if (!item.word) continue
+
+    // 瞬間英作文
+    if (item.speaking) {
+      if (!item.example || !item.example_translation) continue
+      cards.push({
+        word: item.word,
+        meaning: item.meaning ?? '',
+        meaningEn: '',
+        example: item.example,
+        exampleJa: item.example_translation,
+        speaking: item.speaking,
+        speakingAudioUrl: item.audio_url ?? null,
+      })
+      continue
+    }
 
     // フレーズ
     if (item.phrase_card_id) {
@@ -172,7 +199,7 @@ function Sparkles({ show }: { show: boolean }) {
 
 function CardView({
   card, onAnswer, current, total, mode, onModeChange, onQuit, autoPlayExampleAudio, autoPlayHeadwordAudio,
-  prefetchedHeadwordUrl, prefetchedExampleUrl, deckId,
+  prefetchedHeadwordUrl, prefetchedExampleUrl, deckId, onOpenDetail,
 }: {
   card: QuizCard
   onAnswer: (correct: boolean) => void
@@ -186,9 +213,12 @@ function CardView({
   prefetchedHeadwordUrl?: string | null
   prefetchedExampleUrl?: string | null
   deckId?: string | null
+  onOpenDetail: (entry: WordDetailEntry) => void
 }) {
   const [revealed, setRevealed] = useState(false)
   const isPhrase = !!card.phrase_card_id
+  const speaking = card.speaking
+  const speakingDetail = speaking ? speakingDetailEntry(speaking) : null
   const locale = useDisplayLocale()
   const t = messages[locale].quizSession
   const q = messages[locale].quiz
@@ -220,7 +250,8 @@ function CardView({
 
   // 例文モードで自動再生 ON のとき、カード切替のたびに例文音声を再生する。
   useEffect(() => {
-    if (!autoPlayExampleAudio) return
+    // 瞬間英作文は英文が答えなので、出題中には流さない
+    if (!autoPlayExampleAudio || speaking) return
     if (mode !== 'example') return
     if (!card.example) return
     example.play().catch(() => {})
@@ -230,7 +261,7 @@ function CardView({
 
   // 単語モードで自動再生 ON のとき、カード切替のたびに見出し語音声を再生する。
   useEffect(() => {
-    if (!autoPlayHeadwordAudio) return
+    if (!autoPlayHeadwordAudio || speaking) return
     if (mode !== 'word') return
     headword.play().catch(() => {})
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -325,59 +356,74 @@ function CardView({
               見えるように下部余白を広めに取る (解説ボタン h-10 + 回答ボタン lg + 境界 + safe-area)。
               PC は下部に静的配置なので最低限の余白のみ。 */}
           <div className="flex-1 min-h-0 overflow-y-auto p-5 pb-[calc(8rem+env(safe-area-inset-bottom))] md:pb-5">
-            <div className="inline-flex border border-divider rounded-[4px] overflow-hidden mb-4">
-              <button onClick={() => card.example && onModeChange('example')} disabled={!card.example}
-                className={`px-6 h-8 text-base font-bold transition-colors ${mode === 'example' ? 'bg-primary-light text-primary-hover' : !card.example ? 'bg-white text-gray-300 cursor-not-allowed' : 'bg-white text-dim'}`}>
-                {q.defaultModeExample}
-              </button>
-              <button onClick={() => onModeChange('word')}
-                className={`px-6 h-8 text-base transition-colors ${mode === 'word' ? 'bg-primary-light text-primary-hover font-bold' : 'bg-white text-dim font-normal'}`}>
-                {q.defaultModeWord}
-              </button>
-            </div>
-            {mode === 'example' && card.example ? renderExample() : (
-              <div>
-                {card.pos && (
-                  <Badge className="mb-2">
-                    {getPosLabel(card.pos, locale)}
-                  </Badge>
-                )}
-                <p className="text-4xl font-bold text-gray-800 tracking-wide">{isPhrase ? displayPhrase(card.word) : card.word}</p>
-                <div className="flex items-center gap-2 mt-2 h-5 text-gray-400">
-                  {card.ipa && <span className="text-base">/{card.ipa}/</span>}
-                  <button onClick={headword.play} disabled={headword.loading} className="p-1 hover:text-primary-dark transition-colors disabled:opacity-50">
-                    {headword.loading
-                      ? <svg className="size-4 animate-spin" fill="none" viewBox="0 0 24 24"><circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" /><path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z" /></svg>
-                      : <HiSpeakerWave className="size-5" />}
-                  </button>
-                </div>
+            {speaking ? (
+              <SpeakingCardBody
+                cardKey={card.word}
+                ja={card.exampleJa ?? ''}
+                en={card.example ?? ''}
+                meaning={card.meaning}
+                speaking={speaking}
+                audioUrl={card.speakingAudioUrl}
+                revealed={revealed}
+                autoPlay={autoPlayExampleAudio}
+              />
+            ) : (
+              <>
+              <div className="inline-flex border border-divider rounded-[4px] overflow-hidden mb-4">
+                <button onClick={() => card.example && onModeChange('example')} disabled={!card.example}
+                  className={`px-6 h-8 text-base font-bold transition-colors ${mode === 'example' ? 'bg-primary-light text-primary-hover' : !card.example ? 'bg-white text-gray-300 cursor-not-allowed' : 'bg-white text-dim'}`}>
+                  {q.defaultModeExample}
+                </button>
+                <button onClick={() => onModeChange('word')}
+                  className={`px-6 h-8 text-base transition-colors ${mode === 'word' ? 'bg-primary-light text-primary-hover font-bold' : 'bg-white text-dim font-normal'}`}>
+                  {q.defaultModeWord}
+                </button>
               </div>
-            )}
-            {revealed && mode === 'word' && (
-              <div className="mt-5 pt-4 border-t border-line">
-                {/* 既存の意味・例文 (従来の解説内容)。この順を保ったまま下に etymology を続ける */}
-                <p className="text-xl font-semibold text-gray-800">{card.meaning}</p>
-                {card.example && (
-                  <div className="mt-3 bg-gray-50 rounded-xl p-3 text-base">
-                    <p className="text-gray-700 leading-relaxed">{card.example}</p>
-                    {card.exampleJa && <p className="text-gray-400 mt-1.5 leading-relaxed">{card.exampleJa}</p>}
+              {mode === 'example' && card.example ? renderExample() : (
+                <div>
+                  {card.pos && (
+                    <Badge className="mb-2">
+                      {getPosLabel(card.pos, locale)}
+                    </Badge>
+                  )}
+                  <p className="text-4xl font-bold text-gray-800 tracking-wide">{isPhrase ? displayPhrase(card.word) : card.word}</p>
+                  <div className="flex items-center gap-2 mt-2 h-5 text-gray-400">
+                    {card.ipa && <span className="text-base">/{card.ipa}/</span>}
+                    <button onClick={headword.play} disabled={headword.loading} className="p-1 hover:text-primary-dark transition-colors disabled:opacity-50">
+                      {headword.loading
+                        ? <svg className="size-4 animate-spin" fill="none" viewBox="0 0 24 24"><circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" /><path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z" /></svg>
+                        : <HiSpeakerWave className="size-5" />}
+                    </button>
                   </div>
-                )}
-                {/* 1. 語源パーツ + 2. 語源の説明文 (どちらも EtymologyBlock) */}
-                <EtymologyBlock
-                  headword={card.word}
-                  etymologyData={card.etymologyData ?? null}
-                  localizedEtymologyJa={card.localizedEtymologyJa ?? null}
-                  etymology={card.etymology ?? ''}
-                  displayLocale="ja"
-                  withTutorialAttr={false}
-                />
-                {/* 3. 「過去に学習した同パーツを持つ単語」(該当なしなら自動で非表示) */}
-                <LearnedPartWords
-                  headword={card.word}
-                  etymologyData={card.etymologyData ?? null}
-                />
-              </div>
+                </div>
+              )}
+              {revealed && mode === 'word' && (
+                <div className="mt-5 pt-4 border-t border-line">
+                  {/* 既存の意味・例文 (従来の解説内容)。この順を保ったまま下に etymology を続ける */}
+                  <p className="text-xl font-semibold text-gray-800">{card.meaning}</p>
+                  {card.example && (
+                    <div className="mt-3 bg-gray-50 rounded-xl p-3 text-base">
+                      <p className="text-gray-700 leading-relaxed">{card.example}</p>
+                      {card.exampleJa && <p className="text-gray-400 mt-1.5 leading-relaxed">{card.exampleJa}</p>}
+                    </div>
+                  )}
+                  {/* 1. 語源パーツ + 2. 語源の説明文 (どちらも EtymologyBlock) */}
+                  <EtymologyBlock
+                    headword={card.word}
+                    etymologyData={card.etymologyData ?? null}
+                    localizedEtymologyJa={card.localizedEtymologyJa ?? null}
+                    etymology={card.etymology ?? ''}
+                    displayLocale="ja"
+                    withTutorialAttr={false}
+                  />
+                  {/* 3. 「過去に学習した同パーツを持つ単語」(該当なしなら自動で非表示) */}
+                  <LearnedPartWords
+                    headword={card.word}
+                    etymologyData={card.etymologyData ?? null}
+                  />
+                </div>
+              )}
+              </>
             )}
           </div>
         </div>
@@ -389,12 +435,17 @@ function CardView({
           {/* 解説を見る / 閉じる (Figma 2421:9702 準拠)
               bg-primary-subtle + text-primary + rounded-full + h-10、text-sm 中央寄せ。
               回答ボタンに「ベッタリ」付けるため mb-2 のみ。 */}
-          <button
-            onClick={() => setRevealed(r => !r)}
-            className="w-full h-10 rounded-full bg-primary-subtle text-primary text-sm font-medium px-6 mb-2 transition-colors active:scale-[0.98]"
-          >
-            {revealed ? t.hide : t.reveal}
-          </button>
+          {(!speaking || !revealed || speakingDetail) && (
+            <button
+              onClick={() => {
+                if (speakingDetail && revealed) onOpenDetail(speakingDetail)
+                else setRevealed(r => !r)
+              }}
+              className="w-full h-10 rounded-full bg-primary-subtle text-primary text-sm font-medium px-6 mb-2 transition-colors active:scale-[0.98]"
+            >
+              {speaking ? (revealed ? t.reveal : t.showAnswer) : (revealed ? t.hide : t.reveal)}
+            </button>
+          )}
           <div className="flex gap-3">
             <Button onClick={() => onAnswer(false)} variant="secondary" size="lg" className="flex-1">{t.notYet}</Button>
             <Button onClick={() => onAnswer(true)} variant="primary" size="lg" className="flex-1">{t.gotIt}</Button>
@@ -402,6 +453,26 @@ function CardView({
         </div>
       </div>
     </div>
+  )
+}
+
+function ResultRowContent({ card }: { card: QuizCard }) {
+  if (card.speaking) {
+    return (
+      <span className="flex-1 min-w-0">
+        <span className="block text-sm text-gray-500 leading-relaxed">{card.exampleJa}</span>
+        <span lang="en" className="block font-semibold text-gray-800 leading-relaxed">
+          <HighlightedSentence text={card.example ?? ''} highlight={card.speaking.en_highlight} />
+        </span>
+      </span>
+    )
+  }
+  return (
+    <>
+      <span className="font-semibold text-gray-800 w-36 truncate">{card.phrase_card_id ? displayPhrase(card.word) : card.word}</span>
+      <span className="text-gray-400 text-sm truncate flex-1">{card.meaning}</span>
+      <span className="text-gray-300 text-base leading-none">›</span>
+    </>
   )
 }
 
@@ -453,9 +524,7 @@ function ResultScreen({
             {wrongCards.map((card, i) => (
               <div key={`wrong-${card.word}-${i}`} onClick={() => openByWord(card.word)}
                 className="flex items-center gap-3 py-2.5 border-b border-line last:border-0 cursor-pointer hover:bg-primary-subtle -mx-1 px-1 rounded">
-                <span className="font-semibold text-gray-800 w-36 truncate">{card.phrase_card_id ? displayPhrase(card.word) : card.word}</span>
-                <span className="text-gray-400 text-sm truncate flex-1">{card.meaning}</span>
-                <span className="text-gray-300 text-base leading-none">›</span>
+                <ResultRowContent card={card} />
               </div>
             ))}
           </div>
@@ -466,9 +535,7 @@ function ResultScreen({
             {correctCards.map((card, i) => (
               <div key={`correct-${card.word}-${i}`} onClick={() => openByWord(card.word)}
                 className="flex items-center gap-3 py-2.5 border-b border-line last:border-0 cursor-pointer hover:bg-primary-subtle -mx-1 px-1 rounded">
-                <span className="font-semibold text-gray-800 w-36 truncate">{card.phrase_card_id ? displayPhrase(card.word) : card.word}</span>
-                <span className="text-gray-400 text-sm truncate flex-1">{card.meaning}</span>
-                <span className="text-gray-300 text-base leading-none">›</span>
+                <ResultRowContent card={card} />
               </div>
             ))}
           </div>
@@ -514,6 +581,8 @@ export default function QuizSession({
   // 見出し語は card.audioPath (Oxford 静的) があれば skip。例文は endpoint 呼び出しで生成/URL 取得する。
   useEffect(() => {
     cards.forEach((card) => {
+      // 瞬間英作文の音声は押したときにだけ作る（先読みすると 1 回ごとに生成費用がかかる）
+      if (card.speaking) return
       const isPhrase = !!card.phrase_card_id
       const key = `${card.word}::${card.senseId ?? ''}::${card.phrase_card_id ?? ''}`
       if (prefetchStartedRef.current.has(key)) return
@@ -565,6 +634,10 @@ export default function QuizSession({
   )
   const closeDetail = useCallback(() => setDetailEntry(null), [])
   const openEntry = useCallback((entry: QuizEntry) => {
+    if (entry.speaking) {
+      setDetailEntry(speakingDetailEntry(entry.speaking))
+      return
+    }
     setDetailEntry({
       word: entry.word,
       dictionary: entry.dictionary,
@@ -646,6 +719,7 @@ export default function QuizSession({
         prefetchedHeadwordUrl={currentPrefetched.headwordUrl}
         prefetchedExampleUrl={currentPrefetched.exampleUrl}
         deckId={deckId}
+        onOpenDetail={setDetailEntry}
       />
       {detailModal}
       {tutorialVisible && (

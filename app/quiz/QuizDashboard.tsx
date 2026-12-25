@@ -12,6 +12,7 @@ import { fetchRecentQuizWords, getUserPlan } from '@/lib/supabaseApi'
 import { useAuthReload } from '@/lib/useAuthReload'
 import { useDisplayLocale } from '@/lib/useDisplayLocale'
 import { messages } from '@/lib/i18n/messages'
+import { SPEAKING_KEY_PATTERN } from '@/lib/speaking'
 
 const QUIZ_DASHBOARD_TUTORIAL_KEY = 'rootlink_quiz_dashboard_tutorial_v1_seen'
 
@@ -142,6 +143,7 @@ export default function QuizDashboard({ onStart, onBack, initialMode = 'all' }: 
         .from('quiz_results')
         .select('word')
         .eq('user_id', userId)
+        .not('word', 'like', SPEAKING_KEY_PATTERN)
         .order('answered_at', { ascending: false })
         .limit(1000),
       fetchRecentQuizWords(userId, plan, 20),

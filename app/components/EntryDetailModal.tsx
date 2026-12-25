@@ -7,6 +7,7 @@ import PhrasePageClient from '@/components/PhrasePageClient'
 import WordPageClient from '@/components/WordPageClient'
 import { supabase } from '@/lib/supabaseClient'
 import type { WordDetailEntry } from '@/lib/wordDetailStack'
+import type { SavedWordDictionary } from '@/types/Dictionary'
 import { useDisplayLocale } from '@/lib/useDisplayLocale'
 import { messages } from '@/lib/i18n/messages'
 
@@ -74,6 +75,30 @@ export default function EntryDetailModal({
     return () => { cancelled = true }
   }, [phraseCardId])
 
+  // 単語の辞書データを持たずに開かれたとき（瞬間英作文）は、ここで取りに行く
+  const wordToLoad = !phraseCardId && !entry.dictionary ? entry.word : null
+  const [loadedWord, setLoadedWord] = useState<{ word: string; dictionary: SavedWordDictionary | null } | null>(null)
+
+  useEffect(() => {
+    if (!wordToLoad) return
+    let cancelled = false
+    supabase
+      .from('words')
+      .select('dictionary_cache!inner(payload)')
+      .eq('word', wordToLoad)
+      .limit(1)
+      .maybeSingle()
+      .then(({ data }) => {
+        if (cancelled) return
+        const cache = data?.dictionary_cache as { payload: SavedWordDictionary } | { payload: SavedWordDictionary }[] | undefined
+        const row = Array.isArray(cache) ? cache[0] : cache
+        setLoadedWord({ word: wordToLoad, dictionary: row?.payload ?? null })
+      })
+    return () => { cancelled = true }
+  }, [wordToLoad])
+
+  const wordLoading = wordToLoad !== null && loadedWord?.word !== wordToLoad
+
   return (
     <ModalShell
       open
@@ -95,10 +120,12 @@ export default function EntryDetailModal({
           ) : (
             <PhrasePageClient card={phraseCard} embedded />
           )
+        ) : wordLoading ? (
+          <div className="p-6 text-sm text-muted">{t.loading}</div>
         ) : (
           <WordPageClient
             word={entry.word}
-            dictionary={entry.dictionary}
+            dictionary={entry.dictionary ?? loadedWord?.dictionary ?? null}
             savedId={undefined}
             initialPinnedSenseId={entry.pinned_sense_id ?? null}
             noCard

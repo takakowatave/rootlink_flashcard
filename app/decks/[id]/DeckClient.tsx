@@ -44,7 +44,6 @@ type DeckInfo = {
 const INITIAL_VISIBLE = 30
 const LOAD_MORE_STEP = 30
 
-const chapterHref = (slugOrId: string, chapterNo: number) => `/decks/${slugOrId}/chapters/${chapterNo}`
 const chapterLabel = (n: number) => `Chapter ${String(n).padStart(2, '0')}`
 
 export default function DeckClient({
@@ -52,6 +51,7 @@ export default function DeckClient({
   initialEntries = [],
   chapter = null,
   totalWordsHint,
+  basePath = '/decks',
 }: {
   deck: DeckInfo
   initialEntries?: DeckWordEntry[]
@@ -63,6 +63,8 @@ export default function DeckClient({
    * デッキ画面 (chapter=null) では initialEntries.length が deck 全体なので不要。
    */
   totalWordsHint?: number
+  /** 章へのリンクの前半。本人だけのデッキは /my-decks */
+  basePath?: string
 }) {
   const router = useRouter()
   const [entries, setEntries] = useState<DeckWordEntry[]>(initialEntries)
@@ -117,6 +119,9 @@ export default function DeckClient({
     return () => window.removeEventListener(DISPLAY_LOCALE_EVENT_NAME, handler)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
+
+  // 瞬間英作文のデッキ。行の中身は単語ではなく文なので、単語向けの表示と読み込みを省く
+  const isSpeaking = initialEntries.some(e => e.speaking)
 
   const loadStatus = useCallback(async (data: DeckWordEntry[], userId: string) => {
     const words = data.map(e => e.word)
@@ -204,7 +209,7 @@ export default function DeckClient({
       // のフェッチをスキップして 1 リクエスト削る。
       const results = await Promise.all([
         data.length > 0 ? loadStatus(data, uid) : Promise.resolve(),
-        loadSavedWords(uid, data.map(e => e.word)),
+        loadSavedWords(uid, isSpeaking ? [] : data.map(e => e.word)),
         chapter == null ? loadLastPlayedChapter(uid, data) : Promise.resolve(),
         getUserPlan(),
         fetchQuizSettings(uid),
@@ -219,7 +224,7 @@ export default function DeckClient({
       setPlan('free')
     }
     setLoading(false)
-  }, [deck.id, chapter, initialEntries, loadStatus, loadSavedWords, loadLastPlayedChapter])
+  }, [deck.id, chapter, initialEntries, isSpeaking, loadStatus, loadSavedWords, loadLastPlayedChapter])
 
   useEffect(() => {
     toast.dismiss()
@@ -274,7 +279,7 @@ export default function DeckClient({
   // 中身で出題できるので対象に含める。
   const availableEntries = chapter == null
     ? scopedEntries
-    : scopedEntries.filter(e => !!e.dictionary || !!e.phrase_card_id)
+    : scopedEntries.filter(e => !!e.dictionary || !!e.phrase_card_id || !!e.speaking)
   const availableCount = availableEntries.length
 
   const hardWords = availableEntries.filter(e => (wrongCounts.get(e.word) ?? 0) >= 2)
@@ -336,7 +341,7 @@ export default function DeckClient({
     const shuffled = shuffleCards([...sourceEntries]).slice(0, Math.min(sourceEntries.length, take * 2))
     // フレーズエントリは phrase_cards から中身が入るので dictionary_cache を追加取得しない
     // (words 経由の解決も走らないので Oxford 経路には触れない)。
-    const missingWords = shuffled.filter(e => !e.dictionary && !e.phrase_card_id).map(e => e.word)
+    const missingWords = shuffled.filter(e => !e.dictionary && !e.phrase_card_id && !e.speaking).map(e => e.word)
     let enriched = shuffled
     if (missingWords.length > 0) {
       const fetched = await fetchWordDictionaries(missingWords)
@@ -369,7 +374,8 @@ export default function DeckClient({
     return Math.min(totalChapters, Math.max(1, target))
   }, [chapter, lastPlayedChapter, totalChapters])
 
-  const slugForUrl = deck.slug ?? deck.id
+  const deckHref = `${basePath}/${deck.slug ?? deck.id}`
+  const chapterHref = useCallback((n: number) => `${deckHref}/chapters/${n}`, [deckHref])
 
   const handleResumeChapter = useCallback(async () => {
     if (!isAuthed) {
@@ -380,8 +386,8 @@ export default function DeckClient({
     if (resumeChapter == null) return
     const locked = isChapterLocked(resumeChapter, deck.is_premium, totalChapters, plan)
     if (locked) { await openPaywall(); return }
-    router.push(chapterHref(slugForUrl, resumeChapter))
-  }, [isAuthed, resumeChapter, deck.is_premium, totalChapters, plan, openPaywall, router, slugForUrl])
+    router.push(chapterHref(resumeChapter))
+  }, [isAuthed, resumeChapter, deck.is_premium, totalChapters, plan, openPaywall, router, chapterHref])
 
   const handleChapterTap = useCallback(async (n: number) => {
     const locked = isChapterLocked(n, deck.is_premium, totalChapters, plan)
@@ -394,8 +400,8 @@ export default function DeckClient({
       await openPaywall()
       return
     }
-    router.push(chapterHref(slugForUrl, n))
-  }, [deck.is_premium, totalChapters, plan, isAuthed, openPaywall, router, slugForUrl])
+    router.push(chapterHref(n))
+  }, [deck.is_premium, totalChapters, plan, isAuthed, openPaywall, router, chapterHref])
 
   // 章一覧はデッキ画面 / 章画面 の両方で描く (Figma 2961:7396)。
   // 章画面でも他の章に飛べる導線を出したいので、entries には全 deck_words メタが入っている前提。
@@ -440,7 +446,7 @@ export default function DeckClient({
     ? [
         { label: ct.home, href: '/' },
         { label: dt.breadcrumbList, href: '/decks' },
-        { label: deck.name, href: `/decks/${slugForUrl}` },
+        { label: deck.name, href: deckHref },
         { label: chapterLabel(chapter) },
       ]
     : [
@@ -506,7 +512,8 @@ export default function DeckClient({
   //   - native では非表示、Web のみ (SEO のため章単位で HTML に含める)
   //   - SSR / 初期 client render は Web 扱い (isNative=false) なので Web と同じ HTML が
   //     出る。Capacitor 上では mount 後の useEffect で isNative=true に切り替わり畳む。
-  const showWordPreview = chapter != null && !isNative
+  //   - 瞬間英作文は答えが見えてしまうので出さない
+  const showWordPreview = chapter != null && !isNative && !isSpeaking
 
   return (
     <>
@@ -573,7 +580,7 @@ export default function DeckClient({
         onSecondaryStart={onSecondaryStart}
         settings={!isLocked && !loading ? {
           defaultMode: quizDefaultMode,
-          onDefaultModeChange: (v) => { setQuizDefaultMode(v); if (userId) saveQuizSettings(userId, { defaultMode: v }) },
+          onDefaultModeChange: isSpeaking ? undefined : (v) => { setQuizDefaultMode(v); if (userId) saveQuizSettings(userId, { defaultMode: v }) },
           questionCount: quizCount,
           onQuestionCountChange: (v) => { setQuizCount(v); if (userId) saveQuizSettings(userId, { questionCount: v }) },
           questionCountMax: Math.max(5, Math.min(100, scopeSource[quizScope].length)),
@@ -581,7 +588,7 @@ export default function DeckClient({
           autoPlayAudio: quizAutoAudio,
           onAutoPlayAudioChange: (v) => { setQuizAutoAudio(v); if (userId) saveQuizSettings(userId, { autoPlayAudio: v }) },
           autoPlayHeadword: quizAutoHeadword,
-          onAutoPlayHeadwordChange: (v) => { setQuizAutoHeadword(v); if (userId) saveQuizSettings(userId, { autoPlayHeadword: v }) },
+          onAutoPlayHeadwordChange: isSpeaking ? undefined : (v) => { setQuizAutoHeadword(v); if (userId) saveQuizSettings(userId, { autoPlayHeadword: v }) },
         } : undefined}
       />
 
@@ -589,7 +596,7 @@ export default function DeckClient({
 
       {/* ── SSR-only internal links for crawlers ──
           フレーズエントリ (phrase_card_id set) は /word/[word] に個別ページが無いので出さない。 */}
-      {chapter == null && entries.length > 0 && (
+      {chapter == null && !isSpeaking && entries.length > 0 && (
         <nav aria-hidden="true" className="sr-only">
           <ul>
             {entries.filter(e => !e.phrase_card_id).map((entry) => (

@@ -122,6 +122,7 @@ export type Messages = {
   deckDetail: {
     breadcrumbList: string
     noQuizWords: string
+    notFound: string
     continueLast: string
     startChapter1: string
     premiumStart: string
@@ -172,6 +173,11 @@ export type Messages = {
     wrong: (n: number) => string
     correct: (n: number) => string
     retry: (n: number) => string
+    speakingPrompt: string
+    showAnswer: string
+    showHint: string
+    listen: string
+    audioFailed: string
     howToTitle: string
     howToBody: string
     howToStart: string
@@ -375,6 +381,7 @@ const ja: Messages = {
   deckDetail: {
     breadcrumbList: '教材一覧',
     noQuizWords: 'クイズできる単語がありませんでした',
+    notFound: 'デッキが見つかりません',
     continueLast: '前回の続き',
     startChapter1: 'Chapter 01からはじめる',
     premiumStart: '🔒 プレミアム登録ではじめる',
@@ -425,6 +432,11 @@ const ja: Messages = {
     wrong: (n: number) => `わからなかった（${n}語）`,
     correct: (n: number) => `わかった（${n}語）`,
     retry: (n: number) => `${n}問を復習`,
+    speakingPrompt: '英語で言ってみよう',
+    showAnswer: '答えを見る',
+    showHint: 'ヒントを見る',
+    listen: '英文を聞く',
+    audioFailed: '音声を用意できませんでした。もう一度押してください。',
     howToTitle: '使い方',
     howToBody: '単語や例文を見て意味を思い出したら「覚えた」、思い出せなかったら「まだ」を押しましょう。間違えた単語だけ再挑戦することもできます。',
     howToStart: 'はじめる',
@@ -640,6 +652,7 @@ const en: Messages = {
   deckDetail: {
     breadcrumbList: 'Decks',
     noQuizWords: 'No words available to quiz',
+    notFound: 'Deck not found',
     continueLast: 'Continue where you left off',
     startChapter1: 'Start with Chapter 01',
     premiumStart: '🔒 Start with Premium',
@@ -690,6 +703,11 @@ const en: Messages = {
     wrong: (n: number) => `Missed (${n})`,
     correct: (n: number) => `Correct (${n})`,
     retry: (n: number) => `Review ${n}`,
+    speakingPrompt: 'Say it in English',
+    showAnswer: 'Show answer',
+    showHint: 'Show hint',
+    listen: 'Listen to the sentence',
+    audioFailed: 'Could not get the audio. Please try again.',
     howToTitle: 'How it works',
     howToBody: 'Look at the word or example and tap "Got it" if you remember the meaning, or "Not yet" if not. You can retry only the words you missed.',
     howToStart: 'Start',

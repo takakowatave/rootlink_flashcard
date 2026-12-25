@@ -40,10 +40,11 @@ type Props = {
    * 章一覧などをここに置くと、CTA spacer との異常な空白を回避できる。
    */
   afterSettings?: ReactNode
-  // 設定ブロック（任意）: 渡された時のみ表示
+  // 設定ブロック（任意）: 渡された時のみ表示。出題の出し方と見出し語の自動再生は、
+  // 変更ハンドラが無ければ行ごと出さない（瞬間英作文には当てはまらないため）
   settings?: {
     defaultMode: QuizDefaultMode
-    onDefaultModeChange: (m: QuizDefaultMode) => void
+    onDefaultModeChange?: (m: QuizDefaultMode) => void
     questionCount: number
     onQuestionCountChange: (n: number) => void
     questionCountMax: number
@@ -51,7 +52,7 @@ type Props = {
     autoPlayAudio: boolean
     onAutoPlayAudioChange: (v: boolean) => void
     autoPlayHeadword: boolean
-    onAutoPlayHeadwordChange: (v: boolean) => void
+    onAutoPlayHeadwordChange?: (v: boolean) => void
   }
 }
 
@@ -263,17 +264,19 @@ export default function QuizProgressPanel({
             }
           >
             <div className="py-2 lg:py-4">
-              <CardShell>
-                <SettingRow
-                  label={q.defaultModeLabel}
-                  control={
-                    <ModeSegmented
-                      value={settings.defaultMode}
-                      onChange={settings.onDefaultModeChange}
-                    />
-                  }
-                />
-              </CardShell>
+              {settings.onDefaultModeChange && (
+                <CardShell>
+                  <SettingRow
+                    label={q.defaultModeLabel}
+                    control={
+                      <ModeSegmented
+                        value={settings.defaultMode}
+                        onChange={settings.onDefaultModeChange}
+                      />
+                    }
+                  />
+                </CardShell>
+              )}
               <CardShell>
                 <SettingRow
                   label={q.questionCountLabel}
@@ -299,18 +302,20 @@ export default function QuizProgressPanel({
                   }
                 />
               </CardShell>
-              <CardShell>
-                <SettingRow
-                  label={q.autoPlayHeadwordLabel}
-                  control={
-                    <ToggleSwitch
-                      checked={settings.autoPlayHeadword}
-                      onChange={settings.onAutoPlayHeadwordChange}
-                      label={q.autoPlayHeadwordLabel}
-                    />
-                  }
-                />
-              </CardShell>
+              {settings.onAutoPlayHeadwordChange && (
+                <CardShell>
+                  <SettingRow
+                    label={q.autoPlayHeadwordLabel}
+                    control={
+                      <ToggleSwitch
+                        checked={settings.autoPlayHeadword}
+                        onChange={settings.onAutoPlayHeadwordChange}
+                        label={q.autoPlayHeadwordLabel}
+                      />
+                    }
+                  />
+                </CardShell>
+              )}
             </div>
           </ModalShell>
         </>

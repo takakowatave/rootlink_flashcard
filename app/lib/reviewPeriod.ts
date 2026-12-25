@@ -1,4 +1,5 @@
 import { supabase } from '@/lib/supabaseClient'
+import { SPEAKING_KEY_PATTERN } from '@/lib/speaking'
 
 export type ReviewPeriod = 'yesterday' | 'week' | 'month' | 'all'
 export const REVIEW_PERIODS: readonly ReviewPeriod[] = ['yesterday', 'week', 'month', 'all'] as const
@@ -40,6 +41,7 @@ export async function fetchReviewCandidates(
       .from('quiz_results')
       .select('word, correct, answered_at')
       .eq('user_id', userId)
+      .not('word', 'like', SPEAKING_KEY_PATTERN)
       .order('answered_at', { ascending: false })
       .limit(5000),
     supabase
