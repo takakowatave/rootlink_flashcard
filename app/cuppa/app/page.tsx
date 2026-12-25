@@ -48,8 +48,8 @@ const FEATURES_BG = { backgroundImage: 'linear-gradient(41deg, rgba(85,115,154,0
 const FEATURES: { src: string; w: number; h: number; title: string; body: string }[] = [
   {
     src: '/cuppa-app/feat-us.webp',
-    w: 828,
-    h: 541,
+    w: 900,
+    h: 616,
     title: '全表現に、アメリカ英語での言い方つき',
     body: '「イギリスではこう言うけど、アメリカならこう」。どの表現にも🇺🇸アメリカ英語での言い方と例文がついていて、違いを日本語で説明しています。',
   },
