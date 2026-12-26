@@ -23,11 +23,17 @@ const SUPABASE_HEADERS = {
   Authorization: `Bearer ${SUPABASE_ANON_KEY}`,
 }
 const DAY = 60 * 60 * 24
+const DECK_ROW_REVALIDATE = 60
 
 export const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i
 
 export const getDeck = cache(async (idOrSlug: string): Promise<DeckRow | null> => {
-  const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY)
+  // 期限を付けないと Next が結果を無期限に持ち続け、有料化や名前の変更がデプロイ後も反映されない
+  const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY, {
+    global: {
+      fetch: (input, init) => fetch(input, { ...init, next: { revalidate: DECK_ROW_REVALIDATE } }),
+    },
+  })
   const column = UUID_RE.test(idOrSlug) ? 'id' : 'slug'
   const { data } = await supabase
     .from('decks')
