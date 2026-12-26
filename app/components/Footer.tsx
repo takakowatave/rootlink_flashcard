@@ -3,6 +3,8 @@
 import Link from 'next/link'
 import { openExternalLink } from '@/lib/openExternal'
 import { useDisplayLocale } from '@/lib/useDisplayLocale'
+import { saveDisplayLocale } from '@/lib/displayLocale'
+import LanguageToggle from '@/components/LanguageToggle'
 
 const CONTACT_URL = 'https://tally.so/r/ODJoEY'
 
@@ -31,6 +33,9 @@ export default function Footer() {
         >
           {labels.contact}
         </button>
+      </div>
+      <div className="flex justify-center my-4">
+        <LanguageToggle value={locale} onChange={(next) => { saveDisplayLocale(next).catch(console.error) }} />
       </div>
       <p>© 2026 RootLink. All rights reserved.</p>
     </footer>

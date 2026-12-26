@@ -27,8 +27,7 @@ import { isNativeOrPreview } from "@/lib/isPreviewNative";
 import { openNativeManageSubscriptions, signOutRevenueCat } from "@/lib/revenuecat";
 import { decidePaywallVariant, type PaywallVariant } from "@/lib/paywall";
 import type { DisplayLocale } from "@/types/DisplayLocale";
-import { DISPLAY_LOCALE_STORAGE_KEY, DISPLAY_LOCALE_EVENT_NAME } from "@/types/DisplayLocale";
-import { detectDisplayLocale } from "@/lib/displayLocale";
+import { detectDisplayLocale, saveDisplayLocale } from "@/lib/displayLocale";
 import Toggle from "@/components/Toggle";
 import InfoBanner from "@/components/InfoBanner";
 import Button from "@/components/Button";
@@ -189,8 +188,8 @@ export default function EditProfileModal({
         tester: 'Tester',
         trialEnds: (d: string) => `Free trial ends ${d}`,
         nextRenewal: (d: string) => `Next renewal: ${d}`,
-        dictLanguage: 'Dictionary display language',
-        dictLanguageHelp: 'Switch between English-only and Japanese gloss modes.',
+        dictLanguage: 'App language',
+        dictLanguageHelp: 'Changes the menus, definitions and explanations.',
         notifications: 'Notifications',
         notifOffTitle: 'Notifications are off',
         notifOffBody: 'Enable notifications in your device settings to receive reminders.',
@@ -207,8 +206,8 @@ export default function EditProfileModal({
         tooLarge: 'File size must be 5MB or less',
         iconUpdated: 'Avatar updated',
         uploadFailed: 'Upload failed',
-        switchedLangJa: 'Switched to Japanese + English mode',
-        switchedLangEn: 'Switched to English-only mode',
+        switchedLangJa: '日本語に切り替えました',
+        switchedLangEn: 'Switched to English',
         emailChanged: 'Email address updated',
       }
     : {
@@ -230,8 +229,8 @@ export default function EditProfileModal({
         tester: 'テスター',
         trialEnds: (d: string) => `無料期間は ${d} まで`,
         nextRenewal: (d: string) => `次回更新日: ${d}`,
-        dictLanguage: '辞書の表示言語',
-        dictLanguageHelp: '英英モードと和英モードの切り替えができます。',
+        dictLanguage: 'アプリの言語',
+        dictLanguageHelp: 'メニュー、単語の意味、解説の言語が変わります。',
         notifications: '通知',
         notifOffTitle: '通知がオフになっています',
         notifOffBody: 'リマインダーを受け取るには、端末の設定で通知を許可してください。',
@@ -248,8 +247,8 @@ export default function EditProfileModal({
         tooLarge: 'ファイルサイズは 5MB 以下にしてください',
         iconUpdated: 'アイコンを更新しました',
         uploadFailed: 'アップロードに失敗しました',
-        switchedLangJa: '和英モードに切り替えました',
-        switchedLangEn: '英英モードに切り替えました',
+        switchedLangJa: '日本語に切り替えました',
+        switchedLangEn: 'Switched to English',
         emailChanged: 'メールアドレスを変更しました',
       };
   const [email, setEmail] = useState<string>("");
@@ -592,15 +591,7 @@ export default function EditProfileModal({
 
   const handleLocaleChange = (locale: DisplayLocale) => {
     setDisplayLocale(locale);
-    // 端末横断の最終保存先: profiles.display_locale。localStorage は後方互換の即時反映用キャッシュ。
-    // CLAUDE.md の「localStorage を端末横断ストレージとして扱うのは禁止」ルールに合わせる。
-    localStorage.setItem(DISPLAY_LOCALE_STORAGE_KEY, locale);
-    window.dispatchEvent(new Event(DISPLAY_LOCALE_EVENT_NAME));
-    supabase.auth.getUser().then(({ data }) => {
-      if (data.user) {
-        supabase.from("profiles").update({ display_locale: locale }).eq("id", data.user.id).then(() => {})
-      }
-    })
+    saveDisplayLocale(locale).catch((e) => console.error(e));
     toast.success(locale === "ja" ? L.switchedLangJa : L.switchedLangEn);
   };
 
@@ -786,6 +777,14 @@ export default function EditProfileModal({
             </SettingsSection>
             )}
 
+            {/* 言語はゲストも使うので、ログイン状態に関係なく出す。
+                読めない言語になっても戻せるよう、見出しは常に両方の言語で書く。 */}
+            <SettingsSection title="表示言語 / Language">
+              <SettingsRow label={L.dictLanguage} helperText={L.dictLanguageHelp}>
+                <LanguageToggle value={displayLocale} onChange={handleLocaleChange} />
+              </SettingsRow>
+            </SettingsSection>
+
             <SettingsSection title={L.settingsSection}>
               <SettingsRow
                 label={L.currentPlan}
@@ -825,15 +824,6 @@ export default function EditProfileModal({
                   </button>
                 )}
               </SettingsRow>
-
-              {!isAnonymous && (
-                <SettingsRow
-                  label={L.dictLanguage}
-                  helperText={L.dictLanguageHelp}
-                >
-                  <LanguageToggle value={displayLocale} onChange={handleLocaleChange} />
-                </SettingsRow>
-              )}
             </SettingsSection>
 
             {!isAnonymous && isNativeOrPreview(isNativePlatform()) && (
