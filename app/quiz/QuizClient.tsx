@@ -29,6 +29,7 @@ import {
 } from '@/lib/reviewPeriod'
 import { useDisplayLocale } from '@/lib/useDisplayLocale'
 import { messages } from '@/lib/i18n/messages'
+import { SPEAKING_KEY_PATTERN } from '@/lib/speaking'
 
 type QuizMode = QuizScope
 
@@ -196,6 +197,7 @@ export default function QuizClient({ initialPeriodProp = null }: QuizClientProps
       .from('quiz_results')
       .select('word')
       .eq('user_id', userId)
+      .not('word', 'like', SPEAKING_KEY_PATTERN)
       .order('answered_at', { ascending: false })
       .limit(1000)
     const historyWords = [

@@ -1,0 +1,10 @@
+/** 瞬間英作文の 1 文に付く情報（deck_words.speaking）。文そのものは example / example_translation */
+export type SpeakingInfo = {
+  phrase: string
+  /** 文の中で覚える表現にあたる部分（前から順） */
+  ja_highlight: string[]
+  en_highlight: string[]
+  /** RootLink の解説の引き先。表現か単語のどちらか。両方無ければ解説は出さない */
+  phrase_card_id: string | null
+  word: string | null
+}
