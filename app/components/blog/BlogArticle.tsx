@@ -110,7 +110,7 @@ export default function BlogArticle({
           </Link>
         </div>
       )}
-      <AppDownloadCta placement="blog" className="mt-10 overflow-hidden rounded-2xl" />
+      <AppDownloadCta placement="blog" className="mt-10" />
 
       {/* 前後ナビ */}
       {(prev || next) && (

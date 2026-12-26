@@ -1,7 +1,6 @@
 import Image from 'next/image'
-import CuppaCta from '@/components/CuppaCta'
-import StoreBadges from '@/components/StoreBadges'
 import Link from 'next/link'
+import { STORE_LINKS } from '@/lib/storeLinks'
 import type { Metadata } from 'next'
 import type { ReactNode } from 'react'
 
@@ -11,6 +10,8 @@ import type { ReactNode } from 'react'
 // 配色だけアプリと同じ水色（tailwind の cuppa.*）にしている。画像は public/cuppa-app/。
 // 出典となる作品名は出さない（ユーザー方針）。
 
+// 公開後に storeLinks.ts へ URL を入れるとバッジがリンクになる
+const { app_store: APP_STORE_URL, google_play: GOOGLE_PLAY_URL } = STORE_LINKS.cuppa
 const PRICE = '800円'
 
 export const metadata: Metadata = {
@@ -31,6 +32,14 @@ const GRID_BG_LIGHT = {
     linear-gradient(rgba(85,115,154,0.08) 1px, transparent 1px),
     linear-gradient(90deg, rgba(85,115,154,0.08) 1px, transparent 1px),
     linear-gradient(223deg, #e6eef7 5%, #f5f7fa 100%)
+  `,
+  backgroundSize: '32px 32px, 32px 32px, 100% 100%',
+}
+const GRID_BG_STRONG = {
+  backgroundImage: `
+    linear-gradient(rgba(20,40,70,0.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(20,40,70,0.12) 1px, transparent 1px),
+    linear-gradient(89deg, #3d5a7a 0%, #55739a 40%, #8099b5 100%)
   `,
   backgroundSize: '32px 32px, 32px 32px, 100% 100%',
 }
@@ -133,6 +142,28 @@ function PhoneShot({
   )
 }
 
+function StoreBadges({ className }: { className: string }) {
+  const badges = [
+    { src: '/lp/appstore.png', alt: 'Download on the App Store', href: APP_STORE_URL, size: 'h-[54px] w-[145px]' },
+    { src: '/lp/googleplay.png', alt: 'Get it on Google Play', href: GOOGLE_PLAY_URL, size: 'h-[54px] w-[180px]' },
+  ]
+  return (
+    <div className={className}>
+      {badges.map((b) =>
+        b.href ? (
+          <a key={b.alt} href={b.href} target="_blank" rel="noopener noreferrer" className={`relative block ${b.size}`}>
+            <Image src={b.src} alt={b.alt} fill className="object-contain" sizes="180px" />
+          </a>
+        ) : (
+          <span key={b.alt} aria-disabled="true" className={`relative block opacity-60 ${b.size}`}>
+            <Image src={b.src} alt={`${b.alt}（近日公開）`} fill className="object-contain" sizes="180px" />
+          </span>
+        ),
+      )}
+    </div>
+  )
+}
+
 export default function CuppaAppLandingPage() {
   return (
     <main>
@@ -163,7 +194,7 @@ export default function CuppaAppLandingPage() {
               <br />
               イラスト・音声・英作文クイズつき。
             </p>
-            <StoreBadges app="cuppa" placement="lp" className="flex flex-wrap items-center justify-center gap-3 md:justify-start" />
+            <StoreBadges className="flex flex-wrap items-center justify-center gap-3 md:justify-start" />
             <p className="mt-3 text-sm font-bold text-gray-700">
               {PRICE}・買い切り
             </p>
@@ -297,8 +328,20 @@ export default function CuppaAppLandingPage() {
         </div>
       </section>
 
-      {/* ── CTA（熟語ページと共通） ── */}
-      <CuppaCta placement="lp" />
+      {/* ── CTA（LPCta と同じ: 濃い背景、スマホ＋ストアバッジ） ── */}
+      <section className="flex w-full flex-col items-center overflow-hidden pt-[32px] md:pt-[60px]" style={GRID_BG_STRONG}>
+        <div className="flex w-full max-w-[800px] flex-col items-center gap-8 px-5 md:flex-row md:items-end md:gap-12 md:px-6 lg:px-0">
+          <div className="order-1 flex flex-col gap-3 text-center md:order-2 md:text-left">
+            <p className="text-[34px] font-bold leading-none text-white md:text-[44px]">アプリは近日公開</p>
+            <p className="text-[20px] font-bold leading-tight text-white md:text-[26px]">iPhone / Android・{PRICE}の買い切り</p>
+            <StoreBadges className="hidden flex-wrap items-center gap-4 pb-[80px] md:flex" />
+          </div>
+          <div className="order-2 h-[300px] w-[240px] overflow-hidden md:order-1 md:h-[360px] md:w-[270px]">
+            <PhoneShot className="w-full rounded-b-none" />
+          </div>
+        </div>
+        <StoreBadges className="flex items-center justify-center gap-2 pb-8 pt-6 md:hidden" />
+      </section>
 
       <nav className="flex flex-wrap justify-center gap-x-6 gap-y-2 bg-white py-6 text-sm text-cuppa-dark">
         <Link href="/cuppa" className="hover:underline">
