@@ -2,6 +2,7 @@ import { cache } from 'react'
 import { notFound } from 'next/navigation'
 import type { Metadata } from "next"
 import WordPageClient from '@/components/WordPageClient'
+import AppDownloadCta from '@/components/AppDownloadCta'
 import PhrasePageClient from '@/components/PhrasePageClient'
 import { getPostsReferencingWord, getRootPostsForParts } from '@/lib/blog'
 import { deckCardTitle, toShortName, sortDecksByDifficulty, getDeckImage } from '@/lib/deckDisplay'
@@ -511,7 +512,12 @@ export default async function Page({
         getLinkableComponentWords(phraseCard.phrase as string),
         getRelatedPhrases(phraseCard),
       ])
-      return <PhrasePageClient card={phraseCard} containingDecks={containingDecks} linkableComponentWords={linkableComponentWords} relatedPhrases={relatedPhrases ?? undefined} />
+      return (
+        <>
+          <PhrasePageClient card={phraseCard} containingDecks={containingDecks} linkableComponentWords={linkableComponentWords} relatedPhrases={relatedPhrases ?? undefined} />
+          <AppDownloadCta placement={phraseCard.locale === 'en-GB' ? 'phrase_british' : 'phrase'} />
+        </>
+      )
     }
   }
 
@@ -536,17 +542,20 @@ export default async function Page({
     // pin は WordPageClient が `useSearchParams()` で、locale は `detectDisplayLocale()` で
     // クライアント側で確定させる。
     return (
-      <WordPageClient
-        key={resolvedWord}
-        word={resolvedWord}
-        dictionary={data.dictionary}
-        relatedPosts={relatedPosts}
-        rootPosts={rootPosts}
-        initialExistingDerivatives={initialExistingDerivatives}
-        containingDecks={containingDecks}
-        initialEtymologyRelatedWords={etymologyTree.relatedWords}
-        etymologyLinkableWords={etymologyTree.linkable}
-      />
+      <>
+        <WordPageClient
+          key={resolvedWord}
+          word={resolvedWord}
+          dictionary={data.dictionary}
+          relatedPosts={relatedPosts}
+          rootPosts={rootPosts}
+          initialExistingDerivatives={initialExistingDerivatives}
+          containingDecks={containingDecks}
+          initialEtymologyRelatedWords={etymologyTree.relatedWords}
+          etymologyLinkableWords={etymologyTree.linkable}
+        />
+        <AppDownloadCta placement="word" />
+      </>
     )
   }
 
@@ -558,7 +567,12 @@ export default async function Page({
       getLinkableComponentWords(phraseCard.phrase as string),
       getRelatedPhrases(phraseCard),
     ])
-    return <PhrasePageClient card={phraseCard} containingDecks={containingDecks} linkableComponentWords={linkableComponentWords} relatedPhrases={relatedPhrases ?? undefined} />
+    return (
+      <>
+        <PhrasePageClient card={phraseCard} containingDecks={containingDecks} linkableComponentWords={linkableComponentWords} relatedPhrases={relatedPhrases ?? undefined} />
+        <AppDownloadCta placement={phraseCard.locale === 'en-GB' ? 'phrase_british' : 'phrase'} />
+      </>
+    )
   }
 
   // キャッシュに無い語は 404。ここで Oxford を叩きに行かない。
