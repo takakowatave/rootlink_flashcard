@@ -1,6 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
+  // 音声の切れ目を測るデコーダ。Node の worker を動的に読むので、まとめずそのまま使う
+  experimental: { serverComponentsExternalPackages: ['mpg123-decoder'] },
   async redirects() {
     return [
       // 語根記事の旧 slug (eiken1-root-{語根}) → /blog/{語根}
