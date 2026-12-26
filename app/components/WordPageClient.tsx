@@ -8,6 +8,7 @@ import Link from 'next/link'
 import toast from 'react-hot-toast'
 import EntryCard from '@/components/EntryCard'
 import DeckScrollStrip from '@/components/DeckScrollStrip'
+import AppDownloadCta from '@/components/AppDownloadCta'
 import ReportContentLink from '@/components/ReportContentLink'
 import UpgradeModal from '@/components/UpgradeModal'
 import NativePaywall from '@/components/NativePaywall'
@@ -1286,6 +1287,12 @@ const grammarTags = useMemo<GrammarTagsBySense>(() => {
         置いておく (誤りに気づいたユーザーがすぐ動けるように)。 */}
     {!noCard && dictionary && (
       <ReportContentLink kind="word" content={word} />
+    )}
+
+    {!noCard && dictionary && (
+      <section className="w-full mx-auto max-w-[600px] px-4 mt-4">
+        <AppDownloadCta placement="word" />
+      </section>
     )}
 
     {/* 収録デッキカルーセル (単語カード直下)。該当なしなら何も出さない

@@ -10,7 +10,7 @@ export const STORE_LINKS: Record<AppKey, Record<StoreKey, string>> = {
     app_store: 'https://apps.apple.com/app/rootlink/id6809248684',
     google_play: 'https://play.google.com/store/apps/details?id=com.rootlink.app',
   },
-  // ストア公開後に URL を入れると、イギリス英語の熟語ページの案内が Cuppa に入れ替わる
+  // ストア公開後に URL を入れると、イギリス英語の熟語ページの案内が Cuppa だけになる
   cuppa: { app_store: '', google_play: '' },
 }
 
