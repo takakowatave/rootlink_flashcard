@@ -8,6 +8,7 @@ import { deckCardTitle, toShortName, sortDecksByDifficulty, getDeckImage } from 
 import type { RewrittenPayload } from '@/types/Dictionary'
 import { stripPhraseParens } from '@/lib/phraseDisplay'
 import { phrasePath } from '@/lib/phrasePath'
+import PHRASE_COMMONNESS from '@/lib/phraseCommonness.json'
 
 const SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL!
 const SUPABASE_ANON_KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
@@ -360,6 +361,45 @@ const getRelatedPhrases = cache(async (card: { phrase: string; related_phrases?:
   }
 })
 
+// 単語ページの「〇〇を使った表現」。その単語を語として含む公開中の熟語を最大12件、よく使う順に出す。
+// ありふれた語・機能語（the / get / about など）の単語ページには出さない。
+const PHRASE_LINK_STOP = new Set([
+  'a', 'an', 'the', "one's", 'someone', 'something', "someone's", 'sb', 'sth', 'to', 'of', 'in', 'on', 'for', 'and', 'be', 'it',
+  'oneself', 'with', 'at', 'up', 'out', 'off', 'is', 'you', 'i', 'do', 'get', 'have', 'make', 'go', 'take',
+  'about', 'all', 'as', 'by', 'doing', 'from', 'if', 'into', 'no', 'not', 'over', 'that', 'through',
+])
+const PHRASE_SLOT = new Set(['someone', 'something', "one's", "someone's", 'oneself', 'sb', 'sth'])
+// 小さいほど先。よく使う度（app/lib/phraseCommonness.json、1〜5、無ければ3）を最優先にし、
+// 同点なら 古い言い方は後ろ → 英米共通が先 → その単語で始まる熟語が先 → slot を除いた語数が少ないほど先。
+function phraseOrder(r: { phrase: string; era: string | null; locale: string | null }, head: string): number {
+  const score = (PHRASE_COMMONNESS as Record<string, number>)[r.phrase] ?? 3
+  const old = r.era === 'dated' || r.era === 'old_fashioned' ? 100 : 0
+  const regional = r.locale ? 10 : 0
+  const notFirst = r.phrase.toLowerCase().startsWith(`${head} `) ? 0 : 5
+  const words = r.phrase.toLowerCase().split(/\s+/).filter((t) => !PHRASE_SLOT.has(t)).length
+  return (5 - score) * 1000 + old + regional + notFirst + words
+}
+const getPhrasesUsingWord = cache(async (word: string): Promise<Array<{ phrase: string; href: string }>> => {
+  const w = word.toLowerCase().trim()
+  if (!w || w.length > 40 || PHRASE_LINK_STOP.has(w) || !/^[a-z'-]+$/.test(w)) return []
+  try {
+    const or = `(phrase.ilike.${w} *,phrase.ilike.* ${w},phrase.ilike.* ${w} *)`
+    const res = await fetch(
+      `${SUPABASE_URL}/rest/v1/phrase_cards?select=phrase,era,locale&or=${encodeURIComponent(or)}&skip_reason=is.null&meaning_ja=not.is.null&limit=200`,
+      { headers: { apikey: SUPABASE_ANON_KEY, Authorization: `Bearer ${SUPABASE_ANON_KEY}` }, next: { revalidate: 86400 } },
+    )
+    if (!res.ok) return []
+    const rows = (await res.json()) as Array<{ phrase: string; era: string | null; locale: string | null }>
+    return rows
+      .filter((r) => r.phrase && !r.phrase.includes('/') && r.phrase.toLowerCase().split(/\s+/).includes(w))
+      .sort((a, b) => phraseOrder(a, w) - phraseOrder(b, w) || a.phrase.localeCompare(b.phrase))
+      .slice(0, 12)
+      .map((r) => ({ phrase: stripPhraseParens(r.phrase), href: phrasePath(r.phrase) }))
+  } catch {
+    return []
+  }
+})
+
 const resolvePhrase = cache(async (raw: string) => {
   try {
     const res = await fetch(
@@ -522,12 +562,13 @@ export default async function Page({
     const etymologyStructure = data.dictionary.etymologyData?.structure
     const etymologyPartTexts =
       etymologyStructure && etymologyStructure.type === 'parts' ? etymologyStructure.parts.map((p) => p.text) : []
-    const [referencingPosts, initialExistingDerivatives, containingDecks, etymologyTree, rootPosts] = await Promise.all([
+    const [referencingPosts, initialExistingDerivatives, containingDecks, etymologyTree, rootPosts, phrasesUsingWord] = await Promise.all([
       getPostsReferencingWord(resolvedWord),
       filterExistingWords(rawDerivatives),
       getDecksContainingWord(resolvedWord),
       getEtymologyTreeWords(resolvedWord, data.dictionary),
       getRootPostsForParts(etymologyPartTexts),
+      getPhrasesUsingWord(resolvedWord),
     ])
     // 語根まとめ記事はカードで別に出すので、テキストリンクの記事一覧からは外す
     const rootPostSlugs = new Set(rootPosts.map((p) => p.slug))
@@ -546,6 +587,7 @@ export default async function Page({
         containingDecks={containingDecks}
         initialEtymologyRelatedWords={etymologyTree.relatedWords}
         etymologyLinkableWords={etymologyTree.linkable}
+        phrasesUsingWord={phrasesUsingWord}
       />
     )
   }
