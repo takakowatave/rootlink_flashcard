@@ -94,6 +94,8 @@ export default function PaywallContent({
       .select("name, label, word_count, is_premium")
       .eq("is_premium", true)
       .eq("is_official", true)
+      // 場面別の 12 デッキをまとめたもので中身が同じなので、本数と語数に二重に入れない
+      .neq("slug", "cuppa-british-english")
       .order("label")
       .order("name")
       .limit(100)

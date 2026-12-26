@@ -9,18 +9,20 @@ export const DECKS_PAGE_LABEL_ORDER = [CONVERSATION_LABEL, ...LABEL_ORDER, '英�
 
 // 会話表現デッキの並び順と表紙。けんか系の場面は目立たせないよう後ろに置く
 const CONVERSATION_SCENES: { title: string; image: string }[] = [
-  { title: 'あいさつ', image: 'greeting' },
-  { title: 'ほめる', image: 'praise' },
-  { title: 'お願い', image: 'request' },
-  { title: '旅行', image: 'travel' },
-  { title: '食事', image: 'food' },
-  { title: '買い物', image: 'shopping' },
-  { title: '仕事', image: 'work' },
-  { title: '家・家族', image: 'home' },
-  { title: 'びっくり', image: 'surprise' },
-  { title: 'ようす', image: 'description' },
-  { title: 'ツッコミ', image: 'retort' },
-  { title: 'もめごと', image: 'argument' },
+  { title: 'あいさつ', image: '/deck-covers/conversation/greeting.jpg' },
+  { title: 'ほめる', image: '/deck-covers/conversation/praise.jpg' },
+  { title: 'お願い', image: '/deck-covers/conversation/request.jpg' },
+  { title: '旅行', image: '/deck-covers/conversation/travel.jpg' },
+  { title: '食事', image: '/deck-covers/conversation/food.jpg' },
+  { title: '買い物', image: '/deck-covers/conversation/shopping.jpg' },
+  { title: '仕事', image: '/deck-covers/conversation/work.jpg' },
+  { title: '家・家族', image: '/deck-covers/conversation/home.jpg' },
+  { title: 'びっくり', image: '/deck-covers/conversation/surprise.jpg' },
+  { title: 'ようす', image: '/deck-covers/conversation/description.jpg' },
+  { title: 'ツッコミ', image: '/deck-covers/conversation/retort.jpg' },
+  { title: 'もめごと', image: '/deck-covers/conversation/argument.jpg' },
+  // 12 の場面を全部まとめたデッキ
+  { title: 'Cuppa English', image: '/authors/cuppa-english.webp' },
 ]
 
 // シリーズ系 (会話表現・英会話) はデッキ名が長く「ラベル+級」の形でもないので、表示を分ける
@@ -57,7 +59,6 @@ const DECK_IMAGES: Record<string, string> = {
   '英検-準1級': '/deck-covers/eiken-jun1.png',
   '英検-1級': '/deck-covers/eiken-1.png',
   '英会話-瞬間英作文': '/dashboard/hard-words.png',
-  '英会話-Cuppa English｜イギリス英語の会話表現': '/authors/cuppa-english.webp',
 }
 
 export function toShortName(name: string, label: string) {
@@ -67,8 +68,7 @@ export function toShortName(name: string, label: string) {
 export function getDeckImage(label: string, shortName: string): string | undefined {
   if (label === CONVERSATION_LABEL) {
     const { title } = deckCardTitle(shortName, label)
-    const scene = CONVERSATION_SCENES.find((s) => s.title === title)
-    return scene && `/deck-covers/conversation/${scene.image}.jpg`
+    return CONVERSATION_SCENES.find((s) => s.title === title)?.image
   }
   return DECK_IMAGES[`${label}-${shortName}`]
 }
