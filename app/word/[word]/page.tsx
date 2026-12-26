@@ -8,6 +8,7 @@ import { deckCardTitle, toShortName, sortDecksByDifficulty, getDeckImage } from 
 import type { RewrittenPayload } from '@/types/Dictionary'
 import { stripPhraseParens } from '@/lib/phraseDisplay'
 import { phrasePath } from '@/lib/phrasePath'
+import { phraseIllustrationSrc } from '@/lib/phraseIllustration'
 import PHRASE_COMMONNESS from '@/lib/phraseCommonness.json'
 
 const SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL!
@@ -551,7 +552,7 @@ export default async function Page({
         getLinkableComponentWords(phraseCard.phrase as string),
         getRelatedPhrases(phraseCard),
       ])
-      return <PhrasePageClient card={phraseCard} containingDecks={containingDecks} linkableComponentWords={linkableComponentWords} relatedPhrases={relatedPhrases ?? undefined} />
+      return <PhrasePageClient card={phraseCard} illustrationSrc={phraseIllustrationSrc(phraseCard.id)} containingDecks={containingDecks} linkableComponentWords={linkableComponentWords} relatedPhrases={relatedPhrases ?? undefined} />
     }
   }
 
@@ -600,7 +601,7 @@ export default async function Page({
       getLinkableComponentWords(phraseCard.phrase as string),
       getRelatedPhrases(phraseCard),
     ])
-    return <PhrasePageClient card={phraseCard} containingDecks={containingDecks} linkableComponentWords={linkableComponentWords} relatedPhrases={relatedPhrases ?? undefined} />
+    return <PhrasePageClient card={phraseCard} illustrationSrc={phraseIllustrationSrc(phraseCard.id)} containingDecks={containingDecks} linkableComponentWords={linkableComponentWords} relatedPhrases={relatedPhrases ?? undefined} />
   }
 
   // キャッシュに無い語は 404。ここで Oxford を叩きに行かない。
