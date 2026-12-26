@@ -19,7 +19,7 @@ import { useAuthReload } from '@/lib/useAuthReload'
 import Badge from '@/components/Badge'
 import WordTopBar from '@/components/WordTopBar'
 import PhraseDetailSections, { type PhraseExtraExample, type PhraseSimilar, type RelatedPhraseLink } from '@/components/PhraseDetailSections'
-import FeaturedDeckCard from '@/components/FeaturedDeckCard'
+import AppDownloadCta from '@/components/AppDownloadCta'
 
 type PhraseSense = {
   sense_id: string
@@ -332,16 +332,9 @@ export default function PhrasePageClient({ card, containingDecks, linkableCompon
       </CardShell>
       <ReportContentLink kind="phrase" content={card.phrase} />
 
-      {/* イギリス英語の表現だけ Cuppa English アプリへ案内する */}
-      {showDetailSections && isBritish && (
+      {!embedded && (
         <section className="w-full mx-auto max-w-[600px] px-4 mt-4">
-          <FeaturedDeckCard
-            title="アプリ Cuppa English"
-            description="この表現をイラスト・音声・英作文クイズで覚える"
-            imageSrc="/cuppa-app/icon.png"
-            href="/cuppa/app"
-            ctaLabel="アプリを見る"
-          />
+          <AppDownloadCta placement={isBritish ? 'phrase_british' : 'phrase'} />
         </section>
       )}
 

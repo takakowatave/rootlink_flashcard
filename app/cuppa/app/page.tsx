@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import { STORE_LINKS } from '@/lib/storeLinks'
 import type { Metadata } from 'next'
 import type { ReactNode } from 'react'
 
@@ -9,9 +10,8 @@ import type { ReactNode } from 'react'
 // 配色だけアプリと同じ水色（tailwind の cuppa.*）にしている。画像は public/cuppa-app/。
 // 出典となる作品名は出さない（ユーザー方針）。
 
-// ストア公開前なので空。公開後に URL を入れるとバッジがリンクになる
-const APP_STORE_URL = ''
-const GOOGLE_PLAY_URL = ''
+// 公開後に storeLinks.ts へ URL を入れるとバッジがリンクになる
+const { app_store: APP_STORE_URL, google_play: GOOGLE_PLAY_URL } = STORE_LINKS.cuppa
 const PRICE = '800円'
 
 export const metadata: Metadata = {

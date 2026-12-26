@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react'
 import Link from 'next/link'
 import { buttonClassName } from '@/components/buttonStyles'
 
@@ -5,10 +6,15 @@ type Props = {
   title: string
   description: string
   imageSrc: string
-  href: string
+  /** 背景が白い画像に枠を付けるときなど */
+  imageClassName?: string
+  /** ボタンのリンク先。action を渡すときは不要 */
+  href?: string
   /** 「6表現」などの件数表示。未指定なら出さない */
   countLabel?: string
   ctaLabel?: string
+  /** ボタンの代わりに出すもの（ストアボタンなど） */
+  action?: ReactNode
   className?: string
 }
 
@@ -17,9 +23,11 @@ export default function FeaturedDeckCard({
   title,
   description,
   imageSrc,
+  imageClassName = '',
   href,
   countLabel,
   ctaLabel = 'デッキを見る',
+  action,
   className,
 }: Props) {
   return (
@@ -31,7 +39,7 @@ export default function FeaturedDeckCard({
           alt=""
           width={72}
           height={72}
-          className="size-[72px] shrink-0 rounded-xl object-cover"
+          className={`size-[72px] shrink-0 rounded-xl object-cover ${imageClassName}`}
         />
         <div className="min-w-0">
           <p className="text-base font-bold leading-snug text-gray-950">{title}</p>
@@ -39,9 +47,11 @@ export default function FeaturedDeckCard({
           {countLabel && <p className="mt-1 text-sm text-muted">{countLabel}</p>}
         </div>
       </div>
-      <Link href={href} className={buttonClassName({ size: 'lg', fullWidth: true })}>
-        {ctaLabel}
-      </Link>
+      {action ?? (href && (
+        <Link href={href} className={buttonClassName({ size: 'lg', fullWidth: true })}>
+          {ctaLabel}
+        </Link>
+      ))}
     </div>
   )
 }

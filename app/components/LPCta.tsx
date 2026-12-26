@@ -1,15 +1,11 @@
 import Image from 'next/image'
 import { lpCopy } from '@/lib/lp-copy'
+import StoreBadges from '@/components/StoreBadges'
 import type { DisplayLocale } from '@/types/DisplayLocale'
 
 interface Props {
   locale: DisplayLocale
 }
-
-const GOOGLE_PLAY_URL = 'https://play.google.com/store/apps/details?id=com.rootlink.app'
-// /jp/ を付けない: Apple 側でユーザーの国に応じて自動リダイレクトされるため、
-// 英語ユーザーにも US / UK / AU などのストアが開く。
-const APP_STORE_URL = 'https://apps.apple.com/app/rootlink/id6809248684'
 
 export default function LPCta({ locale }: Props) {
   const copy = lpCopy[locale].cta
@@ -35,14 +31,7 @@ export default function LPCta({ locale }: Props) {
             {copy.status}
           </p>
           {/* バッジ — PC のみここに表示 */}
-          <div className="hidden md:flex flex-wrap items-center gap-4 pb-[80px]">
-            <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer" className="relative block h-[54px] w-[145px]">
-              <Image src="/lp/appstore.png" alt="Download on the App Store" fill className="object-contain" sizes="145px" />
-            </a>
-            <a href={GOOGLE_PLAY_URL} target="_blank" rel="noopener noreferrer" className="relative block h-[54px] w-[180px]">
-              <Image src="/lp/googleplay.png" alt="Get it on Google Play" fill className="object-contain" sizes="180px" />
-            </a>
-          </div>
+          <StoreBadges app="rootlink" placement="lp" className="hidden md:flex flex-wrap items-center gap-4 pb-[80px]" />
         </div>
 
         {/* スマホ画像 — SP: 下 / PC: 左 */}
@@ -59,14 +48,7 @@ export default function LPCta({ locale }: Props) {
       </div>
 
       {/* バッジ — SP のみ、スマホ画像の下 */}
-      <div className="md:hidden flex items-center justify-center gap-2 pb-8 pt-2">
-        <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer" className="relative block h-[52px] w-[156px]">
-          <Image src="/lp/appstore.png" alt="Download on the App Store" fill className="object-contain" sizes="156px" />
-        </a>
-        <a href={GOOGLE_PLAY_URL} target="_blank" rel="noopener noreferrer" className="relative block h-[52px] w-[176px]">
-          <Image src="/lp/googleplay.png" alt="Get it on Google Play" fill className="object-contain" sizes="176px" />
-        </a>
-      </div>
+      <StoreBadges app="rootlink" placement="lp" className="md:hidden flex w-full px-4 items-center justify-center gap-2 pb-8 pt-2" />
     </section>
   )
 }
