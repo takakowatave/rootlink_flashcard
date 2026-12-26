@@ -76,7 +76,7 @@ function getComponentWords(phrase: string): string[] {
     .filter(w => /^[a-zA-Z]+$/.test(w) && !STOP_WORDS.has(w.toLowerCase()))
 }
 
-export default function PhrasePageClient({ card, containingDecks, linkableComponentWords, relatedPhrases, embedded = false }: { card: PhraseCard; containingDecks?: ContainingDeck[]; linkableComponentWords?: string[]; relatedPhrases?: { title: string; items: RelatedPhraseLink[]; similarHrefs?: Record<string, string> }; embedded?: boolean }) {
+export default function PhrasePageClient({ card, containingDecks, linkableComponentWords, relatedPhrases, illustrationSrc, embedded = false }: { card: PhraseCard; containingDecks?: ContainingDeck[]; linkableComponentWords?: string[]; relatedPhrases?: { title: string; items: RelatedPhraseLink[]; similarHrefs?: Record<string, string> }; illustrationSrc?: string; embedded?: boolean }) {
   const [isSaved, setIsSaved] = useState(false)
   const [userId, setUserId] = useState<string | null>(null)
   const [showSignupModal, setShowSignupModal] = useState(false)
@@ -223,6 +223,15 @@ export default function PhrasePageClient({ card, containingDecks, linkableCompon
       {showSignupModal && <SignupRequiredModal onClose={() => setShowSignupModal(false)} />}
       {!embedded && <WordTopBar query={displayPhrase(card.phrase)} displayLocale={displayLocale} />}
       <CardShell>
+        {illustrationSrc && (
+          // イラストは正方形。Cuppa English アプリの詳細画面と同じく上下の余白を落として 4:3 で見せる
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            src={illustrationSrc}
+            alt={`${displayPhrase(card.phrase)} のイラスト`}
+            className="w-full aspect-[4/3] object-cover rounded-lg bg-surface mb-3"
+          />
+        )}
         {/* タイトル + 再生 + ブックマーク */}
         <CardHeader
           title={displayPhrase(card.phrase)}
