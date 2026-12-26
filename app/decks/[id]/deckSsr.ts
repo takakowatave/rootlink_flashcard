@@ -3,7 +3,7 @@ import { createClient } from '@supabase/supabase-js'
 import type { SavedWordDictionary } from '@/types/Dictionary'
 import { applyDeckOverridesToDictionary } from '@/lib/dictionaryRender'
 import type { DeckWordEntry } from '@/lib/supabaseApi'
-import { CHAPTER_SIZE } from '@/lib/chapters'
+import { chapterSizeOf } from '@/lib/chapters'
 
 export type DeckRow = {
   id: string
@@ -252,10 +252,12 @@ export const getChapterEntriesSSR = cache(
   async (
     deckId: string,
     chapterNo: number,
+    deckLabel: string,
   ): Promise<{ chapterEntries: DeckWordEntry[]; totalWords: number }> => {
     try {
-      const from = (chapterNo - 1) * CHAPTER_SIZE
-      const to = from + CHAPTER_SIZE - 1
+      const size = chapterSizeOf(deckLabel)
+      const from = (chapterNo - 1) * size
+      const to = from + size - 1
 
       const [allRows, chapterDict] = await Promise.all([
         fetchDeckWordRows(deckId),

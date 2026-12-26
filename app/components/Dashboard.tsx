@@ -19,7 +19,7 @@ import Footer from '@/components/Footer'
 import ShareMenu from '@/components/ShareMenu'
 import { shareViaClipboardAndX } from '@/lib/shareToX'
 import { isNativePlatform } from '@/lib/isNativePlatform'
-import { LABEL_ORDER, toShortName, getDeckImage, sortDecksByDifficulty, deckCardTitle } from '@/lib/deckDisplay'
+import { LABEL_ORDER, CONVERSATION_LABEL, toShortName, getDeckImage, sortDecksByDifficulty, deckCardTitle } from '@/lib/deckDisplay'
 import {
   fetchReviewCandidates,
   filterByPeriod,
@@ -40,6 +40,7 @@ type Deck = {
   label: string
   word_count: number
   is_premium: boolean
+  is_official: boolean
   owner_user_id: string | null
 }
 
@@ -518,8 +519,8 @@ export default function Dashboard() {
 
       const [savedData, quizData, decksData, dates, profileData] = await Promise.all([
         supabase.from('saved_words').select('id', { count: 'exact', head: true }).eq('user_id', user.id),
-        supabase.from('quiz_results').select('word, correct, answered_at').eq('user_id', user.id).gte('answered_at', oneYearAgo).order('answered_at', { ascending: false }).limit(5000),
-        supabase.from('decks').select('id, slug, name, label, word_count, is_premium, owner_user_id').order('label').order('name').limit(100),
+        supabase.from('quiz_results').select('word, correct, answered_at, deck_id').eq('user_id', user.id).gte('answered_at', oneYearAgo).order('answered_at', { ascending: false }).limit(5000),
+        supabase.from('decks').select('id, slug, name, label, word_count, is_premium, is_official, owner_user_id').order('label').order('name').limit(100),
         getActivityLog(user.id),
         supabase.from('profiles').select('acquisition_source').eq('id', user.id).maybeSingle(),
       ])
@@ -565,8 +566,9 @@ export default function Dashboard() {
         const deckIdByWord = new Map(deckWordRows.map(r => [r.word, r.deck_id]))
         const seen = new Set<string>()
         const ordered: string[] = []
-        for (const { word } of (quizData.data ?? [])) {
-          const deckId = deckIdByWord.get(word)
+        for (const { word, deck_id } of (quizData.data ?? [])) {
+          // 同じ表現が複数のデッキに入るので、解いたデッキの記録があればそちらを使う
+          const deckId = deck_id ?? deckIdByWord.get(word)
           if (deckId && !seen.has(deckId)) { seen.add(deckId); ordered.push(deckId) }
         }
         setActiveDeckIds(ordered)
@@ -618,7 +620,7 @@ export default function Dashboard() {
   }
   const activeDeckItems: DeckItem[] = activeDeckIds
     .map(id => decks.find(d => d.id === id))
-    .filter((d): d is Deck => d !== undefined)
+    .filter((d): d is Deck => d !== undefined && (d.is_official || d.owner_user_id !== null))
     .map(d => {
       const shortName = toShortName(d.name, d.label)
       // シリーズ系 (英会話 Cuppa English 等) はカード用に短縮タイトルを使い label を伏せる。
@@ -636,7 +638,7 @@ export default function Dashboard() {
   // 本人だけに見えるデッキ（瞬間英作文）。ほかの人には RLS で返ってこない
   const ownDecks = decks.filter(d => d.owner_user_id)
   const historyItems = activeDeckItems.slice(0, 5)
-  const examItems: DeckItem[] = LABEL_ORDER.flatMap(label =>
+  const deckItemsFor = (label: string): DeckItem[] =>
     sortDecksByDifficulty(decks.filter(d => d.label === label))
       .map(d => {
         const shortName = toShortName(d.name, d.label)
@@ -651,7 +653,8 @@ export default function Dashboard() {
           href: `/decks/${d.slug ?? d.id}`,
         }
       })
-  )
+  const conversationItems = deckItemsFor(CONVERSATION_LABEL)
+  const examItems = LABEL_ORDER.flatMap(deckItemsFor)
 
   return (
     <>
@@ -781,6 +784,10 @@ export default function Dashboard() {
             <DeckSection title={d.historyTitle} items={historyItems} />
 
             {latestPost && <BlogLatestBanner post={latestPost} />}
+
+            {displayLocale === 'ja' && (
+              <DeckSection title={d.conversationTitle} items={conversationItems} moreHref="/decks" />
+            )}
 
             {displayLocale === 'ja' && (
               <DeckSection title={d.examPrepTitle} items={examItems} moreHref="/decks" />
