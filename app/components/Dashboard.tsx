@@ -19,7 +19,7 @@ import Footer from '@/components/Footer'
 import ShareMenu from '@/components/ShareMenu'
 import { shareViaClipboardAndX } from '@/lib/shareToX'
 import { isNativePlatform } from '@/lib/isNativePlatform'
-import { LABEL_ORDER, toShortName, getDeckImage, sortDecksByDifficulty, deckCardTitle } from '@/lib/deckDisplay'
+import { LABEL_ORDER, CONVERSATION_LABEL, toShortName, getDeckImage, sortDecksByDifficulty, deckCardTitle } from '@/lib/deckDisplay'
 import {
   fetchReviewCandidates,
   filterByPeriod,
@@ -636,7 +636,7 @@ export default function Dashboard() {
   // 本人だけに見えるデッキ（瞬間英作文）。ほかの人には RLS で返ってこない
   const ownDecks = decks.filter(d => d.owner_user_id)
   const historyItems = activeDeckItems.slice(0, 5)
-  const examItems: DeckItem[] = LABEL_ORDER.flatMap(label =>
+  const deckItemsFor = (label: string): DeckItem[] =>
     sortDecksByDifficulty(decks.filter(d => d.label === label))
       .map(d => {
         const shortName = toShortName(d.name, d.label)
@@ -651,7 +651,8 @@ export default function Dashboard() {
           href: `/decks/${d.slug ?? d.id}`,
         }
       })
-  )
+  const conversationItems = deckItemsFor(CONVERSATION_LABEL)
+  const examItems = LABEL_ORDER.flatMap(deckItemsFor)
 
   return (
     <>
@@ -781,6 +782,10 @@ export default function Dashboard() {
             <DeckSection title={d.historyTitle} items={historyItems} />
 
             {latestPost && <BlogLatestBanner post={latestPost} />}
+
+            {displayLocale === 'ja' && (
+              <DeckSection title={d.conversationTitle} items={conversationItems} moreHref="/decks" />
+            )}
 
             {displayLocale === 'ja' && (
               <DeckSection title={d.examPrepTitle} items={examItems} moreHref="/decks" />

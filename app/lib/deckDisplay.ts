@@ -1,10 +1,29 @@
 export const LABEL_ORDER = ['TOEIC', 'IELTS', 'TOEFL', '英検']
 
-// 教材一覧 (/decks) だけに出すラベル。ダッシュボードの試験対策の並びには入れない
-export const SERIES_LABELS = ['英会話']
-export const DECKS_PAGE_LABEL_ORDER = [...LABEL_ORDER, ...SERIES_LABELS]
+// 場面ごとに分けた会話表現デッキのラベル。教材一覧とダッシュボードに専用の並びで出す
+export const CONVERSATION_LABEL = '会話表現'
 
-// シリーズ系 (英会話) はデッキ名が長く「ラベル+級」の形でもないので、表示を分ける
+// ダッシュボードの試験対策の並びには入れないラベル
+export const SERIES_LABELS = [CONVERSATION_LABEL, '英会話']
+export const DECKS_PAGE_LABEL_ORDER = [CONVERSATION_LABEL, ...LABEL_ORDER, '英会話']
+
+// 会話表現デッキの並び順と表紙。けんか系の場面は目立たせないよう後ろに置く
+const CONVERSATION_SCENES: { title: string; image: string }[] = [
+  { title: 'あいさつ', image: 'greeting' },
+  { title: 'ほめる', image: 'praise' },
+  { title: 'お願い', image: 'request' },
+  { title: '旅行', image: 'travel' },
+  { title: '食事', image: 'food' },
+  { title: '買い物', image: 'shopping' },
+  { title: '仕事', image: 'work' },
+  { title: '家・家族', image: 'home' },
+  { title: 'びっくり', image: 'surprise' },
+  { title: 'ようす', image: 'description' },
+  { title: 'ツッコミ', image: 'retort' },
+  { title: 'もめごと', image: 'argument' },
+]
+
+// シリーズ系 (会話表現・英会話) はデッキ名が長く「ラベル+級」の形でもないので、表示を分ける
 export function isSeriesLabel(label: string): boolean {
   return SERIES_LABELS.includes(label)
 }
@@ -46,6 +65,11 @@ export function toShortName(name: string, label: string) {
 }
 
 export function getDeckImage(label: string, shortName: string): string | undefined {
+  if (label === CONVERSATION_LABEL) {
+    const { title } = deckCardTitle(shortName, label)
+    const scene = CONVERSATION_SCENES.find((s) => s.title === title)
+    return scene && `/deck-covers/conversation/${scene.image}.jpg`
+  }
   return DECK_IMAGES[`${label}-${shortName}`]
 }
 
@@ -58,6 +82,11 @@ const DIFFICULTY_ORDER: Record<string, string[]> = {
 }
 
 function difficultyRank(label: string, shortName: string): number {
+  if (label === CONVERSATION_LABEL) {
+    const { title } = deckCardTitle(shortName, label)
+    const index = CONVERSATION_SCENES.findIndex((s) => s.title === title)
+    return index === -1 ? 999 : index
+  }
   const order = DIFFICULTY_ORDER[label]
   if (!order) return 999
   const idx = order.indexOf(shortName)

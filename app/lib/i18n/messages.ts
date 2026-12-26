@@ -202,6 +202,7 @@ export type Messages = {
     createWordlistTitle: string
     reviewTitle: string
     historyTitle: string
+    conversationTitle: string
     examPrepTitle: string
     myWordlistTitle: string
     moreSuffix: string
@@ -461,6 +462,7 @@ const ja: Messages = {
     createWordlistTitle: '辞書から単語帳を作成',
     reviewTitle: '復習',
     historyTitle: '履歴',
+    conversationTitle: '会話表現',
     examPrepTitle: '試験対策',
     myWordlistTitle: 'My単語帳',
     moreSuffix: 'もっと見る',
@@ -732,6 +734,7 @@ const en: Messages = {
     createWordlistTitle: 'Build your wordlist from the dictionary',
     reviewTitle: 'Review',
     historyTitle: 'Recently viewed',
+    conversationTitle: 'Conversation',
     examPrepTitle: 'Exam prep',
     myWordlistTitle: 'My Wordlist',
     moreSuffix: 'See more',
