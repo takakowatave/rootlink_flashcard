@@ -1,5 +1,4 @@
-import { supabase } from '@/lib/supabaseClient'
-import { DISPLAY_LOCALE_EVENT_NAME, DISPLAY_LOCALE_STORAGE_KEY, type DisplayLocale } from '@/types/DisplayLocale'
+import { DISPLAY_LOCALE_STORAGE_KEY, type DisplayLocale } from '@/types/DisplayLocale'
 
 export const LOCALE_COOKIE_NAME = 'rootlink_locale'
 
@@ -52,27 +51,4 @@ export function detectPhrasePageLocale(): DisplayLocale {
     if (saved === 'ja' || saved === 'en') return saved
   } catch {}
   return 'ja'
-}
-
-// ユーザーが切り替えボタンで言語を選んだときの共通処理。設定画面とフッターの両方がこれを呼ぶ。
-// 端末横断の保存先は profiles.display_locale。localStorage は即時反映と未ログイン用のキャッシュ。
-export async function saveDisplayLocale(locale: DisplayLocale): Promise<void> {
-  if (typeof window === 'undefined') return
-  try {
-    localStorage.setItem(DISPLAY_LOCALE_STORAGE_KEY, locale)
-  } catch {}
-  writeLocaleCookie(locale)
-  // ?lang= が残っていると、再読み込みで選んだ言語より優先されてしまうので外す。
-  try {
-    const url = new URL(window.location.href)
-    if (url.searchParams.has('lang')) {
-      url.searchParams.delete('lang')
-      window.history.replaceState(window.history.state, '', url.toString())
-    }
-  } catch {}
-  window.dispatchEvent(new Event(DISPLAY_LOCALE_EVENT_NAME))
-  const { data } = await supabase.auth.getUser()
-  if (!data.user) return
-  const { error } = await supabase.from('profiles').update({ display_locale: locale }).eq('id', data.user.id)
-  if (error) console.error('display_locale の保存に失敗しました:', error)
 }

@@ -9,7 +9,7 @@ import LPDecks from '@/components/LPDecks'
 import LPCta from '@/components/LPCta'
 import LPFooter from '@/components/LPFooter'
 import { HiSearch } from 'react-icons/hi'
-import { detectDisplayLocale, saveDisplayLocale } from '@/lib/displayLocale'
+import { detectLpLocale } from '@/lib/getLpLocale'
 import type { DisplayLocale } from '@/types/DisplayLocale'
 
 const API_BASE =
@@ -28,9 +28,9 @@ export default function LPClient() {
   const [locale, setLocale] = useState<DisplayLocale>('en')
   const heroRef = useRef<HTMLDivElement>(null)
 
-  // 初回マウント時に URL / 前に選んだ言語 / ブラウザ言語 の順で locale を確定する。
+  // 初回マウント時にブラウザ言語 / URL から locale を確定する。
   useEffect(() => {
-    setLocale(detectDisplayLocale())
+    setLocale(detectLpLocale())
   }, [])
 
   // <html lang> を locale に追従させる (SEO / アクセシビリティ向け)。
@@ -95,13 +95,7 @@ export default function LPClient() {
       <LPFeatures locale={locale} />
       {locale === 'ja' && <LPDecks locale={locale} />}
       <LPCta locale={locale} />
-      <LPFooter
-        locale={locale}
-        onLocaleChange={(next) => {
-          setLocale(next)
-          saveDisplayLocale(next).catch(console.error)
-        }}
-      />
+      <LPFooter locale={locale} />
 
       {/* SP: ヒーローが見切れたら追従する検索バー */}
       {showStickySearch && (

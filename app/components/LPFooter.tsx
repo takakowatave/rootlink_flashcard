@@ -3,18 +3,16 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { openExternalLink } from '@/lib/openExternal'
-import LanguageToggle from '@/components/LanguageToggle'
 import { lpCopy } from '@/lib/lp-copy'
 import type { DisplayLocale } from '@/types/DisplayLocale'
 
 interface Props {
   locale: DisplayLocale
-  onLocaleChange: (locale: DisplayLocale) => void
 }
 
 const CONTACT_URL = 'https://tally.so/r/ODJoEY'
 
-export default function LPFooter({ locale, onLocaleChange }: Props) {
+export default function LPFooter({ locale }: Props) {
   const copy = lpCopy[locale].footer
 
   return (
@@ -42,10 +40,6 @@ export default function LPFooter({ locale, onLocaleChange }: Props) {
           >
             {copy.contact}
           </button>
-        </div>
-
-        <div>
-          <LanguageToggle value={locale} onChange={onLocaleChange} />
         </div>
 
         <p className="text-[12px] text-[#556070]">
