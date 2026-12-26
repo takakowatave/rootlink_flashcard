@@ -202,6 +202,7 @@ export type Messages = {
     createWordlistTitle: string
     reviewTitle: string
     historyTitle: string
+    conversationTitle: string
     examPrepTitle: string
     myWordlistTitle: string
     moreSuffix: string
@@ -239,6 +240,7 @@ export type Messages = {
     yearlyCta: string
     processing: string
     featureDecks: (count: number, totalWords: string) => string
+    conversationDecks: (count: number) => string
     featureDecksLoading: string
     featureUnlimited: string
     freePlanLimit: (n: number) => string
@@ -461,6 +463,7 @@ const ja: Messages = {
     createWordlistTitle: '辞書から単語帳を作成',
     reviewTitle: '復習',
     historyTitle: '履歴',
+    conversationTitle: '会話表現',
     examPrepTitle: '試験対策',
     myWordlistTitle: 'My単語帳',
     moreSuffix: 'もっと見る',
@@ -498,6 +501,7 @@ const ja: Messages = {
     yearlyCta: '年額プランで始める',
     processing: '処理中...',
     featureDecks: (count: number, totalWords: string) => `✓ 有料デッキ${count}本(${totalWords}語)が使い放題`,
+    conversationDecks: (count: number) => `会話表現（${count}デッキ）`,
     featureDecksLoading: '✓ 有料デッキが使い放題',
     featureUnlimited: '✓ 辞書で調べた単語を無制限に保存',
     freePlanLimit: (n: number) => `無料プランは${n}件まで`,
@@ -732,6 +736,7 @@ const en: Messages = {
     createWordlistTitle: 'Build your wordlist from the dictionary',
     reviewTitle: 'Review',
     historyTitle: 'Recently viewed',
+    conversationTitle: 'Conversation',
     examPrepTitle: 'Exam prep',
     myWordlistTitle: 'My Wordlist',
     moreSuffix: 'See more',
@@ -769,6 +774,7 @@ const en: Messages = {
     yearlyCta: 'Start yearly plan',
     processing: 'Processing...',
     featureDecks: (count: number, totalWords: string) => `✓ Unlimited access to ${count} paid decks (${totalWords} words)`,
+    conversationDecks: (count: number) => `Conversation (${count} decks)`,
     featureDecksLoading: '✓ Unlimited access to paid decks',
     featureUnlimited: '✓ Save unlimited words from the dictionary',
     freePlanLimit: (n: number) => `Free plan is limited to ${n} words`,

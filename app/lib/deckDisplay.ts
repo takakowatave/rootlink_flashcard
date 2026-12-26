@@ -1,10 +1,31 @@
 export const LABEL_ORDER = ['TOEIC', 'IELTS', 'TOEFL', '英検']
 
-// 教材一覧 (/decks) だけに出すラベル。ダッシュボードの試験対策の並びには入れない
-export const SERIES_LABELS = ['英会話']
-export const DECKS_PAGE_LABEL_ORDER = [...LABEL_ORDER, ...SERIES_LABELS]
+// 場面ごとに分けた会話表現デッキのラベル。教材一覧とダッシュボードに専用の並びで出す
+export const CONVERSATION_LABEL = '会話表現'
 
-// シリーズ系 (英会話) はデッキ名が長く「ラベル+級」の形でもないので、表示を分ける
+// ダッシュボードの試験対策の並びには入れないラベル
+export const SERIES_LABELS = [CONVERSATION_LABEL, '英会話']
+export const DECKS_PAGE_LABEL_ORDER = [CONVERSATION_LABEL, ...LABEL_ORDER, '英会話']
+
+// 会話表現デッキの並び順と表紙。けんか系の場面は目立たせないよう後ろに置く
+const CONVERSATION_SCENES: { title: string; image: string }[] = [
+  { title: 'あいさつ', image: '/deck-covers/conversation/greeting.jpg' },
+  { title: 'ほめる', image: '/deck-covers/conversation/praise.jpg' },
+  { title: 'お願い', image: '/deck-covers/conversation/request.jpg' },
+  { title: '旅行', image: '/deck-covers/conversation/travel.jpg' },
+  { title: '食事', image: '/deck-covers/conversation/food.jpg' },
+  { title: '買い物', image: '/deck-covers/conversation/shopping.jpg' },
+  { title: '仕事', image: '/deck-covers/conversation/work.jpg' },
+  { title: '家・家族', image: '/deck-covers/conversation/home.jpg' },
+  { title: 'びっくり', image: '/deck-covers/conversation/surprise.jpg' },
+  { title: 'ようす', image: '/deck-covers/conversation/description.jpg' },
+  { title: 'ツッコミ', image: '/deck-covers/conversation/retort.jpg' },
+  { title: 'もめごと', image: '/deck-covers/conversation/argument.jpg' },
+  // 12 の場面を全部まとめたデッキ
+  { title: 'Cuppa English', image: '/authors/cuppa-english.webp' },
+]
+
+// シリーズ系 (会話表現・英会話) はデッキ名が長く「ラベル+級」の形でもないので、表示を分ける
 export function isSeriesLabel(label: string): boolean {
   return SERIES_LABELS.includes(label)
 }
@@ -38,7 +59,6 @@ const DECK_IMAGES: Record<string, string> = {
   '英検-準1級': '/deck-covers/eiken-jun1.png',
   '英検-1級': '/deck-covers/eiken-1.png',
   '英会話-瞬間英作文': '/dashboard/hard-words.png',
-  '英会話-Cuppa English｜イギリス英語の会話表現': '/authors/cuppa-english.webp',
 }
 
 export function toShortName(name: string, label: string) {
@@ -46,6 +66,10 @@ export function toShortName(name: string, label: string) {
 }
 
 export function getDeckImage(label: string, shortName: string): string | undefined {
+  if (label === CONVERSATION_LABEL) {
+    const { title } = deckCardTitle(shortName, label)
+    return CONVERSATION_SCENES.find((s) => s.title === title)?.image
+  }
   return DECK_IMAGES[`${label}-${shortName}`]
 }
 
@@ -58,6 +82,11 @@ const DIFFICULTY_ORDER: Record<string, string[]> = {
 }
 
 function difficultyRank(label: string, shortName: string): number {
+  if (label === CONVERSATION_LABEL) {
+    const { title } = deckCardTitle(shortName, label)
+    const index = CONVERSATION_SCENES.findIndex((s) => s.title === title)
+    return index === -1 ? 999 : index
+  }
   const order = DIFFICULTY_ORDER[label]
   if (!order) return 999
   const idx = order.indexOf(shortName)
