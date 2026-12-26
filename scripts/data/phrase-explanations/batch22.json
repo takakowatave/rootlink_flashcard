@@ -1,0 +1,1672 @@
+[
+ {
+  "phrase": "descend on something",
+  "extra_examples": [
+   {
+    "en": "A sense of panic descended on the office.",
+    "ja": "オフィスに不安が一気に広がった。",
+    "ja_highlight": [
+     "一気に広がった"
+    ]
+   },
+   {
+    "en": "Darkness descended on the village.",
+    "ja": "村に闇が一気に広がった。",
+    "ja_highlight": [
+     "一気に広がった"
+    ]
+   }
+  ],
+  "usage_note_ja": "少し文学的な言い方。人の集団がある場所に「押し寄せる」意味でも使う（Fans descended on the city.）。",
+  "similar_ja": [
+   {
+    "phrase": "fall over",
+    "note_ja": "「（静けさなどが）覆う」"
+   },
+   {
+    "phrase": "sweep through",
+    "note_ja": "「〜に広がる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "draw away",
+  "extra_examples": [
+   {
+    "en": "The child drew away from the stranger.",
+    "ja": "子どもは知らない人から身を引いた。",
+    "ja_highlight": [
+     "身を引いた"
+    ]
+   },
+   {
+    "en": "The boat slowly drew away from the shore.",
+    "ja": "船はゆっくりと岸から離れた。",
+    "ja_highlight": [
+     "離れた"
+    ]
+   }
+  ],
+  "usage_note_ja": "人が相手から体を引くときや、乗り物が離れていくときに使う、少し書き言葉寄りの言い方。",
+  "similar_ja": [
+   {
+    "phrase": "pull away",
+    "note_ja": "「離れる、身を引く」"
+   },
+   {
+    "phrase": "back away",
+    "note_ja": "「後ずさりする」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "pull away"
+  ]
+ },
+ {
+  "phrase": "end up in something",
+  "extra_examples": [
+   {
+    "en": "If you keep driving like that, you'll end up in hospital.",
+    "ja": "そんな運転を続けていたら、最後は病院行きになるよ。",
+    "ja_highlight": [
+     "最後は病院行きになる"
+    ]
+   },
+   {
+    "en": "Most of the food ended up in the bin.",
+    "ja": "食べ物のほとんどは結局ごみ箱に行き着いた。",
+    "ja_highlight": [
+     "結局ごみ箱に行き着いた"
+    ]
+   }
+  ],
+  "usage_note_ja": "予定外に、最後にある場所や状態に行き着くこと。悪い結果に使うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "wind up in",
+    "note_ja": "アメリカで多い同じ意味の言い方"
+   },
+   {
+    "phrase": "land in",
+    "note_ja": "「〜に陥る」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "end up doing"
+  ]
+ },
+ {
+  "phrase": "in retaliation",
+  "extra_examples": [
+   {
+    "en": "He was fired, and in retaliation he deleted the files.",
+    "ja": "彼は解雇され、その仕返しにファイルを消した。",
+    "ja_highlight": [
+     "仕返しに"
+    ]
+   },
+   {
+    "en": "They raised taxes in retaliation for the sanctions.",
+    "ja": "彼らは制裁への報復として関税を上げた。",
+    "ja_highlight": [
+     "報復として"
+    ]
+   }
+  ],
+  "usage_note_ja": "かしこまった言い方で、ニュースや報道でよく使う。in retaliation for something の形が多い。",
+  "similar_ja": [
+   {
+    "phrase": "in revenge",
+    "note_ja": "「仕返しに」"
+   },
+   {
+    "phrase": "tit for tat",
+    "note_ja": "「しっぺ返し」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "tit for tat"
+  ]
+ },
+ {
+  "phrase": "put down",
+  "extra_examples": [
+   {
+    "en": "Put down that knife!",
+    "ja": "そのナイフを置きなさい！",
+    "ja_highlight": [
+     "置きなさい"
+    ]
+   },
+   {
+    "en": "I couldn't put the book down.",
+    "ja": "その本を手から置くことができなかった。",
+    "ja_highlight": [
+     "置くことができなかった"
+    ]
+   }
+  ],
+  "usage_note_ja": "物を置くほか、「書き留める」「（人を）けなす」「（動物を）安楽死させる」など意味が広い。",
+  "similar_ja": [
+   {
+    "phrase": "set down",
+    "note_ja": "「下に置く」"
+   },
+   {
+    "phrase": "lay down",
+    "note_ja": "「横にして置く」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "than ever before",
+  "extra_examples": [
+   {
+    "en": "Prices are higher than ever before.",
+    "ja": "物価はこれまで以上に高い。",
+    "ja_highlight": [
+     "これまで以上に"
+    ]
+   },
+   {
+    "en": "We need each other more than ever before.",
+    "ja": "私たちはかつてないほどにお互いを必要としている。",
+    "ja_highlight": [
+     "かつてないほどに"
+    ]
+   }
+  ],
+  "usage_note_ja": "比較級のあとに付けて、過去のどの時点よりも強いことを言う。",
+  "similar_ja": [
+   {
+    "phrase": "than ever",
+    "note_ja": "「これまでになく」"
+   },
+   {
+    "phrase": "like never before",
+    "note_ja": "「かつてないほど」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "baby shower",
+  "extra_examples": [
+   {
+    "en": "We're throwing a baby shower for her next week.",
+    "ja": "来週、彼女のために出産前のお祝い会を開く。",
+    "ja_highlight": [
+     "出産前のお祝い会"
+    ]
+   },
+   {
+    "en": "I got lots of baby clothes at my baby shower.",
+    "ja": "出産前のお祝い会でベビー服をたくさんもらった。",
+    "ja_highlight": [
+     "出産前のお祝い会"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカ発の習慣で、出産前の妊婦に友人がプレゼントを贈るパーティー。イギリスでも広まりつつある。",
+  "similar_ja": [
+   {
+    "phrase": "gender reveal party",
+    "note_ja": "「性別発表パーティー」"
+   },
+   {
+    "phrase": "christening",
+    "note_ja": "「洗礼式」"
+   }
+  ],
+  "origin_ja": "プレゼントを雨（shower）のように降らせる、ということから。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "come across as something",
+  "extra_examples": [
+   {
+    "en": "He comes across as a bit shy.",
+    "ja": "彼はちょっと内気な印象を与える。",
+    "ja_highlight": [
+     "印象を与える"
+    ]
+   },
+   {
+    "en": "I didn't mean to come across as rude.",
+    "ja": "失礼な印象を与えるつもりはなかった。",
+    "ja_highlight": [
+     "印象を与える"
+    ]
+   }
+  ],
+  "usage_note_ja": "本当はどうであれ、周りからどう見えるかを言うときに使う。",
+  "similar_ja": [
+   {
+    "phrase": "seem",
+    "note_ja": "「〜に見える」"
+   },
+   {
+    "phrase": "give the impression",
+    "note_ja": "「〜という印象を与える」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "fall through",
+  "extra_examples": [
+   {
+    "en": "The deal fell through at the last minute.",
+    "ja": "取引は土壇場で流れた。",
+    "ja_highlight": [
+     "流れた"
+    ]
+   },
+   {
+    "en": "Our plans to meet up fell through.",
+    "ja": "会う予定が流れてしまった。",
+    "ja_highlight": [
+     "流れてしまった"
+    ]
+   }
+  ],
+  "usage_note_ja": "約束・計画・取引が実現せずに終わること。",
+  "similar_ja": [
+   {
+    "phrase": "come to nothing",
+    "note_ja": "「水の泡になる」"
+   },
+   {
+    "phrase": "collapse",
+    "note_ja": "「頓挫する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "go pear-shaped",
+   "go down the pan"
+  ]
+ },
+ {
+  "phrase": "get together",
+  "extra_examples": [
+   {
+    "en": "Let's get together after the exams.",
+    "ja": "試験が終わったら集まろう。",
+    "ja_highlight": [
+     "集まろう"
+    ]
+   },
+   {
+    "en": "The whole family gets together at Christmas.",
+    "ja": "クリスマスには家族全員が集まる。",
+    "ja_highlight": [
+     "集まる"
+    ]
+   }
+  ],
+  "usage_note_ja": "友だちや家族が会うことを気軽に言う。名詞 get-together は「集まり」。",
+  "similar_ja": [
+   {
+    "phrase": "meet up",
+    "note_ja": "「会う」"
+   },
+   {
+    "phrase": "hang out",
+    "note_ja": "「遊ぶ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "meet up"
+  ]
+ },
+ {
+  "phrase": "how about doing something",
+  "extra_examples": [
+   {
+    "en": "How about going for a walk?",
+    "ja": "散歩に行くのはどう？",
+    "ja_highlight": [
+     "どう"
+    ]
+   },
+   {
+    "en": "How about trying the new café?",
+    "ja": "新しいカフェに行ってみるのはどう？",
+    "ja_highlight": [
+     "どう"
+    ]
+   }
+  ],
+  "usage_note_ja": "気軽な提案の言い方。後ろは動詞のing形か名詞（How about Friday?）。",
+  "similar_ja": [
+   {
+    "phrase": "why don't we",
+    "note_ja": "「〜しない？」"
+   },
+   {
+    "phrase": "what about",
+    "note_ja": "「〜はどう？」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "fancy doing something"
+  ]
+ },
+ {
+  "phrase": "it depends",
+  "extra_examples": [
+   {
+    "en": "\"Is it expensive?\" \"It depends where you go.\"",
+    "ja": "「高いの？」「どこに行くかによるよ」",
+    "ja_highlight": [
+     "による"
+    ]
+   },
+   {
+    "en": "It depends on the weather.",
+    "ja": "天気次第です。",
+    "ja_highlight": [
+     "次第"
+    ]
+   }
+  ],
+  "usage_note_ja": "状況によって答えが変わるときの返事。it depends on ... で何によるかを続けられる。",
+  "similar_ja": [
+   {
+    "phrase": "that depends",
+    "note_ja": "「それは場合による」"
+   },
+   {
+    "phrase": "it's up to",
+    "note_ja": "「〜次第だ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "be up to someone"
+  ]
+ },
+ {
+  "phrase": "lose count",
+  "extra_examples": [
+   {
+    "en": "I've lost count of how many times I've told you.",
+    "ja": "何回言ったか分からなくなった。",
+    "ja_highlight": [
+     "分からなくなった"
+    ]
+   },
+   {
+    "en": "She lost count halfway through.",
+    "ja": "彼女は途中で数が分からなくなった。",
+    "ja_highlight": [
+     "数が分からなくなった"
+    ]
+   }
+  ],
+  "usage_note_ja": "回数が多すぎて数えきれないと大げさに言うときにもよく使う。lose count of something の形。",
+  "similar_ja": [
+   {
+    "phrase": "lose track of",
+    "note_ja": "「〜が分からなくなる」"
+   },
+   {
+    "phrase": "countless",
+    "note_ja": "「数えきれない」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "make it up to someone",
+  "extra_examples": [
+   {
+    "en": "I'll make it up to you, I promise.",
+    "ja": "この埋め合わせは必ずするよ。",
+    "ja_highlight": [
+     "埋め合わせ"
+    ]
+   },
+   {
+    "en": "How can I make it up to her?",
+    "ja": "どうやって彼女に埋め合わせをすればいい？",
+    "ja_highlight": [
+     "埋め合わせ"
+    ]
+   }
+  ],
+  "usage_note_ja": "約束を破ったり迷惑をかけたりした相手に、何かでお返しをすること。",
+  "similar_ja": [
+   {
+    "phrase": "make amends",
+    "note_ja": "「償う」"
+   },
+   {
+    "phrase": "make up for",
+    "note_ja": "「〜を埋め合わせる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "make up for"
+  ]
+ },
+ {
+  "phrase": "pass on something",
+  "extra_examples": [
+   {
+    "en": "I'll pass on the cake, thanks.",
+    "ja": "ケーキは遠慮しておくよ、ありがとう。",
+    "ja_highlight": [
+     "遠慮しておく"
+    ]
+   },
+   {
+    "en": "He passed on the job offer.",
+    "ja": "彼はその仕事の話を見送った。",
+    "ja_highlight": [
+     "見送った"
+    ]
+   }
+  ],
+  "usage_note_ja": "くだけた言い方で、勧められたものをていねいに断ること。I'll pass. だけでも使う。「（情報を）伝える」の意味もある。",
+  "similar_ja": [
+   {
+    "phrase": "turn down",
+    "note_ja": "「断る」"
+   },
+   {
+    "phrase": "give something a miss",
+    "note_ja": "イギリスの「〜をやめておく」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "give something a miss",
+   "you're all right"
+  ]
+ },
+ {
+  "phrase": "stick with something",
+  "extra_examples": [
+   {
+    "en": "I'll stick with water, thanks.",
+    "ja": "水のままでいいよ、ありがとう。",
+    "ja_highlight": [
+     "水のままでいい"
+    ]
+   },
+   {
+    "en": "Stick with it, it gets easier.",
+    "ja": "続けてみて、だんだん楽になるから。",
+    "ja_highlight": [
+     "続けて"
+    ]
+   }
+  ],
+  "usage_note_ja": "今の選択ややり方を変えずに続けること。stick with someone は「〜についていく、見捨てない」。",
+  "similar_ja": [
+   {
+    "phrase": "stay with",
+    "note_ja": "「〜を続ける」"
+   },
+   {
+    "phrase": "keep at",
+    "note_ja": "「〜をがんばり続ける」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "take one's time",
+  "extra_examples": [
+   {
+    "en": "Take your time, there's no rush.",
+    "ja": "ゆっくりでいいよ、急がなくていいから。",
+    "ja_highlight": [
+     "ゆっくりでいい"
+    ]
+   },
+   {
+    "en": "He took his time getting ready.",
+    "ja": "彼は準備にゆっくり時間をかけた。",
+    "ja_highlight": [
+     "ゆっくり時間をかけた"
+    ]
+   }
+  ],
+  "usage_note_ja": "相手を気づかって「急がなくていい」と言うほか、皮肉で「ずいぶん時間をかけたね」とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "no rush",
+    "note_ja": "「急がなくていい」"
+   },
+   {
+    "phrase": "in one's own time",
+    "note_ja": "「自分のペースで」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "in one's own time"
+  ]
+ },
+ {
+  "phrase": "at a crossroads",
+  "extra_examples": [
+   {
+    "en": "The company is at a crossroads.",
+    "ja": "会社は転換点を迎えている。",
+    "ja_highlight": [
+     "転換点を迎えて"
+    ]
+   },
+   {
+    "en": "I felt I was at a crossroads in my career.",
+    "ja": "仕事の岐路に立っていると感じた。",
+    "ja_highlight": [
+     "岐路に立って"
+    ]
+   }
+  ],
+  "usage_note_ja": "人生や組織が大きな選択を迫られている時期のこと。",
+  "similar_ja": [
+   {
+    "phrase": "at a turning point",
+    "note_ja": "「転機に」"
+   },
+   {
+    "phrase": "at a fork in the road",
+    "note_ja": "「分かれ道に」"
+   }
+  ],
+  "origin_ja": "十字路（crossroads）でどちらに進むか決める様子から。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "be screwed",
+  "extra_examples": [
+   {
+    "en": "If I miss this train, I'm screwed.",
+    "ja": "この電車に乗り遅れたら詰む。",
+    "ja_highlight": [
+     "詰む"
+    ]
+   },
+   {
+    "en": "We're screwed if the boss finds out.",
+    "ja": "上司にばれたらどうにもならない。",
+    "ja_highlight": [
+     "どうにもならない"
+    ]
+   }
+  ],
+  "usage_note_ja": "くだけた、少し下品な言い方。親しい相手との会話だけにし、目上の人やていねいな場では使わない。",
+  "similar_ja": [
+   {
+    "phrase": "be in trouble",
+    "note_ja": "「困ったことになる」"
+   },
+   {
+    "phrase": "be done for",
+    "note_ja": "「もうだめだ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "be done for",
+   "the game is up"
+  ]
+ },
+ {
+  "phrase": "branch off",
+  "extra_examples": [
+   {
+    "en": "The path branches off to the left.",
+    "ja": "道は左に枝分かれしている。",
+    "ja_highlight": [
+     "枝分かれしている"
+    ]
+   },
+   {
+    "en": "We branched off into a long talk about films.",
+    "ja": "話は映画の長話へと派生した。",
+    "ja_highlight": [
+     "派生した"
+    ]
+   }
+  ],
+  "usage_note_ja": "道が分かれることのほか、会話が本筋からそれることにも使う。",
+  "similar_ja": [
+   {
+    "phrase": "split off",
+    "note_ja": "「分かれる」"
+   },
+   {
+    "phrase": "go off on a tangent",
+    "note_ja": "「話がそれる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "change of pace",
+  "extra_examples": [
+   {
+    "en": "Working from home is a nice change of pace.",
+    "ja": "在宅勤務はいい気分転換になる。",
+    "ja_highlight": [
+     "気分転換"
+    ]
+   },
+   {
+    "en": "The slow song was a change of pace for the band.",
+    "ja": "そのゆったりした曲はバンドにとっていつもと違う切り替えだった。",
+    "ja_highlight": [
+     "いつもと違う切り替え"
+    ]
+   }
+  ],
+  "usage_note_ja": "いつもの速さや調子を変えること。change of scenery は場所を変える気分転換。",
+  "similar_ja": [
+   {
+    "phrase": "change of scenery",
+    "note_ja": "「環境を変えること」"
+   },
+   {
+    "phrase": "a break",
+    "note_ja": "「休憩」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "change of scenery",
+   "make a nice change"
+  ]
+ },
+ {
+  "phrase": "fall flat",
+  "extra_examples": [
+   {
+    "en": "The party fell flat.",
+    "ja": "パーティーは盛り上がらずに終わった。",
+    "ja_highlight": [
+     "盛り上がらずに終わった"
+    ]
+   },
+   {
+    "en": "Her idea fell flat with the team.",
+    "ja": "彼女の案はチームに受けなかった。",
+    "ja_highlight": [
+     "受けなかった"
+    ]
+   }
+  ],
+  "usage_note_ja": "冗談・計画・催しなどが期待した反応を得られないこと。",
+  "similar_ja": [
+   {
+    "phrase": "go down like a lead balloon",
+    "note_ja": "イギリスの「大すべりする」"
+   },
+   {
+    "phrase": "flop",
+    "note_ja": "「失敗する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "fall flat on one's face",
+   "go down like a lead balloon"
+  ]
+ },
+ {
+  "phrase": "fall flat on one's face",
+  "extra_examples": [
+   {
+    "en": "He tried to impress her and fell flat on his face.",
+    "ja": "彼は彼女にいいところを見せようとして派手に失敗した。",
+    "ja_highlight": [
+     "派手に失敗した"
+    ]
+   },
+   {
+    "en": "I slipped on the ice and fell flat on my face.",
+    "ja": "氷で滑って顔から転んだ。",
+    "ja_highlight": [
+     "顔から転んだ"
+    ]
+   }
+  ],
+  "usage_note_ja": "文字どおり顔から転ぶことと、人前で大失敗することの両方に使う。",
+  "similar_ja": [
+   {
+    "phrase": "make a fool of oneself",
+    "note_ja": "「恥をかく」"
+   },
+   {
+    "phrase": "come a cropper",
+    "note_ja": "イギリスの「失敗する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "fall flat",
+   "come a cropper"
+  ]
+ },
+ {
+  "phrase": "from a distance",
+  "extra_examples": [
+   {
+    "en": "It looks small from a distance.",
+    "ja": "遠くから見ると小さく見える。",
+    "ja_highlight": [
+     "遠くから"
+    ]
+   },
+   {
+    "en": "She loved him from a distance.",
+    "ja": "彼女は彼を遠くから想っていた。",
+    "ja_highlight": [
+     "遠くから"
+    ]
+   }
+  ],
+  "usage_note_ja": "距離を置いて見る、関わるときに使う。at a distance も近い意味。",
+  "similar_ja": [
+   {
+    "phrase": "from afar",
+    "note_ja": "「遠くから」書き言葉"
+   },
+   {
+    "phrase": "at a distance",
+    "note_ja": "「離れて」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "get worse and worse",
+  "extra_examples": [
+   {
+    "en": "The pain got worse and worse.",
+    "ja": "痛みはどんどんひどくなった。",
+    "ja_highlight": [
+     "どんどんひどくなった"
+    ]
+   },
+   {
+    "en": "His driving is getting worse and worse.",
+    "ja": "彼の運転はどんどん悪くなっている。",
+    "ja_highlight": [
+     "どんどん悪くなっている"
+    ]
+   }
+  ],
+  "usage_note_ja": "比較級をくり返して変化が続くことを表す形。反対は get better and better。",
+  "similar_ja": [
+   {
+    "phrase": "go from bad to worse",
+    "note_ja": "「ますます悪くなる」"
+   },
+   {
+    "phrase": "deteriorate",
+    "note_ja": "「悪化する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "go from bad to worse"
+  ]
+ },
+ {
+  "phrase": "go with the flow",
+  "extra_examples": [
+   {
+    "en": "I don't plan much, I just go with the flow.",
+    "ja": "あまり計画を立てず、流れに任せている。",
+    "ja_highlight": [
+     "流れに任せて"
+    ]
+   },
+   {
+    "en": "Relax and go with the flow.",
+    "ja": "肩の力を抜いて、成り行きに任せて。",
+    "ja_highlight": [
+     "成り行きに任せて"
+    ]
+   }
+  ],
+  "usage_note_ja": "無理に逆らわず、状況に合わせて気楽に行動すること。前向きな意味で使うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "take things as they come",
+    "note_ja": "「なるようになるさと構える」"
+   },
+   {
+    "phrase": "roll with the punches",
+    "note_ja": "「うまく受け流す」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "take things as they come"
+  ]
+ },
+ {
+  "phrase": "in contrast",
+  "extra_examples": [
+   {
+    "en": "In contrast, the second film was a hit.",
+    "ja": "対照的に、2作目はヒットした。",
+    "ja_highlight": [
+     "対照的に"
+    ]
+   },
+   {
+    "en": "His sister, in contrast, is very quiet.",
+    "ja": "一方、彼の妹はとても物静かだ。",
+    "ja_highlight": [
+     "一方"
+    ]
+   }
+  ],
+  "usage_note_ja": "二つのものの違いをはっきり示すときに使う。in contrast to / with something の形もある。",
+  "similar_ja": [
+   {
+    "phrase": "by contrast",
+    "note_ja": "「対照的に」"
+   },
+   {
+    "phrase": "on the other hand",
+    "note_ja": "「一方で」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "on the other hand"
+  ]
+ },
+ {
+  "phrase": "jump on something",
+  "extra_examples": [
+   {
+    "en": "She jumped on the chance to work abroad.",
+    "ja": "彼女は海外で働くチャンスに飛びついた。",
+    "ja_highlight": [
+     "飛びついた"
+    ]
+   },
+   {
+    "en": "Let's jump on this first thing tomorrow.",
+    "ja": "明日の朝一番にこれにすぐ取り掛かろう。",
+    "ja_highlight": [
+     "すぐ取り掛かろう"
+    ]
+   }
+  ],
+  "usage_note_ja": "くだけた言い方で、機会や仕事にすぐ反応すること。jump on someone は「〜を責め立てる」。",
+  "similar_ja": [
+   {
+    "phrase": "jump at",
+    "note_ja": "「〜に飛びつく」"
+   },
+   {
+    "phrase": "get on with",
+    "note_ja": "「さっそく取り掛かる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "jump at the chance"
+  ]
+ },
+ {
+  "phrase": "on the contrary",
+  "extra_examples": [
+   {
+    "en": "\"You must be bored.\" \"On the contrary, I'm having fun.\"",
+    "ja": "「退屈でしょう」「それどころか、楽しんでるよ」",
+    "ja_highlight": [
+     "それどころか"
+    ]
+   },
+   {
+    "en": "It wasn't a failure, on the contrary, it was a big success.",
+    "ja": "失敗ではなかった、むしろ逆に大成功だった。",
+    "ja_highlight": [
+     "むしろ逆に"
+    ]
+   }
+  ],
+  "usage_note_ja": "相手の言ったことや前の文を強く否定して、反対のことを言うときに使う。in contrast（対照的に）とは違うので注意。",
+  "similar_ja": [
+   {
+    "phrase": "quite the opposite",
+    "note_ja": "「まったく逆だ」"
+   },
+   {
+    "phrase": "far from it",
+    "note_ja": "「とんでもない」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "far from it"
+  ]
+ },
+ {
+  "phrase": "a piece of advice",
+  "extra_examples": [
+   {
+    "en": "Can I give you a piece of advice?",
+    "ja": "ひとつアドバイスしてもいい？",
+    "ja_highlight": [
+     "ひとつアドバイス"
+    ]
+   },
+   {
+    "en": "That was the best piece of advice I ever got.",
+    "ja": "あれは今までにもらった一番のアドバイスだった。",
+    "ja_highlight": [
+     "アドバイス"
+    ]
+   }
+  ],
+  "usage_note_ja": "advice は数えられない名詞なので、一つ二つと数えるときは a piece of advice と言う。an advice とは言わない。",
+  "similar_ja": [
+   {
+    "phrase": "a tip",
+    "note_ja": "「ちょっとしたコツ」"
+   },
+   {
+    "phrase": "a word of advice",
+    "note_ja": "「ひと言の助言」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "bring something to market",
+  "extra_examples": [
+   {
+    "en": "It took years to bring the drug to market.",
+    "ja": "その薬を市場に出すまで何年もかかった。",
+    "ja_highlight": [
+     "市場に出す"
+    ]
+   },
+   {
+    "en": "They plan to bring the new phone to market next spring.",
+    "ja": "彼らは来春に新しいスマホを商品化する予定だ。",
+    "ja_highlight": [
+     "商品化する"
+    ]
+   }
+  ],
+  "usage_note_ja": "ビジネスの言い方で、新製品を開発して売り出すこと。",
+  "similar_ja": [
+   {
+    "phrase": "launch",
+    "note_ja": "「発売する」"
+   },
+   {
+    "phrase": "roll out",
+    "note_ja": "「展開する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "go live"
+  ]
+ },
+ {
+  "phrase": "brush up on something",
+  "extra_examples": [
+   {
+    "en": "I need to brush up on my maths.",
+    "ja": "数学を学び直さないと。",
+    "ja_highlight": [
+     "学び直さない"
+    ]
+   },
+   {
+    "en": "He's brushing up on his driving before the test.",
+    "ja": "彼は試験の前に運転の腕を磨き直している。",
+    "ja_highlight": [
+     "磨き直している"
+    ]
+   }
+  ],
+  "usage_note_ja": "一度身につけたけれど衰えた技能を、もう一度練習して取り戻すこと。",
+  "similar_ja": [
+   {
+    "phrase": "polish up",
+    "note_ja": "「磨き上げる」"
+   },
+   {
+    "phrase": "refresh",
+    "note_ja": "「（知識を）新たにする」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "from one's perspective",
+  "extra_examples": [
+   {
+    "en": "From my perspective, the plan is too risky.",
+    "ja": "私の視点から見ると、その計画は危険すぎる。",
+    "ja_highlight": [
+     "私の視点から見ると"
+    ]
+   },
+   {
+    "en": "Try to see it from her perspective.",
+    "ja": "彼女の視点から見てみて。",
+    "ja_highlight": [
+     "彼女の視点から"
+    ]
+   }
+  ],
+  "usage_note_ja": "立場によって見え方が違うことを示すときに使う。",
+  "similar_ja": [
+   {
+    "phrase": "from one's point of view",
+    "note_ja": "「〜の観点からは」"
+   },
+   {
+    "phrase": "in my book",
+    "note_ja": "「私の考えでは」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "in my book"
+  ]
+ },
+ {
+  "phrase": "go live",
+  "extra_examples": [
+   {
+    "en": "The website will go live at midnight.",
+    "ja": "ウェブサイトは夜中の0時に公開される。",
+    "ja_highlight": [
+     "公開される"
+    ]
+   },
+   {
+    "en": "The new app went live last week.",
+    "ja": "新しいアプリは先週稼働を始めた。",
+    "ja_highlight": [
+     "稼働を始めた"
+    ]
+   }
+  ],
+  "usage_note_ja": "IT業界でよく使う言い方で、サービスやシステムが一般向けに使えるようになること。",
+  "similar_ja": [
+   {
+    "phrase": "launch",
+    "note_ja": "「公開する」"
+   },
+   {
+    "phrase": "roll out",
+    "note_ja": "「展開する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "bring something to market"
+  ]
+ },
+ {
+  "phrase": "on one's own",
+  "extra_examples": [
+   {
+    "en": "I live on my own.",
+    "ja": "一人暮らしをしている。",
+    "ja_highlight": [
+     "一人暮らし"
+    ]
+   },
+   {
+    "en": "Did you make this on your own?",
+    "ja": "これ、自分ひとりで作ったの？",
+    "ja_highlight": [
+     "自分ひとりで"
+    ]
+   }
+  ],
+  "usage_note_ja": "「一人で」と「人の助けなしに」の両方の意味がある。by oneself とほぼ同じ。",
+  "similar_ja": [
+   {
+    "phrase": "by oneself",
+    "note_ja": "「ひとりで」"
+   },
+   {
+    "phrase": "under one's own steam",
+    "note_ja": "イギリスの「自力で」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "under one's own steam"
+  ]
+ },
+ {
+  "phrase": "to be specific",
+  "extra_examples": [
+   {
+    "en": "I'll be away next week, Tuesday and Wednesday to be specific.",
+    "ja": "来週は留守にする、具体的に言うと火曜と水曜。",
+    "ja_highlight": [
+     "具体的に言うと"
+    ]
+   },
+   {
+    "en": "To be specific, we need three more people.",
+    "ja": "具体的に言うと、あと3人必要だ。",
+    "ja_highlight": [
+     "具体的に言うと"
+    ]
+   }
+  ],
+  "usage_note_ja": "前に言ったことをさらに詳しく言い直すときに使う。to be precise とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "to be precise",
+    "note_ja": "「正確に言うと」"
+   },
+   {
+    "phrase": "namely",
+    "note_ja": "「すなわち」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "be in charge of something",
+  "extra_examples": [
+   {
+    "en": "Who's in charge of the project?",
+    "ja": "このプロジェクトの責任者は誰？",
+    "ja_highlight": [
+     "責任者"
+    ]
+   },
+   {
+    "en": "I'm in charge of the music for the party.",
+    "ja": "パーティーの音楽は私が担当している。",
+    "ja_highlight": [
+     "担当している"
+    ]
+   }
+  ],
+  "usage_note_ja": "仕事や役割を任されていること。the person in charge は「担当者、責任者」。",
+  "similar_ja": [
+   {
+    "phrase": "be responsible for",
+    "note_ja": "「〜に責任がある」"
+   },
+   {
+    "phrase": "run",
+    "note_ja": "「〜を運営する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "believe in someone",
+  "extra_examples": [
+   {
+    "en": "My parents always believed in me.",
+    "ja": "両親はいつも私を信じてくれた。",
+    "ja_highlight": [
+     "信じてくれた"
+    ]
+   },
+   {
+    "en": "You have to believe in yourself.",
+    "ja": "自分の力を信じなきゃ。",
+    "ja_highlight": [
+     "自分の力を信じ"
+    ]
+   }
+  ],
+  "usage_note_ja": "人の能力や可能性を信じること。believe someone（人の言葉を信じる）とは意味が違う。",
+  "similar_ja": [
+   {
+    "phrase": "have faith in",
+    "note_ja": "「〜を信頼する」"
+   },
+   {
+    "phrase": "trust",
+    "note_ja": "「信頼する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "be made up of something",
+  "extra_examples": [
+   {
+    "en": "The class is made up of twenty students.",
+    "ja": "そのクラスは20人の生徒で構成されている。",
+    "ja_highlight": [
+     "構成されている"
+    ]
+   },
+   {
+    "en": "Water is made up of hydrogen and oxygen.",
+    "ja": "水は水素と酸素でできている。",
+    "ja_highlight": [
+     "できている"
+    ]
+   }
+  ],
+  "usage_note_ja": "全体がどんな部分から成り立っているかを言う。consist of とほぼ同じ。",
+  "similar_ja": [
+   {
+    "phrase": "consist of",
+    "note_ja": "「〜から成る」"
+   },
+   {
+    "phrase": "be composed of",
+    "note_ja": "「〜で構成される」かしこまった言い方"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "compromise on something",
+  "extra_examples": [
+   {
+    "en": "We won't compromise on safety.",
+    "ja": "安全面では妥協しない。",
+    "ja_highlight": [
+     "妥協しない"
+    ]
+   },
+   {
+    "en": "They compromised on the price.",
+    "ja": "彼らは値段で妥協した。",
+    "ja_highlight": [
+     "妥協した"
+    ]
+   }
+  ],
+  "usage_note_ja": "話し合いで互いに少しずつ譲ること。否定文では「〜だけは譲れない」という強い意志を表す。",
+  "similar_ja": [
+   {
+    "phrase": "meet someone halfway",
+    "note_ja": "「歩み寄る」"
+   },
+   {
+    "phrase": "give ground",
+    "note_ja": "「譲歩する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "meet someone halfway"
+  ]
+ },
+ {
+  "phrase": "devote something to something",
+  "extra_examples": [
+   {
+    "en": "She devoted her life to helping others.",
+    "ja": "彼女は人を助けることに人生を捧げた。",
+    "ja_highlight": [
+     "人生を捧げた"
+    ]
+   },
+   {
+    "en": "I devote an hour a day to studying English.",
+    "ja": "毎日1時間を英語の勉強に注いでいる。",
+    "ja_highlight": [
+     "注いでいる"
+    ]
+   }
+  ],
+  "usage_note_ja": "時間・お金・労力などをある目的のために使うこと。to の後ろに動詞を置くときは ing形にする。",
+  "similar_ja": [
+   {
+    "phrase": "dedicate",
+    "note_ja": "「捧げる」"
+   },
+   {
+    "phrase": "commit",
+    "note_ja": "「（時間などを）充てる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "in the end",
+  "extra_examples": [
+   {
+    "en": "In the end, we stayed at home.",
+    "ja": "結局、家にいた。",
+    "ja_highlight": [
+     "結局"
+    ]
+   },
+   {
+    "en": "It all worked out in the end.",
+    "ja": "最終的にはすべてうまくいった。",
+    "ja_highlight": [
+     "最終的には"
+    ]
+   }
+  ],
+  "usage_note_ja": "いろいろあった末の結果を言う。at the end（終わりに）とは違うので注意。",
+  "similar_ja": [
+   {
+    "phrase": "eventually",
+    "note_ja": "「最終的に」"
+   },
+   {
+    "phrase": "at the end of the day",
+    "note_ja": "「結局のところ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "in the long run",
+   "at the end of the day"
+  ]
+ },
+ {
+  "phrase": "keep something alive",
+  "extra_examples": [
+   {
+    "en": "Stories keep our traditions alive.",
+    "ja": "物語が伝統を存続させている。",
+    "ja_highlight": [
+     "存続させている"
+    ]
+   },
+   {
+    "en": "We're trying to keep the dream alive.",
+    "ja": "私たちは夢を生き長らえさせようとしている。",
+    "ja_highlight": [
+     "生き長らえさせよう"
+    ]
+   }
+  ],
+  "usage_note_ja": "伝統・希望・会話・店などが消えないように保つこと。",
+  "similar_ja": [
+   {
+    "phrase": "keep something going",
+    "note_ja": "「〜を続けさせる」"
+   },
+   {
+    "phrase": "preserve",
+    "note_ja": "「保存する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "let go of something",
+  "extra_examples": [
+   {
+    "en": "Let go of my arm!",
+    "ja": "腕を離して！",
+    "ja_highlight": [
+     "離して"
+    ]
+   },
+   {
+    "en": "It's time to let go of the past.",
+    "ja": "過去を手放す時だ。",
+    "ja_highlight": [
+     "手放す"
+    ]
+   }
+  ],
+  "usage_note_ja": "手で持っているものを離すことと、気持ちの上で執着を手放すことの両方に使う。",
+  "similar_ja": [
+   {
+    "phrase": "release",
+    "note_ja": "「放す」"
+   },
+   {
+    "phrase": "move on",
+    "note_ja": "「前に進む」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "move on"
+  ]
+ },
+ {
+  "phrase": "look back on something",
+  "extra_examples": [
+   {
+    "en": "I look back on those days with a smile.",
+    "ja": "あのころを笑顔で振り返る。",
+    "ja_highlight": [
+     "振り返る"
+    ]
+   },
+   {
+    "en": "When you look back on it, it was funny.",
+    "ja": "振り返ってみると、あれは面白かった。",
+    "ja_highlight": [
+     "振り返って"
+    ]
+   }
+  ],
+  "usage_note_ja": "過去の出来事を思い出して考えること。",
+  "similar_ja": [
+   {
+    "phrase": "reflect on",
+    "note_ja": "「〜をじっくり振り返る」"
+   },
+   {
+    "phrase": "reminisce about",
+    "note_ja": "「〜を懐かしむ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "on the other hand",
+  "extra_examples": [
+   {
+    "en": "It's cheap, but on the other hand, it's not very good.",
+    "ja": "安いけど、一方であまり質がよくない。",
+    "ja_highlight": [
+     "一方で"
+    ]
+   },
+   {
+    "en": "On the other hand, we could just stay home.",
+    "ja": "あるいは、家にいるという手もある。",
+    "ja_highlight": [
+     "あるいは"
+    ]
+   }
+  ],
+  "usage_note_ja": "ほかの面や選択肢を示すときに使う。on the one hand ... on the other hand の形でもよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "then again",
+    "note_ja": "「でもまた」"
+   },
+   {
+    "phrase": "in contrast",
+    "note_ja": "「対照的に」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "in contrast",
+   "having said that"
+  ]
+ },
+ {
+  "phrase": "remind someone of something",
+  "extra_examples": [
+   {
+    "en": "You remind me of my sister.",
+    "ja": "あなたを見ると姉を思い出す。",
+    "ja_highlight": [
+     "思い出す"
+    ]
+   },
+   {
+    "en": "This smell reminds me of my childhood.",
+    "ja": "このにおいで子どものころを思い出す。",
+    "ja_highlight": [
+     "思い出す"
+    ]
+   }
+  ],
+  "usage_note_ja": "似ているものを見て思い出すこと。remind someone to do は「〜するよう念を押す」。",
+  "similar_ja": [
+   {
+    "phrase": "bring back memories of",
+    "note_ja": "「〜の記憶をよみがえらせる」"
+   },
+   {
+    "phrase": "take someone back",
+    "note_ja": "「〜を昔に戻した気分にさせる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "step down from something",
+  "extra_examples": [
+   {
+    "en": "The CEO stepped down from her role.",
+    "ja": "CEOはその役職を退いた。",
+    "ja_highlight": [
+     "退いた"
+    ]
+   },
+   {
+    "en": "He stepped down from the team after the scandal.",
+    "ja": "彼は不祥事のあとチームを離れた。",
+    "ja_highlight": [
+     "離れた"
+    ]
+   }
+  ],
+  "usage_note_ja": "役職や地位から自分の意思で降りること。ニュースでよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "resign",
+    "note_ja": "「辞任する」"
+   },
+   {
+    "phrase": "stand down",
+    "note_ja": "イギリスの「（職を）退く」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "stand down",
+   "hand in one's notice"
+  ]
+ },
+ {
+  "phrase": "touch a nerve",
+  "extra_examples": [
+   {
+    "en": "I think I touched a nerve when I mentioned his ex.",
+    "ja": "元カノの話をしたら痛いところに触れたみたいだ。",
+    "ja_highlight": [
+     "痛いところに触れた"
+    ]
+   },
+   {
+    "en": "The film touched a nerve with many viewers.",
+    "ja": "その映画は多くの視聴者の心に強く響いた。",
+    "ja_highlight": [
+     "心に強く響いた"
+    ]
+   }
+  ],
+  "usage_note_ja": "相手が気にしていることに触れて怒らせたり、動揺させたりすること。多くの人の共感を呼ぶ意味でも使う。",
+  "similar_ja": [
+   {
+    "phrase": "hit a nerve",
+    "note_ja": "同じ意味の言い方"
+   },
+   {
+    "phrase": "strike a chord",
+    "note_ja": "「共感を呼ぶ」"
+   }
+  ],
+  "origin_ja": "歯の神経（nerve）に触れると痛むことから。",
+  "related_phrases": [
+   "hit a nerve",
+   "strike a chord"
+  ]
+ },
+ {
+  "phrase": "add up",
+  "extra_examples": [
+   {
+    "en": "Something doesn't add up.",
+    "ja": "何かつじつまが合わない。",
+    "ja_highlight": [
+     "つじつまが合わない"
+    ]
+   },
+   {
+    "en": "Small costs soon add up.",
+    "ja": "小さな出費もすぐに積み重なる。",
+    "ja_highlight": [
+     "積み重なる"
+    ]
+   }
+  ],
+  "usage_note_ja": "話や証拠が筋が通るかどうか、ふつう否定文で使う。「合計する」「積み重なる」の意味もある。",
+  "similar_ja": [
+   {
+    "phrase": "make sense",
+    "note_ja": "「筋が通る」"
+   },
+   {
+    "phrase": "hold water",
+    "note_ja": "「（説明が）成り立つ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "make sense"
+  ]
+ }
+]

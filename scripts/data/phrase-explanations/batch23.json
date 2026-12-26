@@ -1,0 +1,1680 @@
+[
+ {
+  "phrase": "be opposed to something",
+  "extra_examples": [
+   {
+    "en": "I'm opposed to the new rules.",
+    "ja": "私は新しい規則に反対している。",
+    "ja_highlight": [
+     "反対している"
+    ]
+   },
+   {
+    "en": "Many parents are opposed to longer school days.",
+    "ja": "多くの親が授業時間を延ばすことに反対している。",
+    "ja_highlight": [
+     "反対している"
+    ]
+   }
+  ],
+  "usage_note_ja": "意見や計画にはっきり反対している状態を言う、少しかしこまった言い方。to のあとに動詞を置くときは ing形。",
+  "similar_ja": [
+   {
+    "phrase": "be against",
+    "note_ja": "「〜に反対だ」くだけた言い方"
+   },
+   {
+    "phrase": "object to",
+    "note_ja": "「〜に異議を唱える」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "be against something"
+  ]
+ },
+ {
+  "phrase": "be torn between something and something",
+  "extra_examples": [
+   {
+    "en": "I'm torn between the red dress and the blue one.",
+    "ja": "赤いドレスと青いドレスのどちらにするか迷っている。",
+    "ja_highlight": [
+     "迷っている"
+    ]
+   },
+   {
+    "en": "She was torn between her job and her family.",
+    "ja": "彼女は仕事と家族の間で板挟みになっていた。",
+    "ja_highlight": [
+     "板挟みになっていた"
+    ]
+   }
+  ],
+  "usage_note_ja": "どちらも大切で、一つに決められずに苦しんでいる気持ちを表す。",
+  "similar_ja": [
+   {
+    "phrase": "be in two minds",
+    "note_ja": "イギリスの「迷っている」"
+   },
+   {
+    "phrase": "be on the fence",
+    "note_ja": "「決めかねている」"
+   }
+  ],
+  "origin_ja": "心が二つに引き裂かれる（torn）ことから。",
+  "related_phrases": [
+   "be torn between a and b",
+   "in two minds",
+   "be on the fence"
+  ]
+ },
+ {
+  "phrase": "just in time",
+  "extra_examples": [
+   {
+    "en": "We got to the airport just in time.",
+    "ja": "空港にぎりぎり間に合った。",
+    "ja_highlight": [
+     "ぎりぎり間に合った"
+    ]
+   },
+   {
+    "en": "You're just in time for dinner.",
+    "ja": "ちょうど夕食に間に合ったね。",
+    "ja_highlight": [
+     "ちょうど夕食に間に合った"
+    ]
+   }
+  ],
+  "usage_note_ja": "遅れそうだったのに、なんとか間に合ったときに使う。just in time for something の形も多い。",
+  "similar_ja": [
+   {
+    "phrase": "in the nick of time",
+    "note_ja": "「すんでのところで」"
+   },
+   {
+    "phrase": "on time",
+    "note_ja": "「時間どおりに」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "in the nick of time",
+   "by the skin of one's teeth"
+  ]
+ },
+ {
+  "phrase": "make it",
+  "extra_examples": [
+   {
+    "en": "Can you make it to the party?",
+    "ja": "パーティーに来られる？",
+    "ja_highlight": [
+     "来られる"
+    ]
+   },
+   {
+    "en": "We made it to the top!",
+    "ja": "頂上にたどり着いた！",
+    "ja_highlight": [
+     "たどり着いた"
+    ]
+   }
+  ],
+  "usage_note_ja": "間に合う、来られる、成功するなど意味が広い。I can't make it は予定を断るときの決まり文句。",
+  "similar_ja": [
+   {
+    "phrase": "get there",
+    "note_ja": "「たどり着く」"
+   },
+   {
+    "phrase": "turn up",
+    "note_ja": "「現れる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "make sense",
+  "extra_examples": [
+   {
+    "en": "Does that make sense?",
+    "ja": "今の説明で分かる？",
+    "ja_highlight": [
+     "分かる"
+    ]
+   },
+   {
+    "en": "It makes sense to book early.",
+    "ja": "早めに予約するのは理にかなっている。",
+    "ja_highlight": [
+     "理にかなっている"
+    ]
+   }
+  ],
+  "usage_note_ja": "話が理解できることと、行動が理にかなっていることの両方に使う。",
+  "similar_ja": [
+   {
+    "phrase": "add up",
+    "note_ja": "「つじつまが合う」"
+   },
+   {
+    "phrase": "be logical",
+    "note_ja": "「論理的だ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "add up"
+  ]
+ },
+ {
+  "phrase": "run out of something",
+  "extra_examples": [
+   {
+    "en": "We've run out of milk.",
+    "ja": "牛乳を切らしている。",
+    "ja_highlight": [
+     "切らしている"
+    ]
+   },
+   {
+    "en": "I'm running out of patience.",
+    "ja": "我慢の限界が近い。",
+    "ja_highlight": [
+     "我慢の限界が近い"
+    ]
+   }
+  ],
+  "usage_note_ja": "物・時間・お金・忍耐などを使い果たすこと。",
+  "similar_ja": [
+   {
+    "phrase": "use up",
+    "note_ja": "「使い果たす」"
+   },
+   {
+    "phrase": "be out of",
+    "note_ja": "「〜を切らしている」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "screw something up",
+  "extra_examples": [
+   {
+    "en": "I really screwed up the interview.",
+    "ja": "面接で本当にしくじった。",
+    "ja_highlight": [
+     "しくじった"
+    ]
+   },
+   {
+    "en": "Don't screw this up.",
+    "ja": "これを台無しにしないでね。",
+    "ja_highlight": [
+     "台無しにしない"
+    ]
+   }
+  ],
+  "usage_note_ja": "くだけた、少し乱暴な言い方。目上の人には mess something up のほうが無難。",
+  "similar_ja": [
+   {
+    "phrase": "mess something up",
+    "note_ja": "「〜を台無しにする」やわらかい"
+   },
+   {
+    "phrase": "cock something up",
+    "note_ja": "イギリスの「〜をしくじる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "cock something up",
+   "make a pig's ear of something",
+   "mess something up"
+  ]
+ },
+ {
+  "phrase": "be in favour of something",
+  "extra_examples": [
+   {
+    "en": "Most people are in favour of the plan.",
+    "ja": "ほとんどの人がその計画に賛成している。",
+    "ja_highlight": [
+     "賛成している"
+    ]
+   },
+   {
+    "en": "Are you in favour of school uniforms?",
+    "ja": "制服に賛成？",
+    "ja_highlight": [
+     "賛成"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのつづり。アメリカでは in favor of。意見や提案を支持すること。",
+  "similar_ja": [
+   {
+    "phrase": "be for",
+    "note_ja": "「〜に賛成だ」くだけた言い方"
+   },
+   {
+    "phrase": "support",
+    "note_ja": "「支持する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "be sick of something",
+  "extra_examples": [
+   {
+    "en": "I'm sick of the rain.",
+    "ja": "雨にはうんざりだ。",
+    "ja_highlight": [
+     "うんざり"
+    ]
+   },
+   {
+    "en": "She's sick of hearing excuses.",
+    "ja": "彼女は言い訳を聞くのに飽き飽きしている。",
+    "ja_highlight": [
+     "飽き飽きしている"
+    ]
+   }
+  ],
+  "usage_note_ja": "くだけた言い方で、同じことが続いて嫌になっている気持ち。sick and tired of で強まる。",
+  "similar_ja": [
+   {
+    "phrase": "be fed up with",
+    "note_ja": "「〜にうんざりしている」"
+   },
+   {
+    "phrase": "be tired of",
+    "note_ja": "「〜に飽きている」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "be fed up with something",
+   "get tired of something"
+  ]
+ },
+ {
+  "phrase": "be stuck with something",
+  "extra_examples": [
+   {
+    "en": "I'm stuck with this old phone for another year.",
+    "ja": "あと1年この古いスマホを使い続ける羽目になった。",
+    "ja_highlight": [
+     "使い続ける羽目になった"
+    ]
+   },
+   {
+    "en": "We got stuck with the bill.",
+    "ja": "結局勘定を払わされる羽目になった。",
+    "ja_highlight": [
+     "払わされる羽目になった"
+    ]
+   }
+  ],
+  "usage_note_ja": "望んでいない物・人・役目から逃れられない状態。",
+  "similar_ja": [
+   {
+    "phrase": "be lumbered with",
+    "note_ja": "イギリスの「〜を押しつけられる」"
+   },
+   {
+    "phrase": "be saddled with",
+    "note_ja": "「〜を背負わされる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "be lumbered with something"
+  ]
+ },
+ {
+  "phrase": "be suited to something",
+  "extra_examples": [
+   {
+    "en": "He's well suited to teaching.",
+    "ja": "彼は教える仕事に向いている。",
+    "ja_highlight": [
+     "向いている"
+    ]
+   },
+   {
+    "en": "These plants are suited to dry weather.",
+    "ja": "この植物は乾燥した気候に適している。",
+    "ja_highlight": [
+     "適している"
+    ]
+   }
+  ],
+  "usage_note_ja": "人の性格・物の性質がある目的や環境に合っていること。",
+  "similar_ja": [
+   {
+    "phrase": "be cut out for",
+    "note_ja": "「〜に向いている」くだけた言い方"
+   },
+   {
+    "phrase": "be fit for",
+    "note_ja": "「〜に適している」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "be cut out for"
+  ]
+ },
+ {
+  "phrase": "cut into something",
+  "extra_examples": [
+   {
+    "en": "She cut into the cake.",
+    "ja": "彼女はケーキにナイフを入れた。",
+    "ja_highlight": [
+     "ナイフを入れた"
+    ]
+   },
+   {
+    "en": "Overtime is cutting into my family time.",
+    "ja": "残業で家族との時間が削られている。",
+    "ja_highlight": [
+     "削られている"
+    ]
+   }
+  ],
+  "usage_note_ja": "ナイフを入れることのほか、時間やお金などを「食い込む、減らす」の意味でもよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "eat into",
+    "note_ja": "「（時間・お金を）食う」"
+   },
+   {
+    "phrase": "slice into",
+    "note_ja": "「〜に切り込む」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "food chain",
+  "extra_examples": [
+   {
+    "en": "Sharks are at the top of the food chain.",
+    "ja": "サメは食物連鎖の頂点にいる。",
+    "ja_highlight": [
+     "食物連鎖"
+    ]
+   },
+   {
+    "en": "Plastic is entering the food chain.",
+    "ja": "プラスチックが食物連鎖に入り込んでいる。",
+    "ja_highlight": [
+     "食物連鎖"
+    ]
+   }
+  ],
+  "usage_note_ja": "生き物の食べる・食べられる関係。比ゆで組織の「序列」の意味にも使う（low on the food chain）。",
+  "similar_ja": [
+   {
+    "phrase": "ecosystem",
+    "note_ja": "「生態系」"
+   },
+   {
+    "phrase": "pecking order",
+    "note_ja": "「序列」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "pecking order"
+  ]
+ },
+ {
+  "phrase": "let someone in",
+  "extra_examples": [
+   {
+    "en": "Can you let me in? I forgot my key.",
+    "ja": "中に入れてくれる？鍵を忘れたの。",
+    "ja_highlight": [
+     "中に入れて"
+    ]
+   },
+   {
+    "en": "The club didn't let us in.",
+    "ja": "クラブは私たちを入れてくれなかった。",
+    "ja_highlight": [
+     "入れてくれなかった"
+    ]
+   }
+  ],
+  "usage_note_ja": "ドアを開けて人を入れること。let someone in on something は「〜に秘密を教える」。",
+  "similar_ja": [
+   {
+    "phrase": "allow in",
+    "note_ja": "「入ることを許す」"
+   },
+   {
+    "phrase": "admit",
+    "note_ja": "「入場を許可する」かしこまった言い方"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "of one's own",
+  "extra_examples": [
+   {
+    "en": "I'd love a room of my own.",
+    "ja": "自分だけの部屋がほしい。",
+    "ja_highlight": [
+     "自分だけの"
+    ]
+   },
+   {
+    "en": "She has a mind of her own.",
+    "ja": "彼女は自分の考えをしっかり持っている。",
+    "ja_highlight": [
+     "自分の"
+    ]
+   }
+  ],
+  "usage_note_ja": "ほかの人のものではなく自分専用であることを強調する。",
+  "similar_ja": [
+   {
+    "phrase": "one's very own",
+    "note_ja": "「まさに自分だけの」"
+   },
+   {
+    "phrase": "personal",
+    "note_ja": "「個人の」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "on one's own"
+  ]
+ },
+ {
+  "phrase": "approval rating",
+  "extra_examples": [
+   {
+    "en": "The president's approval rating has fallen.",
+    "ja": "大統領の支持率が下がった。",
+    "ja_highlight": [
+     "支持率"
+    ]
+   },
+   {
+    "en": "His approval rating is at a record high.",
+    "ja": "彼の支持率は過去最高だ。",
+    "ja_highlight": [
+     "支持率"
+    ]
+   }
+  ],
+  "usage_note_ja": "世論調査で、政治家や政府を支持する人の割合。ニュースでよく出る言葉。",
+  "similar_ja": [
+   {
+    "phrase": "popularity",
+    "note_ja": "「人気」"
+   },
+   {
+    "phrase": "poll numbers",
+    "note_ja": "「世論調査の数字」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "be a fan of something",
+  "extra_examples": [
+   {
+    "en": "I'm a big fan of Japanese food.",
+    "ja": "和食が大好きだ。",
+    "ja_highlight": [
+     "大好き"
+    ]
+   },
+   {
+    "en": "I'm not a fan of horror films.",
+    "ja": "ホラー映画はあまり好きじゃない。",
+    "ja_highlight": [
+     "好きじゃない"
+    ]
+   }
+  ],
+  "usage_note_ja": "くだけた言い方。否定文 I'm not a fan of ... は「〜は苦手」をやわらかく言う便利な形。",
+  "similar_ja": [
+   {
+    "phrase": "be into",
+    "note_ja": "「〜にはまっている」"
+   },
+   {
+    "phrase": "be keen on",
+    "note_ja": "イギリスの「〜が好きだ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "be into something",
+   "one's cup of tea"
+  ]
+ },
+ {
+  "phrase": "house party",
+  "extra_examples": [
+   {
+    "en": "We're having a house party on Saturday.",
+    "ja": "土曜に家でパーティーをする。",
+    "ja_highlight": [
+     "家でパーティー"
+    ]
+   },
+   {
+    "en": "The neighbours complained about the house party.",
+    "ja": "近所の人が自宅のパーティーに苦情を言った。",
+    "ja_highlight": [
+     "自宅のパーティー"
+    ]
+   }
+  ],
+  "usage_note_ja": "友だちを家に呼んで開くくだけたパーティー。イギリスでは昔、田舎の屋敷に泊まりがけで招く会も指した。",
+  "similar_ja": [
+   {
+    "phrase": "get-together",
+    "note_ja": "「集まり」"
+   },
+   {
+    "phrase": "bash",
+    "note_ja": "「にぎやかなパーティー」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "do",
+   "knees-up"
+  ]
+ },
+ {
+  "phrase": "invasive species",
+  "extra_examples": [
+   {
+    "en": "Some invasive species destroy local plants.",
+    "ja": "侵略的外来種の中には在来の植物を滅ぼすものもいる。",
+    "ja_highlight": [
+     "侵略的外来種"
+    ]
+   },
+   {
+    "en": "The lake is full of invasive species.",
+    "ja": "その湖は侵略的外来種だらけだ。",
+    "ja_highlight": [
+     "侵略的外来種"
+    ]
+   }
+  ],
+  "usage_note_ja": "本来いなかった場所に入り込み、生態系に害を与える動植物のこと。",
+  "similar_ja": [
+   {
+    "phrase": "alien species",
+    "note_ja": "「外来種」"
+   },
+   {
+    "phrase": "native species",
+    "note_ja": "「在来種」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "put something back",
+  "extra_examples": [
+   {
+    "en": "Put the milk back in the fridge.",
+    "ja": "牛乳を冷蔵庫に戻して。",
+    "ja_highlight": [
+     "戻して"
+    ]
+   },
+   {
+    "en": "The meeting has been put back to Friday.",
+    "ja": "会議は金曜に延期された。",
+    "ja_highlight": [
+     "延期された"
+    ]
+   }
+  ],
+  "usage_note_ja": "物を元の場所に戻すほか、イギリスでは予定を「遅らせる、延期する」の意味でもよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "return",
+    "note_ja": "「戻す」"
+   },
+   {
+    "phrase": "put off",
+    "note_ja": "「延期する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "see someone as something",
+  "extra_examples": [
+   {
+    "en": "Many people see her as a hero.",
+    "ja": "多くの人が彼女を英雄とみなしている。",
+    "ja_highlight": [
+     "英雄とみなしている"
+    ]
+   },
+   {
+    "en": "I see this as a chance to learn.",
+    "ja": "これを学ぶチャンスだと捉えている。",
+    "ja_highlight": [
+     "学ぶチャンスだと捉えている"
+    ]
+   }
+  ],
+  "usage_note_ja": "人や物事をある見方で捉えること。regard someone as よりくだけた言い方。",
+  "similar_ja": [
+   {
+    "phrase": "regard someone as",
+    "note_ja": "「〜を…とみなす」"
+   },
+   {
+    "phrase": "think of someone as",
+    "note_ja": "「〜を…と思う」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "all over the place",
+  "extra_examples": [
+   {
+    "en": "His essay is all over the place.",
+    "ja": "彼の作文はまとまりがない。",
+    "ja_highlight": [
+     "まとまりがない"
+    ]
+   },
+   {
+    "en": "There were toys all over the place.",
+    "ja": "おもちゃがそこらじゅうに散らかっていた。",
+    "ja_highlight": [
+     "そこらじゅう"
+    ]
+   }
+  ],
+  "usage_note_ja": "「そこらじゅうに」と「めちゃくちゃで、まとまりがない」の両方の意味がある。イギリスでは all over the shop とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "all over the shop",
+    "note_ja": "イギリスの「めちゃくちゃで」"
+   },
+   {
+    "phrase": "a mess",
+    "note_ja": "「めちゃくちゃ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "all over the shop",
+   "left, right and centre"
+  ]
+ },
+ {
+  "phrase": "break someone's heart",
+  "extra_examples": [
+   {
+    "en": "It breaks my heart to see her cry.",
+    "ja": "彼女が泣くのを見ると胸が張り裂けそうだ。",
+    "ja_highlight": [
+     "胸が張り裂けそう"
+    ]
+   },
+   {
+    "en": "He broke her heart when he left.",
+    "ja": "彼が去ったとき、彼女はひどく傷ついた。",
+    "ja_highlight": [
+     "ひどく傷ついた"
+    ]
+   }
+  ],
+  "usage_note_ja": "恋愛の失恋だけでなく、とても悲しい気持ちにさせることにも使う。",
+  "similar_ja": [
+   {
+    "phrase": "hurt someone",
+    "note_ja": "「〜を傷つける」"
+   },
+   {
+    "phrase": "devastate",
+    "note_ja": "「〜を打ちのめす」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "drift apart",
+  "extra_examples": [
+   {
+    "en": "We drifted apart after school.",
+    "ja": "卒業してから私たちは自然に疎遠になった。",
+    "ja_highlight": [
+     "疎遠になった"
+    ]
+   },
+   {
+    "en": "Many couples drift apart over time.",
+    "ja": "多くのカップルは時間とともに徐々に心が離れていく。",
+    "ja_highlight": [
+     "心が離れていく"
+    ]
+   }
+  ],
+  "usage_note_ja": "けんかなどの大きな理由がなく、少しずつ関係が薄れていくこと。",
+  "similar_ja": [
+   {
+    "phrase": "grow apart",
+    "note_ja": "「心が離れる」"
+   },
+   {
+    "phrase": "lose touch",
+    "note_ja": "「連絡が途絶える」"
+   }
+  ],
+  "origin_ja": "船が潮に流されて（drift）離れていく様子から。",
+  "related_phrases": [
+   "grow apart",
+   "lose touch"
+  ]
+ },
+ {
+  "phrase": "get on with one's life",
+  "extra_examples": [
+   {
+    "en": "It's time to get on with your life.",
+    "ja": "自分の人生を前に進める時だよ。",
+    "ja_highlight": [
+     "自分の人生を前に進める"
+    ]
+   },
+   {
+    "en": "After the divorce, she just got on with her life.",
+    "ja": "離婚のあと、彼女は気にせず自分の人生を続けた。",
+    "ja_highlight": [
+     "自分の人生を続けた"
+    ]
+   }
+  ],
+  "usage_note_ja": "つらい出来事や周りの声にとらわれず、ふだんの生活を続けること。",
+  "similar_ja": [
+   {
+    "phrase": "move on",
+    "note_ja": "「前に進む」"
+   },
+   {
+    "phrase": "carry on",
+    "note_ja": "「続ける」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "move on"
+  ]
+ },
+ {
+  "phrase": "get tired of something",
+  "extra_examples": [
+   {
+    "en": "You'll soon get tired of eating the same thing.",
+    "ja": "同じ物ばかり食べていたらすぐに飽きるよ。",
+    "ja_highlight": [
+     "飽きる"
+    ]
+   },
+   {
+    "en": "I got tired of waiting and left.",
+    "ja": "待つのにうんざりして帰った。",
+    "ja_highlight": [
+     "うんざりして"
+    ]
+   }
+  ],
+  "usage_note_ja": "最初は平気でも、だんだん嫌になっていく変化を表す。",
+  "similar_ja": [
+   {
+    "phrase": "be sick of",
+    "note_ja": "「〜にうんざりしている」"
+   },
+   {
+    "phrase": "grow tired of",
+    "note_ja": "「〜に飽きてくる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "be sick of something",
+   "be fed up with something"
+  ]
+ },
+ {
+  "phrase": "in the middle of nowhere",
+  "extra_examples": [
+   {
+    "en": "Our car broke down in the middle of nowhere.",
+    "ja": "何もない辺ぴな所で車が故障した。",
+    "ja_highlight": [
+     "何もない辺ぴな所"
+    ]
+   },
+   {
+    "en": "They live in the middle of nowhere.",
+    "ja": "彼らは人里離れた所に住んでいる。",
+    "ja_highlight": [
+     "人里離れた所"
+    ]
+   }
+  ],
+  "usage_note_ja": "周りに町や店がまったくない場所を、少し大げさに言う。",
+  "similar_ja": [
+   {
+    "phrase": "out in the sticks",
+    "note_ja": "イギリスの「田舎で」"
+   },
+   {
+    "phrase": "remote",
+    "note_ja": "「人里離れた」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "out in the sticks",
+   "the back of beyond"
+  ]
+ },
+ {
+  "phrase": "love bomb",
+  "extra_examples": [
+   {
+    "en": "He love bombed her with gifts in the first week.",
+    "ja": "彼は最初の週から彼女をプレゼント攻めにした。",
+    "ja_highlight": [
+     "プレゼント攻めにした"
+    ]
+   },
+   {
+    "en": "Be careful if someone love bombs you.",
+    "ja": "過剰な愛情表現で圧倒してくる人には気をつけて。",
+    "ja_highlight": [
+     "過剰な愛情表現で圧倒してくる"
+    ]
+   }
+  ],
+  "usage_note_ja": "もとは相手を操るために愛情を浴びせる手口を指す言葉。恋愛の注意喚起の話題でよく使われる。",
+  "similar_ja": [
+   {
+    "phrase": "shower someone with affection",
+    "note_ja": "「〜に愛情を注ぐ」"
+   },
+   {
+    "phrase": "sweep someone off their feet",
+    "note_ja": "「〜を夢中にさせる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "be torn between a and b",
+  "extra_examples": [
+   {
+    "en": "I'm torn between pizza and pasta.",
+    "ja": "ピザとパスタの間で心が揺れている。",
+    "ja_highlight": [
+     "心が揺れている"
+    ]
+   },
+   {
+    "en": "He was torn between staying and leaving.",
+    "ja": "彼は残るか去るかで決めかねていた。",
+    "ja_highlight": [
+     "決めかねていた"
+    ]
+   }
+  ],
+  "usage_note_ja": "二つの選択肢のどちらにも心が引かれて決められない状態。軽い選択にも重い決断にも使う。",
+  "similar_ja": [
+   {
+    "phrase": "be in two minds",
+    "note_ja": "イギリスの「迷っている」"
+   },
+   {
+    "phrase": "can't decide between",
+    "note_ja": "「〜のどちらか決められない」"
+   }
+  ],
+  "origin_ja": "心が二つに引き裂かれる（torn）ことから。",
+  "related_phrases": [
+   "be torn between something and something",
+   "in two minds"
+  ]
+ },
+ {
+  "phrase": "blow something out of proportion",
+  "extra_examples": [
+   {
+    "en": "The media blew the story out of proportion.",
+    "ja": "マスコミはその話を大げさに騒ぎ立てた。",
+    "ja_highlight": [
+     "大げさに騒ぎ立てた"
+    ]
+   },
+   {
+    "en": "Let's not blow this out of proportion.",
+    "ja": "これを大げさにしないようにしよう。",
+    "ja_highlight": [
+     "大げさにしない"
+    ]
+   }
+  ],
+  "usage_note_ja": "小さな問題を実際より大きく扱うこと。",
+  "similar_ja": [
+   {
+    "phrase": "make a mountain out of a molehill",
+    "note_ja": "「針小棒大に言う」"
+   },
+   {
+    "phrase": "exaggerate",
+    "note_ja": "「誇張する」"
+   }
+  ],
+  "origin_ja": "風船を必要以上にふくらませる（blow）様子から。",
+  "related_phrases": [
+   "make a mountain out of a molehill",
+   "make a song and dance"
+  ]
+ },
+ {
+  "phrase": "cool off",
+  "extra_examples": [
+   {
+    "en": "Let's take a break and cool off.",
+    "ja": "休憩して頭を冷やそう。",
+    "ja_highlight": [
+     "頭を冷やそう"
+    ]
+   },
+   {
+    "en": "We went for a swim to cool off.",
+    "ja": "涼むために泳ぎに行った。",
+    "ja_highlight": [
+     "涼む"
+    ]
+   }
+  ],
+  "usage_note_ja": "怒りを静めること、恋愛感情が冷めること、体を涼めることに使う。",
+  "similar_ja": [
+   {
+    "phrase": "calm down",
+    "note_ja": "「落ち着く」"
+   },
+   {
+    "phrase": "cool down",
+    "note_ja": "「冷める」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "calm someone down"
+  ]
+ },
+ {
+  "phrase": "fizzle out",
+  "extra_examples": [
+   {
+    "en": "The protest soon fizzled out.",
+    "ja": "抗議はすぐに尻すぼみになった。",
+    "ja_highlight": [
+     "尻すぼみになった"
+    ]
+   },
+   {
+    "en": "Their romance fizzled out after the summer.",
+    "ja": "二人の恋は夏が終わると立ち消えになった。",
+    "ja_highlight": [
+     "立ち消えになった"
+    ]
+   }
+  ],
+  "usage_note_ja": "勢いよく始まったものが、はっきりした終わりもなく消えていくこと。",
+  "similar_ja": [
+   {
+    "phrase": "peter out",
+    "note_ja": "「次第に消える」"
+   },
+   {
+    "phrase": "die down",
+    "note_ja": "「おさまる」"
+   }
+  ],
+  "origin_ja": "花火やろうそくがシューと音を立てて（fizzle）消える様子から。",
+  "related_phrases": [
+   "peter out",
+   "fall flat"
+  ]
+ },
+ {
+  "phrase": "foot the bill",
+  "extra_examples": [
+   {
+    "en": "Who's going to foot the bill?",
+    "ja": "誰が費用を負担するの？",
+    "ja_highlight": [
+     "費用を負担する"
+    ]
+   },
+   {
+    "en": "Taxpayers will foot the bill for the new stadium.",
+    "ja": "新しいスタジアムの費用は納税者が負担することになる。",
+    "ja_highlight": [
+     "負担する"
+    ]
+   }
+  ],
+  "usage_note_ja": "高い費用を払うことを言う、くだけた言い方。",
+  "similar_ja": [
+   {
+    "phrase": "pick up the tab",
+    "note_ja": "アメリカの「勘定を持つ」"
+   },
+   {
+    "phrase": "pay for",
+    "note_ja": "「〜の代金を払う」"
+   }
+  ],
+  "origin_ja": "請求書の一番下（foot）に名前を書いて支払いを引き受けたことから。",
+  "related_phrases": [
+   "pick up the tab"
+  ]
+ },
+ {
+  "phrase": "go to waste",
+  "extra_examples": [
+   {
+    "en": "Don't let the food go to waste.",
+    "ja": "食べ物を無駄にしないで。",
+    "ja_highlight": [
+     "無駄にしない"
+    ]
+   },
+   {
+    "en": "His talent is going to waste in that job.",
+    "ja": "あの仕事では彼の才能が無駄になっている。",
+    "ja_highlight": [
+     "無駄になっている"
+    ]
+   }
+  ],
+  "usage_note_ja": "使われずに捨てられたり、生かされずに終わったりすること。",
+  "similar_ja": [
+   {
+    "phrase": "be wasted",
+    "note_ja": "「無駄になる」"
+   },
+   {
+    "phrase": "go down the drain",
+    "note_ja": "「水の泡になる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "go down the drain",
+   "go down the pan"
+  ]
+ },
+ {
+  "phrase": "in charge of",
+  "extra_examples": [
+   {
+    "en": "Who's in charge of the kitchen tonight?",
+    "ja": "今夜の台所の担当は誰？",
+    "ja_highlight": [
+     "担当"
+    ]
+   },
+   {
+    "en": "She's in charge of twenty staff.",
+    "ja": "彼女は20人のスタッフの責任者だ。",
+    "ja_highlight": [
+     "責任者"
+    ]
+   }
+  ],
+  "usage_note_ja": "役割や人を任されていること。be in charge of something とほぼ同じ。",
+  "similar_ja": [
+   {
+    "phrase": "responsible for",
+    "note_ja": "「〜に責任がある」"
+   },
+   {
+    "phrase": "head of",
+    "note_ja": "「〜の長」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "be in charge of something"
+  ]
+ },
+ {
+  "phrase": "not so much a as b",
+  "extra_examples": [
+   {
+    "en": "It's not so much a job as a hobby.",
+    "ja": "それは仕事というよりむしろ趣味だ。",
+    "ja_highlight": [
+     "仕事というよりむしろ趣味"
+    ]
+   },
+   {
+    "en": "He's not so much lazy as tired.",
+    "ja": "彼は怠けているというよりむしろ疲れているのだ。",
+    "ja_highlight": [
+     "怠けているというよりむしろ疲れている"
+    ]
+   }
+  ],
+  "usage_note_ja": "相手の思い込みを、より正確な言い方に直すときに使う。",
+  "similar_ja": [
+   {
+    "phrase": "rather than",
+    "note_ja": "「〜よりむしろ」"
+   },
+   {
+    "phrase": "more b than a",
+    "note_ja": "「AよりむしろB」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "pick something up",
+  "extra_examples": [
+   {
+    "en": "I picked up some French on holiday.",
+    "ja": "休暇中にフランス語を少し覚えた。",
+    "ja_highlight": [
+     "覚えた"
+    ]
+   },
+   {
+    "en": "Kids pick things up so quickly.",
+    "ja": "子どもは物事をすぐに身につける。",
+    "ja_highlight": [
+     "身につける"
+    ]
+   }
+  ],
+  "usage_note_ja": "勉強しなくても自然に覚えること。「拾い上げる」「迎えに行く」など意味がとても広い。",
+  "similar_ja": [
+   {
+    "phrase": "learn",
+    "note_ja": "「学ぶ」"
+   },
+   {
+    "phrase": "get the hang of",
+    "note_ja": "「〜のコツをつかむ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "get the hang of something"
+  ]
+ },
+ {
+  "phrase": "pour something into something",
+  "extra_examples": [
+   {
+    "en": "He poured his heart into the song.",
+    "ja": "彼はその歌に心を注ぎ込んだ。",
+    "ja_highlight": [
+     "心を注ぎ込んだ"
+    ]
+   },
+   {
+    "en": "They poured millions into the project.",
+    "ja": "彼らはそのプロジェクトに何百万も注ぎ込んだ。",
+    "ja_highlight": [
+     "注ぎ込んだ"
+    ]
+   }
+  ],
+  "usage_note_ja": "大量の時間・お金・情熱を一つのことにつぎ込むこと。",
+  "similar_ja": [
+   {
+    "phrase": "invest in",
+    "note_ja": "「〜に投資する」"
+   },
+   {
+    "phrase": "devote something to",
+    "note_ja": "「〜を…に捧げる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "devote something to something"
+  ]
+ },
+ {
+  "phrase": "slam into",
+  "extra_examples": [
+   {
+    "en": "The car slammed into a wall.",
+    "ja": "車は壁に激しくぶつかった。",
+    "ja_highlight": [
+     "激しくぶつかった"
+    ]
+   },
+   {
+    "en": "The storm slammed into the coast.",
+    "ja": "嵐が沿岸を直撃した。",
+    "ja_highlight": [
+     "直撃した"
+    ]
+   }
+  ],
+  "usage_note_ja": "強い勢いで衝突することを、ニュースなどでよく使う言い方。",
+  "similar_ja": [
+   {
+    "phrase": "crash into",
+    "note_ja": "「〜に衝突する」"
+   },
+   {
+    "phrase": "smash into",
+    "note_ja": "「〜に激突する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "crash into"
+  ]
+ },
+ {
+  "phrase": "thrive on something",
+  "extra_examples": [
+   {
+    "en": "She thrives on pressure.",
+    "ja": "彼女はプレッシャーがあるとかえって生き生きする。",
+    "ja_highlight": [
+     "かえって生き生きする"
+    ]
+   },
+   {
+    "en": "These plants thrive on sunlight.",
+    "ja": "この植物は日光を糧に元気に育つ。",
+    "ja_highlight": [
+     "日光を糧に元気に育つ"
+    ]
+   }
+  ],
+  "usage_note_ja": "ふつうは嫌がられる状況でも、かえって力を発揮する人について言うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "flourish",
+    "note_ja": "「栄える」"
+   },
+   {
+    "phrase": "love",
+    "note_ja": "「〜が大好きだ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "as a result",
+  "extra_examples": [
+   {
+    "en": "It rained, and as a result the match was cancelled.",
+    "ja": "雨が降り、その結果試合は中止になった。",
+    "ja_highlight": [
+     "その結果"
+    ]
+   },
+   {
+    "en": "As a result of the strike, trains were delayed.",
+    "ja": "ストライキの結果、電車が遅れた。",
+    "ja_highlight": [
+     "結果"
+    ]
+   }
+  ],
+  "usage_note_ja": "原因に続く結果を述べる。as a result of something で原因を後ろに置ける。",
+  "similar_ja": [
+   {
+    "phrase": "consequently",
+    "note_ja": "「その結果」かしこまった言い方"
+   },
+   {
+    "phrase": "so",
+    "note_ja": "「だから」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "be devastated by something",
+  "extra_examples": [
+   {
+    "en": "The town was devastated by the earthquake.",
+    "ja": "町は地震で壊滅的な被害を受けた。",
+    "ja_highlight": [
+     "壊滅的な被害を受けた"
+    ]
+   },
+   {
+    "en": "She was devastated by the news.",
+    "ja": "彼女はその知らせに大きなショックを受けた。",
+    "ja_highlight": [
+     "大きなショックを受けた"
+    ]
+   }
+  ],
+  "usage_note_ja": "場所の被害にも、人の心のショックにも使う。",
+  "similar_ja": [
+   {
+    "phrase": "be destroyed by",
+    "note_ja": "「〜で破壊される」"
+   },
+   {
+    "phrase": "be heartbroken",
+    "note_ja": "「悲しみに打ちひしがれる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "gutted"
+  ]
+ },
+ {
+  "phrase": "be expected to do something",
+  "extra_examples": [
+   {
+    "en": "You're expected to arrive on time.",
+    "ja": "時間どおりに来ることになっている。",
+    "ja_highlight": [
+     "ことになっている"
+    ]
+   },
+   {
+    "en": "Prices are expected to rise.",
+    "ja": "物価は上がると予想されている。",
+    "ja_highlight": [
+     "と予想されている"
+    ]
+   }
+  ],
+  "usage_note_ja": "規則・習慣で当然とされることと、「〜すると予想されている」の両方に使う。",
+  "similar_ja": [
+   {
+    "phrase": "be supposed to",
+    "note_ja": "「〜することになっている」"
+   },
+   {
+    "phrase": "be meant to",
+    "note_ja": "イギリスの「〜するはずだ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "be supposed to do"
+  ]
+ },
+ {
+  "phrase": "be submerged in something",
+  "extra_examples": [
+   {
+    "en": "The car was submerged in water.",
+    "ja": "車は水に沈んでいた。",
+    "ja_highlight": [
+     "沈んでいた"
+    ]
+   },
+   {
+    "en": "Half the town was submerged in floodwater.",
+    "ja": "町の半分が洪水で水没した。",
+    "ja_highlight": [
+     "水没した"
+    ]
+   }
+  ],
+  "usage_note_ja": "洪水や事故の報道でよく使う。比ゆで「（仕事などに）埋もれる」の意味もある。",
+  "similar_ja": [
+   {
+    "phrase": "be underwater",
+    "note_ja": "「水中にある」"
+   },
+   {
+    "phrase": "be flooded",
+    "note_ja": "「浸水している」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "ever since",
+  "extra_examples": [
+   {
+    "en": "We've been friends ever since.",
+    "ja": "それ以来ずっと友だちだ。",
+    "ja_highlight": [
+     "それ以来ずっと"
+    ]
+   },
+   {
+    "en": "I've loved cooking ever since I was a kid.",
+    "ja": "子どものころからずっと料理が好きだ。",
+    "ja_highlight": [
+     "ころからずっと"
+    ]
+   }
+  ],
+  "usage_note_ja": "過去のある時点から今まで続いていることを言う。文末に置くことも、ever since ＋文の形にすることもできる。",
+  "similar_ja": [
+   {
+    "phrase": "since then",
+    "note_ja": "「それ以来」"
+   },
+   {
+    "phrase": "from that day on",
+    "note_ja": "「その日からずっと」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "hear of someone/something",
+  "extra_examples": [
+   {
+    "en": "I've never heard of that band.",
+    "ja": "そのバンドは聞いたこともない。",
+    "ja_highlight": [
+     "聞いたこともない"
+    ]
+   },
+   {
+    "en": "Have you heard of this app?",
+    "ja": "このアプリのこと聞いたことある？",
+    "ja_highlight": [
+     "聞いたことある"
+    ]
+   }
+  ],
+  "usage_note_ja": "存在や名前を知っているかどうかを言う。hear about は「〜について詳しく聞く」。",
+  "similar_ja": [
+   {
+    "phrase": "know of",
+    "note_ja": "「〜の存在を知っている」"
+   },
+   {
+    "phrase": "hear about",
+    "note_ja": "「〜について聞く」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "in batches",
+  "extra_examples": [
+   {
+    "en": "Cook the pancakes in batches.",
+    "ja": "パンケーキは何回かに分けて焼いて。",
+    "ja_highlight": [
+     "何回かに分けて"
+    ]
+   },
+   {
+    "en": "The results will be sent in batches.",
+    "ja": "結果は何回かに分けて送られる。",
+    "ja_highlight": [
+     "何回かに分けて"
+    ]
+   }
+  ],
+  "usage_note_ja": "一度に全部ではなく、少しずつまとめて処理すること。料理や仕事でよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "bit by bit",
+    "note_ja": "「少しずつ」"
+   },
+   {
+    "phrase": "in stages",
+    "note_ja": "「段階的に」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "plan something out",
+  "extra_examples": [
+   {
+    "en": "Let's plan out our trip.",
+    "ja": "旅行の計画をしっかり立てよう。",
+    "ja_highlight": [
+     "計画をしっかり立てよう"
+    ]
+   },
+   {
+    "en": "She planned out every detail of the party.",
+    "ja": "彼女はパーティーの細かいところまで綿密に計画した。",
+    "ja_highlight": [
+     "綿密に計画した"
+    ]
+   }
+  ],
+  "usage_note_ja": "細かいところまで前もってしっかり決めること。plan だけより念入りな感じがある。",
+  "similar_ja": [
+   {
+    "phrase": "map out",
+    "note_ja": "「綿密に計画する」"
+   },
+   {
+    "phrase": "organise",
+    "note_ja": "「準備する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "map something out"
+  ]
+ },
+ {
+  "phrase": "the moment",
+  "extra_examples": [
+   {
+    "en": "The moment I saw her, I knew.",
+    "ja": "彼女を見た瞬間に分かった。",
+    "ja_highlight": [
+     "見た瞬間"
+    ]
+   },
+   {
+    "en": "Call me the moment you arrive.",
+    "ja": "着いたらすぐに電話して。",
+    "ja_highlight": [
+     "着いたらすぐに"
+    ]
+   }
+  ],
+  "usage_note_ja": "接続詞のように使い、「〜するとすぐに」を表す。as soon as より劇的な響き。",
+  "similar_ja": [
+   {
+    "phrase": "as soon as",
+    "note_ja": "「〜するとすぐに」"
+   },
+   {
+    "phrase": "the minute",
+    "note_ja": "「〜した途端に」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "the minute"
+  ]
+ },
+ {
+  "phrase": "turn into something",
+  "extra_examples": [
+   {
+    "en": "The caterpillar turned into a butterfly.",
+    "ja": "イモムシはチョウに変わった。",
+    "ja_highlight": [
+     "変わった"
+    ]
+   },
+   {
+    "en": "The small party turned into a huge event.",
+    "ja": "小さなパーティーが大きなイベントと化した。",
+    "ja_highlight": [
+     "イベントと化した"
+    ]
+   }
+  ],
+  "usage_note_ja": "ある状態から別の状態に変わること。予想外の変化にもよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "become",
+    "note_ja": "「〜になる」"
+   },
+   {
+    "phrase": "change into",
+    "note_ja": "「〜に変わる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ }
+]
