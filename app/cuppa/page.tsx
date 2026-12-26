@@ -36,10 +36,10 @@ export default async function CuppaPage() {
         <section className="flex flex-col gap-3">
           <h2 className="text-lg font-bold text-gray-950">デッキで学ぶ</h2>
           <FeaturedDeckCard
-            title={deck.name}
-            description="イギリス英語をフラッシュカード形式で覚えられます"
+            title="会話表現"
+            description="あいさつ・お願い・旅行など12の場面ごとに、イギリス英語をフラッシュカードで覚えられます"
             imageSrc={author.avatarSrc}
-            href={`/decks/${deck.slug ?? deck.id}`}
+            href="/decks"
             countLabel={`${deck.word_count}表現`}
           />
         </section>

@@ -28,7 +28,7 @@ import UpgradeModal from '@/components/UpgradeModal'
 import NativePaywall from '@/components/NativePaywall'
 import { isNativePlatform } from '@/lib/isNativePlatform'
 import { decidePaywallVariant, type PaywallVariant } from '@/lib/paywall'
-import { CHAPTER_SIZE, chapterOfPosition, chapterCount, isChapterLocked, freeChapterCount } from '@/lib/chapters'
+import { chapterSizeOf, chapterOfPosition, chapterCount, isChapterLocked, freeChapterCount } from '@/lib/chapters'
 import { deckHeaderTitle } from '@/lib/deckDisplay'
 import toast from 'react-hot-toast'
 
@@ -187,8 +187,8 @@ export default function DeckClient({
     if (!lastWord) { setLastPlayedChapter(null); return }
     const hit = allEntries.find(e => e.word === lastWord)
     if (!hit) { setLastPlayedChapter(null); return }
-    setLastPlayedChapter(chapterOfPosition(hit.position))
-  }, [deck.id])
+    setLastPlayedChapter(chapterOfPosition(hit.position, deck.label))
+  }, [deck.id, deck.label])
 
   const reload = useCallback(async () => {
     // entries は SSR で initialEntries が渡ってくる (Data Cache DAY で再検証) ため、
@@ -251,8 +251,8 @@ export default function DeckClient({
   // 章画面は entries が 50 語しかないので、親から渡された totalWordsHint (デッキ全体の
   // 総語数) を使って totalChapters を出す。デッキ画面は entries が全件なのでそちら。
   const totalChapters = useMemo(
-    () => chapterCount(totalWordsHint ?? entries.length),
-    [totalWordsHint, entries.length],
+    () => chapterCount(totalWordsHint ?? entries.length, deck.label),
+    [totalWordsHint, entries.length, deck.label],
   )
 
   // 未課金かつ is_premium なデッキは freeChapterCount() までしか出題対象にしない。
@@ -261,17 +261,17 @@ export default function DeckClient({
   const unlockedChapterCount = useMemo(() => {
     if (plan === 'premium') return totalChapters
     if (!deck.is_premium) return totalChapters
-    return freeChapterCount(true, totalChapters)
-  }, [plan, deck.is_premium, totalChapters])
+    return freeChapterCount(deck, totalChapters)
+  }, [plan, deck, totalChapters])
   const hasLockedChapters = unlockedChapterCount < totalChapters
 
   // 章スコープの entries:
   //   章画面: その章の 50 語だけ
   //   デッキ画面: 「全章を解く」用に、未課金でロックされている章の語は除外する
   const scopedEntries = useMemo(() => {
-    if (chapter != null) return entries.filter(e => chapterOfPosition(e.position) === chapter)
-    return entries.filter(e => chapterOfPosition(e.position) <= unlockedChapterCount)
-  }, [entries, chapter, unlockedChapterCount])
+    if (chapter != null) return entries.filter(e => chapterOfPosition(e.position, deck.label) === chapter)
+    return entries.filter(e => chapterOfPosition(e.position, deck.label) <= unlockedChapterCount)
+  }, [entries, chapter, unlockedChapterCount, deck.label])
 
   // 章画面はクイズ開始があるので dictionary_cache が入ってる語だけを quiz 対象にする。
   // デッキ画面も 「全章を解く」でクイズを開始するので dictionary を持つ語のみ。
@@ -300,7 +300,7 @@ export default function DeckClient({
   }
 
   const currentChapterLocked = chapter != null
-    && isChapterLocked(chapter, deck.is_premium, totalChapters, plan)
+    && isChapterLocked(chapter, deck, totalChapters, plan)
 
   // 章画面: その章がロックされていれば isLocked
   // デッキ画面: 全章を解くは解放章だけで開始するので isLocked は false 固定
@@ -364,7 +364,7 @@ export default function DeckClient({
     await saveQuizResult(word, correct, deck.id)
     setWordStatus(prev => new Map(prev).set(word, correct ? 'mastered' : 'review'))
     if (!correct) setWrongCounts(prev => new Map(prev).set(word, (prev.get(word) ?? 0) + 1))
-  }, [deck.id])
+  }, [deck.id, deck.label])
 
   // デッキ画面での「前回の続き」CTA: 前回チャプター or チャプター 1
   const resumeChapter = useMemo(() => {
@@ -384,13 +384,13 @@ export default function DeckClient({
       return
     }
     if (resumeChapter == null) return
-    const locked = isChapterLocked(resumeChapter, deck.is_premium, totalChapters, plan)
+    const locked = isChapterLocked(resumeChapter, deck, totalChapters, plan)
     if (locked) { await openPaywall(); return }
     router.push(chapterHref(resumeChapter))
-  }, [isAuthed, resumeChapter, deck.is_premium, totalChapters, plan, openPaywall, router, chapterHref])
+  }, [isAuthed, resumeChapter, deck, totalChapters, plan, openPaywall, router, chapterHref])
 
   const handleChapterTap = useCallback(async (n: number) => {
-    const locked = isChapterLocked(n, deck.is_premium, totalChapters, plan)
+    const locked = isChapterLocked(n, deck, totalChapters, plan)
     if (locked) {
       if (!isAuthed) {
         const ok = await ensureNativeGuestSession()
@@ -401,14 +401,14 @@ export default function DeckClient({
       return
     }
     router.push(chapterHref(n))
-  }, [deck.is_premium, totalChapters, plan, isAuthed, openPaywall, router, chapterHref])
+  }, [deck, totalChapters, plan, isAuthed, openPaywall, router, chapterHref])
 
   // 章一覧はデッキ画面 / 章画面 の両方で描く (Figma 2961:7396)。
   // 章画面でも他の章に飛べる導線を出したいので、entries には全 deck_words メタが入っている前提。
   const chapters = useMemo(() => {
     const progressByChapter = new Map<number, { mastered: number; total: number }>()
     for (const e of entries) {
-      const n = chapterOfPosition(e.position)
+      const n = chapterOfPosition(e.position, deck.label)
       const bucket = progressByChapter.get(n) ?? { mastered: 0, total: 0 }
       bucket.total++
       if (wordStatus.get(e.word) === 'mastered') bucket.mastered++
@@ -420,12 +420,12 @@ export default function DeckClient({
       list.push({
         no: n,
         mastered: p.mastered,
-        total: p.total || CHAPTER_SIZE,
-        locked: isChapterLocked(n, deck.is_premium, totalChapters, plan),
+        total: p.total || chapterSizeOf(deck.label),
+        locked: isChapterLocked(n, deck, totalChapters, plan),
       })
     }
     return list
-  }, [entries, wordStatus, totalChapters, deck.is_premium, plan])
+  }, [entries, wordStatus, totalChapters, deck, plan])
 
   if (quizEntries !== null) {
     return (

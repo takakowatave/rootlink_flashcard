@@ -28,7 +28,7 @@ export default function OwnedDeck({ slug, chapter }: { slug: string; chapter?: n
     }
   })
 
-  if (typeof data === 'string' || (chapter != null && chapter > chapterCount(data.entries.length))) {
+  if (typeof data === 'string' || (chapter != null && chapter > chapterCount(data.entries.length, data.deck.label))) {
     return (
       <p className="py-20 text-center text-gray-400">
         {data === 'loading' ? t.quizSession.loading : data === 'failed' ? t.common.actionFailed : t.deckDetail.notFound}

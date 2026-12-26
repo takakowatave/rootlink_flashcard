@@ -40,6 +40,7 @@ type Deck = {
   label: string
   word_count: number
   is_premium: boolean
+  is_official: boolean
   owner_user_id: string | null
 }
 
@@ -518,8 +519,8 @@ export default function Dashboard() {
 
       const [savedData, quizData, decksData, dates, profileData] = await Promise.all([
         supabase.from('saved_words').select('id', { count: 'exact', head: true }).eq('user_id', user.id),
-        supabase.from('quiz_results').select('word, correct, answered_at').eq('user_id', user.id).gte('answered_at', oneYearAgo).order('answered_at', { ascending: false }).limit(5000),
-        supabase.from('decks').select('id, slug, name, label, word_count, is_premium, owner_user_id').order('label').order('name').limit(100),
+        supabase.from('quiz_results').select('word, correct, answered_at, deck_id').eq('user_id', user.id).gte('answered_at', oneYearAgo).order('answered_at', { ascending: false }).limit(5000),
+        supabase.from('decks').select('id, slug, name, label, word_count, is_premium, is_official, owner_user_id').order('label').order('name').limit(100),
         getActivityLog(user.id),
         supabase.from('profiles').select('acquisition_source').eq('id', user.id).maybeSingle(),
       ])
@@ -565,8 +566,9 @@ export default function Dashboard() {
         const deckIdByWord = new Map(deckWordRows.map(r => [r.word, r.deck_id]))
         const seen = new Set<string>()
         const ordered: string[] = []
-        for (const { word } of (quizData.data ?? [])) {
-          const deckId = deckIdByWord.get(word)
+        for (const { word, deck_id } of (quizData.data ?? [])) {
+          // 同じ表現が複数のデッキに入るので、解いたデッキの記録があればそちらを使う
+          const deckId = deck_id ?? deckIdByWord.get(word)
           if (deckId && !seen.has(deckId)) { seen.add(deckId); ordered.push(deckId) }
         }
         setActiveDeckIds(ordered)
@@ -618,7 +620,7 @@ export default function Dashboard() {
   }
   const activeDeckItems: DeckItem[] = activeDeckIds
     .map(id => decks.find(d => d.id === id))
-    .filter((d): d is Deck => d !== undefined)
+    .filter((d): d is Deck => d !== undefined && (d.is_official || d.owner_user_id !== null))
     .map(d => {
       const shortName = toShortName(d.name, d.label)
       // シリーズ系 (英会話 Cuppa English 等) はカード用に短縮タイトルを使い label を伏せる。
