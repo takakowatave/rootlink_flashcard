@@ -86,7 +86,7 @@ export const PhraseCard: Story = {
 
 const speakingCards: QuizCard[] = [
   { word: 'speaking:0001', meaning: '（人の）世話をする', meaningEn: '', example: "Could you look after my cat while I'm away?", exampleJa: '留守の間、猫の面倒を見てもらえる？', speaking: { phrase: 'look after someone', ja_highlight: ['面倒を見て'], en_highlight: ['look after'], phrase_card_id: 'phrase-1', word: null } },
-  { word: 'speaking:0002', meaning: 'AからBに移る', meaningEn: '', example: 'I switched from advertising to IT.', exampleJa: '広告業界からIT業界に移りました。', speaking: { phrase: 'switch from A to B', ja_highlight: ['移りました'], en_highlight: ['switched from', 'to'], phrase_card_id: null, word: null } },
+  { word: 'speaking:0002', meaning: 'AからBに移る', meaningEn: '', example: 'I switched from advertising to IT.', exampleJa: '広告業界からIT業界に移りました。', speaking: { phrase: 'switch from A to B', ja_highlight: ['移りました'], en_highlight: ['switched from', 'to'], phrase_card_id: null, word: null, subject_hint: 'I', note: { explanation: 'from のあとに元の場所、to のあとに今の場所を置きます。逆にすると意味が反対になります。', example_en: 'She switched from tea to coffee.', example_ja: '彼女は紅茶からコーヒーに変えた。', example_ja_highlight: ['変えた'] } } },
 ]
 
 export const Speaking: Story = {

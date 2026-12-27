@@ -177,6 +177,7 @@ export type Messages = {
     retry: (n: number) => string
     speakingPrompt: string
     speakingPhrase: string
+    speakingSubject: string
     showAnswer: string
     showHint: string
     listen: string
@@ -441,6 +442,7 @@ const ja: Messages = {
     retry: (n: number) => `${n}問を復習`,
     speakingPrompt: '英語で言ってみよう',
     speakingPhrase: '覚えるべき表現',
+    speakingSubject: '主語',
     showAnswer: '答えを見る',
     showHint: 'ヒントを見る',
     listen: '英文を聞く',
@@ -717,6 +719,7 @@ const en: Messages = {
     retry: (n: number) => `Review ${n}`,
     speakingPrompt: 'Say it in English',
     speakingPhrase: 'Phrase to learn',
+    speakingSubject: 'Subject:',
     showAnswer: 'Show answer',
     showHint: 'Show hint',
     listen: 'Listen to the sentence',

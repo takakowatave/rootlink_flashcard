@@ -214,3 +214,8 @@ export const BritishEnglishPhrasalVerb: Story = {
     onPlayExample: () => {},
   },
 }
+
+export const WithoutSave: Story = {
+  name: '保存なし・移動なし (瞬間英作文の答え)',
+  args: { ...Default.args, onSave: undefined, onPlayHeadword: undefined, onPlayExample: undefined, onClick: null, bordered: true },
+}

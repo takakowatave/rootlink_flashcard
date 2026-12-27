@@ -3,13 +3,14 @@
 import { useEffect, useState } from 'react'
 import { HiSpeakerWave } from 'react-icons/hi2'
 import Button from '@/components/Button'
-import { displayPhrase } from '@/lib/phraseDisplay'
+import PhraseCard, { type PhraseCardData } from '@/components/PhraseCard'
+import PhraseCardEmbed from '@/components/PhraseCardEmbed'
 import { splitByHighlight, toInitialHint } from '@/lib/speaking'
 import { supabase } from '@/lib/supabaseClient'
 import { playAudioAtRate } from '@/lib/useTtsAudio'
 import { useDisplayLocale } from '@/lib/useDisplayLocale'
 import { messages } from '@/lib/i18n/messages'
-import type { SpeakingInfo, SpeakingNote } from '@/types/Speaking'
+import type { SpeakingInfo } from '@/types/Speaking'
 
 // 瞬間英作文のカードの中身。和訳を見て英文を声に出し、答えと音声で確かめる。
 // 進み具合・答えを見る・まだ/覚えた は QuizSession のものを使う。
@@ -40,29 +41,50 @@ async function requestAudio(cardKey: string): Promise<string | null> {
   }
 }
 
-/** 覚える表現の解説。文に付いたものを優先し、無ければ RootLink の表現カードから読む */
-function useSpeakingNote({ note, phrase_card_id: phraseCardId }: SpeakingInfo, isJa: boolean): SpeakingNote | null {
-  const [cardNote, setCardNote] = useState<SpeakingNote | null>(null)
+/**
+ * 覚える表現のカード。RootLink に登録があればその表現カード、無ければ文に付いた意味と解説で同じ形のカードを作る。
+ * 読み込み中は null
+ */
+function useSpeakingPhrase(speaking: SpeakingInfo, meaning: string): { phrase: PhraseCardData; registered: boolean } | null {
+  const { note, phrase, phrase_card_id: phraseCardId } = speaking
+  const [loaded, setLoaded] = useState<{ id: string; card: PhraseCardData | null } | null>(null)
 
   useEffect(() => {
-    if (note || !phraseCardId) return
+    if (!phraseCardId) return
     let cancelled = false
     supabase
       .from('phrase_cards')
-      .select('explanation_ja, explanation_en, example_en, example_ja')
+      .select('id, phrase, meaning_ja, meaning_en, explanation_ja, explanation_en, example_en, example_ja, type, register, locale, senses, us_equivalent')
       .eq('id', phraseCardId)
       .limit(1)
       .maybeSingle()
       .then(({ data, error }) => {
-        if (error) console.error('解説の読み込みに失敗しました:', error)
-        const explanation = isJa ? data?.explanation_ja : data?.explanation_en
-        if (cancelled || !data || !explanation) return
-        setCardNote({ explanation, example_en: data.example_en, example_ja: data.example_ja })
+        if (error) console.error('表現カードの読み込みに失敗しました:', error)
+        if (!cancelled) setLoaded({ id: phraseCardId, card: data as PhraseCardData | null })
       })
     return () => { cancelled = true }
-  }, [note, phraseCardId, isJa])
+  }, [phraseCardId])
 
-  return note ?? cardNote
+  if (phraseCardId && loaded?.id !== phraseCardId) return null
+  if (loaded?.card) return { phrase: loaded.card, registered: true }
+  return {
+    registered: false,
+    phrase: {
+      id: phrase,
+      phrase,
+      meaning_ja: meaning,
+      meaning_en: null,
+      explanation_ja: note?.explanation ?? null,
+      explanation_en: null,
+      example_en: note?.example_en ?? null,
+      example_ja: note?.example_ja ?? null,
+      example_ja_highlight: note?.example_ja_highlight ?? null,
+      type: null,
+      register: null,
+      locale: null,
+      senses: null,
+    },
+  }
 }
 
 export default function SpeakingCardBody({
@@ -80,7 +102,7 @@ export default function SpeakingCardBody({
 }) {
   const locale = useDisplayLocale()
   const t = messages[locale].quizSession
-  const note = useSpeakingNote(speaking, locale === 'ja')
+  const phraseCard = useSpeakingPhrase(speaking, meaning)
   const [hintShown, setHintShown] = useState(false)
   const [audioUrl, setAudioUrl] = useState(savedAudioUrl ?? null)
   const [audioState, setAudioState] = useState<'idle' | 'loading' | 'failed'>('idle')
@@ -105,6 +127,9 @@ export default function SpeakingCardBody({
       <p className="text-2xl font-bold text-gray-800 leading-relaxed">
         <HighlightedSentence text={ja} highlight={speaking.ja_highlight} />
       </p>
+      {speaking.subject_hint && !revealed && (
+        <p className="mt-2 text-sm text-dim">{t.speakingSubject} <span lang="en" className="font-bold text-gray-800">{speaking.subject_hint}</span></p>
+      )}
 
       {!revealed && (
         <div className="mt-6 min-h-10 flex items-center">
@@ -132,23 +157,18 @@ export default function SpeakingCardBody({
             <HiSpeakerWave className={`size-6 ${audioState === 'loading' ? 'animate-pulse' : ''}`} />
           </button>
           {audioState === 'failed' && <p role="alert" className="text-sm text-dim">{t.audioFailed}</p>}
-          <div className="mt-4 bg-surface rounded-xl p-4">
-            <p className="text-xs text-dim mb-1">{t.speakingPhrase}</p>
-            <p lang="en" className="text-base font-bold text-gray-800">{displayPhrase(speaking.phrase)}</p>
-            <p className="text-sm text-gray-600 mt-1">{meaning}</p>
-            {note && (
-              <div className="mt-3 pt-3 border-t border-line text-sm text-gray-800 leading-relaxed">
-                <p className="whitespace-pre-line">{note.explanation}</p>
-                {/* 上の英文と同じ例文は繰り返さない */}
-                {note.example_en && note.example_en !== en && (
-                  <div className="mt-3">
-                    <p lang="en" className="font-semibold">{note.example_en}</p>
-                    <p className="text-gray-600">{note.example_ja}</p>
-                  </div>
-                )}
-              </div>
-            )}
-          </div>
+          {phraseCard && (
+            <section className="mt-4">
+              <h2 className="text-xs text-dim -mb-4">{t.speakingPhrase}</h2>
+              {phraseCard.registered ? (
+                <PhraseCardEmbed phrase={phraseCard.phrase} linked={false} />
+              ) : (
+                <div className="my-6">
+                  <PhraseCard card={phraseCard.phrase} onClick={null} bordered />
+                </div>
+              )}
+            </section>
+          )}
         </div>
       )}
     </div>

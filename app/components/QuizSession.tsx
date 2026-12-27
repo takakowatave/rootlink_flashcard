@@ -199,7 +199,7 @@ function Sparkles({ show }: { show: boolean }) {
 
 function CardView({
   card, onAnswer, current, total, mode, onModeChange, onQuit, autoPlayExampleAudio, autoPlayHeadwordAudio,
-  prefetchedHeadwordUrl, prefetchedExampleUrl, deckId, onOpenDetail,
+  prefetchedHeadwordUrl, prefetchedExampleUrl, deckId,
 }: {
   card: QuizCard
   onAnswer: (correct: boolean) => void
@@ -213,12 +213,10 @@ function CardView({
   prefetchedHeadwordUrl?: string | null
   prefetchedExampleUrl?: string | null
   deckId?: string | null
-  onOpenDetail: (entry: WordDetailEntry) => void
 }) {
   const [revealed, setRevealed] = useState(false)
   const isPhrase = !!card.phrase_card_id
   const speaking = card.speaking
-  const speakingDetail = speaking ? speakingDetailEntry(speaking) : null
   const locale = useDisplayLocale()
   const t = messages[locale].quizSession
   const q = messages[locale].quiz
@@ -435,15 +433,13 @@ function CardView({
           {/* 解説を見る / 閉じる (Figma 2421:9702 準拠)
               bg-primary-subtle + text-primary + rounded-full + h-10、text-sm 中央寄せ。
               回答ボタンに「ベッタリ」付けるため mb-2 のみ。 */}
-          {(!speaking || !revealed || speakingDetail) && (
+          {/* 瞬間英作文は答えの下に表現カードを出すので、答えを見たあとは押すものが無い */}
+          {(!speaking || !revealed) && (
             <button
-              onClick={() => {
-                if (speakingDetail && revealed) onOpenDetail(speakingDetail)
-                else setRevealed(r => !r)
-              }}
+              onClick={() => setRevealed(r => !r)}
               className="w-full h-10 rounded-full bg-primary-subtle text-primary text-sm font-medium px-6 mb-2 transition-colors active:scale-[0.98]"
             >
-              {speaking ? (revealed ? t.reveal : t.showAnswer) : (revealed ? t.hide : t.reveal)}
+              {speaking ? t.showAnswer : (revealed ? t.hide : t.reveal)}
             </button>
           )}
           <div className="flex gap-3">
@@ -719,7 +715,6 @@ export default function QuizSession({
         prefetchedHeadwordUrl={currentPrefetched.headwordUrl}
         prefetchedExampleUrl={currentPrefetched.exampleUrl}
         deckId={deckId}
-        onOpenDetail={setDetailEntry}
       />
       {detailModal}
       {tutorialVisible && (
