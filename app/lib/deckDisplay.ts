@@ -57,6 +57,7 @@ const DECK_IMAGES: Record<string, string> = {
   '英検-準1級': '/deck-covers/eiken-jun1.png',
   '英検-1級': '/deck-covers/eiken-1.png',
   '英会話-瞬間英作文': '/dashboard/hard-words.png',
+  '英会話-語彙ストック': '/deck-covers/toefl-100.png',
 }
 
 export function toShortName(name: string, label: string) {
