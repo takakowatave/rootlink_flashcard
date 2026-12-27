@@ -409,7 +409,6 @@ type DeckItem = {
   title: string
   imageSrc?: string
   wordCount?: number
-  isPremium?: boolean
   href: string
 }
 
@@ -447,7 +446,6 @@ function DeckSection({
             title={item.title}
             imageSrc={item.imageSrc}
             wordCount={item.wordCount}
-            isPremium={item.isPremium}
             href={item.href}
             className="shrink-0 w-[146px] sm:w-[180px]"
           />
@@ -488,7 +486,6 @@ export default function Dashboard() {
   const [activityDates, setActivityDates] = useState<string[]>([])
   const [decks, setDecks] = useState<Deck[]>([])
   const [activeDeckIds, setActiveDeckIds] = useState<string[]>([])
-  const [plan, setPlan] = useState<'premium' | 'free'>('free')
   const [levelUpTo, setLevelUpTo] = useState<number | null>(null)
   const [showStreakModal, setShowStreakModal] = useState(false)
   const [reviewCounts, setReviewCounts] = useState<Record<ReviewPeriod, number>>({
@@ -541,7 +538,6 @@ export default function Dashboard() {
       }
       if (decksData.data) setDecks(decksData.data as Deck[])
       const userPlan = await getUserPlan()
-      setPlan(userPlan)
 
       // 最新ブログ記事 (ブログ動線バナー用)。失敗しても他をブロックしない。
       fetchLatestPost().then(setLatestPost).catch(() => setLatestPost(null))
@@ -631,7 +627,6 @@ export default function Dashboard() {
         title: card.title,
         imageSrc: getDeckImage(d.label, shortName),
         wordCount: d.word_count,
-        isPremium: d.is_premium && plan === 'free',
         href: `${d.owner_user_id ? '/my-decks' : '/decks'}/${d.slug ?? d.id}`,
       }
     })
@@ -639,7 +634,7 @@ export default function Dashboard() {
   const ownDecks = decks.filter(d => d.owner_user_id)
   const historyItems = activeDeckItems.slice(0, 5)
   const deckItemsFor = (label: string): DeckItem[] =>
-    sortDecksByDifficulty(decks.filter(d => d.label === label))
+    sortDecksByDifficulty(decks.filter(d => d.is_official && d.label === label))
       .map(d => {
         const shortName = toShortName(d.name, d.label)
         const card = deckCardTitle(d.name, d.label)
@@ -649,8 +644,7 @@ export default function Dashboard() {
           title: card.title,
           imageSrc: getDeckImage(d.label, shortName),
           wordCount: d.word_count,
-          isPremium: d.is_premium && plan === 'free',
-          href: `/decks/${d.slug ?? d.id}`,
+            href: `/decks/${d.slug ?? d.id}`,
         }
       })
   const conversationItems = deckItemsFor(CONVERSATION_LABEL)

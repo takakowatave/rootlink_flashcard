@@ -21,8 +21,6 @@ const CONVERSATION_SCENES: { title: string; image: string }[] = [
   { title: 'ようす', image: '/deck-covers/conversation/description.jpg' },
   { title: 'ツッコミ', image: '/deck-covers/conversation/retort.jpg' },
   { title: 'もめごと', image: '/deck-covers/conversation/argument.jpg' },
-  // 12 の場面を全部まとめたデッキ
-  { title: 'Cuppa English', image: '/authors/cuppa-english.webp' },
 ]
 
 // シリーズ系 (会話表現・英会話) はデッキ名が長く「ラベル+級」の形でもないので、表示を分ける
