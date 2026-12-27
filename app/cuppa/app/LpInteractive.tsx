@@ -224,8 +224,8 @@ export function ChekiDemo() {
       {ILLUSTRATIONS.map((it, i) => (
         <figure
           key={it.src}
-          style={{ transitionDelay: inView ? `${i * 90}ms` : '0ms' }}
-          className={`${it.tilt} bg-white p-2 pb-3 shadow-[0_8px_20px_rgba(61,90,122,0.22)] md:p-3 md:pb-4 motion-safe:transition-[opacity,transform,box-shadow] motion-safe:duration-300 motion-safe:ease-out motion-safe:hover:-translate-y-1.5 motion-safe:hover:rotate-0 motion-safe:hover:shadow-[0_16px_30px_rgba(61,90,122,0.28)] motion-safe:active:-translate-y-1.5 motion-safe:active:rotate-0 ${inView ? 'opacity-100' : 'motion-safe:translate-y-4 motion-safe:scale-95 motion-safe:opacity-0'}`}
+          style={{ transitionDelay: inView ? `${i * 90}ms` : '0ms', animationDelay: `${i * 0.6}s` }}
+          className={`${it.tilt} bg-white p-2 pb-3 shadow-[0_8px_20px_rgba(61,90,122,0.22)] md:p-3 md:pb-4 motion-safe:transition-[opacity,transform,box-shadow] motion-safe:duration-300 motion-safe:ease-out motion-safe:hover:-translate-y-1.5 motion-safe:hover:rotate-0 motion-safe:hover:shadow-[0_16px_30px_rgba(61,90,122,0.28)] motion-safe:active:-translate-y-1.5 motion-safe:active:rotate-0 ${inView ? 'opacity-100 motion-safe:animate-[cuppaFloat_4.5s_ease-in-out_infinite]' : 'motion-safe:translate-y-4 motion-safe:scale-95 motion-safe:opacity-0'}`}
         >
           <Image src={it.src} alt={`${it.phrase}（${it.ja}）のイラスト`} width={480} height={480} className="block h-auto w-full" sizes="(max-width: 768px) 45vw, 210px" />
           <figcaption className="mt-2 text-center leading-tight">

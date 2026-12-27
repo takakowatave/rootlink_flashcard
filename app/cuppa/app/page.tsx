@@ -101,7 +101,8 @@ function DecoImg({ name, className, priority = false }: { name: Deco; className:
       width={320}
       height={320}
       priority={priority}
-      className={`pointer-events-none select-none object-contain drop-shadow-[0_6px_10px_rgba(61,90,122,0.18)] ${className}`}
+      style={{ animationDelay: `${(name.length * 0.37) % 2}s` }}
+      className={`pointer-events-none select-none object-contain drop-shadow-[0_6px_10px_rgba(61,90,122,0.18)] motion-safe:animate-[cuppaSway_3.6s_ease-in-out_infinite] ${className}`}
     />
   )
 }
@@ -109,11 +110,11 @@ function DecoImg({ name, className, priority = false }: { name: Deco; className:
 // 見出しの左右にクレイ素材を添える
 function DecoHeading({ left, right, children, className = '' }: { left: Deco; right: Deco; children: ReactNode; className?: string }) {
   return (
-    <div className={`flex items-center justify-center gap-3 md:gap-5 ${className}`}>
+    <Reveal className={`flex items-center justify-center gap-3 md:gap-5 ${className}`}>
       <DecoImg name={left} className="size-10 -rotate-12 md:size-14" />
       <h2 className="text-center text-[28px] font-bold leading-tight text-cuppa md:text-[42px]">{children}</h2>
       <DecoImg name={right} className="size-10 rotate-12 md:size-14" />
-    </div>
+    </Reveal>
   )
 }
 
@@ -226,7 +227,7 @@ export default function CuppaAppLandingPage() {
         <DecoHeading left="teabag" right="flower">
           <span className="inline-block">米英の違いまで、</span><span className="inline-block">日本語でわかる</span>
         </DecoHeading>
-        <div className="flex w-full max-w-[800px] flex-col items-center gap-8 px-4 md:flex-row-reverse md:items-start md:gap-12 md:px-6 lg:px-0">
+        <Reveal className="flex w-full max-w-[800px] flex-col items-center gap-8 px-4 md:flex-row-reverse md:items-start md:gap-12 md:px-6 lg:px-0">
           <div className="flex flex-col gap-5 text-center md:gap-6 md:pt-4 md:text-left">
             <p className="text-[16px] leading-[32px] tracking-[0.64px] text-[#333] md:text-[18px]">
               Cuppa English は、<strong className="text-[#494f56]">イギリスならではの会話表現を、アメリカ英語との違いまで日本語で解説する</strong>
@@ -240,7 +241,7 @@ export default function CuppaAppLandingPage() {
             </p>
           </div>
           <PhoneShot className="w-[240px] md:w-[280px]" priority />
-        </div>
+        </Reveal>
       </section>
 
       {/* ── Features（LPFeatures と同じ: 3つの特徴を左右交互） ── */}
@@ -281,7 +282,7 @@ export default function CuppaAppLandingPage() {
               イギリス英語と職場の表現、2つのデッキを収録。あいさつや旅行など、シーンごとにも学べます。
             </p>
           </div>
-          <div className="flex flex-col gap-10">
+          <Reveal className="flex flex-col gap-10">
             <div className="grid gap-3 sm:grid-cols-2">
               {DECKS.map((d) => (
                 <div key={d.title} className="flex flex-col gap-1 rounded-2xl border border-cuppa-light bg-cuppa-subtle p-5">
@@ -301,13 +302,13 @@ export default function CuppaAppLandingPage() {
                 </div>
               ))}
             </div>
-          </div>
+          </Reveal>
         </div>
       </section>
 
       {/* ── Kindle 本（近日公開）。本のページデザインをそのまま見せる ── */}
       <section className="px-6 py-20" style={FEATURES_BG}>
-        <div className="mx-auto flex max-w-[900px] flex-col items-center gap-10 md:flex-row md:gap-14">
+        <Reveal className="mx-auto flex max-w-[900px] flex-col items-center gap-10 md:flex-row md:gap-14">
           <div className="flex shrink-0 items-end gap-4">
             <Image
               src="/cuppa-app/kindle-expression.webp"
@@ -330,7 +331,7 @@ export default function CuppaAppLandingPage() {
             </p>
             <p className="text-sm text-gray-500">Kindle Unlimited 対応・アプリの公開後に発売予定</p>
           </div>
-        </div>
+        </Reveal>
       </section>
 
       {/* ── CTA（LPCta と同じ: 濃い背景、スマホ＋ストアバッジ） ── */}
