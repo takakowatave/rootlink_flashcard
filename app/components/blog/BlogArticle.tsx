@@ -26,6 +26,8 @@ type Props = {
   highlightTerms?: string[]
   // 自動生成のカバー画像。hero_image_url がなければこれを使う
   coverSrc?: string
+  // イラストの表紙。あれば写真より優先する
+  illustrationCoverSrc?: string
   // 日付の横に出す注記（プレビューの「下書き・未公開」など）
   dateNote?: ReactNode
   // 記事末尾でリンクさせるデッキ slug。指定があると
@@ -45,13 +47,14 @@ export default function BlogArticle({
   next = null,
   highlightTerms = [],
   coverSrc,
+  illustrationCoverSrc,
   dateNote,
   ctaDeckSlug,
 }: Props) {
   // 記事ヘッダー画像は thumb_image_url (Unsplash 等の写真) を優先。
   // 自動生成の OGP (coverSrc = /blog/[slug]/cover.png) は文字情報が多くて
   // 本文中に出すと「もじもじしい」ため、SNS シェア用に限定。
-  const heroSrc = post.hero_image_url ?? post.thumb_image_url ?? coverSrc ?? null
+  const heroSrc = illustrationCoverSrc ?? post.hero_image_url ?? post.thumb_image_url ?? coverSrc ?? null
   // タグは最大 3 つに制限 (SP で画面が狭いときの行溢れ対策)。
   const limitedTags = post.tags?.slice(0, 3) ?? null
   return (

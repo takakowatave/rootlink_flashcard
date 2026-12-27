@@ -1,4 +1,5 @@
 import { supabase } from '@/lib/supabaseClient'
+import { phraseIllustrationSrc } from '@/lib/phraseIllustration'
 import { extractPhraseCardIds, extractWordCardWords, type Post } from '@/lib/blog'
 import type { EmbeddedPhrase } from '@/components/PhraseCardEmbed'
 import type { SavedWordDictionary } from '@/types/Dictionary'
@@ -71,7 +72,7 @@ export async function fetchPostEmbeds(content: string): Promise<{
   ])
 
   const phraseMap = phraseRes.data
-    ? Object.fromEntries((phraseRes.data as EmbeddedPhrase[]).map((p) => [p.id, p]))
+    ? Object.fromEntries((phraseRes.data as EmbeddedPhrase[]).map((p) => [p.id, { ...p, illustrationSrc: phraseIllustrationSrc(p.id) }]))
     : {}
 
   const wordCardMap = wordRes.data
