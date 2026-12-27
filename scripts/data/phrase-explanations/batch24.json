@@ -1,0 +1,1663 @@
+[
+ {
+  "phrase": "used to do something",
+  "extra_examples": [
+   {
+    "en": "I used to live in London.",
+    "ja": "以前はロンドンに住んでいた。",
+    "ja_highlight": [
+     "以前は",
+     "住んでいた"
+    ]
+   },
+   {
+    "en": "We used to go fishing every summer.",
+    "ja": "昔は毎年夏によく釣りに行っていた。",
+    "ja_highlight": [
+     "昔は",
+     "よく釣りに行っていた"
+    ]
+   }
+  ],
+  "usage_note_ja": "今はもう違うという含みが必ずある。今も続いていることには使わない。be used to doing（〜に慣れている）とは別物。",
+  "similar_ja": [
+   {
+    "phrase": "would",
+    "note_ja": "「よく〜したものだ」過去の繰り返しの動作だけに使う"
+   },
+   {
+    "phrase": "be used to doing",
+    "note_ja": "「〜に慣れている」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "as soon as",
+  "extra_examples": [
+   {
+    "en": "Call me as soon as you get home.",
+    "ja": "家に着いたらすぐに電話して。",
+    "ja_highlight": [
+     "着いたらすぐに"
+    ]
+   },
+   {
+    "en": "As soon as I sat down the phone rang.",
+    "ja": "座るとすぐに電話が鳴った。",
+    "ja_highlight": [
+     "座るとすぐに"
+    ]
+   }
+  ],
+  "usage_note_ja": "未来のことでも as soon as のあとは現在形にする（will を入れない）。as soon as possible は「できるだけ早く」。",
+  "similar_ja": [
+   {
+    "phrase": "the moment",
+    "note_ja": "「〜した瞬間に」少し劇的"
+   },
+   {
+    "phrase": "once",
+    "note_ja": "「いったん〜したら」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "the moment",
+   "the minute"
+  ]
+ },
+ {
+  "phrase": "work for someone",
+  "extra_examples": [
+   {
+    "en": "Does Friday work for you?",
+    "ja": "金曜日は都合いい？",
+    "ja_highlight": [
+     "都合いい"
+    ]
+   },
+   {
+    "en": "That plan works for me.",
+    "ja": "その案で私は都合が合う。",
+    "ja_highlight": [
+     "都合が合う"
+    ]
+   }
+  ],
+  "usage_note_ja": "予定を合わせるときの定番。Does ~ work for you? と聞いて、相手は Yes, that works. と返す。",
+  "similar_ja": [
+   {
+    "phrase": "suit someone",
+    "note_ja": "「〜に都合がいい」イギリスでよく使う"
+   },
+   {
+    "phrase": "be convenient for someone",
+    "note_ja": "「〜に都合がいい」少し硬い"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "suit someone"
+  ]
+ },
+ {
+  "phrase": "be immersed in something",
+  "extra_examples": [
+   {
+    "en": "She was immersed in her book and didn't hear me.",
+    "ja": "彼女は本にどっぷり浸かっていて私の声が聞こえなかった。",
+    "ja_highlight": [
+     "どっぷり浸かっていて"
+    ]
+   },
+   {
+    "en": "He is completely immersed in his work.",
+    "ja": "彼は仕事にどっぷり浸かっている。",
+    "ja_highlight": [
+     "どっぷり浸かっている"
+    ]
+   }
+  ],
+  "usage_note_ja": "周りが目に入らないほど深く入りこんでいる様子。言語の環境に身を置く「イマージョン」もこの語から。",
+  "similar_ja": [
+   {
+    "phrase": "be absorbed in something",
+    "note_ja": "「〜に夢中になっている」"
+   },
+   {
+    "phrase": "be wrapped up in something",
+    "note_ja": "「〜で頭がいっぱい」"
+   }
+  ],
+  "origin_ja": "immerse は液体に「浸す」という意味で、そこから心が何かに浸りきっている状態を表すようになった。",
+  "related_phrases": [
+   "be absorbed in something"
+  ]
+ },
+ {
+  "phrase": "incorporate something into something",
+  "extra_examples": [
+   {
+    "en": "We incorporated your feedback into the new design.",
+    "ja": "いただいた意見を新しいデザインに取り入れた。",
+    "ja_highlight": [
+     "取り入れた"
+    ]
+   },
+   {
+    "en": "Try to incorporate more vegetables into your meals.",
+    "ja": "食事にもっと野菜を取り入れるようにしよう。",
+    "ja_highlight": [
+     "取り入れる"
+    ]
+   }
+  ],
+  "usage_note_ja": "別のものを全体の一部として組みこむ感じ。仕事や文章でよく使う少し硬めの言い方。",
+  "similar_ja": [
+   {
+    "phrase": "include",
+    "note_ja": "「含める」"
+   },
+   {
+    "phrase": "build something into something",
+    "note_ja": "「〜に組みこむ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "keep up with something",
+  "extra_examples": [
+   {
+    "en": "I can't keep up with all the new apps.",
+    "ja": "新しいアプリが多すぎてついていけない。",
+    "ja_highlight": [
+     "ついていけない"
+    ]
+   },
+   {
+    "en": "Slow down, I can't keep up with you.",
+    "ja": "ゆっくり歩いて、ついていけないよ。",
+    "ja_highlight": [
+     "ついていけない"
+    ]
+   }
+  ],
+  "usage_note_ja": "人の歩く速さにも、流行やニュースにも使える。否定の can't keep up がよく使われる。",
+  "similar_ja": [
+   {
+    "phrase": "catch up with something",
+    "note_ja": "「〜に追いつく」遅れを取り戻す"
+   },
+   {
+    "phrase": "keep pace with something",
+    "note_ja": "「〜と歩調を合わせる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "keep pace with something"
+  ]
+ },
+ {
+  "phrase": "move into something",
+  "extra_examples": [
+   {
+    "en": "She moved into marketing after a few years in sales.",
+    "ja": "彼女は数年営業をしたあとマーケティングの分野へ移った。",
+    "ja_highlight": [
+     "分野へ移った"
+    ]
+   },
+   {
+    "en": "The company is moving into the Asian market.",
+    "ja": "その会社はアジア市場に移ろうとしている。",
+    "ja_highlight": [
+     "移ろうとしている"
+    ]
+   }
+  ],
+  "usage_note_ja": "仕事の分野や新しい市場に進むときに使う。家に引っ越す意味の move into とは文脈で区別する。",
+  "similar_ja": [
+   {
+    "phrase": "switch to something",
+    "note_ja": "「〜に切り替える」"
+   },
+   {
+    "phrase": "branch out into something",
+    "note_ja": "「〜に手を広げる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "use something to your advantage",
+  "extra_examples": [
+   {
+    "en": "She used her height to her advantage in basketball.",
+    "ja": "彼女はバスケで背の高さを強みとして活かした。",
+    "ja_highlight": [
+     "強みとして活かした"
+    ]
+   },
+   {
+    "en": "Use your language skills to your advantage.",
+    "ja": "語学力を自分の強みとして活かそう。",
+    "ja_highlight": [
+     "自分の強みとして活かそう"
+    ]
+   }
+  ],
+  "usage_note_ja": "状況や特徴をうまく利用して得をするという前向きな言い方。your は文に合わせて my や her に変わる。",
+  "similar_ja": [
+   {
+    "phrase": "make the most of something",
+    "note_ja": "「〜を最大限に活かす」"
+   },
+   {
+    "phrase": "take advantage of something",
+    "note_ja": "「〜を利用する」人に使うと悪い意味にもなる"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "make the most of something"
+  ]
+ },
+ {
+  "phrase": "day job",
+  "extra_examples": [
+   {
+    "en": "Don't give up the day job!",
+    "ja": "本業を辞めないほうがいいよ！",
+    "ja_highlight": [
+     "本業"
+    ]
+   },
+   {
+    "en": "He writes songs at night but his day job is in a bank.",
+    "ja": "彼は夜に曲を書いているが、生活のための本業は銀行勤めだ。",
+    "ja_highlight": [
+     "生活のための本業"
+    ]
+   }
+  ],
+  "usage_note_ja": "Don't give up the day job は、下手な歌や芸を冗談でからかう決まり文句。",
+  "similar_ja": [
+   {
+    "phrase": "main job",
+    "note_ja": "「本業」含みのない言い方"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "if you don't mind me asking",
+  "extra_examples": [
+   {
+    "en": "How old are you, if you don't mind me asking?",
+    "ja": "差し支えなければ、おいくつですか。",
+    "ja_highlight": [
+     "差し支えなければ"
+    ]
+   },
+   {
+    "en": "If you don't mind me asking, how much did it cost?",
+    "ja": "差し支えなければ、いくらしたのか聞いてもいい？",
+    "ja_highlight": [
+     "差し支えなければ"
+    ]
+   }
+  ],
+  "usage_note_ja": "年齢・お金・家族など聞きにくいことの前後に置く。文の後ろに付けてもよい。",
+  "similar_ja": [
+   {
+    "phrase": "may I ask",
+    "note_ja": "「お聞きしてもいいですか」丁寧"
+   },
+   {
+    "phrase": "do you mind if I ask",
+    "note_ja": "「聞いてもいいですか」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "i mean",
+  "extra_examples": [
+   {
+    "en": "She's nice. I mean, she's a bit loud, but nice.",
+    "ja": "彼女はいい人だよ。というのは、ちょっとうるさいけどね。",
+    "ja_highlight": [
+     "というのは"
+    ]
+   },
+   {
+    "en": "It's on Tuesday. I mean Wednesday.",
+    "ja": "火曜日です。つまり、水曜日です。",
+    "ja_highlight": [
+     "つまり"
+    ]
+   }
+  ],
+  "usage_note_ja": "言い間違いを直すとき、説明を足すとき、考えながら話すときに使う。多用すると口癖に聞こえる。",
+  "similar_ja": [
+   {
+    "phrase": "you know",
+    "note_ja": "「ほら、あの」"
+   },
+   {
+    "phrase": "that is",
+    "note_ja": "「すなわち」書き言葉向き"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "you know"
+  ]
+ },
+ {
+  "phrase": "just now",
+  "extra_examples": [
+   {
+    "en": "She left just now.",
+    "ja": "彼女はついさっき出ていった。",
+    "ja_highlight": [
+     "ついさっき"
+    ]
+   },
+   {
+    "en": "I'm a bit busy just now.",
+    "ja": "たった今ちょっと手が離せない。",
+    "ja_highlight": [
+     "たった今"
+    ]
+   }
+  ],
+  "usage_note_ja": "過去の意味では過去形と使う（I have just now ~ とはあまり言わない）。イギリスでは「今は」の意味でもよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "a moment ago",
+    "note_ja": "「少し前に」"
+   },
+   {
+    "phrase": "right now",
+    "note_ja": "「今すぐ、今は」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "kind of",
+  "extra_examples": [
+   {
+    "en": "I'm kind of tired today.",
+    "ja": "今日はちょっと疲れている。",
+    "ja_highlight": [
+     "ちょっと"
+    ]
+   },
+   {
+    "en": "It was kind of weird.",
+    "ja": "なんとなく変な感じだった。",
+    "ja_highlight": [
+     "なんとなく"
+    ]
+   }
+  ],
+  "usage_note_ja": "はっきり言い切りたくないときに挟む。返事として Kind of. だけで「まあね」にもなる。",
+  "similar_ja": [
+   {
+    "phrase": "sort of",
+    "note_ja": "「なんとなく」イギリスでよく使う"
+   },
+   {
+    "phrase": "a bit",
+    "note_ja": "「少し」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "sort of"
+  ]
+ },
+ {
+  "phrase": "talk about something",
+  "extra_examples": [
+   {
+    "en": "What are you talking about?",
+    "ja": "何について話してるの？",
+    "ja_highlight": [
+     "について話してる"
+    ]
+   },
+   {
+    "en": "Let's talk about it tomorrow.",
+    "ja": "それについては明日話そう。",
+    "ja_highlight": [
+     "について",
+     "話そう"
+    ]
+   }
+  ],
+  "usage_note_ja": "What are you talking about? は文脈によって「何言ってるの？」という驚きやあきれにもなる。",
+  "similar_ja": [
+   {
+    "phrase": "discuss something",
+    "note_ja": "「〜を話し合う」about は付けない"
+   },
+   {
+    "phrase": "chat about something",
+    "note_ja": "「〜について雑談する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "change jobs",
+  "extra_examples": [
+   {
+    "en": "He changed jobs three times last year.",
+    "ja": "彼は去年3回転職した。",
+    "ja_highlight": [
+     "転職した"
+    ]
+   },
+   {
+    "en": "I'm thinking of changing jobs.",
+    "ja": "転職しようかと考えている。",
+    "ja_highlight": [
+     "転職しよう"
+    ]
+   }
+  ],
+  "usage_note_ja": "jobs は必ず複数形。会社を変えるなら change companies とも言える。",
+  "similar_ja": [
+   {
+    "phrase": "switch careers",
+    "note_ja": "「職種を変える」"
+   },
+   {
+    "phrase": "move jobs",
+    "note_ja": "「転職する」イギリスで使う"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "have mixed feelings about something",
+  "extra_examples": [
+   {
+    "en": "I have mixed feelings about moving abroad.",
+    "ja": "海外に引っ越すことには複雑な心境だ。",
+    "ja_highlight": [
+     "複雑な心境"
+    ]
+   },
+   {
+    "en": "Fans had mixed feelings about the ending.",
+    "ja": "ファンはその結末について複雑な心境だった。",
+    "ja_highlight": [
+     "複雑な心境"
+    ]
+   }
+  ],
+  "usage_note_ja": "良い面と悪い面の両方を感じていて、素直に喜べないときに使う。",
+  "similar_ja": [
+   {
+    "phrase": "be in two minds about something",
+    "note_ja": "「〜について迷っている」"
+   },
+   {
+    "phrase": "be torn",
+    "note_ja": "「板挟みになっている」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "be in two minds about something"
+  ]
+ },
+ {
+  "phrase": "know the feeling",
+  "extra_examples": [
+   {
+    "en": "\"I'm so tired.\" \"I know the feeling.\"",
+    "ja": "「すごく疲れた」「その気持ち分かる」",
+    "ja_highlight": [
+     "その気持ち分かる"
+    ]
+   },
+   {
+    "en": "Exams next week? I know the feeling.",
+    "ja": "来週試験？その気持ちが分かるよ。",
+    "ja_highlight": [
+     "その気持ちが分かる"
+    ]
+   }
+  ],
+  "usage_note_ja": "I know the feeling. の形で相づちとして使う。自分も同じ経験があるという共感を示す。",
+  "similar_ja": [
+   {
+    "phrase": "tell me about it",
+    "note_ja": "「本当にそうだよね」くだけた共感"
+   },
+   {
+    "phrase": "i know what you mean",
+    "note_ja": "「言いたいこと分かる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "tell me about it"
+  ]
+ },
+ {
+  "phrase": "lay someone off",
+  "extra_examples": [
+   {
+    "en": "Hundreds of workers were laid off.",
+    "ja": "何百人もの労働者が解雇された。",
+    "ja_highlight": [
+     "解雇された"
+    ]
+   },
+   {
+    "en": "They had to lay off ten people.",
+    "ja": "彼らは10人を解雇しなければならなかった。",
+    "ja_highlight": [
+     "解雇しなければならなかった"
+    ]
+   }
+  ],
+  "usage_note_ja": "本人の落ち度ではなく、会社の都合による解雇を言う。fire は本人の問題で首にするとき。",
+  "similar_ja": [
+   {
+    "phrase": "make someone redundant",
+    "note_ja": "イギリスの「人員削減で解雇する」"
+   },
+   {
+    "phrase": "fire someone",
+    "note_ja": "「〜を首にする」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "make someone redundant"
+  ]
+ },
+ {
+  "phrase": "shake hands",
+  "extra_examples": [
+   {
+    "en": "We shook hands and sat down.",
+    "ja": "私たちは握手して席に着いた。",
+    "ja_highlight": [
+     "握手して"
+    ]
+   },
+   {
+    "en": "Let's shake hands on it.",
+    "ja": "それで握手して決めよう。",
+    "ja_highlight": [
+     "握手して"
+    ]
+   }
+  ],
+  "usage_note_ja": "shake hands on it は「それで手を打とう」という合意の決まり文句。",
+  "similar_ja": [
+   {
+    "phrase": "shake someone's hand",
+    "note_ja": "「〜と握手する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "be in a relationship",
+  "extra_examples": [
+   {
+    "en": "Are you in a relationship?",
+    "ja": "今交際している人はいる？",
+    "ja_highlight": [
+     "交際している"
+    ]
+   },
+   {
+    "en": "They've been in a relationship for two years.",
+    "ja": "二人は2年間交際している。",
+    "ja_highlight": [
+     "交際している"
+    ]
+   }
+  ],
+  "usage_note_ja": "恋人がいるかどうかを中立的に言う言い方。SNSのステータスの言い方でもある。",
+  "similar_ja": [
+   {
+    "phrase": "go out with someone",
+    "note_ja": "「〜と付き合う」"
+   },
+   {
+    "phrase": "be seeing someone",
+    "note_ja": "「〜と付き合っている」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "go out with someone"
+  ]
+ },
+ {
+  "phrase": "be under pressure",
+  "extra_examples": [
+   {
+    "en": "I'm under a lot of pressure at work.",
+    "ja": "仕事で大きなプレッシャーを受けている。",
+    "ja_highlight": [
+     "プレッシャーを受けている"
+    ]
+   },
+   {
+    "en": "He was under pressure to resign.",
+    "ja": "彼は辞任するようプレッシャーを受けていた。",
+    "ja_highlight": [
+     "プレッシャーを受けていた"
+    ]
+   }
+  ],
+  "usage_note_ja": "気持ちの重圧にも、周りからの圧力にも使う。under pressure to do で「〜するよう迫られて」。",
+  "similar_ja": [
+   {
+    "phrase": "be stressed out",
+    "note_ja": "「ストレスがたまっている」"
+   },
+   {
+    "phrase": "feel the heat",
+    "note_ja": "「プレッシャーを感じる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "break up",
+  "extra_examples": [
+   {
+    "en": "Did you hear they broke up?",
+    "ja": "あの二人が別れたって聞いた？",
+    "ja_highlight": [
+     "別れた"
+    ]
+   },
+   {
+    "en": "She broke up with him last week.",
+    "ja": "彼女は先週彼と別れた。",
+    "ja_highlight": [
+     "別れた"
+    ]
+   }
+  ],
+  "usage_note_ja": "恋人だけでなく、バンドが解散するときにも使う。イギリスでは学校が休みに入る意味もある。",
+  "similar_ja": [
+   {
+    "phrase": "split up",
+    "note_ja": "「別れる」"
+   },
+   {
+    "phrase": "finish with someone",
+    "note_ja": "イギリスの「〜と別れる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "split up"
+  ]
+ },
+ {
+  "phrase": "go out with someone",
+  "extra_examples": [
+   {
+    "en": "How long have you been going out with him?",
+    "ja": "彼とどのくらい交際しているの？",
+    "ja_highlight": [
+     "交際している"
+    ]
+   },
+   {
+    "en": "Will you go out with me?",
+    "ja": "私と付き合ってくれない？",
+    "ja_highlight": [
+     "付き合って"
+    ]
+   }
+  ],
+  "usage_note_ja": "告白の決まり文句 Will you go out with me? でも使う。go out だけだと「出かける」の意味にもなる。",
+  "similar_ja": [
+   {
+    "phrase": "date someone",
+    "note_ja": "「〜と付き合う」アメリカでよく使う"
+   },
+   {
+    "phrase": "see someone",
+    "note_ja": "「〜と付き合っている」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "be in a relationship"
+  ]
+ },
+ {
+  "phrase": "meet up with someone",
+  "extra_examples": [
+   {
+    "en": "Let's meet up with the others after work.",
+    "ja": "仕事のあとみんなと会おう。",
+    "ja_highlight": [
+     "会おう"
+    ]
+   },
+   {
+    "en": "I met up with an old friend in Tokyo.",
+    "ja": "東京で昔の友だちと会った。",
+    "ja_highlight": [
+     "会った"
+    ]
+   }
+  ],
+  "usage_note_ja": "友だちとの待ち合わせに使うくだけた言い方。初めて会う人には meet を使う。",
+  "similar_ja": [
+   {
+    "phrase": "catch up with someone",
+    "note_ja": "「〜と近況を話す」"
+   },
+   {
+    "phrase": "get together",
+    "note_ja": "「集まる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "get together"
+  ]
+ },
+ {
+  "phrase": "nothing special",
+  "extra_examples": [
+   {
+    "en": "\"What did you do at the weekend?\" \"Nothing special.\"",
+    "ja": "「週末何してた？」「特別なことは何もしてない」",
+    "ja_highlight": [
+     "特別なことは何もしてない"
+    ]
+   },
+   {
+    "en": "The food was nothing special.",
+    "ja": "料理は特別なものではなかった。",
+    "ja_highlight": [
+     "特別なものではなかった"
+    ]
+   }
+  ],
+  "usage_note_ja": "返事として使うと「まあ普通」。物の評価に使うと「たいしたことない」というやや否定的な響き。",
+  "similar_ja": [
+   {
+    "phrase": "not much",
+    "note_ja": "「たいしたことはない」"
+   },
+   {
+    "phrase": "nothing to write home about",
+    "note_ja": "「わざわざ言うほどでもない」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "nothing to write home about"
+  ]
+ },
+ {
+  "phrase": "of one's own free will",
+  "extra_examples": [
+   {
+    "en": "She left the company of her own free will.",
+    "ja": "彼女は自分の意志で会社を辞めた。",
+    "ja_highlight": [
+     "自分の意志で"
+    ]
+   },
+   {
+    "en": "Nobody forced me. I came here of my own free will.",
+    "ja": "誰にも強制されていない。自分の意志でここに来た。",
+    "ja_highlight": [
+     "自分の意志で"
+    ]
+   }
+  ],
+  "usage_note_ja": "one's は my や her などに変える。強制ではないことをはっきり言いたいときに使う。",
+  "similar_ja": [
+   {
+    "phrase": "voluntarily",
+    "note_ja": "「自発的に」"
+   },
+   {
+    "phrase": "by choice",
+    "note_ja": "「自分で選んで」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "at the end of something",
+  "extra_examples": [
+   {
+    "en": "Turn left at the end of the road.",
+    "ja": "道の突き当たりを左に曲がって。",
+    "ja_highlight": [
+     "突き当たり"
+    ]
+   },
+   {
+    "en": "I'm moving at the end of the month.",
+    "ja": "月の終わりに引っ越す。",
+    "ja_highlight": [
+     "月の終わりに"
+    ]
+   }
+  ],
+  "usage_note_ja": "時間にも場所にも使う。「結局」と言いたいときは in the end。",
+  "similar_ja": [
+   {
+    "phrase": "in the end",
+    "note_ja": "「結局」"
+   },
+   {
+    "phrase": "by the end of something",
+    "note_ja": "「〜の終わりまでに」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "in the end"
+  ]
+ },
+ {
+  "phrase": "be into something",
+  "extra_examples": [
+   {
+    "en": "I'm really into Korean dramas at the moment.",
+    "ja": "今韓国ドラマにすごく熱中している。",
+    "ja_highlight": [
+     "熱中している"
+    ]
+   },
+   {
+    "en": "What kind of music are you into?",
+    "ja": "どんな音楽に熱中しているの？",
+    "ja_highlight": [
+     "熱中している"
+    ]
+   }
+  ],
+  "usage_note_ja": "趣味を聞くときの What are you into? は定番。人に使うと I'm into him で「彼が好き」。",
+  "similar_ja": [
+   {
+    "phrase": "be keen on something",
+    "note_ja": "イギリスの「〜が好き」"
+   },
+   {
+    "phrase": "be crazy about something",
+    "note_ja": "「〜に夢中」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "be keen on something"
+  ]
+ },
+ {
+  "phrase": "change the subject",
+  "extra_examples": [
+   {
+    "en": "Don't change the subject!",
+    "ja": "話題を変えないで！",
+    "ja_highlight": [
+     "話題を変えないで"
+    ]
+   },
+   {
+    "en": "Can we change the subject? This is depressing.",
+    "ja": "話題を変えない？気が滅入るよ。",
+    "ja_highlight": [
+     "話題を変えない"
+    ]
+   }
+  ],
+  "usage_note_ja": "Don't change the subject. は相手が都合の悪い話から逃げたときに言う決まり文句。",
+  "similar_ja": [
+   {
+    "phrase": "go off on a tangent",
+    "note_ja": "「話が脱線する」意図せず逸れる"
+   },
+   {
+    "phrase": "move on",
+    "note_ja": "「次の話に移る」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "end up doing something",
+  "extra_examples": [
+   {
+    "en": "We ended up staying until midnight.",
+    "ja": "結局真夜中までいることになった。",
+    "ja_highlight": [
+     "結局",
+     "いることになった"
+    ]
+   },
+   {
+    "en": "If you're not careful you'll end up paying more.",
+    "ja": "気をつけないと結局多く払うことになるよ。",
+    "ja_highlight": [
+     "結局多く払うことになる"
+    ]
+   }
+  ],
+  "usage_note_ja": "予定や意図とは違う結果になったときに使う。end up in hospital（結局入院する）のように場所も続けられる。",
+  "similar_ja": [
+   {
+    "phrase": "wind up doing something",
+    "note_ja": "「結局〜するはめになる」"
+   },
+   {
+    "phrase": "finish up doing something",
+    "note_ja": "イギリスの「結局〜することになる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "wind up doing something"
+  ]
+ },
+ {
+  "phrase": "go off on a tangent",
+  "extra_examples": [
+   {
+    "en": "Our teacher often goes off on a tangent.",
+    "ja": "うちの先生はよく話が脱線する。",
+    "ja_highlight": [
+     "話が脱線する"
+    ]
+   },
+   {
+    "en": "Sorry, I went off on a tangent there.",
+    "ja": "すみません、話が脱線しました。",
+    "ja_highlight": [
+     "話が脱線しました"
+    ]
+   }
+  ],
+  "usage_note_ja": "話している本人が自分で言って謝る使い方も多い。イギリスでは go off at a tangent とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "change the subject",
+    "note_ja": "「話題を変える」わざと変える"
+   },
+   {
+    "phrase": "get sidetracked",
+    "note_ja": "「本筋からそれる」"
+   }
+  ],
+  "origin_ja": "tangent は数学の「接線」。円をなぞっていた点が接線に沿ってまっすぐ飛び出していくように、本題から外れていく様子から。",
+  "related_phrases": [
+   "get sidetracked"
+  ]
+ },
+ {
+  "phrase": "in terms of something",
+  "extra_examples": [
+   {
+    "en": "In terms of price, this one is better.",
+    "ja": "値段に関して言えば、こちらのほうがいい。",
+    "ja_highlight": [
+     "値段に関して言えば"
+    ]
+   },
+   {
+    "en": "The job is great in terms of salary.",
+    "ja": "給料に関して言えば、その仕事は最高だ。",
+    "ja_highlight": [
+     "給料に関して言えば"
+    ]
+   }
+  ],
+  "usage_note_ja": "比べたり評価したりするときに観点を示す。会話でも仕事の文書でもよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "when it comes to something",
+    "note_ja": "「〜のこととなると」"
+   },
+   {
+    "phrase": "as for something",
+    "note_ja": "「〜について言えば」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "when it comes to something"
+  ]
+ },
+ {
+  "phrase": "pay for something",
+  "extra_examples": [
+   {
+    "en": "Who's going to pay for the drinks?",
+    "ja": "飲み物の代金は誰が払うの？",
+    "ja_highlight": [
+     "代金は誰が払う"
+    ]
+   },
+   {
+    "en": "You'll pay for this!",
+    "ja": "この代償は払ってもらうぞ！",
+    "ja_highlight": [
+     "代償は払ってもらう"
+    ]
+   }
+  ],
+  "usage_note_ja": "You'll pay for this! は映画などでおなじみの捨てぜりふ。払う相手は pay someone、物は pay for something。",
+  "similar_ja": [
+   {
+    "phrase": "cover something",
+    "note_ja": "「〜の費用を出す」"
+   },
+   {
+    "phrase": "foot the bill",
+    "note_ja": "「勘定を持つ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "foot the bill"
+  ]
+ },
+ {
+  "phrase": "calm down",
+  "extra_examples": [
+   {
+    "en": "Calm down and tell me what happened.",
+    "ja": "落ち着いて、何があったか話して。",
+    "ja_highlight": [
+     "落ち着いて"
+    ]
+   },
+   {
+    "en": "It took a while for the baby to calm down.",
+    "ja": "赤ちゃんが落ち着くまでしばらくかかった。",
+    "ja_highlight": [
+     "落ち着く"
+    ]
+   }
+  ],
+  "usage_note_ja": "怒っている相手に Calm down! と言うと逆効果になりやすい。自分に言い聞かせるときにも使う。",
+  "similar_ja": [
+   {
+    "phrase": "settle down",
+    "note_ja": "「落ち着く、静まる」"
+   },
+   {
+    "phrase": "chill out",
+    "note_ja": "「リラックスする」くだけた言い方"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "settle down",
+   "chill out"
+  ]
+ },
+ {
+  "phrase": "come down",
+  "extra_examples": [
+   {
+    "en": "Prices should come down next year.",
+    "ja": "来年には価格が下がるはずだ。",
+    "ja_highlight": [
+     "価格が下がる"
+    ]
+   },
+   {
+    "en": "Come down for breakfast!",
+    "ja": "朝ごはんだから下りてきて！",
+    "ja_highlight": [
+     "下りてきて"
+    ]
+   }
+  ],
+  "usage_note_ja": "熱が下がる、雨が降ってくるなどにも使う。come down with（病気にかかる）は別の表現。",
+  "similar_ja": [
+   {
+    "phrase": "go down",
+    "note_ja": "「下がる、下りる」"
+   },
+   {
+    "phrase": "drop",
+    "note_ja": "「下がる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "go down"
+  ]
+ },
+ {
+  "phrase": "concentrate on something",
+  "extra_examples": [
+   {
+    "en": "I can't concentrate on my work with all this noise.",
+    "ja": "この騒音では仕事に集中できない。",
+    "ja_highlight": [
+     "集中できない"
+    ]
+   },
+   {
+    "en": "Just concentrate on the road.",
+    "ja": "運転に集中して。",
+    "ja_highlight": [
+     "集中して"
+    ]
+   }
+  ],
+  "usage_note_ja": "一つのことに意識を集める。can't concentrate の否定形でよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "focus on something",
+    "note_ja": "「〜に集中する」"
+   },
+   {
+    "phrase": "pay attention to something",
+    "note_ja": "「〜に注意を払う」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "focus on something"
+  ]
+ },
+ {
+  "phrase": "focus on something",
+  "extra_examples": [
+   {
+    "en": "Let's focus on the main problem.",
+    "ja": "主な問題に集中しよう。",
+    "ja_highlight": [
+     "集中しよう"
+    ]
+   },
+   {
+    "en": "The course focuses on speaking skills.",
+    "ja": "この講座は会話力に集中している。",
+    "ja_highlight": [
+     "集中している"
+    ]
+   }
+  ],
+  "usage_note_ja": "人だけでなく講座や記事が「〜に重点を置く」と言うときにも使う。",
+  "similar_ja": [
+   {
+    "phrase": "concentrate on something",
+    "note_ja": "「〜に集中する」"
+   },
+   {
+    "phrase": "zero in on something",
+    "note_ja": "「〜に的を絞る」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "concentrate on something"
+  ]
+ },
+ {
+  "phrase": "hear about something",
+  "extra_examples": [
+   {
+    "en": "Did you hear about the fire?",
+    "ja": "火事の件について聞いた？",
+    "ja_highlight": [
+     "について聞いた"
+    ]
+   },
+   {
+    "en": "I'm sorry to hear about your dad.",
+    "ja": "お父さんのこと聞きました。お気の毒に。",
+    "ja_highlight": [
+     "聞きました"
+    ]
+   }
+  ],
+  "usage_note_ja": "I'm sorry to hear about ~ は悪い知らせへのお見舞いの決まり文句。",
+  "similar_ja": [
+   {
+    "phrase": "hear of something",
+    "note_ja": "「〜の存在を耳にする」"
+   },
+   {
+    "phrase": "find out about something",
+    "note_ja": "「〜を知る」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "hear of something"
+  ]
+ },
+ {
+  "phrase": "hear of something",
+  "extra_examples": [
+   {
+    "en": "I've never heard of that band.",
+    "ja": "そのバンドは耳にしたこともない。",
+    "ja_highlight": [
+     "耳にしたこともない"
+    ]
+   },
+   {
+    "en": "Have you heard of a place called Rye?",
+    "ja": "ライという場所を耳にしたことある？",
+    "ja_highlight": [
+     "耳にしたことある"
+    ]
+   }
+  ],
+  "usage_note_ja": "I won't hear of it は「そんなことは許さない」という別の決まり文句になる。",
+  "similar_ja": [
+   {
+    "phrase": "hear about something",
+    "note_ja": "「〜について詳しく聞く」"
+   },
+   {
+    "phrase": "be aware of something",
+    "note_ja": "「〜を知っている」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "hear about something"
+  ]
+ },
+ {
+  "phrase": "of sorts",
+  "extra_examples": [
+   {
+    "en": "He's a writer of sorts.",
+    "ja": "彼は作家のようなものだ。",
+    "ja_highlight": [
+     "作家のようなもの"
+    ]
+   },
+   {
+    "en": "We reached an agreement of sorts.",
+    "ja": "合意のようなものに達した。",
+    "ja_highlight": [
+     "合意のようなもの"
+    ]
+   }
+  ],
+  "usage_note_ja": "本物とは言いにくいけれど、一応そう呼べるもの。やや皮肉っぽく聞こえることもある。",
+  "similar_ja": [
+   {
+    "phrase": "kind of",
+    "note_ja": "「なんとなく」"
+   },
+   {
+    "phrase": "sort of",
+    "note_ja": "「〜みたいな」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "kind of",
+   "sort of"
+  ]
+ },
+ {
+  "phrase": "settle down",
+  "extra_examples": [
+   {
+    "en": "Settle down, everyone!",
+    "ja": "みなさん、静かに落ち着いて！",
+    "ja_highlight": [
+     "落ち着いて"
+    ]
+   },
+   {
+    "en": "Things should settle down after Christmas.",
+    "ja": "クリスマスが過ぎれば落ち着くはずだ。",
+    "ja_highlight": [
+     "落ち着く"
+    ]
+   }
+  ],
+  "usage_note_ja": "先生が騒がしいクラスに言う定番。結婚して身を固める意味もある。",
+  "similar_ja": [
+   {
+    "phrase": "calm down",
+    "note_ja": "「落ち着く」"
+   },
+   {
+    "phrase": "quieten down",
+    "note_ja": "イギリスの「静かになる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "calm down"
+  ]
+ },
+ {
+  "phrase": "a couple of",
+  "extra_examples": [
+   {
+    "en": "I'll be back in a couple of minutes.",
+    "ja": "2、3分で戻るね。",
+    "ja_highlight": [
+     "2、3分"
+    ]
+   },
+   {
+    "en": "I've had a couple of drinks.",
+    "ja": "2、3杯飲んだ。",
+    "ja_highlight": [
+     "2、3杯"
+    ]
+   }
+  ],
+  "usage_note_ja": "正確な数ではなく「ちょっと」の感覚で使うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "a few",
+    "note_ja": "「少しの、いくつかの」"
+   },
+   {
+    "phrase": "a handful of",
+    "note_ja": "「ほんの少しの」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "a few"
+  ]
+ },
+ {
+  "phrase": "a lot",
+  "extra_examples": [
+   {
+    "en": "Thanks a lot!",
+    "ja": "どうもありがとう！",
+    "ja_highlight": [
+     "どうも"
+    ]
+   },
+   {
+    "en": "I've been thinking about you a lot.",
+    "ja": "あなたのことをたくさん考えていた。",
+    "ja_highlight": [
+     "たくさん"
+    ]
+   }
+  ],
+  "usage_note_ja": "名詞の前では a lot of にする。Thanks a lot は言い方によっては皮肉にもなる。",
+  "similar_ja": [
+   {
+    "phrase": "loads",
+    "note_ja": "「すごくたくさん」イギリスのくだけた言い方"
+   },
+   {
+    "phrase": "lots",
+    "note_ja": "「たくさん」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "loads of"
+  ]
+ },
+ {
+  "phrase": "or something",
+  "extra_examples": [
+   {
+    "en": "Do you want to get a coffee or something?",
+    "ja": "コーヒーか何か飲みに行かない？",
+    "ja_highlight": [
+     "か何か"
+    ]
+   },
+   {
+    "en": "Are you mad or something?",
+    "ja": "頭がおかしいのか何かなの？",
+    "ja_highlight": [
+     "か何か"
+    ]
+   }
+  ],
+  "usage_note_ja": "誘いをやわらかくするときによく使う。Are you ~ or something? はあきれたときの言い方。",
+  "similar_ja": [
+   {
+    "phrase": "or whatever",
+    "note_ja": "「〜とかなんとか」投げやり"
+   },
+   {
+    "phrase": "or anything",
+    "note_ja": "「〜とか」否定文や疑問文で"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "a round of something",
+  "extra_examples": [
+   {
+    "en": "Let's give them a round of applause.",
+    "ja": "彼らに盛大な拍手を送りましょう。",
+    "ja_highlight": [
+     "拍手"
+    ]
+   },
+   {
+    "en": "It's my turn to buy a round of drinks.",
+    "ja": "今度は私がみんなの飲み物をひと巡りおごる番だ。",
+    "ja_highlight": [
+     "ひと巡りおごる"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのパブではグループの一人が全員分を順番に買う習慣があり、It's my round.（私のおごる番）とよく言う。",
+  "similar_ja": [
+   {
+    "phrase": "a series of something",
+    "note_ja": "「一連の〜」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "be in demand",
+  "extra_examples": [
+   {
+    "en": "Good nurses are always in demand.",
+    "ja": "良い看護師はいつも需要がある。",
+    "ja_highlight": [
+     "需要がある"
+    ]
+   },
+   {
+    "en": "She's very much in demand as a speaker.",
+    "ja": "彼女は講演者として引く手あまただ。",
+    "ja_highlight": [
+     "引く手あまた"
+    ]
+   }
+  ],
+  "usage_note_ja": "人気があって求められている状態。in high demand で「需要が高い」。",
+  "similar_ja": [
+   {
+    "phrase": "be sought after",
+    "note_ja": "「求められている」"
+   },
+   {
+    "phrase": "be popular",
+    "note_ja": "「人気がある」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "build up",
+  "extra_examples": [
+   {
+    "en": "It takes time to build up trust.",
+    "ja": "信頼を築き上げるには時間がかかる。",
+    "ja_highlight": [
+     "築き上げる"
+    ]
+   },
+   {
+    "en": "Traffic builds up around five o'clock.",
+    "ja": "5時ごろから渋滞が増えてくる。",
+    "ja_highlight": [
+     "増えてくる"
+    ]
+   }
+  ],
+  "usage_note_ja": "良いものにも悪いもの（ストレス・渋滞）にも使う。build up to ~ は「〜に向けて盛り上げていく」。",
+  "similar_ja": [
+   {
+    "phrase": "accumulate",
+    "note_ja": "「蓄積する」硬い言い方"
+   },
+   {
+    "phrase": "pile up",
+    "note_ja": "「たまる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "pile up"
+  ]
+ },
+ {
+  "phrase": "pose a threat to someone/something",
+  "extra_examples": [
+   {
+    "en": "The storm poses a threat to coastal towns.",
+    "ja": "嵐は沿岸の町にとって脅威となる。",
+    "ja_highlight": [
+     "脅威となる"
+    ]
+   },
+   {
+    "en": "He doesn't pose a threat to anyone.",
+    "ja": "彼は誰にとっても脅威とならない。",
+    "ja_highlight": [
+     "脅威とならない"
+    ]
+   }
+  ],
+  "usage_note_ja": "ニュースや報告書でよく見る硬めの言い方。pose a risk、pose a problem も同じ形。",
+  "similar_ja": [
+   {
+    "phrase": "threaten something",
+    "note_ja": "「〜を脅かす」"
+   },
+   {
+    "phrase": "be a danger to something",
+    "note_ja": "「〜にとって危険だ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "sink or swim",
+  "extra_examples": [
+   {
+    "en": "On my first day they just left me to sink or swim.",
+    "ja": "初日はほったらかしで、自力でやるしかなかった。",
+    "ja_highlight": [
+     "自力でやるしかなかった"
+    ]
+   },
+   {
+    "en": "It's sink or swim for the new team.",
+    "ja": "新しいチームにとってはのるかそるかだ。",
+    "ja_highlight": [
+     "のるかそるか"
+    ]
+   }
+  ],
+  "usage_note_ja": "leave someone to sink or swim の形で「放っておいて自力でやらせる」。",
+  "similar_ja": [
+   {
+    "phrase": "make or break",
+    "note_ja": "「成功か失敗かを決める」"
+   },
+   {
+    "phrase": "do or die",
+    "note_ja": "「いちかばちか」"
+   }
+  ],
+  "origin_ja": "泳げなければ沈むしかない、という水に放りこまれた状況から。",
+  "related_phrases": [
+   "make or break"
+  ]
+ },
+ {
+  "phrase": "smart from something",
+  "extra_examples": [
+   {
+    "en": "The team is still smarting from last week's defeat.",
+    "ja": "チームは先週の敗北をまだ引きずっている。",
+    "ja_highlight": [
+     "まだ引きずっている"
+    ]
+   },
+   {
+    "en": "He was smarting from her comments.",
+    "ja": "彼は彼女の言葉がこたえて痛みが残っていた。",
+    "ja_highlight": [
+     "こたえて痛みが残っていた"
+    ]
+   }
+  ],
+  "usage_note_ja": "ほとんど be smarting from の進行形で使う。ニュースのスポーツ記事によく出る。",
+  "similar_ja": [
+   {
+    "phrase": "be hurt by something",
+    "note_ja": "「〜に傷つく」"
+   },
+   {
+    "phrase": "get over something",
+    "note_ja": "「〜から立ち直る」反対の意味"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ }
+]

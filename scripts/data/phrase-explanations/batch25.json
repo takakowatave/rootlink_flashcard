@@ -1,0 +1,1604 @@
+[
+ {
+  "phrase": "white-collar worker",
+  "extra_examples": [
+   {
+    "en": "Most white-collar workers in the city commute by train.",
+    "ja": "その街の事務職の労働者の多くは電車で通勤している。",
+    "ja_highlight": [
+     "事務職の労働者"
+    ]
+   },
+   {
+    "en": "The new law affects white-collar workers the most.",
+    "ja": "新しい法律はホワイトカラーに最も影響する。",
+    "ja_highlight": [
+     "ホワイトカラー"
+    ]
+   }
+  ],
+  "usage_note_ja": "white-collar crime（知能犯罪、横領など）という言い方もある。",
+  "similar_ja": [
+   {
+    "phrase": "office worker",
+    "note_ja": "「会社員、事務員」"
+   },
+   {
+    "phrase": "blue-collar worker",
+    "note_ja": "「肉体労働者」反対の意味"
+   }
+  ],
+  "origin_ja": "昔の事務職は白い襟のシャツ、工場などの労働者は青い作業着を着ていたことから。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "be jealous of something",
+  "extra_examples": [
+   {
+    "en": "I'm so jealous of your holiday!",
+    "ja": "あなたの休暇が本当に羨ましい！",
+    "ja_highlight": [
+     "羨ましい"
+    ]
+   },
+   {
+    "en": "She's jealous of her sister's success.",
+    "ja": "彼女は姉の成功が羨ましくてたまらない。",
+    "ja_highlight": [
+     "羨ましくて"
+    ]
+   }
+  ],
+  "usage_note_ja": "友だち同士の軽い「いいなあ」にもよく使う。恋愛では「嫉妬する」というもっと強い感情になる。",
+  "similar_ja": [
+   {
+    "phrase": "envy",
+    "note_ja": "「羨む」少し硬い"
+   },
+   {
+    "phrase": "be green with envy",
+    "note_ja": "「ひどく羨ましがる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "be green with envy"
+  ]
+ },
+ {
+  "phrase": "be overwhelmed by something",
+  "extra_examples": [
+   {
+    "en": "I was overwhelmed by the kindness of strangers.",
+    "ja": "見知らぬ人たちの親切に圧倒された。",
+    "ja_highlight": [
+     "圧倒された"
+    ]
+   },
+   {
+    "en": "New staff are often overwhelmed by the amount of work.",
+    "ja": "新人は仕事の量に圧倒されることが多い。",
+    "ja_highlight": [
+     "圧倒される"
+    ]
+   }
+  ],
+  "usage_note_ja": "良い感情（感動）にも悪い状況（仕事の多さ）にも使う。with でも言える。",
+  "similar_ja": [
+   {
+    "phrase": "be blown away",
+    "note_ja": "「すっかり感心する」くだけた言い方"
+   },
+   {
+    "phrase": "be snowed under",
+    "note_ja": "「仕事に追われている」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "be snowed under"
+  ]
+ },
+ {
+  "phrase": "be supposed to do something",
+  "extra_examples": [
+   {
+    "en": "You're supposed to take your shoes off here.",
+    "ja": "ここでは靴を脱ぐことになっている。",
+    "ja_highlight": [
+     "ことになっている"
+    ]
+   },
+   {
+    "en": "The film is supposed to be really good.",
+    "ja": "その映画はすごくいいということになっている。",
+    "ja_highlight": [
+     "ということになっている"
+    ]
+   }
+  ],
+  "usage_note_ja": "「〜らしい」という噂の意味もある。You're not supposed to ~ は「〜してはいけないことになっている」。",
+  "similar_ja": [
+   {
+    "phrase": "be meant to do something",
+    "note_ja": "イギリスの「〜することになっている」"
+   },
+   {
+    "phrase": "should",
+    "note_ja": "「〜すべき」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "be meant to do something"
+  ]
+ },
+ {
+  "phrase": "collaborate with someone",
+  "extra_examples": [
+   {
+    "en": "We collaborated with a local school on the project.",
+    "ja": "そのプロジェクトで地元の学校と共同で作業した。",
+    "ja_highlight": [
+     "共同で作業した"
+    ]
+   },
+   {
+    "en": "She has collaborated with many famous designers.",
+    "ja": "彼女は多くの有名デザイナーと共同で制作してきた。",
+    "ja_highlight": [
+     "共同で制作して"
+    ]
+   }
+  ],
+  "usage_note_ja": "コラボの元の言葉。work with より「対等に組んで何かを作る」感じが強い。",
+  "similar_ja": [
+   {
+    "phrase": "work with someone",
+    "note_ja": "「〜と一緒に働く」"
+   },
+   {
+    "phrase": "team up with someone",
+    "note_ja": "「〜と組む」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "team up with someone"
+  ]
+ },
+ {
+  "phrase": "fill in for someone",
+  "extra_examples": [
+   {
+    "en": "Can you fill in for me on Friday?",
+    "ja": "金曜日に私の代役を務めてもらえる？",
+    "ja_highlight": [
+     "代役を務めて"
+    ]
+   },
+   {
+    "en": "I'm filling in for Sarah while she's on holiday.",
+    "ja": "サラが休暇の間、彼女の代役を一時的に務めている。",
+    "ja_highlight": [
+     "代役を一時的に務めている"
+    ]
+   }
+  ],
+  "usage_note_ja": "シフトや会議を代わってもらうときの定番。",
+  "similar_ja": [
+   {
+    "phrase": "cover for someone",
+    "note_ja": "「〜の代わりをする」"
+   },
+   {
+    "phrase": "stand in for someone",
+    "note_ja": "「〜の代理を務める」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "cover for someone",
+   "stand in for someone"
+  ]
+ },
+ {
+  "phrase": "graduate from something",
+  "extra_examples": [
+   {
+    "en": "He graduated from Oxford in 2010.",
+    "ja": "彼は2010年にオックスフォードを卒業した。",
+    "ja_highlight": [
+     "卒業した"
+    ]
+   },
+   {
+    "en": "When did you graduate from high school?",
+    "ja": "高校を卒業したのはいつ？",
+    "ja_highlight": [
+     "卒業した"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスでは graduate は主に大学の卒業に使い、高校には leave school を使うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "leave school",
+    "note_ja": "イギリスの「学校を卒業する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "level out",
+  "extra_examples": [
+   {
+    "en": "House prices have started to level out.",
+    "ja": "住宅価格は横ばいになり始めた。",
+    "ja_highlight": [
+     "横ばいになり"
+    ]
+   },
+   {
+    "en": "The road climbs steeply and then levels out.",
+    "ja": "道は急な上りのあと落ち着いて平らになる。",
+    "ja_highlight": [
+     "落ち着いて"
+    ]
+   }
+  ],
+  "usage_note_ja": "グラフの線が平らになる様子をイメージするとよい。level off もほぼ同じ意味。",
+  "similar_ja": [
+   {
+    "phrase": "level off",
+    "note_ja": "「横ばいになる」"
+   },
+   {
+    "phrase": "stabilise",
+    "note_ja": "「安定する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "level off"
+  ]
+ },
+ {
+  "phrase": "long to do something",
+  "extra_examples": [
+   {
+    "en": "I long to see the sea again.",
+    "ja": "もう一度海を見ることを切望している。",
+    "ja_highlight": [
+     "切望している"
+    ]
+   },
+   {
+    "en": "She longed to travel the world.",
+    "ja": "彼女は世界を旅することを切望していた。",
+    "ja_highlight": [
+     "切望していた"
+    ]
+   }
+  ],
+  "usage_note_ja": "文学的で少し硬い。会話なら can't wait to や really want to が自然。long for something の形もある。",
+  "similar_ja": [
+   {
+    "phrase": "yearn to do something",
+    "note_ja": "「〜することを強く願う」"
+   },
+   {
+    "phrase": "be dying to do something",
+    "note_ja": "「〜したくてたまらない」くだけた言い方"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "be dying to do something"
+  ]
+ },
+ {
+  "phrase": "not much of a",
+  "extra_examples": [
+   {
+    "en": "I'm not much of a cook.",
+    "ja": "私はたいした料理人ではない。",
+    "ja_highlight": [
+     "たいした料理人ではない"
+    ]
+   },
+   {
+    "en": "It wasn't much of a holiday. It rained every day.",
+    "ja": "あまり休暇というほどではなかった。毎日雨だった。",
+    "ja_highlight": [
+     "あまり休暇というほどではなかった"
+    ]
+   }
+  ],
+  "usage_note_ja": "自分のことを控えめに言うときに便利。I'm not much of a ~ person（〜はあまり好きじゃない）もよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "not really a",
+    "note_ja": "「あまり〜ではない」"
+   },
+   {
+    "phrase": "no great",
+    "note_ja": "「たいした〜ではない」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "spend time doing something",
+  "extra_examples": [
+   {
+    "en": "I spend a lot of time reading.",
+    "ja": "読書をしてかなりの時間を過ごしている。",
+    "ja_highlight": [
+     "読書をして",
+     "時間を過ごしている"
+    ]
+   },
+   {
+    "en": "Don't spend too much time worrying.",
+    "ja": "くよくよして時間を過ごしすぎないで。",
+    "ja_highlight": [
+     "くよくよして時間を過ごしすぎない"
+    ]
+   }
+  ],
+  "usage_note_ja": "time の部分は two hours や the weekend などに変えられる。",
+  "similar_ja": [
+   {
+    "phrase": "pass the time",
+    "note_ja": "「時間をつぶす」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "be allowed to do something",
+  "extra_examples": [
+   {
+    "en": "Are we allowed to take photos here?",
+    "ja": "ここで写真を撮ることを許されている？",
+    "ja_highlight": [
+     "許されている"
+    ]
+   },
+   {
+    "en": "I wasn't allowed to stay out late as a child.",
+    "ja": "子どものころは夜遅くまで出歩くことを許されていなかった。",
+    "ja_highlight": [
+     "許されていなかった"
+    ]
+   }
+  ],
+  "usage_note_ja": "規則で許されているかを聞くときの定番。can より規則の存在をはっきり感じさせる。",
+  "similar_ja": [
+   {
+    "phrase": "be permitted to do something",
+    "note_ja": "「〜することを許可されている」硬い"
+   },
+   {
+    "phrase": "can",
+    "note_ja": "「〜してもいい」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "every single",
+  "extra_examples": [
+   {
+    "en": "He calls me every single day.",
+    "ja": "彼は一日も欠かさず毎日電話してくる。",
+    "ja_highlight": [
+     "一日も欠かさず"
+    ]
+   },
+   {
+    "en": "I've watched every single episode.",
+    "ja": "全話を一つ残らず見た。",
+    "ja_highlight": [
+     "一つ残らず"
+    ]
+   }
+  ],
+  "usage_note_ja": "every だけより強く、うんざり感や徹底ぶりを出せる。",
+  "similar_ja": [
+   {
+    "phrase": "each and every",
+    "note_ja": "「ありとあらゆる」"
+   },
+   {
+    "phrase": "without exception",
+    "note_ja": "「例外なく」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "feel like",
+  "extra_examples": [
+   {
+    "en": "Do you feel like going for a walk?",
+    "ja": "散歩に行きたい気分？",
+    "ja_highlight": [
+     "行きたい気分"
+    ]
+   },
+   {
+    "en": "I feel like a cup of tea.",
+    "ja": "紅茶が一杯飲みたい気分だ。",
+    "ja_highlight": [
+     "飲みたい気分"
+    ]
+   }
+  ],
+  "usage_note_ja": "I feel like ~ は「〜のような気がする」の意味でも使うので文脈で見分ける。",
+  "similar_ja": [
+   {
+    "phrase": "fancy",
+    "note_ja": "イギリスの「〜したい」"
+   },
+   {
+    "phrase": "be in the mood for something",
+    "note_ja": "「〜の気分だ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "be in the mood for something"
+  ]
+ },
+ {
+  "phrase": "forget to do something",
+  "extra_examples": [
+   {
+    "en": "Don't forget to call your mum.",
+    "ja": "お母さんに電話するのを忘れないで。",
+    "ja_highlight": [
+     "電話するのを忘れないで"
+    ]
+   },
+   {
+    "en": "I forgot to bring my umbrella.",
+    "ja": "傘を持ってくるのを忘れた。",
+    "ja_highlight": [
+     "持ってくるのを忘れた"
+    ]
+   }
+  ],
+  "usage_note_ja": "Don't forget to ~ は頼みごとや念押しの決まり文句。",
+  "similar_ja": [
+   {
+    "phrase": "remember to do something",
+    "note_ja": "「忘れずに〜する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "remember to do something"
+  ]
+ },
+ {
+  "phrase": "knife crime",
+  "extra_examples": [
+   {
+    "en": "The government has promised to tackle knife crime.",
+    "ja": "政府はナイフを使った犯罪に取り組むと約束した。",
+    "ja_highlight": [
+     "ナイフを使った犯罪"
+    ]
+   },
+   {
+    "en": "Knife crime among teenagers is a growing concern.",
+    "ja": "十代のナイフを使った犯罪への懸念が高まっている。",
+    "ja_highlight": [
+     "ナイフを使った犯罪"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスのニュースで非常によく聞く言葉。tackle（取り組む）と組み合わさることが多い。",
+  "similar_ja": [
+   {
+    "phrase": "gun crime",
+    "note_ja": "「銃犯罪」アメリカでより多く聞く"
+   },
+   {
+    "phrase": "violent crime",
+    "note_ja": "「暴力犯罪」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "look up",
+  "extra_examples": [
+   {
+    "en": "Can you look up the train times?",
+    "ja": "電車の時刻を調べてくれる？",
+    "ja_highlight": [
+     "調べて"
+    ]
+   },
+   {
+    "en": "I looked her up online.",
+    "ja": "ネットで彼女のことを調べた。",
+    "ja_highlight": [
+     "調べた"
+    ]
+   }
+  ],
+  "usage_note_ja": "人を look up すると「訪ねる、連絡する」の意味もある。目的語なしの look up は「見上げる」や「（状況が）良くなる」。",
+  "similar_ja": [
+   {
+    "phrase": "check",
+    "note_ja": "「確認する」"
+   },
+   {
+    "phrase": "google something",
+    "note_ja": "「〜をググる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "make sure",
+  "extra_examples": [
+   {
+    "en": "Make sure you take your passport.",
+    "ja": "必ずパスポートを持っていくようにして。",
+    "ja_highlight": [
+     "必ずパスポートを持っていくようにして"
+    ]
+   },
+   {
+    "en": "I'll make sure it doesn't happen again.",
+    "ja": "二度と起こらないよう必ずするようにします。",
+    "ja_highlight": [
+     "必ずするようにします"
+    ]
+   }
+  ],
+  "usage_note_ja": "謝るときの I'll make sure it doesn't happen again. は仕事でよく使う決まり文句。",
+  "similar_ja": [
+   {
+    "phrase": "ensure",
+    "note_ja": "「確実にする」硬い"
+   },
+   {
+    "phrase": "check",
+    "note_ja": "「確かめる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "beat around the bush",
+  "extra_examples": [
+   {
+    "en": "Don't beat around the bush. Just tell me.",
+    "ja": "遠回しに言わないで。はっきり教えて。",
+    "ja_highlight": [
+     "遠回しに言わないで"
+    ]
+   },
+   {
+    "en": "He beat around the bush for ages before asking for money.",
+    "ja": "彼はお金を頼む前に長いこと本題に入らなかった。",
+    "ja_highlight": [
+     "本題に入らなかった"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカ式の言い方。イギリスでは beat about the bush が一般的。",
+  "similar_ja": [
+   {
+    "phrase": "beat about the bush",
+    "note_ja": "イギリスでの言い方"
+   },
+   {
+    "phrase": "get to the point",
+    "note_ja": "「本題に入る」反対の意味"
+   }
+  ],
+  "origin_ja": "狩りで鳥を追い出すために茂み（bush）の周りをたたいた役目から。肝心の獲物には直接手を出さないことにたとえた。",
+  "related_phrases": [
+   "beat about the bush",
+   "get to the point"
+  ]
+ },
+ {
+  "phrase": "believe in something",
+  "extra_examples": [
+   {
+    "en": "Do you believe in ghosts?",
+    "ja": "幽霊の存在を信じる？",
+    "ja_highlight": [
+     "存在を信じる"
+    ]
+   },
+   {
+    "en": "I believe in you.",
+    "ja": "あなたを信じているよ。",
+    "ja_highlight": [
+     "信じている"
+    ]
+   }
+  ],
+  "usage_note_ja": "人に使うと「その人の力を信じる」という励ましになる。考え方を「正しいと思う」の意味もある。",
+  "similar_ja": [
+   {
+    "phrase": "have faith in something",
+    "note_ja": "「〜を信頼する」"
+   },
+   {
+    "phrase": "trust someone",
+    "note_ja": "「〜を信用する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "come clean",
+  "extra_examples": [
+   {
+    "en": "It's time to come clean about what happened.",
+    "ja": "何があったのか白状する時だ。",
+    "ja_highlight": [
+     "白状する"
+    ]
+   },
+   {
+    "en": "He finally came clean and admitted he'd lied.",
+    "ja": "彼はついに隠していたことを打ち明けて嘘を認めた。",
+    "ja_highlight": [
+     "隠していたことを打ち明けて"
+    ]
+   }
+  ],
+  "usage_note_ja": "about を付けて何を白状するかを言う。",
+  "similar_ja": [
+   {
+    "phrase": "own up",
+    "note_ja": "「白状する」イギリスでよく使う"
+   },
+   {
+    "phrase": "confess",
+    "note_ja": "「告白する」硬い"
+   }
+  ],
+  "origin_ja": "「汚れを落としてきれいになる」ことから、隠しごとをなくして身ぎれいになるという比喩。",
+  "related_phrases": [
+   "own up"
+  ]
+ },
+ {
+  "phrase": "distance oneself from someone",
+  "extra_examples": [
+   {
+    "en": "She has distanced herself from her old friends.",
+    "ja": "彼女は昔の友だちと距離を置いている。",
+    "ja_highlight": [
+     "距離を置いている"
+    ]
+   },
+   {
+    "en": "The company tried to distance itself from the scandal.",
+    "ja": "会社はその不祥事と距離を置こうとした。",
+    "ja_highlight": [
+     "距離を置こう"
+    ]
+   }
+  ],
+  "usage_note_ja": "政治家や企業が問題から「無関係だ」と示すときにニュースでよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "keep one's distance",
+    "note_ja": "「距離を保つ」"
+   },
+   {
+    "phrase": "cut ties with someone",
+    "note_ja": "「〜と縁を切る」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "find out",
+  "extra_examples": [
+   {
+    "en": "I found out the truth yesterday.",
+    "ja": "昨日真実を知った。",
+    "ja_highlight": [
+     "知った"
+    ]
+   },
+   {
+    "en": "Can you find out what time the shop closes?",
+    "ja": "店が何時に閉まるか調べて知らせてくれる？",
+    "ja_highlight": [
+     "調べて"
+    ]
+   }
+  ],
+  "usage_note_ja": "調べて分かる、偶然知る、どちらにも使う。know は「すでに知っている」状態。",
+  "similar_ja": [
+   {
+    "phrase": "discover",
+    "note_ja": "「発見する」"
+   },
+   {
+    "phrase": "learn",
+    "note_ja": "「知る」少し硬い"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "freak someone out",
+  "extra_examples": [
+   {
+    "en": "Horror films really freak me out.",
+    "ja": "ホラー映画は本当にゾッとする。",
+    "ja_highlight": [
+     "ゾッとする"
+    ]
+   },
+   {
+    "en": "The news freaked her out.",
+    "ja": "その知らせに彼女は動揺した。",
+    "ja_highlight": [
+     "動揺した"
+    ]
+   }
+  ],
+  "usage_note_ja": "くだけた言い方。freak out だけだと「パニックになる、取り乱す」。",
+  "similar_ja": [
+   {
+    "phrase": "creep someone out",
+    "note_ja": "「〜を気味悪がらせる」"
+   },
+   {
+    "phrase": "give someone the creeps",
+    "note_ja": "「〜をぞっとさせる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "give someone the creeps"
+  ]
+ },
+ {
+  "phrase": "get through to someone",
+  "extra_examples": [
+   {
+    "en": "I just can't get through to him.",
+    "ja": "彼にはどうしても話が通じない。",
+    "ja_highlight": [
+     "話が通じない"
+    ]
+   },
+   {
+    "en": "Finally the message got through to her.",
+    "ja": "ついに彼女にその話が通じた。",
+    "ja_highlight": [
+     "話が通じた"
+    ]
+   }
+  ],
+  "usage_note_ja": "電話がつながる意味でも使う（I couldn't get through to the office）。",
+  "similar_ja": [
+   {
+    "phrase": "get the message across",
+    "note_ja": "「言いたいことを伝える」"
+   },
+   {
+    "phrase": "reach someone",
+    "note_ja": "「〜に届く」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "it's not someone's place to do something",
+  "extra_examples": [
+   {
+    "en": "It's not my place to tell you what to do.",
+    "ja": "あなたにどうしろと言うのは私の立場ではない。",
+    "ja_highlight": [
+     "私の立場ではない"
+    ]
+   },
+   {
+    "en": "It wasn't her place to criticise.",
+    "ja": "批判するのは彼女の立場ではなかった。",
+    "ja_highlight": [
+     "彼女の立場ではなかった"
+    ]
+   }
+  ],
+  "usage_note_ja": "余計なお世話になりそうなときの前置きにもなる。",
+  "similar_ja": [
+   {
+    "phrase": "mind one's own business",
+    "note_ja": "「余計な口出しをしない」"
+   },
+   {
+    "phrase": "it's none of my business",
+    "note_ja": "「私には関係ない」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "keep something up",
+  "extra_examples": [
+   {
+    "en": "Keep up the good work!",
+    "ja": "その調子で頑張って！",
+    "ja_highlight": [
+     "その調子で"
+    ]
+   },
+   {
+    "en": "I can't keep this pace up much longer.",
+    "ja": "このペースはもう長くは維持できない。",
+    "ja_highlight": [
+     "維持できない"
+    ]
+   }
+  ],
+  "usage_note_ja": "上司や先生が励ますときの Keep it up! はよく使う決まり文句。",
+  "similar_ja": [
+   {
+    "phrase": "carry on",
+    "note_ja": "「続ける」"
+   },
+   {
+    "phrase": "maintain",
+    "note_ja": "「維持する」硬い"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "carry on"
+  ]
+ },
+ {
+  "phrase": "lie through one's teeth",
+  "extra_examples": [
+   {
+    "en": "She's lying through her teeth.",
+    "ja": "彼女は平然と真っ赤な嘘をついている。",
+    "ja_highlight": [
+     "平然と真っ赤な嘘をついている"
+    ]
+   },
+   {
+    "en": "The salesman lied through his teeth about the car.",
+    "ja": "その販売員は車について平然と真っ赤な嘘をついた。",
+    "ja_highlight": [
+     "平然と真っ赤な嘘をついた"
+    ]
+   }
+  ],
+  "usage_note_ja": "one's は his や her などに変わる。強く非難する言い方。",
+  "similar_ja": [
+   {
+    "phrase": "tell a white lie",
+    "note_ja": "「罪のない嘘をつく」"
+   },
+   {
+    "phrase": "be economical with the truth",
+    "note_ja": "「本当のことを全部は言わない」遠回しな言い方"
+   }
+  ],
+  "origin_ja": "歯をむき出しにして笑顔を作りながら嘘をつく様子から、という説がある。",
+  "related_phrases": [
+   "be economical with the truth"
+  ]
+ },
+ {
+  "phrase": "point something out",
+  "extra_examples": [
+   {
+    "en": "Thanks for pointing that out.",
+    "ja": "指摘してくれてありがとう。",
+    "ja_highlight": [
+     "指摘して"
+    ]
+   },
+   {
+    "en": "She pointed out that the shop was closed on Sundays.",
+    "ja": "彼女は店が日曜休みだと指摘した。",
+    "ja_highlight": [
+     "指摘した"
+    ]
+   }
+  ],
+  "usage_note_ja": "ミスを指摘されたときの Thanks for pointing that out. は感じの良い返し方。",
+  "similar_ja": [
+   {
+    "phrase": "mention",
+    "note_ja": "「触れる」"
+   },
+   {
+    "phrase": "highlight",
+    "note_ja": "「強調する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "prefer something to something",
+  "extra_examples": [
+   {
+    "en": "I prefer tea to coffee.",
+    "ja": "コーヒーより紅茶を好む。",
+    "ja_highlight": [
+     "コーヒーより紅茶を好む"
+    ]
+   },
+   {
+    "en": "She prefers walking to driving.",
+    "ja": "彼女は運転するより歩くのを好む。",
+    "ja_highlight": [
+     "好む"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では I prefer tea. や I'd rather have tea. のほうが短くて自然なことも多い。",
+  "similar_ja": [
+   {
+    "phrase": "would rather",
+    "note_ja": "「むしろ〜したい」"
+   },
+   {
+    "phrase": "like something better",
+    "note_ja": "「〜のほうが好き」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "pyramid scheme",
+  "extra_examples": [
+   {
+    "en": "He lost all his savings in a pyramid scheme.",
+    "ja": "彼はねずみ講で貯金をすべて失った。",
+    "ja_highlight": [
+     "ねずみ講"
+    ]
+   },
+   {
+    "en": "It sounds like a pyramid scheme to me.",
+    "ja": "それはねずみ講のように聞こえる。",
+    "ja_highlight": [
+     "ねずみ講"
+    ]
+   }
+  ],
+  "usage_note_ja": "怪しい儲け話を疑うときに It sounds like a pyramid scheme. と言う。",
+  "similar_ja": [
+   {
+    "phrase": "Ponzi scheme",
+    "note_ja": "「ポンジ・スキーム」似た詐欺の手口"
+   },
+   {
+    "phrase": "scam",
+    "note_ja": "「詐欺」"
+   }
+  ],
+  "origin_ja": "参加者が上から下へピラミッドのように増えていく仕組みから。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "stand by someone",
+  "extra_examples": [
+   {
+    "en": "Her family stood by her.",
+    "ja": "家族は彼女の味方につき続けた。",
+    "ja_highlight": [
+     "味方につき続けた"
+    ]
+   },
+   {
+    "en": "I'll stand by you whatever happens.",
+    "ja": "何があってもあなたを支え続けるよ。",
+    "ja_highlight": [
+     "支え続ける"
+    ]
+   }
+  ],
+  "usage_note_ja": "stand by one's decision は「決定を曲げない」。",
+  "similar_ja": [
+   {
+    "phrase": "stick by someone",
+    "note_ja": "「〜を見捨てない」"
+   },
+   {
+    "phrase": "support someone",
+    "note_ja": "「〜を支える」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "stick by someone"
+  ]
+ },
+ {
+  "phrase": "take someone in",
+  "extra_examples": [
+   {
+    "en": "Don't be taken in by his charm.",
+    "ja": "彼の魅力にだまされないで。",
+    "ja_highlight": [
+     "だまされないで"
+    ]
+   },
+   {
+    "en": "The fake email took a lot of people in.",
+    "ja": "その偽のメールは多くの人をだました。",
+    "ja_highlight": [
+     "だました"
+    ]
+   }
+  ],
+  "usage_note_ja": "家に泊めて面倒を見る意味もあるので文脈で見分ける。",
+  "similar_ja": [
+   {
+    "phrase": "fool someone",
+    "note_ja": "「〜をだます」"
+   },
+   {
+    "phrase": "fall for something",
+    "note_ja": "「〜に引っかかる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "fall for something"
+  ]
+ },
+ {
+  "phrase": "tend to do something",
+  "extra_examples": [
+   {
+    "en": "I tend to eat too much when I'm stressed.",
+    "ja": "ストレスがたまると食べすぎがちである。",
+    "ja_highlight": [
+     "食べすぎがち"
+    ]
+   },
+   {
+    "en": "British people tend to apologise a lot.",
+    "ja": "イギリス人はよく謝る傾向がある。",
+    "ja_highlight": [
+     "傾向がある"
+    ]
+   }
+  ],
+  "usage_note_ja": "断定を避けて一般論をやわらかく言うときに便利。",
+  "similar_ja": [
+   {
+    "phrase": "be inclined to do something",
+    "note_ja": "「〜しがちだ」"
+   },
+   {
+    "phrase": "be prone to something",
+    "note_ja": "「〜しやすい」悪いことに使う"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "not have something",
+  "extra_examples": [
+   {
+    "en": "I won't have you speaking to your mother like that.",
+    "ja": "母親にそんな口をきくのは許さない。",
+    "ja_highlight": [
+     "許さない"
+    ]
+   },
+   {
+    "en": "She offered to pay, but I wasn't having it.",
+    "ja": "彼女が払うと言ったが、私は許さなかった。",
+    "ja_highlight": [
+     "許さなかった"
+    ]
+   }
+  ],
+  "usage_note_ja": "親が子どもを叱る場面や、強く断る場面で使う。I'm not having it! だけでもよい。",
+  "similar_ja": [
+   {
+    "phrase": "not stand for something",
+    "note_ja": "「〜を許さない」"
+   },
+   {
+    "phrase": "put up with something",
+    "note_ja": "「〜を我慢する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "Alpha Centauri",
+  "extra_examples": [
+   {
+    "en": "Alpha Centauri can be seen from the southern hemisphere.",
+    "ja": "アルファケンタウリは南半球から見える。",
+    "ja_highlight": [
+     "アルファケンタウリ"
+    ]
+   },
+   {
+    "en": "A trip to Alpha Centauri would take thousands of years.",
+    "ja": "アルファケンタウリへの旅には何千年もかかるだろう。",
+    "ja_highlight": [
+     "アルファケンタウリ"
+    ]
+   }
+  ],
+  "usage_note_ja": "SF作品にもよく登場する。日本からはほとんど見えない。",
+  "similar_ja": [
+   {
+    "phrase": "Proxima Centauri",
+    "note_ja": "「プロキシマ・ケンタウリ」この星系の中で太陽に最も近い星"
+   }
+  ],
+  "origin_ja": "ラテン語で「ケンタウルス座のアルファ（いちばん明るい星）」の意味。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "annual ring",
+  "extra_examples": [
+   {
+    "en": "You can tell the age of a tree by counting its annual rings.",
+    "ja": "年輪を数えれば木の年齢が分かる。",
+    "ja_highlight": [
+     "年輪"
+    ]
+   },
+   {
+    "en": "The annual rings were wider in wet years.",
+    "ja": "雨の多い年は年輪の幅が広かった。",
+    "ja_highlight": [
+     "年輪"
+    ]
+   }
+  ],
+  "usage_note_ja": "日常会話では tree ring と言うほうが多い。",
+  "similar_ja": [
+   {
+    "phrase": "tree ring",
+    "note_ja": "「年輪」"
+   }
+  ],
+  "origin_ja": "annual は「1年ごとの」。1年に1本ずつできる輪だから。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "autumnal equinox",
+  "extra_examples": [
+   {
+    "en": "Day and night are about the same length at the autumnal equinox.",
+    "ja": "秋分には昼と夜の長さがほぼ同じになる。",
+    "ja_highlight": [
+     "秋分"
+    ]
+   },
+   {
+    "en": "Japan has a national holiday on the autumnal equinox.",
+    "ja": "日本では秋分が祝日になっている。",
+    "ja_highlight": [
+     "秋分"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカでは fall equinox とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "vernal equinox",
+    "note_ja": "「春分」"
+   },
+   {
+    "phrase": "winter solstice",
+    "note_ja": "「冬至」"
+   }
+  ],
+  "origin_ja": "equinox はラテン語の「等しい（equi）夜（nox）」から。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "binary star",
+  "extra_examples": [
+   {
+    "en": "Sirius is actually a binary star.",
+    "ja": "シリウスは実は連星だ。",
+    "ja_highlight": [
+     "連星"
+    ]
+   },
+   {
+    "en": "Astronomers discovered a new binary star.",
+    "ja": "天文学者が新しい連星を発見した。",
+    "ja_highlight": [
+     "連星"
+    ]
+   }
+  ],
+  "usage_note_ja": "肉眼では一つに見えることが多い。",
+  "similar_ja": [
+   {
+    "phrase": "double star",
+    "note_ja": "「二重星」見かけ上並んでいるだけのものも含む"
+   }
+  ],
+  "origin_ja": "binary は「二つから成る」という意味。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "black hole",
+  "extra_examples": [
+   {
+    "en": "The first image of a black hole was released in 2019.",
+    "ja": "2019年にブラックホールの初めての画像が公開された。",
+    "ja_highlight": [
+     "ブラックホール"
+    ]
+   },
+   {
+    "en": "My bank account is a black hole.",
+    "ja": "私の銀行口座はブラックホールだ。",
+    "ja_highlight": [
+     "ブラックホール"
+    ]
+   }
+  ],
+  "usage_note_ja": "比喩で「お金や物を吸いこんで二度と戻らないもの」にも使う。",
+  "similar_ja": [
+   {
+    "phrase": "money pit",
+    "note_ja": "「金食い虫」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "bow shock",
+  "extra_examples": [
+   {
+    "en": "Spacecraft have measured the bow shock in front of Earth.",
+    "ja": "宇宙探査機が地球の前にあるバウショックを観測した。",
+    "ja_highlight": [
+     "バウショック"
+    ]
+   },
+   {
+    "en": "A bow shock forms where the fast flow suddenly slows.",
+    "ja": "高速の流れが急に減速する所に頭部波ができる。",
+    "ja_highlight": [
+     "頭部波"
+    ]
+   }
+  ],
+  "usage_note_ja": "専門用語なので日常では使わない。",
+  "similar_ja": [
+   {
+    "phrase": "shock wave",
+    "note_ja": "「衝撃波」"
+   }
+  ],
+  "origin_ja": "bow は船の「へさき」。進む船の前にできる波の形に似ていることから。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "broadleaf tree",
+  "extra_examples": [
+   {
+    "en": "Broadleaf trees turn beautiful colours in autumn.",
+    "ja": "広葉樹は秋に美しく色づく。",
+    "ja_highlight": [
+     "広葉樹"
+    ]
+   },
+   {
+    "en": "The forest is mostly broadleaf trees such as beech.",
+    "ja": "その森はブナなどの広葉樹がほとんどだ。",
+    "ja_highlight": [
+     "広葉樹"
+    ]
+   }
+  ],
+  "usage_note_ja": "broadleaved tree とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "coniferous tree",
+    "note_ja": "「針葉樹」反対の意味"
+   },
+   {
+    "phrase": "deciduous tree",
+    "note_ja": "「落葉樹」"
+   }
+  ],
+  "origin_ja": "broad（幅の広い）＋ leaf（葉）から。",
+  "related_phrases": [
+   "coniferous tree",
+   "deciduous tree"
+  ]
+ },
+ {
+  "phrase": "capillary vessel",
+  "extra_examples": [
+   {
+    "en": "Capillary vessels are thinner than a human hair.",
+    "ja": "毛細血管は人の髪の毛より細い。",
+    "ja_highlight": [
+     "毛細血管"
+    ]
+   },
+   {
+    "en": "A damaged capillary vessel can cause a bruise.",
+    "ja": "傷ついた毛細血管があざの原因になる。",
+    "ja_highlight": [
+     "毛細血管"
+    ]
+   }
+  ],
+  "usage_note_ja": "普通は capillary だけで言う。",
+  "similar_ja": [
+   {
+    "phrase": "artery",
+    "note_ja": "「動脈」"
+   },
+   {
+    "phrase": "vein",
+    "note_ja": "「静脈」"
+   }
+  ],
+  "origin_ja": "capillary はラテン語の「髪の毛（capillus）」から。髪のように細いことから。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "carbon dioxide",
+  "extra_examples": [
+   {
+    "en": "Cars produce a lot of carbon dioxide.",
+    "ja": "車は大量の二酸化炭素を出す。",
+    "ja_highlight": [
+     "二酸化炭素"
+    ]
+   },
+   {
+    "en": "We need to cut carbon dioxide emissions.",
+    "ja": "二酸化炭素の排出を減らす必要がある。",
+    "ja_highlight": [
+     "二酸化炭素"
+    ]
+   }
+  ],
+  "usage_note_ja": "ニュースでは CO2（シーオーツー）とよく言う。carbon emissions も同じ話題で使う。",
+  "similar_ja": [
+   {
+    "phrase": "carbon monoxide",
+    "note_ja": "「一酸化炭素」別の有毒な気体"
+   }
+  ],
+  "origin_ja": "di- は「二つ」。酸素原子が二つ付いていることから。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "cinder cone",
+  "extra_examples": [
+   {
+    "en": "We climbed a small cinder cone near the town.",
+    "ja": "町の近くの小さな噴石丘に登った。",
+    "ja_highlight": [
+     "噴石丘"
+    ]
+   },
+   {
+    "en": "Cinder cones are the simplest type of volcano.",
+    "ja": "噴石丘は最も単純な種類の火山だ。",
+    "ja_highlight": [
+     "噴石丘"
+    ]
+   }
+  ],
+  "usage_note_ja": "専門用語。旅行ガイドで見かけることがある。",
+  "similar_ja": [
+   {
+    "phrase": "composite volcano",
+    "note_ja": "「成層火山」"
+   }
+  ],
+  "origin_ja": "cinder は「燃えがら」。燃えがらのような火山礫が円錐（cone）状に積もることから。",
+  "related_phrases": [
+   "composite volcano"
+  ]
+ },
+ {
+  "phrase": "composite volcano",
+  "extra_examples": [
+   {
+    "en": "Composite volcanoes can erupt very violently.",
+    "ja": "成層火山は非常に激しく噴火することがある。",
+    "ja_highlight": [
+     "成層火山"
+    ]
+   },
+   {
+    "en": "Many of Japan's volcanoes are composite volcanoes.",
+    "ja": "日本の火山の多くは成層火山だ。",
+    "ja_highlight": [
+     "成層火山"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの教科書では stratovolcano という言い方も多い。",
+  "similar_ja": [
+   {
+    "phrase": "stratovolcano",
+    "note_ja": "「成層火山」同じ意味"
+   },
+   {
+    "phrase": "cinder cone",
+    "note_ja": "「噴石丘」"
+   }
+  ],
+  "origin_ja": "composite は「層が重なって合わさった」という意味。",
+  "related_phrases": [
+   "cinder cone"
+  ]
+ },
+ {
+  "phrase": "coniferous tree",
+  "extra_examples": [
+   {
+    "en": "Coniferous trees stay green all year.",
+    "ja": "針葉樹は一年中緑のままだ。",
+    "ja_highlight": [
+     "針葉樹"
+    ]
+   },
+   {
+    "en": "The hills are covered with coniferous trees.",
+    "ja": "丘は針葉樹で覆われている。",
+    "ja_highlight": [
+     "針葉樹"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では conifer だけで言うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "broadleaf tree",
+    "note_ja": "「広葉樹」"
+   },
+   {
+    "phrase": "evergreen tree",
+    "note_ja": "「常緑樹」"
+   }
+  ],
+  "origin_ja": "conifer はラテン語の「球果（cone）をつけるもの」から。",
+  "related_phrases": [
+   "broadleaf tree"
+  ]
+ },
+ {
+  "phrase": "cosmic ray",
+  "extra_examples": [
+   {
+    "en": "Cosmic rays hit the Earth all the time.",
+    "ja": "宇宙線は常に地球に降り注いでいる。",
+    "ja_highlight": [
+     "宇宙線"
+    ]
+   },
+   {
+    "en": "Astronauts are exposed to more cosmic rays.",
+    "ja": "宇宙飛行士はより多くの宇宙線を浴びる。",
+    "ja_highlight": [
+     "宇宙線"
+    ]
+   }
+  ],
+  "usage_note_ja": "普通は複数形 cosmic rays で使う。",
+  "similar_ja": [
+   {
+    "phrase": "solar wind",
+    "note_ja": "「太陽風」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "deciduous tree",
+  "extra_examples": [
+   {
+    "en": "Deciduous trees lose their leaves in winter.",
+    "ja": "落葉樹は冬に葉を落とす。",
+    "ja_highlight": [
+     "落葉樹"
+    ]
+   },
+   {
+    "en": "Oak and maple are deciduous trees.",
+    "ja": "オークとカエデは落葉樹だ。",
+    "ja_highlight": [
+     "落葉樹"
+    ]
+   }
+  ],
+  "usage_note_ja": "子どもの歯の「乳歯」は deciduous teeth とも言う（同じく抜け落ちるもの）。",
+  "similar_ja": [
+   {
+    "phrase": "evergreen tree",
+    "note_ja": "「常緑樹」反対の意味"
+   },
+   {
+    "phrase": "broadleaf tree",
+    "note_ja": "「広葉樹」"
+   }
+  ],
+  "origin_ja": "ラテン語の「落ちる（decidere）」から。",
+  "related_phrases": [
+   "broadleaf tree"
+  ]
+ },
+ {
+  "phrase": "demographic transition",
+  "extra_examples": [
+   {
+    "en": "Japan went through its demographic transition in the 20th century.",
+    "ja": "日本は20世紀に人口転換を経験した。",
+    "ja_highlight": [
+     "人口転換"
+    ]
+   },
+   {
+    "en": "Many developing countries are in the middle of a demographic transition.",
+    "ja": "多くの途上国は人口転換のただ中にある。",
+    "ja_highlight": [
+     "人口転換"
+    ]
+   }
+  ],
+  "usage_note_ja": "社会科や地理の授業で出てくる用語。",
+  "similar_ja": [
+   {
+    "phrase": "ageing population",
+    "note_ja": "「高齢化」"
+   },
+   {
+    "phrase": "birth rate",
+    "note_ja": "「出生率」"
+   }
+  ],
+  "origin_ja": "demographic は「人口の」。demo はギリシャ語の「民衆」から。",
+  "related_phrases": []
+ }
+]
