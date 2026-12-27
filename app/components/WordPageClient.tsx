@@ -696,7 +696,6 @@ export default function WordPageClient({
     shortName: string
     wordCount: number
     imageSrc?: string
-    isPremium: boolean
   }>
   /** 語源ツリーの仲間の単語 (SSR で取得。part_text 小文字 → 単語) */
   initialEtymologyRelatedWords?: Record<string, string[]>
@@ -1331,7 +1330,6 @@ const grammarTags = useMemo<GrammarTagsBySense>(() => {
             title: d.shortName,
             imageSrc: d.imageSrc,
             wordCount: d.wordCount,
-            // 章単位の課金へ移行済みなので王冠バッジは出さない (/decks 一覧と揃える)
             href: `/decks/${d.slug}`,
           }))}
         />

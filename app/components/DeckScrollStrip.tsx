@@ -11,7 +11,6 @@ export type DeckStripItem = {
   /** 画像の収め方。横長の記事カバーなどを切らずに見せるときは 'contain' */
   imageFit?: 'cover' | 'contain'
   wordCount?: number
-  isPremium?: boolean
   href: string
 }
 
@@ -46,7 +45,6 @@ export default function DeckScrollStrip({
             imageSrc={item.imageSrc}
             imageFit={item.imageFit}
             wordCount={item.wordCount}
-            isPremium={item.isPremium}
             href={item.href}
             className={`shrink-0 ${cardWidthClass}`}
           />

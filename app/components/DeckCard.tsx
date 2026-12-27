@@ -10,16 +10,14 @@ type Props = {
   imageSrc?: string
   /** 画像の収め方。default は 'cover'。横長の記事カバーなどは 'contain' で切らずに見せる */
   imageFit?: 'cover' | 'contain'
-  isPremium?: boolean
   disabled?: boolean
   href?: string
   onClick?: () => void
   className?: string
 }
 
-export default function DeckCard({ label, title, wordCount, imageSrc, imageFit = 'cover', isPremium, disabled, href, onClick, className }: Props) {
+export default function DeckCard({ label, title, wordCount, imageSrc, imageFit = 'cover', disabled, href, onClick, className }: Props) {
   const locale = useDisplayLocale()
-  const premiumLabel = locale === 'en' ? 'Premium only' : 'プレミアム限定'
   const wordsLabel = locale === 'en' ? `${wordCount} words` : `${wordCount} 語`
   const displayTitle = label ? `${label} ${title}` : title
   const baseClass = `relative bg-white border border-line rounded-2xl px-2 py-3 flex flex-col items-center justify-center gap-3 overflow-hidden transition-colors ${
@@ -30,14 +28,6 @@ export default function DeckCard({ label, title, wordCount, imageSrc, imageFit =
 
   const inner = (
     <>
-      {isPremium && (
-        <span
-          aria-label={premiumLabel}
-          className="absolute top-0 left-0 size-[30px] rounded-br-[9px] bg-premium flex items-center justify-center"
-        >
-          <img src="/premium-crown.svg" alt="" width={18} height={18} />
-        </span>
-      )}
       <p className="text-[18px] font-bold text-[#020617] tracking-[-0.27px] leading-[21px] whitespace-nowrap">
         {displayTitle}
       </p>

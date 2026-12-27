@@ -73,17 +73,6 @@ export const NoWordCount: Story = {
   },
 }
 
-export const Premium: Story = {
-  name: 'Premium (crown badge)',
-  args: {
-    label: 'IELTS',
-    title: '6.5',
-    imageSrc: '/deck-covers/ielts-6.5.png',
-    wordCount: 342,
-    isPremium: true,
-  },
-}
-
 export const Disabled: Story = {
   name: 'Disabled (該当なし・0件時)',
   args: {

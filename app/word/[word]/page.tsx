@@ -142,7 +142,6 @@ export type WordDeckCard = {
   shortName: string
   wordCount: number
   imageSrc?: string
-  isPremium: boolean
 }
 
 // 内部シェイプ: sortDecksByDifficulty が name / label / is_premium を要求するので合わせる。
@@ -204,7 +203,6 @@ async function fetchContainingDecks(filter: string): Promise<WordDeckCard[]> {
         shortName: card.title,
         wordCount: r.wordCount,
         imageSrc: r.imageSrc,
-        isPremium: r.is_premium,
       }
     })
   } catch {
