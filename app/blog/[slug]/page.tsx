@@ -13,6 +13,7 @@ import {
   fetchRelatedPosts,
   fetchTagCounts,
 } from '@/lib/blogQueries'
+import { blogIllustrationCoverSrc } from '@/lib/blogCover'
 import { getAuthorByKey } from '@/lib/blogAuthor'
 
 export const revalidate = 60
@@ -87,6 +88,7 @@ export default async function BlogPostPage({ params }: Params) {
           next={next}
           highlightTerms={getHighlightTerms(params.slug)}
           coverSrc={`/blog/${params.slug}/cover.png`}
+          illustrationCoverSrc={blogIllustrationCoverSrc(params.slug)}
         />
       </main>
 

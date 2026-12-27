@@ -36,3 +36,7 @@ export const Clickable: Story = {
 export const NoCard: Story = {
   args: { children: <SampleContent />, noCard: true },
 }
+
+export const FullWidth: Story = {
+  args: { children: <SampleContent />, fullWidth: true },
+}

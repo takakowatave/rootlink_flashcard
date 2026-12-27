@@ -6,6 +6,7 @@ import remarkGfm from 'remark-gfm'
 import rehypeRaw from 'rehype-raw'
 import rehypeSlug from 'rehype-slug'
 import PhraseCardEmbed, { type EmbeddedPhrase } from '@/components/PhraseCardEmbed'
+import PhraseCheki from '@/components/blog/PhraseCheki'
 import WordCardEmbed from '@/components/WordCardEmbed'
 import WordCheckList from '@/components/blog/WordCheckList'
 import ExampleBlock from '@/components/blog/ExampleBlock'
@@ -151,6 +152,8 @@ function MarkdownChunk({ text, terms }: { text: string; terms: string[] }) {
 
 export default function BlogContent({ content, phraseMap, wordCardMap = {}, highlightTerms = [] }: Props) {
   const tokens = tokenize(content)
+  // イラストのある表現だけを数え、チェキの傾きを左右交互にする
+  const illustratedIds = tokens.flatMap((t) => (t.kind === 'phrase' && phraseMap[t.id]?.illustrationSrc ? [t.id] : []))
 
   return (
     <>
@@ -163,6 +166,14 @@ export default function BlogContent({ content, phraseMap, wordCardMap = {}, high
           if (!phrase) return null
           return (
             <Fragment key={`pc-${i}-${t.id}`}>
+              {phrase.illustrationSrc && (
+                <PhraseCheki
+                  src={phrase.illustrationSrc}
+                  phrase={phrase.phrase}
+                  meaningJa={phrase.meaning_ja}
+                  index={illustratedIds.indexOf(t.id)}
+                />
+              )}
               <PhraseCardEmbed phrase={phrase} />
             </Fragment>
           )

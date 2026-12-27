@@ -7,6 +7,7 @@ import BlogArticle from '@/components/blog/BlogArticle'
 import BlogSidebar from '@/components/blog/BlogSidebar'
 import { getHighlightTerms } from '@/lib/blogHighlights'
 import { fetchAdjacentPosts, fetchPostEmbeds, fetchRelatedPosts, fetchTagCounts } from '@/lib/blogQueries'
+import { blogIllustrationCoverSrc } from '@/lib/blogCover'
 import { getAuthorByKey } from '@/lib/blogAuthor'
 
 // プレビュー: 下書き含めて slug で1件取得。SSR キャッシュしない
@@ -78,6 +79,7 @@ export default async function BlogPreviewPage({ params }: Params) {
           next={next}
           highlightTerms={getHighlightTerms(params.slug)}
           coverSrc={`/blog/${params.slug}/cover.png`}
+          illustrationCoverSrc={blogIllustrationCoverSrc(params.slug)}
           dateNote={isDraft ? <span className="ml-2 text-quiz-review">（下書き・未公開）</span> : null}
         />
 

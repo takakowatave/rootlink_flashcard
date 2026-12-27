@@ -129,6 +129,8 @@ export type Messages = {
     noWordData: string
     start: string
     allChapters: string
+    recentSentences: (count: number) => string
+    allSentences: string
   }
   wordlist: {
     breadcrumb: string
@@ -390,6 +392,8 @@ const ja: Messages = {
     noWordData: '単語データがまだありません',
     start: 'はじめる',
     allChapters: '全章を解く',
+    recentSentences: (count) => `最近の${count}文`,
+    allSentences: 'すべての文から解く',
   },
   wordlist: {
     breadcrumb: 'My単語帳',
@@ -663,6 +667,8 @@ const en: Messages = {
     noWordData: 'No word data yet',
     start: 'Start',
     allChapters: 'All chapters',
+    recentSentences: (count) => `Latest ${count} sentences`,
+    allSentences: 'All sentences',
   },
   wordlist: {
     breadcrumb: 'My Wordlist',

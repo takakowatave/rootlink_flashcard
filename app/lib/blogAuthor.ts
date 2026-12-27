@@ -41,7 +41,8 @@ export const BLOG_AUTHORS: Record<string, BlogAuthor> = {
     name: 'Cuppa English',
     bio: 'イギリス英語を中心に、日常で使える会話表現をショート動画とブログでひとつずつ紹介しています。',
     avatarSrc: '/authors/cuppa-english.webp',
-    seriesHref: '/cuppa',
+    // /cuppa は LP にまとめた（2026-12-27）。記事一覧は LP の #blog
+    seriesHref: '/cuppa/app#blog',
     links: [
       { label: 'YouTube', href: 'https://www.youtube.com/@Cuppa_English' },
       { label: 'TikTok', href: 'https://www.tiktok.com/@cuppa_english___' },
