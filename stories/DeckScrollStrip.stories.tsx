@@ -19,4 +19,11 @@ const items = [
 
 export const TOEIC: Story = { args: { label: 'TOEIC', items } }
 
+export const NewSection: Story = { name: 'New (全部新しい: 見出しに1つ)', args: { label: 'TOEIC', labelIsNew: true, items } }
+
+export const NewDeck: Story = {
+  name: 'New (1つだけ新しい: カードに出す)',
+  args: { label: 'TOEIC', items: items.map((item, i) => (i === 0 ? { ...item, isNew: true } : item)) },
+}
+
 export const WithoutLabel: Story = { args: { items } }

@@ -1,6 +1,7 @@
 'use client'
 
 import Link from 'next/link'
+import NewBadge from '@/components/NewBadge'
 import { useDisplayLocale } from '@/lib/useDisplayLocale'
 
 type Props = {
@@ -10,13 +11,15 @@ type Props = {
   imageSrc?: string
   /** 画像の収め方。default は 'cover'。横長の記事カバーなどは 'contain' で切らずに見せる */
   imageFit?: 'cover' | 'contain'
+  /** 追加したばかりの教材。語数の横に NEW を出す */
+  isNew?: boolean
   disabled?: boolean
   href?: string
   onClick?: () => void
   className?: string
 }
 
-export default function DeckCard({ label, title, wordCount, imageSrc, imageFit = 'cover', disabled, href, onClick, className }: Props) {
+export default function DeckCard({ label, title, wordCount, imageSrc, imageFit = 'cover', isNew, disabled, href, onClick, className }: Props) {
   const locale = useDisplayLocale()
   const wordsLabel = locale === 'en' ? `${wordCount} words` : `${wordCount} 語`
   const displayTitle = label ? `${label} ${title}` : title
@@ -36,10 +39,15 @@ export default function DeckCard({ label, title, wordCount, imageSrc, imageFit =
           <img src={imageSrc} alt={displayTitle} className={`w-full h-full ${imageFit === 'contain' ? 'object-contain' : 'object-cover'}`} />
         )}
       </div>
-      {typeof wordCount === 'number' && (
-        <p className="py-1 text-[12px] leading-none text-[#62748e] tracking-[-0.18px]">
-          {wordsLabel}
-        </p>
+      {(isNew || typeof wordCount === 'number') && (
+        <div className="flex h-5 items-center gap-1.5">
+          {isNew && <NewBadge />}
+          {typeof wordCount === 'number' && (
+            <p className="text-[12px] leading-none text-[#62748e] tracking-[-0.18px]">
+              {wordsLabel}
+            </p>
+          )}
+        </div>
       )}
     </>
   )
