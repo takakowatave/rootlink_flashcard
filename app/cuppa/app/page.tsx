@@ -355,6 +355,21 @@ export default async function CuppaAppLandingPage() {
         </Reveal>
       </section>
 
+      {/* ── ブログ（旧 /cuppa の記事一覧）。アプリの案内がページの一番下に来るよう CTA の手前に置く（12/27 ユーザー指示） ── */}
+      {posts.length > 0 && (
+        <section id="blog" className="scroll-mt-20 bg-white px-4 py-14">
+          <div className="mx-auto flex max-w-[600px] flex-col gap-3">
+            <div className="flex items-center justify-between">
+              <h2 className="text-lg font-bold text-gray-950">イギリス英語の表現ブログ</h2>
+              <Link href={ALL_POSTS_HREF} className="text-sm font-medium text-cuppa hover:text-cuppa-hover">
+                すべて見る →
+              </Link>
+            </div>
+            <BlogCarousel posts={posts} />
+          </div>
+        </section>
+      )}
+
       {/* ── CTA（LPCta と同じ: 濃い背景、スマホ＋ストアバッジ） ── */}
       <section className="flex w-full flex-col items-center overflow-hidden pt-[32px] md:pt-[60px]" style={GRID_BG_STRONG}>
         <div className="flex w-full max-w-[800px] flex-col items-center gap-8 px-5 md:flex-row md:items-end md:gap-12 md:px-6 lg:px-0">
@@ -372,21 +387,6 @@ export default async function CuppaAppLandingPage() {
         </div>
         <StoreBadges className="flex items-center justify-center gap-2 pb-8 pt-6 md:hidden" />
       </section>
-
-      {/* ── ブログ（旧 /cuppa の記事一覧）。購入ボタンより目立たないよう CTA の後ろに控えめに置く ── */}
-      {posts.length > 0 && (
-        <section id="blog" className="scroll-mt-20 bg-white px-4 pb-6 pt-14">
-          <div className="mx-auto flex max-w-[600px] flex-col gap-3">
-            <div className="flex items-center justify-between">
-              <h2 className="text-lg font-bold text-gray-950">イギリス英語の表現ブログ</h2>
-              <Link href={ALL_POSTS_HREF} className="text-sm font-medium text-cuppa hover:text-cuppa-hover">
-                すべて見る →
-              </Link>
-            </div>
-            <BlogCarousel posts={posts} />
-          </div>
-        </section>
-      )}
 
       <nav className="flex flex-wrap justify-center gap-x-6 gap-y-2 bg-white py-6 text-sm text-cuppa-dark">
         <Link href={ALL_POSTS_HREF} className="hover:underline">
