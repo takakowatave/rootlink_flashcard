@@ -122,6 +122,7 @@ export type Messages = {
   deckDetail: {
     breadcrumbList: string
     noQuizWords: string
+    noneInScope: string
     notFound: string
     continueLast: string
     startChapter1: string
@@ -387,6 +388,7 @@ const ja: Messages = {
   deckDetail: {
     breadcrumbList: '教材一覧',
     noQuizWords: 'クイズできる単語がありませんでした',
+    noneInScope: '選んだ範囲の問題は残っていません',
     notFound: 'デッキが見つかりません',
     continueLast: '前回の続き',
     startChapter1: 'Chapter 01からはじめる',
@@ -664,6 +666,7 @@ const en: Messages = {
   deckDetail: {
     breadcrumbList: 'Decks',
     noQuizWords: 'No words available to quiz',
+    noneInScope: 'Nothing left in the selected range',
     notFound: 'Deck not found',
     continueLast: 'Continue where you left off',
     startChapter1: 'Start with Chapter 01',

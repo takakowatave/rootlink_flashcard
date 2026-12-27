@@ -11,7 +11,8 @@ import {
   getUserPlan,
   saveQuizResult,
 } from '@/lib/supabaseApi'
-import { classifyForDonut, classifyQuizStatus, filterKeysByScope } from '@/lib/quizScope'
+import { classifyForDonut, classifyQuizStatus, filterKeysByScope, prioritizeUntouched } from '@/lib/quizScope'
+import { fetchQuizHistory } from '@/lib/quizHistory'
 import type { QuizScope } from '@/components/QuizScopeSelector'
 import toast from 'react-hot-toast'
 import QuizDashboard from './QuizDashboard'
@@ -29,7 +30,7 @@ import {
 } from '@/lib/reviewPeriod'
 import { useDisplayLocale } from '@/lib/useDisplayLocale'
 import { messages } from '@/lib/i18n/messages'
-import { SPEAKING_KEY_PATTERN } from '@/lib/speaking'
+import { SPEAKING_KEY_REGEX } from '@/lib/speaking'
 
 type QuizMode = QuizScope
 
@@ -102,18 +103,12 @@ export default function QuizClient({ initialPeriodProp = null }: QuizClientProps
       if (!data.user) { setShowSignupModal(true); return }
       const userId = data.user.id
       const plan = await getUserPlan()
-      const [candidates, qr] = await Promise.all([
+      const [candidates, history] = await Promise.all([
         fetchReviewCandidates(userId, plan),
-        supabase
-          .from('quiz_results')
-          .select('word, correct')
-          .eq('user_id', userId)
-          .order('answered_at', { ascending: false })
-          .limit(10000),
+        fetchQuizHistory(userId),
       ])
-      const qrRows = (qr.data ?? []) as { word: string; correct: boolean }[]
       const words = filterByPeriod(candidates, period).map((c) => c.word)
-      const { status, wrongCount } = classifyQuizStatus(qrRows, words)
+      const { status, wrongCount } = classifyQuizStatus(history, words)
       const buckets = classifyForDonut(status, wrongCount, words)
       const unseenKeys = filterKeysByScope(words, status, wrongCount, 'unseen')
       const reviewKeys = filterKeysByScope(words, status, wrongCount, 'review')
@@ -169,9 +164,10 @@ export default function QuizClient({ initialPeriodProp = null }: QuizClientProps
       return
     }
 
-    const [wordList, phraseList] = await Promise.all([
+    const [wordList, phraseList, history] = await Promise.all([
       fetchWordlists(userId),
       fetchSavedPhrases(userId),
+      fetchQuizHistory(userId),
     ])
     const savedEntries: QuizEntry[] = [
       ...wordList.map((w) => ({
@@ -193,18 +189,13 @@ export default function QuizClient({ initialPeriodProp = null }: QuizClientProps
     ]
 
     const existingWords = new Set(savedEntries.map((e) => e.word))
-    const { data: historyRows } = await supabase
-      .from('quiz_results')
-      .select('word')
-      .eq('user_id', userId)
-      .not('word', 'like', SPEAKING_KEY_PATTERN)
-      .order('answered_at', { ascending: false })
-      .limit(1000)
     const historyWords = [
       ...new Set(
-        ((historyRows ?? []) as { word: string }[])
+        history
           .map((r) => r.word)
-          .filter((w) => w && !existingWords.has(w)),
+          .filter((w) => w && !SPEAKING_KEY_REGEX.test(w))
+          .slice(0, 1000)
+          .filter((w) => !existingWords.has(w)),
       ),
     ]
     let entries: QuizEntry[] = savedEntries
@@ -213,24 +204,14 @@ export default function QuizClient({ initialPeriodProp = null }: QuizClientProps
       entries = [...savedEntries, ...extras]
     }
 
+    const keys = entries.map((e) => e.word)
+    const { status, wrongCount, lastSeen } = classifyQuizStatus(history, keys)
     if (quizMode !== 'all') {
-      const keys = entries.map((e) => e.word)
-      const { data: qrRows } = await supabase
-        .from('quiz_results')
-        .select('word, correct, answered_at')
-        .eq('user_id', userId)
-        .in('word', keys)
-        .order('answered_at', { ascending: false })
-        .limit(10000)
-      const { status, wrongCount } = classifyQuizStatus(
-        (qrRows ?? []) as { word: string; correct: boolean }[],
-        keys,
-      )
       const target = new Set(filterKeysByScope(keys, status, wrongCount, quizMode))
       entries = entries.filter((e) => target.has(e.word))
     }
 
-    const cards = shuffleCards(buildQuizCards(entries)).slice(0, settings.questionCount)
+    const cards = buildQuizCards(prioritizeUntouched(entries, lastSeen)).slice(0, settings.questionCount)
     setSessionEntries(
       cards.map((c) => entries.find((e) => e.word === c.word) ?? { word: c.word, dictionary: null }),
     )
@@ -238,7 +219,7 @@ export default function QuizClient({ initialPeriodProp = null }: QuizClientProps
     setShowDashboard(false)
   }, [settings.questionCount])
 
-  // 復習エントリの「はじめる」。period で母集団を絞り、scope で状態フィルタ、ランダム N 件。
+  // 復習エントリの「はじめる」。period で母集団を絞り、scope で状態フィルタ、触れていないものを先に N 件。
   const loadPeriodQuiz = useCallback(async (period: ReviewPeriod, scope: QuizScope) => {
     setLoading(true)
     const ok = await ensureNativeGuestSession()
@@ -247,32 +228,20 @@ export default function QuizClient({ initialPeriodProp = null }: QuizClientProps
     if (!data.user) { setShowSignupModal(true); setLoading(false); return }
     const userId = data.user.id
     const plan = await getUserPlan()
-    const candidates = await fetchReviewCandidates(userId, plan)
+    const [candidates, history] = await Promise.all([
+      fetchReviewCandidates(userId, plan),
+      fetchQuizHistory(userId),
+    ])
     const inPeriod = filterByPeriod(candidates, period)
     const periodWords = inPeriod.map((c) => c.word)
 
     // scope で絞る (ランダム = all なら絞らない)。
-    let filteredWords = periodWords
-    if (scope !== 'all' && scope !== 'recent') {
-      const { data: qrRows } = await supabase
-        .from('quiz_results')
-        .select('word, correct, answered_at')
-        .eq('user_id', userId)
-        .in('word', periodWords)
-        .order('answered_at', { ascending: false })
-        .limit(10000)
-      const { status, wrongCount } = classifyQuizStatus(
-        (qrRows ?? []) as { word: string; correct: boolean }[],
-        periodWords,
-      )
-      const target = new Set(filterKeysByScope(periodWords, status, wrongCount, scope))
-      filteredWords = periodWords.filter((w) => target.has(w))
-    }
+    const { status, wrongCount, lastSeen } = classifyQuizStatus(history, periodWords)
+    const target = new Set(filterKeysByScope(periodWords, status, wrongCount, scope))
 
-    // 期間 x scope の母集団からランダム N 件。優先度ソートはしない。
-    const filteredCandidates = inPeriod.filter((c) => filteredWords.includes(c.word))
-    const shuffled = [...filteredCandidates].sort(() => Math.random() - 0.5)
-    const top = shuffled.slice(0, settings.questionCount)
+    // 期間 x scope の母集団から、触れていないもの → 時間がたったものの順に N 件。
+    const top = prioritizeUntouched(inPeriod.filter((c) => target.has(c.word)), lastSeen)
+      .slice(0, settings.questionCount)
 
     const wordTargets = top.filter((c) => !c.phrase).map((c) => c.word)
     const wordEntries = wordTargets.length > 0 ? await fetchQuizEntriesByWords(wordTargets) : []
