@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { STORE_LINKS } from '@/lib/storeLinks'
 import type { Metadata } from 'next'
 import type { ReactNode } from 'react'
+import { ChekiDemo, ExpressionDemo, QuizDemo, Reveal } from './LpInteractive'
 
 // Cuppa English「イギリス英語表現集」アプリ（iOS / Android）の LP。
 // SEO 記事（/cuppa・ブログ）から内部リンクで集めるため RootLink 内に置く。
@@ -45,107 +46,10 @@ const GRID_BG_STRONG = {
 }
 const FEATURES_BG = { backgroundImage: 'linear-gradient(41deg, rgba(85,115,154,0.10) 5%, rgba(128,153,181,0.06) 100%)' }
 
-// アプリの画面を HTML で組んだ見本カード（スクショの切り抜きだと余白が崩れるため）。
-// 音声アイコンは押しても動かない飾りなので、ボタンに見せず薄い色で添えるだけにする。
-function SpeakerMark({ className = '' }: { className?: string }) {
-  return (
-    <svg aria-hidden="true" viewBox="0 0 24 24" className={`pointer-events-none shrink-0 fill-[#9aaabd] ${className}`}>
-      <path d="M4 9h4l5-4v14l-5-4H4z" />
-      <path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="#9aaabd" strokeWidth="1.8" strokeLinecap="round" />
-    </svg>
-  )
-}
-
-function MockCard({ children }: { children: ReactNode }) {
-  return (
-    <div className="w-full rounded-[24px] bg-white p-6 text-left shadow-[0_10px_30px_rgba(61,90,122,0.16)] md:p-8">{children}</div>
-  )
-}
-
-function ExpressionMock() {
-  return (
-    <MockCard>
-      <div className="flex items-center gap-2">
-        <p className="text-[26px] font-bold leading-tight text-[#111] md:text-[30px]">fancy seeing you here</p>
-        <SpeakerMark className="size-6" />
-      </div>
-      <div className="mt-3 flex flex-wrap gap-2">
-        {['固定表現', '定番', '口語', 'くだけた'].map((t) => (
-          <span key={t} className="rounded-full border border-[#9aaabd] px-3 py-0.5 text-[13px] text-[#6b7b8f]">{t}</span>
-        ))}
-      </div>
-      <p className="mt-5 text-[18px] text-[#111]">こんなところで会うとは</p>
-      <div className="mt-3 flex items-center justify-between gap-3">
-        <p className="text-[16px] text-[#111]"><span className="font-bold text-cuppa">Fancy seeing you here</span>!</p>
-        <SpeakerMark className="size-5" />
-      </div>
-      <p className="mt-2 text-[16px] text-[#111]"><span className="font-bold text-cuppa">こんなところで会う</span>なんて！</p>
-      <div className="mt-5 border-t border-[#e5eaf0] pt-4">
-        <p className="text-[13px] font-bold text-[#8a97a8]">🇺🇸 アメリカではどう言う？</p>
-        <p className="mt-1.5 text-[16px] font-bold text-[#222]">funny running into you here</p>
-        <p className="mt-1 text-[15px] text-[#444]">Funny running into you here!</p>
-      </div>
-    </MockCard>
-  )
-}
-
-function QuizMock() {
-  return (
-    <MockCard>
-      <div className="flex items-center gap-3">
-        <div className="h-2.5 flex-1 rounded-full bg-[#e3e9f0]">
-          <div className="h-full w-[10%] rounded-full bg-cuppa" />
-        </div>
-        <span className="text-[13px] text-[#8a97a8]">1 / 10</span>
-      </div>
-      <div className="mt-5 flex items-center justify-between gap-3">
-        <div className="flex overflow-hidden rounded-lg border border-[#dfe5ec] text-[14px]">
-          <span className="bg-cuppa-light px-3 py-1.5 font-bold text-cuppa-dark">英作文</span>
-          <span className="px-3 py-1.5 text-[#6b7b8f]">例文</span>
-          <span className="px-3 py-1.5 text-[#6b7b8f]">単語</span>
-        </div>
-        <span className="rounded-lg bg-cuppa-light px-3 py-1.5 text-[13px] font-bold text-cuppa-dark">ヒント ON</span>
-      </div>
-      <p className="mt-5 text-[20px] font-bold leading-relaxed text-[#1f2937] md:text-[22px]">
-        <span className="inline-block"><span className="text-[#f08a00]">言っておく</span>けど、</span>
-        <span className="inline-block">私のパソコンに</span>
-        <span className="inline-block">触らないで。</span>
-      </p>
-      <p className="mt-3 text-[17px] leading-relaxed text-[#374151]">
-        <span className="font-bold tracking-[0.12em] text-[#f08a00]">I&apos;_ w______ y__</span>, don&apos;t touch my laptop.
-      </p>
-    </MockCard>
-  )
-}
-
-// チェキ風（白枠＋下に表現名）。背景になじみすぎないよう白枠と影で浮かせる
-const ILLUSTRATIONS: { src: string; phrase: string; ja: string; tilt: string }[] = [
-  { src: '/cuppa-app/ill/fancy.webp', phrase: 'fancy seeing you here', ja: 'こんなところで会うとは', tilt: '-rotate-2' },
-  { src: '/cuppa-app/ill/holiday.webp', phrase: 'on holiday', ja: '休暇中で', tilt: 'rotate-2' },
-  { src: '/cuppa-app/ill/move.webp', phrase: 'get a move on', ja: '急いで', tilt: 'rotate-1' },
-  { src: '/cuppa-app/ill/dare.webp', phrase: "don't you dare", ja: '絶対にしないで', tilt: '-rotate-1' },
-]
-
-function IllustrationCheki() {
-  return (
-    <div className="grid grid-cols-2 gap-4 px-1 py-2 md:gap-6">
-      {ILLUSTRATIONS.map((it) => (
-        <figure key={it.src} className={`bg-white p-2 pb-3 shadow-[0_8px_20px_rgba(61,90,122,0.22)] md:p-3 md:pb-4 ${it.tilt}`}>
-          <Image src={it.src} alt={`${it.phrase}（${it.ja}）のイラスト`} width={480} height={480} className="block h-auto w-full" sizes="(max-width: 768px) 45vw, 210px" />
-          <figcaption className="mt-2 text-center leading-tight">
-            <span className="block text-[13px] font-bold text-[#333] md:text-[15px]">{it.phrase}</span>
-            <span className="block text-[11px] text-[#8a97a8] md:text-[12px]">{it.ja}</span>
-          </figcaption>
-        </figure>
-      ))}
-    </div>
-  )
-}
-
 // title は改行してよい位置で区切る（「言い/方つき」のような変な折り返しを防ぐ）
 const FEATURES: { visual: ReactNode; title: string[]; body: ReactNode }[] = [
   {
-    visual: <ExpressionMock />,
+    visual: <ExpressionDemo />,
     title: ['イギリス英語と', 'アメリカ英語を', '比べられる'],
     body: (
       <>
@@ -156,12 +60,12 @@ const FEATURES: { visual: ReactNode; title: string[]; body: ReactNode }[] = [
     ),
   },
   {
-    visual: <IllustrationCheki />,
+    visual: <ChekiDemo />,
     title: ['使う場面が', '浮かぶイラスト'],
     body: 'よく使う表現には、使う場面を描いたイラストがついています。言葉と場面をセットで覚えるので、会話の中で思い出しやすくなります。',
   },
   {
-    visual: <QuizMock />,
+    visual: <QuizDemo />,
     title: ['和訳を見て答える', '英作文クイズ'],
     body: '和訳を見て英文の空欄を自分で言うクイズです。頭文字のヒントはオンとオフを選べます。覚えたかどうかを記録するので、苦手な表現だけをくり返せます。',
   },
@@ -346,7 +250,7 @@ export default function CuppaAppLandingPage() {
         </DecoHeading>
         <div className="flex w-full max-w-[1000px] flex-col gap-[48px] px-4 md:gap-[72px] md:px-6 lg:px-0">
           {FEATURES.map((f, i) => (
-            <div
+            <Reveal
               key={f.title.join('')}
               className={`flex flex-col items-center gap-6 md:flex-row md:gap-14 ${i % 2 === 1 ? 'md:flex-row-reverse' : ''}`}
             >
@@ -361,7 +265,7 @@ export default function CuppaAppLandingPage() {
                 </p>
                 <p className="text-[17px] leading-[30px] tracking-[0.64px] md:text-[19px] md:leading-[34px]">{f.body}</p>
               </div>
-            </div>
+            </Reveal>
           ))}
         </div>
       </section>
