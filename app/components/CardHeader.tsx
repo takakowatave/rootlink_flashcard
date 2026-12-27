@@ -14,7 +14,8 @@ type Props = {
   // click を no-op にする。
   audioUnavailable?: boolean
   isSaved: boolean
-  onSave: (e?: ReactMouseEvent) => void
+  // 渡さないと保存ボタンを出さない
+  onSave?: (e?: ReactMouseEvent) => void
   onShare?: (e?: ReactMouseEvent) => void
   shareBtnRef?: React.Ref<HTMLButtonElement>
   saveTooltip?: { saved: string; unsaved: string }
@@ -65,7 +66,7 @@ export default function CardHeader({
 
   const handleSaveClick = (e: ReactMouseEvent) => {
     e.stopPropagation()
-    onSave(e)
+    onSave?.(e)
   }
 
   return (
@@ -104,7 +105,7 @@ export default function CardHeader({
             <MdIosShare className="size-6" />
           </button>
         )}
-        <div className="group/save relative">
+        {onSave && <div className="group/save relative">
           <button
             type="button"
             onClick={handleSaveClick}
@@ -124,7 +125,7 @@ export default function CardHeader({
               {isSaved ? saveTooltip.saved : saveTooltip.unsaved}
             </span>
           )}
-        </div>
+        </div>}
       </div>
     </div>
   )
