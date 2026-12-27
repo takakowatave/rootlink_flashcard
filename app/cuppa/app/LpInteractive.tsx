@@ -250,3 +250,51 @@ export function Reveal({ children, className = '' }: { children: ReactNode; clas
     </div>
   )
 }
+
+// ── MV の下を流れるイラストの帯（アプリに入っているイラストから。全部ではないので「一部」と書く）──
+const MARQUEE: { slug: string; phrase: string; ja: string }[] = [
+  { slug: 'fancy', phrase: 'fancy seeing you here', ja: 'こんなところで会うとは' },
+  { slug: 'wrong-hands', phrase: 'in the wrong hands', ja: '悪い人の手に渡ると' },
+  { slug: 'stand-back', phrase: 'stand back', ja: '下がって' },
+  { slug: 'holiday', phrase: 'on holiday', ja: '休暇中で' },
+  { slug: 'slip-off', phrase: 'slip off', ja: 'こっそり抜け出す' },
+  { slug: 'count-on', phrase: 'count on something', ja: '〜を当てにする' },
+  { slug: 'sticky-end', phrase: 'come to a sticky end', ja: 'ろくな目にあわない' },
+  { slug: 'move', phrase: 'get a move on', ja: '急いで' },
+  { slug: 'not-to-worry', phrase: 'not to worry', ja: '心配いらない' },
+  { slug: 'try-out', phrase: 'try out', ja: '試してみる' },
+  { slug: 'reminds-me', phrase: 'that reminds me', ja: 'それで思い出した' },
+  { slug: 'dare', phrase: "don't you dare", ja: '絶対にしないで' },
+  { slug: 'flutter', phrase: 'all of a flutter', ja: 'そわそわして' },
+  { slug: 'money-worth', phrase: "get one's money's worth", ja: '元を取る' },
+  { slug: 'be-oneself', phrase: 'be oneself', ja: '自然体でいる' },
+  { slug: 'mean-to-tell', phrase: 'do you mean to tell me', ja: 'まさか〜だと言うのか' },
+  { slug: 'mixed-up', phrase: 'get mixed up with someone', ja: '〜と関わり合う' },
+  { slug: 'will-do', phrase: 'that will do', ja: 'それで十分' },
+  { slug: 'shame', phrase: 'seem a shame', ja: 'もったいない' },
+]
+const TILTS = ['-rotate-2', 'rotate-1', '-rotate-1', 'rotate-2']
+
+export function IllustrationMarquee() {
+  // 2周分並べて -50% まで流すと継ぎ目なくループする。動きを減らす設定では止めて横スクロールにする
+  const items = [...MARQUEE, ...MARQUEE]
+  return (
+    <div className="group relative w-full overflow-x-auto motion-safe:overflow-hidden">
+      <div className="flex w-max gap-5 px-4 py-6 motion-safe:animate-[cuppaMarquee_70s_linear_infinite] motion-safe:group-hover:[animation-play-state:paused] md:gap-7">
+        {items.map((it, i) => (
+          <figure
+            key={`${it.slug}-${i}`}
+            aria-hidden={i >= MARQUEE.length ? true : undefined}
+            className={`${TILTS[i % TILTS.length]} w-[150px] shrink-0 bg-white p-2 pb-2.5 shadow-[0_8px_20px_rgba(61,90,122,0.2)] transition-transform duration-300 hover:-translate-y-1.5 hover:rotate-0 md:w-[190px]`}
+          >
+            <Image src={`/cuppa-app/ill/${it.slug}.webp`} alt={i < MARQUEE.length ? `${it.phrase}（${it.ja}）のイラスト` : ''} width={360} height={360} className="block h-auto w-full" sizes="190px" />
+            <figcaption className="mt-1.5 text-center leading-tight">
+              <span className="block truncate text-[12px] font-bold text-[#333] md:text-[13px]">{it.phrase}</span>
+              <span className="block truncate text-[10px] text-[#8a97a8] md:text-[11px]">{it.ja}</span>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    </div>
+  )
+}
