@@ -1,11 +1,12 @@
 'use client'
 
 import Link from 'next/link'
-import { HiLockClosed } from 'react-icons/hi'
+import { HiLockClosed, HiPlay } from 'react-icons/hi'
 import { useDisplayLocale } from '@/lib/useDisplayLocale'
 
 type Props = {
-  chapterNo: number
+  /** 省略すると番号の代わりに再生マークを出す（押すとすぐ始まる行） */
+  chapterNo?: number
   label: string
   mastered: number
   total: number
@@ -49,7 +50,9 @@ export default function ChapterListItem({
             />
           )}
         </svg>
-        <span className="absolute text-base font-bold text-gray-700 tabular-nums">{chapterNo}</span>
+        {chapterNo != null
+          ? <span className="absolute text-base font-bold text-gray-700 tabular-nums">{chapterNo}</span>
+          : <HiPlay className="absolute size-6 text-primary" aria-hidden />}
       </span>
       <span className={`flex-1 text-base font-semibold ${highlighted ? 'text-primary' : 'text-gray-800'}`}>{label}</span>
       {locked ? (
