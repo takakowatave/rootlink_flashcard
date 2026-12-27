@@ -167,8 +167,9 @@ export default function QuizClient({ initialPeriodProp = null }: QuizClientProps
     const [wordList, phraseList, history] = await Promise.all([
       fetchWordlists(userId),
       fetchSavedPhrases(userId),
-      fetchQuizHistory(userId),
+      fetchQuizHistory(userId).catch((e) => { console.error('fetchQuizHistory failed', e); return null }),
     ])
+    if (!history) { toast.error(messages[locale].common.actionFailed); setLoading(false); return }
     const savedEntries: QuizEntry[] = [
       ...wordList.map((w) => ({
         word: w.word,
@@ -217,7 +218,7 @@ export default function QuizClient({ initialPeriodProp = null }: QuizClientProps
     )
     setLoading(false)
     setShowDashboard(false)
-  }, [settings.questionCount])
+  }, [settings.questionCount, locale])
 
   // 復習エントリの「はじめる」。period で母集団を絞り、scope で状態フィルタ、触れていないものを先に N 件。
   const loadPeriodQuiz = useCallback(async (period: ReviewPeriod, scope: QuizScope) => {
@@ -230,8 +231,9 @@ export default function QuizClient({ initialPeriodProp = null }: QuizClientProps
     const plan = await getUserPlan()
     const [candidates, history] = await Promise.all([
       fetchReviewCandidates(userId, plan),
-      fetchQuizHistory(userId),
+      fetchQuizHistory(userId).catch((e) => { console.error('fetchQuizHistory failed', e); return null }),
     ])
+    if (!history) { toast.error(messages[locale].common.actionFailed); setLoading(false); return }
     const inPeriod = filterByPeriod(candidates, period)
     const periodWords = inPeriod.map((c) => c.word)
 
@@ -274,7 +276,7 @@ export default function QuizClient({ initialPeriodProp = null }: QuizClientProps
     setLoading(false)
     setReviewMode(false)
     setShowDashboard(false)
-  }, [settings.questionCount])
+  }, [settings.questionCount, locale])
 
   const handleAnswer = useCallback(async (word: string, correct: boolean) => {
     saveQuizResult(word, correct)
