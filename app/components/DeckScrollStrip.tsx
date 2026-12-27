@@ -11,12 +11,15 @@ export type DeckStripItem = {
   /** 画像の収め方。横長の記事カバーなどを切らずに見せるときは 'contain' */
   imageFit?: 'cover' | 'contain'
   wordCount?: number
+  isNew?: boolean
   href: string
 }
 
 type Props = {
   /** ラベル (TOEIC / IELTS / ...)。未指定なら見出し行を出さない */
   label?: string
+  /** 見出しの横に NEW を出す */
+  labelIsNew?: boolean
   items: DeckStripItem[]
   /** カード幅を大きくしたいときに上書き。default: "w-[146px] sm:w-[180px]" */
   cardWidthClass?: string
@@ -29,13 +32,14 @@ type Props = {
  */
 export default function DeckScrollStrip({
   label,
+  labelIsNew,
   items,
   cardWidthClass = 'w-[146px] sm:w-[180px]',
 }: Props) {
   if (items.length === 0) return null
   return (
     <section className="flex flex-col gap-3">
-      {label && <DeckLabelBadge label={label} />}
+      {label && <DeckLabelBadge label={label} isNew={labelIsNew} />}
       <div className="flex gap-2 overflow-x-auto pb-1 -mx-4 px-4">
         {items.map((item) => (
           <DeckCard
@@ -45,6 +49,7 @@ export default function DeckScrollStrip({
             imageSrc={item.imageSrc}
             imageFit={item.imageFit}
             wordCount={item.wordCount}
+            isNew={item.isNew}
             href={item.href}
             className={`shrink-0 ${cardWidthClass}`}
           />

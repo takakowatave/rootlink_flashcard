@@ -91,6 +91,14 @@ function difficultyRank(label: string, shortName: string): number {
   return idx === -1 ? 999 : idx
 }
 
+const NEW_DECK_DAYS = 30
+
+/** 追加から 30 日以内の教材か。日がたてば自動で false になる */
+export function isNewDeck(createdAt: string | null | undefined, now: number = Date.now()): boolean {
+  if (!createdAt) return false
+  return now - new Date(createdAt).getTime() < NEW_DECK_DAYS * 24 * 60 * 60 * 1000
+}
+
 export type DeckSortable = { name: string; label: string; is_premium: boolean }
 
 // 無料 (leftmost) → 難易度昇順 で並び替え

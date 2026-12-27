@@ -2,7 +2,7 @@ import { createClient } from '@supabase/supabase-js'
 import DeckScrollStrip from '@/components/DeckScrollStrip'
 import DeckRequestForm from '@/components/DeckRequestForm'
 import PageHeader from '@/components/PageHeader'
-import { DECKS_PAGE_LABEL_ORDER, toShortName, getDeckImage, sortDecksByDifficulty, deckCardTitle } from '@/lib/deckDisplay'
+import { DECKS_PAGE_LABEL_ORDER, toShortName, getDeckImage, sortDecksByDifficulty, deckCardTitle, isNewDeck } from '@/lib/deckDisplay'
 import { detectServerLocale } from '@/lib/serverLocale'
 import { messages } from '@/lib/i18n/messages'
 
@@ -13,6 +13,7 @@ type Deck = {
   label: string
   word_count: number
   is_premium: boolean
+  created_at: string
 }
 
 // 章単位の課金へ移行したため、デッキカードでは premium 判定を出さない (常に全デッキを開ける)
@@ -27,7 +28,7 @@ export default async function DecksPage() {
 
   const { data: decksData } = await supabase
     .from('decks')
-    .select('id, slug, name, label, word_count, is_premium')
+    .select('id, slug, name, label, word_count, is_premium, created_at')
     .eq('is_official', true)
     .order('label')
     .order('name')
@@ -54,6 +55,7 @@ export default async function DecksPage() {
               <DeckScrollStrip
                 key={label}
                 label={label}
+                labelIsNew={group.every(d => isNewDeck(d.created_at))}
                 items={group.map(deck => {
                   const shortName = toShortName(deck.name, deck.label)
                   return {
@@ -61,6 +63,7 @@ export default async function DecksPage() {
                     ...deckCardTitle(deck.name, deck.label),
                     imageSrc: getDeckImage(deck.label, shortName),
                     wordCount: deck.word_count,
+                    isNew: isNewDeck(deck.created_at),
                     href: `/decks/${deck.slug ?? deck.id}`,
                   }
                 })}
