@@ -107,7 +107,9 @@ function QuizMock() {
         <span className="rounded-lg bg-cuppa-light px-3 py-1.5 text-[13px] font-bold text-cuppa-dark">ヒント ON</span>
       </div>
       <p className="mt-5 text-[20px] font-bold leading-relaxed text-[#1f2937] md:text-[22px]">
-        <span className="text-[#f08a00]">言っておく</span>けど、私のパソコンに触らないで。
+        <span className="inline-block"><span className="text-[#f08a00]">言っておく</span>けど、</span>
+        <span className="inline-block">私のパソコンに</span>
+        <span className="inline-block">触らないで。</span>
       </p>
       <p className="mt-3 text-[17px] leading-relaxed text-[#374151]">
         <span className="font-bold tracking-[0.12em] text-[#f08a00]">I&apos;_ w______ y__</span>, don&apos;t touch my laptop.
@@ -141,11 +143,16 @@ function IllustrationCheki() {
 }
 
 // title は改行してよい位置で区切る（「言い/方つき」のような変な折り返しを防ぐ）
-const FEATURES: { visual: ReactNode; title: string[]; body: string }[] = [
+const FEATURES: { visual: ReactNode; title: string[]; body: ReactNode }[] = [
   {
     visual: <ExpressionMock />,
     title: ['イギリス英語と', 'アメリカ英語を', '比べられる'],
-    body: '「こんなところで会うとは」はイギリスなら Fancy seeing you here、アメリカなら Funny running into you here。イギリス英語の表現のほとんどにアメリカでの言い方を並べて、違いを日本語で解説しています。',
+    body: (
+      <>
+        「こんなところで会うとは」はイギリスなら<span className="whitespace-nowrap"> Fancy seeing you here</span>、アメリカなら
+        <span className="whitespace-nowrap"> Funny running into you here</span>。イギリス英語の表現のほとんどにアメリカでの言い方を並べて、違いを日本語で解説しています。
+      </>
+    ),
   },
   {
     visual: <IllustrationCheki />,
