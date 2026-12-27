@@ -99,3 +99,18 @@ export const Speaking: Story = {
     onQuit: () => {},
   },
 }
+
+const meaningCards: QuizCard[] = [
+  { word: 'speaking:0004', meaning: '〜の真下に', meaningEn: '', example: 'The café is directly below my office.', exampleJa: 'カフェは私の会社の真下にあります。', speaking: { phrase: 'directly below something', ja_highlight: ['の真下に'], en_highlight: ['directly below'], phrase_card_id: null, word: null, recall: 'meaning', note: { explanation: 'below だけだと「下のほう」です。directly を足すと「真下」に決まります。', example_en: 'The station is directly below the hotel.', example_ja: '駅はホテルの真下にある。', example_ja_highlight: ['の真下に'] } } },
+  // 解説の無い表現。意味と例文だけを出す
+  { word: 'speaking:0005', meaning: '断熱', meaningEn: '', example: 'Good insulation keeps the house warm.', exampleJa: '断熱がしっかりしていると家が暖かい。', speaking: { phrase: 'insulation', ja_highlight: ['断熱'], en_highlight: ['insulation'], phrase_card_id: null, word: null, recall: 'meaning' } },
+]
+
+export const RecallMeaning: Story = {
+  name: '語彙ストック (表現を見て意味を思い出す)',
+  args: {
+    initialCards: meaningCards,
+    entries: meaningCards.map(c => ({ word: c.word, dictionary: null, speaking: c.speaking })),
+    onQuit: () => {},
+  },
+}
