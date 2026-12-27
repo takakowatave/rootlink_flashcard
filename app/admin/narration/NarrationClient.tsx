@@ -188,7 +188,7 @@ export default function NarrationClient() {
       <div className="max-w-[960px] mx-auto px-4 py-6 flex flex-col gap-4">
         <header className="flex items-center justify-between">
           <h1 className="text-lg font-bold text-gray-950">Narration (admin)</h1>
-          <span className="text-xs text-muted">Google Neural2 · 500 call/day</span>
+          <span className="text-xs text-muted">Google Chirp 3 HD · 500 call/day</span>
         </header>
 
         {/* 音声設定カード: 英語アクセント / デフォルト言語 / speed */}
