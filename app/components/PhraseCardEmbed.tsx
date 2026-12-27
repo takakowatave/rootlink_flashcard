@@ -9,7 +9,10 @@ import { ensureNativeGuestSession } from '@/lib/ensureNativeGuestSession'
 import { useTtsAudio } from '@/lib/useTtsAudio'
 import { stripPhraseParens } from '@/lib/phraseDisplay'
 
-export type EmbeddedPhrase = PhraseCardData
+export type EmbeddedPhrase = PhraseCardData & {
+  // 表現イラスト（ある表現だけ）。記事ではカードの直前にチェキ風で出す
+  illustrationSrc?: string
+}
 
 export default function PhraseCardEmbed({ phrase }: { phrase: EmbeddedPhrase }) {
   const router = useRouter()
