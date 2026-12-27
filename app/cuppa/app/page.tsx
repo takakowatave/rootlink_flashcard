@@ -235,7 +235,7 @@ export default async function CuppaAppLandingPage() {
       <section className="w-full overflow-hidden bg-cuppa-surface pb-4 pt-10 md:pt-14">
         <Reveal className="px-4 text-center">
           <p className="text-[22px] font-bold leading-snug text-cuppa md:text-[30px]">
-            <span className="inline-block">表現ごとの場面が</span>
+            <span className="inline-block">使う場面が</span>
             <span className="inline-block">イラストで浮かぶ</span>
           </p>
         </Reveal>

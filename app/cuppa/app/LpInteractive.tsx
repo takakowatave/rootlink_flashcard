@@ -258,20 +258,15 @@ const MARQUEE: { slug: string; phrase: string; ja: string }[] = [
   { slug: 'stand-back', phrase: 'stand back', ja: '下がって' },
   { slug: 'holiday', phrase: 'on holiday', ja: '休暇中で' },
   { slug: 'slip-off', phrase: 'slip off', ja: 'こっそり抜け出す' },
-  { slug: 'count-on', phrase: 'count on something', ja: '〜を当てにする' },
   { slug: 'sticky-end', phrase: 'come to a sticky end', ja: 'ろくな目にあわない' },
   { slug: 'move', phrase: 'get a move on', ja: '急いで' },
   { slug: 'not-to-worry', phrase: 'not to worry', ja: '心配いらない' },
-  { slug: 'try-out', phrase: 'try out', ja: '試してみる' },
   { slug: 'reminds-me', phrase: 'that reminds me', ja: 'それで思い出した' },
   { slug: 'dare', phrase: "don't you dare", ja: '絶対にしないで' },
   { slug: 'flutter', phrase: 'all of a flutter', ja: 'そわそわして' },
   { slug: 'money-worth', phrase: "get one's money's worth", ja: '元を取る' },
   { slug: 'be-oneself', phrase: 'be oneself', ja: '自然体でいる' },
-  { slug: 'mean-to-tell', phrase: 'do you mean to tell me', ja: 'まさか〜だと言うのか' },
   { slug: 'mixed-up', phrase: 'get mixed up with someone', ja: '〜と関わり合う' },
-  { slug: 'will-do', phrase: 'that will do', ja: 'それで十分' },
-  { slug: 'shame', phrase: 'seem a shame', ja: 'もったいない' },
 ]
 const TILTS = ['-rotate-2', 'rotate-1', '-rotate-1', 'rotate-2']
 
