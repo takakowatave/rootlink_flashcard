@@ -163,8 +163,9 @@ export default function SpeakingCardBody({
               {phraseCard.registered ? (
                 <PhraseCardEmbed phrase={phraseCard.phrase} linked={false} />
               ) : (
+                // 文に付いた解説は日本語だけなので、表示言語によらず日本語で出す
                 <div className="my-6">
-                  <PhraseCard card={phraseCard.phrase} onClick={null} bordered />
+                  <PhraseCard card={phraseCard.phrase} displayLocale="ja" onClick={null} bordered />
                 </div>
               )}
             </section>
