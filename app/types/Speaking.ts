@@ -20,8 +20,6 @@ export type SpeakingInfo = {
   note?: SpeakingNote
   /** 和訳だけでは主語が決まらない文に添える主語（We など） */
   subject_hint?: string
-  /** 'meaning' の文は、和訳から英文を言う代わりに、表現を見て意味を思い出す（語彙ストック） */
-  recall?: 'meaning'
   /** 会話で使った日（2026-12-27）。分かっている文だけに入る */
   date?: string
 }

@@ -6,7 +6,6 @@ import Button from '@/components/Button'
 import PhraseCard, { type PhraseCardData } from '@/components/PhraseCard'
 import PhraseCardEmbed from '@/components/PhraseCardEmbed'
 import { splitByHighlight, toInitialHint } from '@/lib/speaking'
-import { displayPhrase } from '@/lib/phraseDisplay'
 import { supabase } from '@/lib/supabaseClient'
 import { playAudioAtRate } from '@/lib/useTtsAudio'
 import { useDisplayLocale } from '@/lib/useDisplayLocale'
@@ -14,7 +13,6 @@ import { messages } from '@/lib/i18n/messages'
 import type { SpeakingInfo } from '@/types/Speaking'
 
 // 瞬間英作文のカードの中身。和訳を見て英文を声に出し、答えと音声で確かめる。
-// speaking.recall が 'meaning' の文は、表現を見て意味を思い出す。
 // 進み具合・答えを見る・まだ/覚えた は QuizSession のものを使う。
 
 export function HighlightedSentence({ text, highlight }: { text: string; highlight: string[] }) {
@@ -104,10 +102,7 @@ export default function SpeakingCardBody({
 }) {
   const locale = useDisplayLocale()
   const t = messages[locale].quizSession
-  const recallsMeaning = speaking.recall === 'meaning'
-  const loadedPhrase = useSpeakingPhrase(speaking, meaning)
-  // 意味はカードの外に出すので、解説の無い文では同じ内容のカードを重ねない
-  const phraseCard = recallsMeaning && !loadedPhrase?.registered && !speaking.note ? null : loadedPhrase
+  const phraseCard = useSpeakingPhrase(speaking, meaning)
   const [hintShown, setHintShown] = useState(false)
   const [audioUrl, setAudioUrl] = useState(savedAudioUrl ?? null)
   const [audioState, setAudioState] = useState<'idle' | 'loading' | 'failed'>('idle')
@@ -128,19 +123,15 @@ export default function SpeakingCardBody({
 
   return (
     <div>
-      <p className="text-sm text-dim mb-3">{recallsMeaning ? t.meaningPrompt : t.speakingPrompt}</p>
-      {recallsMeaning ? (
-        <p lang="en" className="text-4xl font-bold text-gray-800 tracking-wide">{displayPhrase(speaking.phrase)}</p>
-      ) : (
-        <p className="text-2xl font-bold text-gray-800 leading-relaxed">
-          <HighlightedSentence text={ja} highlight={speaking.ja_highlight} />
-        </p>
-      )}
-      {speaking.subject_hint && !recallsMeaning && !revealed && (
+      <p className="text-sm text-dim mb-3">{t.speakingPrompt}</p>
+      <p className="text-2xl font-bold text-gray-800 leading-relaxed">
+        <HighlightedSentence text={ja} highlight={speaking.ja_highlight} />
+      </p>
+      {speaking.subject_hint && !revealed && (
         <p className="mt-2 text-sm text-dim">{t.speakingSubject} <span lang="en" className="font-bold text-gray-800">{speaking.subject_hint}</span></p>
       )}
 
-      {!recallsMeaning && !revealed && (
+      {!revealed && (
         <div className="mt-6 min-h-10 flex items-center">
           {hintShown ? (
             <p className="text-lg text-quiz-review tracking-widest">
@@ -154,15 +145,9 @@ export default function SpeakingCardBody({
 
       {revealed && (
         <div className="mt-6 pt-6 border-t border-line">
-          {recallsMeaning && <p className="mb-6 text-2xl font-bold text-gray-800 leading-relaxed">{meaning}</p>}
           <p lang="en" className="text-2xl font-bold text-gray-800 leading-relaxed">
             <HighlightedSentence text={en} highlight={speaking.en_highlight} />
           </p>
-          {recallsMeaning && (
-            <p className="mt-2 text-base text-gray-600 leading-relaxed">
-              <HighlightedSentence text={ja} highlight={speaking.ja_highlight} />
-            </p>
-          )}
           <button
             onClick={listen}
             disabled={audioState === 'loading'}

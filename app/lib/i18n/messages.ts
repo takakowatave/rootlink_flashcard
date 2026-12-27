@@ -177,7 +177,6 @@ export type Messages = {
     correct: (n: number) => string
     retry: (n: number) => string
     speakingPrompt: string
-    meaningPrompt: string
     speakingPhrase: string
     speakingSubject: string
     showAnswer: string
@@ -444,7 +443,6 @@ const ja: Messages = {
     correct: (n: number) => `わかった（${n}語）`,
     retry: (n: number) => `${n}問を復習`,
     speakingPrompt: '英語で言ってみよう',
-    meaningPrompt: '意味を思い出そう',
     speakingPhrase: '覚えるべき表現',
     speakingSubject: '主語',
     showAnswer: '答えを見る',
@@ -723,7 +721,6 @@ const en: Messages = {
     correct: (n: number) => `Correct (${n})`,
     retry: (n: number) => `Review ${n}`,
     speakingPrompt: 'Say it in English',
-    meaningPrompt: 'Recall the meaning',
     speakingPhrase: 'Phrase to learn',
     speakingSubject: 'Subject:',
     showAnswer: 'Show answer',

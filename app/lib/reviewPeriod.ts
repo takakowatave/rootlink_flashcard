@@ -29,6 +29,26 @@ const jstDaysAgo = (days: number) => {
   return d.toLocaleDateString('sv', { timeZone: JST })
 }
 
+// 1回の応答は1,000行までなので、ページを分けて全部読む
+async function fetchSavedPhraseRows(userId: string): Promise<unknown[]> {
+  const PAGE_SIZE = 1000
+  const rows: unknown[] = []
+  for (let from = 0; ; from += PAGE_SIZE) {
+    const { data, error } = await supabase
+      .from('saved_phrase_cards')
+      .select('created_at, phrase_cards(id, phrase, meaning_ja, meaning_en, example_en, example_ja, example_ja_highlight, type)')
+      .eq('user_id', userId)
+      .order('id')
+      .range(from, from + PAGE_SIZE - 1)
+    if (error) {
+      console.error('fetchSavedPhraseRows error:', error)
+      return rows
+    }
+    rows.push(...(data ?? []))
+    if ((data ?? []).length < PAGE_SIZE) return rows
+  }
+}
+
 // 3ソース (quiz_results / saved_words / saved_phrase_cards) を word 単位で統合し、
 // last_touched_at・wrongCount・source を算出。plan==='free' なら quiz 由来かつ
 // premium deck に含まれる word を除外。
@@ -36,7 +56,7 @@ export async function fetchReviewCandidates(
   userId: string,
   plan: 'free' | 'premium',
 ): Promise<ReviewCandidate[]> {
-  const [qrRes, swRes, spRes] = await Promise.all([
+  const [qrRes, swRes, spRows] = await Promise.all([
     supabase
       .from('quiz_results')
       .select('word, correct, answered_at')
@@ -51,11 +71,7 @@ export async function fetchReviewCandidates(
       .select('created_at, words(word)')
       .eq('user_id', userId)
       .limit(5000),
-    supabase
-      .from('saved_phrase_cards')
-      .select('created_at, phrase_cards(id, phrase, meaning_ja, meaning_en, example_en, example_ja, example_ja_highlight, type)')
-      .eq('user_id', userId)
-      .limit(5000),
+    fetchSavedPhraseRows(userId),
   ])
 
   type PhraseCardRow = {
@@ -78,7 +94,7 @@ export async function fetchReviewCandidates(
       return { word: w?.word ?? '', created_at: r.created_at }
     })
     .filter((r) => r.word)
-  const sp = ((spRes.data ?? []) as unknown as {
+  const sp = (spRows as {
     created_at: string
     phrase_cards: PhraseCardRow | PhraseCardRow[] | null
   }[])

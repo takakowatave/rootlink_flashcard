@@ -46,9 +46,6 @@ type Deck = {
   owner_user_id: string | null
 }
 
-// 消さずに取ってあるだけのデッキ（重複の控えなど）。ホームには出さない
-const ARCHIVED_DECK_LABEL = '控え'
-
 function getWeekDates(
   dayLabels: readonly string[],
 ): { date: string; label: string; isToday: boolean; isFuture: boolean }[] {
@@ -548,7 +545,7 @@ export default function Dashboard() {
         setMasteredCount(masteredWords.size)
         setQuizAttemptCount(quizData.data.length)
       }
-      if (decksData.data) setDecks((decksData.data as Deck[]).filter(d => d.label !== ARCHIVED_DECK_LABEL))
+      if (decksData.data) setDecks(decksData.data as Deck[])
       const userPlan = await getUserPlan()
 
       // 最新ブログ記事 (ブログ動線バナー用)。失敗しても他をブロックしない。

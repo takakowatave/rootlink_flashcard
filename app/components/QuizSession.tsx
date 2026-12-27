@@ -453,14 +453,6 @@ function CardView({
 }
 
 function ResultRowContent({ card }: { card: QuizCard }) {
-  if (card.speaking?.recall === 'meaning') {
-    return (
-      <span className="flex-1 min-w-0">
-        <span lang="en" className="block font-semibold text-gray-800 leading-relaxed">{displayPhrase(card.speaking.phrase)}</span>
-        <span className="block text-sm text-gray-500 leading-relaxed">{card.meaning}</span>
-      </span>
-    )
-  }
   if (card.speaking) {
     return (
       <span className="flex-1 min-w-0">
