@@ -11,7 +11,11 @@ export const STORE_LINKS: Record<AppKey, Record<StoreKey, string>> = {
     google_play: 'https://play.google.com/store/apps/details?id=com.rootlink.app',
   },
   // ストア公開後に URL を入れると、イギリス英語の熟語ページの案内が Cuppa だけになる
-  cuppa: { app_store: '', google_play: '' },
+  cuppa: {
+    // iOS は 2026-12-27 公開。Android はクローズドテスト中なので空のまま
+    app_store: 'https://apps.apple.com/app/id6840832952',
+    google_play: '',
+  },
 }
 
 export const CUPPA_RELEASED = Object.values(STORE_LINKS.cuppa).some(Boolean)
