@@ -9,7 +9,7 @@ import QuizScopeSelector, { type QuizScope } from '@/components/QuizScopeSelecto
 import QuizStatusHelp from '@/components/QuizStatusHelp'
 import { classifyQuizStatus, classifyForDonut } from '@/lib/quizScope'
 import { fetchQuizHistory } from '@/lib/quizHistory'
-import { fetchRecentQuizWords, getUserPlan } from '@/lib/supabaseApi'
+import { fetchRecentQuizWords, fetchSavedPhrases, getUserPlan } from '@/lib/supabaseApi'
 import { useAuthReload } from '@/lib/useAuthReload'
 import { useDisplayLocale } from '@/lib/useDisplayLocale'
 import { messages } from '@/lib/i18n/messages'
@@ -126,7 +126,7 @@ export default function QuizDashboard({ onStart, onBack, initialMode = 'all' }: 
     const plan = await getUserPlan()
     const [
       { data: savedWordRows },
-      { data: savedPhraseRows },
+      savedPhrases,
       history,
       recent,
     ] = await Promise.all([
@@ -135,11 +135,7 @@ export default function QuizDashboard({ onStart, onBack, initialMode = 'all' }: 
         .select('words(word)')
         .eq('user_id', userId)
         .limit(5000),
-      supabase
-        .from('saved_phrase_cards')
-        .select('phrase_cards(phrase)')
-        .eq('user_id', userId)
-        .limit(5000),
+      fetchSavedPhrases(userId),
       fetchQuizHistory(userId).catch((e) => { console.error('fetchQuizHistory failed', e); return [] }),
       fetchRecentQuizWords(userId, plan, 20),
     ])
@@ -149,9 +145,7 @@ export default function QuizDashboard({ onStart, onBack, initialMode = 'all' }: 
     for (const r of (savedWordRows ?? []) as unknown as { words: { word: string } | null }[]) {
       if (r.words?.word) savedKeys.add(r.words.word)
     }
-    for (const r of (savedPhraseRows ?? []) as unknown as { phrase_cards: { phrase: string } | null }[]) {
-      if (r.phrase_cards?.phrase) savedKeys.add(r.phrase_cards.phrase)
-    }
+    for (const p of savedPhrases) savedKeys.add(p.phrase)
 
     // クイズ履歴のうち saved に無いもの (デッキ由来単語など) も出題母集団に含める
     const historyKeys = new Set<string>()
