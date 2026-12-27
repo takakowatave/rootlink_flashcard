@@ -30,6 +30,7 @@ import { isNativePlatform } from '@/lib/isNativePlatform'
 import { decidePaywallVariant, type PaywallVariant } from '@/lib/paywall'
 import { chapterSizeOf, chapterOfPosition, chapterCount, isChapterLocked, freeChapterCount } from '@/lib/chapters'
 import { deckHeaderTitle } from '@/lib/deckDisplay'
+import { buildSpeakingSections, RECENT_SPEAKING_COUNT } from '@/lib/speaking'
 import toast from 'react-hot-toast'
 
 type DeckInfo = {
@@ -43,8 +44,6 @@ type DeckInfo = {
 
 const INITIAL_VISIBLE = 30
 const LOAD_MORE_STEP = 30
-
-const chapterLabel = (n: number) => `Chapter ${String(n).padStart(2, '0')}`
 
 export default function DeckClient({
   deck,
@@ -122,6 +121,20 @@ export default function DeckClient({
 
   // 瞬間英作文のデッキ。行の中身は単語ではなく文なので、単語向けの表示と読み込みを省く
   const isSpeaking = initialEntries.some(e => e.speaking)
+  // 瞬間英作文は 50 語ごとの章ではなく、会話した月ごとに分ける
+  const sections = useMemo(
+    () => (isSpeaking ? buildSpeakingSections(initialEntries, displayLocale) : null),
+    [isSpeaking, initialEntries, displayLocale],
+  )
+  const sectionNoByWord = useMemo(
+    () => new Map((sections ?? []).flatMap((s, i) => s.words.map(word => [word, i + 1] as const))),
+    [sections],
+  )
+  const chapterOf = useCallback(
+    (e: DeckWordEntry) => sectionNoByWord.get(e.word) ?? chapterOfPosition(e.position, deck.label),
+    [sectionNoByWord, deck.label],
+  )
+  const chapterLabel = (n: number) => sections?.[n - 1]?.label ?? `Chapter ${String(n).padStart(2, '0')}`
 
   const loadStatus = useCallback(async (data: DeckWordEntry[], userId: string) => {
     const words = data.map(e => e.word)
@@ -187,8 +200,8 @@ export default function DeckClient({
     if (!lastWord) { setLastPlayedChapter(null); return }
     const hit = allEntries.find(e => e.word === lastWord)
     if (!hit) { setLastPlayedChapter(null); return }
-    setLastPlayedChapter(chapterOfPosition(hit.position, deck.label))
-  }, [deck.id, deck.label])
+    setLastPlayedChapter(chapterOf(hit))
+  }, [deck.id, chapterOf])
 
   const reload = useCallback(async () => {
     // entries は SSR で initialEntries が渡ってくる (Data Cache DAY で再検証) ため、
@@ -251,8 +264,8 @@ export default function DeckClient({
   // 章画面は entries が 50 語しかないので、親から渡された totalWordsHint (デッキ全体の
   // 総語数) を使って totalChapters を出す。デッキ画面は entries が全件なのでそちら。
   const totalChapters = useMemo(
-    () => chapterCount(totalWordsHint ?? entries.length, deck.label),
-    [totalWordsHint, entries.length, deck.label],
+    () => sections?.length ?? chapterCount(totalWordsHint ?? entries.length, deck.label),
+    [sections, totalWordsHint, entries.length, deck.label],
   )
 
   // 未課金かつ is_premium なデッキは freeChapterCount() までしか出題対象にしない。
@@ -269,9 +282,9 @@ export default function DeckClient({
   //   章画面: その章の 50 語だけ
   //   デッキ画面: 「全章を解く」用に、未課金でロックされている章の語は除外する
   const scopedEntries = useMemo(() => {
-    if (chapter != null) return entries.filter(e => chapterOfPosition(e.position, deck.label) === chapter)
-    return entries.filter(e => chapterOfPosition(e.position, deck.label) <= unlockedChapterCount)
-  }, [entries, chapter, unlockedChapterCount, deck.label])
+    if (chapter != null) return entries.filter(e => chapterOf(e) === chapter)
+    return entries.filter(e => chapterOf(e) <= unlockedChapterCount)
+  }, [entries, chapter, unlockedChapterCount, chapterOf])
 
   // 章画面はクイズ開始があるので dictionary_cache が入ってる語だけを quiz 対象にする。
   // デッキ画面も 「全章を解く」でクイズを開始するので dictionary を持つ語のみ。
@@ -322,14 +335,13 @@ export default function DeckClient({
     }
   }, [userId])
 
-  const startQuiz = useCallback(async () => {
+  const startQuizWith = useCallback(async (sourceEntries: DeckWordEntry[]) => {
     if (!isAuthed) {
       const ok = await ensureNativeGuestSession()
       if (!ok) { setShowSignupModal(true); return }
       return
     }
     if (isLocked) { await openPaywall(); return }
-    const sourceEntries = scopeSource[quizScope]
     if (sourceEntries.length === 0) return
     const take = Math.min(quizCount, sourceEntries.length)
 
@@ -358,7 +370,14 @@ export default function DeckClient({
       enriched.find(e => e.word === c.word) ?? { word: c.word, dictionary: null }
     )
     setQuizEntries(sessionEntries)
-  }, [isAuthed, isLocked, openPaywall, quizScope, scopeSource, quizCount])
+  }, [isAuthed, isLocked, openPaywall, quizCount, dt])
+  const startQuiz = () => startQuizWith(scopeSource[quizScope])
+
+  // 瞬間英作文のデッキ画面の一番上に出す、新しい文だけのまとまり
+  const recentSentences = useMemo(
+    () => (isSpeaking ? [...entries].sort((a, b) => a.position - b.position).slice(0, RECENT_SPEAKING_COUNT) : []),
+    [isSpeaking, entries],
+  )
 
   const handleQuizAnswer = useCallback(async (word: string, correct: boolean) => {
     await saveQuizResult(word, correct, deck.id)
@@ -408,7 +427,7 @@ export default function DeckClient({
   const chapters = useMemo(() => {
     const progressByChapter = new Map<number, { mastered: number; total: number }>()
     for (const e of entries) {
-      const n = chapterOfPosition(e.position, deck.label)
+      const n = chapterOf(e)
       const bucket = progressByChapter.get(n) ?? { mastered: 0, total: 0 }
       bucket.total++
       if (wordStatus.get(e.word) === 'mastered') bucket.mastered++
@@ -425,7 +444,7 @@ export default function DeckClient({
       })
     }
     return list
-  }, [entries, wordStatus, totalChapters, deck, plan])
+  }, [entries, wordStatus, totalChapters, deck, plan, chapterOf])
 
   if (quizEntries !== null) {
     return (
@@ -472,7 +491,7 @@ export default function DeckClient({
                   <span className="text-xs font-normal opacity-90">{chapterLabel(resumeChapter)}</span>
                 </span>
               )
-            : dt.startChapter1
+            : isSpeaking ? dt.start : dt.startChapter1
         )
       : isLocked
         ? dt.premiumStart
@@ -501,7 +520,7 @@ export default function DeckClient({
                 </span>
               </span>
             )
-          : dt.allChapters
+          : isSpeaking ? dt.allSentences : dt.allChapters
       )
     : undefined
   const onSecondaryStart = chapter == null ? startQuiz : undefined
@@ -537,6 +556,16 @@ export default function DeckClient({
           // 章一覧はデッキ画面のみ。章画面では非表示 (他の章を選ぶ導線はここでは出さない)。
           chapter == null && chapters.length > 0 ? (
             <>
+              {recentSentences.length > 0 && (
+                <CardShell>
+                  <ChapterListItem
+                    label={dt.recentSentences(recentSentences.length)}
+                    mastered={recentSentences.filter(e => wordStatus.get(e.word) === 'mastered').length}
+                    total={recentSentences.length}
+                    onClick={() => startQuizWith(recentSentences)}
+                  />
+                </CardShell>
+              )}
               <CardShell>
                 <div className="flex flex-col divide-y divide-line">
                   {chapters.map(ch => (

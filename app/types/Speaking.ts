@@ -7,4 +7,6 @@ export type SpeakingInfo = {
   /** RootLink の解説の引き先。表現か単語のどちらか。両方無ければ解説は出さない */
   phrase_card_id: string | null
   word: string | null
+  /** 会話で使った日（2026-12-27）。分かっている文だけに入る */
+  date?: string
 }
