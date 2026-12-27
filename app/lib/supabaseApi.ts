@@ -602,24 +602,6 @@ export type SavedPhraseRow = {
 }
 
 export const fetchSavedPhrases = async (userId: string): Promise<SavedPhraseRow[]> => {
-  const { data, error } = await supabase
-    .from('saved_phrase_cards')
-    .select(`
-      id,
-      phrase_card_id,
-      phrase_cards (
-        id, phrase, meaning_ja, meaning_en, example_en, example_ja, example_ja_highlight,
-        type, register, locale, senses, skip_reason, created_at
-      )
-    `)
-    .eq('user_id', userId)
-    .limit(500)
-
-  if (error) {
-    console.error('fetchSavedPhrases error:', error)
-    return []
-  }
-
   type Row = {
     id: string
     phrase_card_id: string
@@ -636,12 +618,41 @@ export const fetchSavedPhrases = async (userId: string): Promise<SavedPhraseRow[
       locale: string | null
       senses: unknown
       skip_reason: string | null
+      owner_user_id: string | null
       created_at: string | null
     } | null
   }
 
-  return ((data ?? []) as unknown as Row[])
-    .filter((r) => r.phrase_cards && !r.phrase_cards.skip_reason)
+  // 1回の応答は1,000行までなので、保存が多い人のぶんはページを分けて全部読む
+  const PAGE_SIZE = 1000
+  const rows: Row[] = []
+  for (let from = 0; ; from += PAGE_SIZE) {
+    const { data, error } = await supabase
+      .from('saved_phrase_cards')
+      .select(`
+        id,
+        phrase_card_id,
+        phrase_cards (
+          id, phrase, meaning_ja, meaning_en, example_en, example_ja, example_ja_highlight,
+          type, register, locale, senses, skip_reason, owner_user_id, created_at
+        )
+      `)
+      .eq('user_id', userId)
+      .order('id')
+      .range(from, from + PAGE_SIZE - 1)
+
+    if (error) {
+      console.error('fetchSavedPhrases error:', error)
+      return []
+    }
+    const page = (data ?? []) as unknown as Row[]
+    rows.push(...page)
+    if (page.length < PAGE_SIZE) break
+  }
+
+  // 持ち主のいるカードは辞書に載せない表現 (skip_reason あり) だが、本人の単語帳には出す
+  return rows
+    .filter((r) => r.phrase_cards && (!r.phrase_cards.skip_reason || r.phrase_cards.owner_user_id === userId))
     .map((r) => ({
       saved_id: r.id,
       phrase_card_id: r.phrase_card_id,
