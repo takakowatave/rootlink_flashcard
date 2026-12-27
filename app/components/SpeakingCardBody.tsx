@@ -9,7 +9,7 @@ import { supabase } from '@/lib/supabaseClient'
 import { playAudioAtRate } from '@/lib/useTtsAudio'
 import { useDisplayLocale } from '@/lib/useDisplayLocale'
 import { messages } from '@/lib/i18n/messages'
-import type { SpeakingInfo } from '@/types/Speaking'
+import type { SpeakingInfo, SpeakingNote } from '@/types/Speaking'
 
 // 瞬間英作文のカードの中身。和訳を見て英文を声に出し、答えと音声で確かめる。
 // 進み具合・答えを見る・まだ/覚えた は QuizSession のものを使う。
@@ -40,6 +40,31 @@ async function requestAudio(cardKey: string): Promise<string | null> {
   }
 }
 
+/** 覚える表現の解説。文に付いたものを優先し、無ければ RootLink の表現カードから読む */
+function useSpeakingNote({ note, phrase_card_id: phraseCardId }: SpeakingInfo, isJa: boolean): SpeakingNote | null {
+  const [cardNote, setCardNote] = useState<SpeakingNote | null>(null)
+
+  useEffect(() => {
+    if (note || !phraseCardId) return
+    let cancelled = false
+    supabase
+      .from('phrase_cards')
+      .select('explanation_ja, explanation_en, example_en, example_ja')
+      .eq('id', phraseCardId)
+      .limit(1)
+      .maybeSingle()
+      .then(({ data, error }) => {
+        if (error) console.error('解説の読み込みに失敗しました:', error)
+        const explanation = isJa ? data?.explanation_ja : data?.explanation_en
+        if (cancelled || !data || !explanation) return
+        setCardNote({ explanation, example_en: data.example_en, example_ja: data.example_ja })
+      })
+    return () => { cancelled = true }
+  }, [note, phraseCardId, isJa])
+
+  return note ?? cardNote
+}
+
 export default function SpeakingCardBody({
   cardKey, ja, en, meaning, speaking, audioUrl: savedAudioUrl, revealed, autoPlay = false,
 }: {
@@ -55,6 +80,7 @@ export default function SpeakingCardBody({
 }) {
   const locale = useDisplayLocale()
   const t = messages[locale].quizSession
+  const note = useSpeakingNote(speaking, locale === 'ja')
   const [hintShown, setHintShown] = useState(false)
   const [audioUrl, setAudioUrl] = useState(savedAudioUrl ?? null)
   const [audioState, setAudioState] = useState<'idle' | 'loading' | 'failed'>('idle')
@@ -107,8 +133,21 @@ export default function SpeakingCardBody({
           </button>
           {audioState === 'failed' && <p role="alert" className="text-sm text-dim">{t.audioFailed}</p>}
           <div className="mt-4 bg-surface rounded-xl p-4">
+            <p className="text-xs text-dim mb-1">{t.speakingPhrase}</p>
             <p lang="en" className="text-base font-bold text-gray-800">{displayPhrase(speaking.phrase)}</p>
             <p className="text-sm text-gray-600 mt-1">{meaning}</p>
+            {note && (
+              <div className="mt-3 pt-3 border-t border-line text-sm text-gray-800 leading-relaxed">
+                <p className="whitespace-pre-line">{note.explanation}</p>
+                {/* 上の英文と同じ例文は繰り返さない */}
+                {note.example_en && note.example_en !== en && (
+                  <div className="mt-3">
+                    <p lang="en" className="font-semibold">{note.example_en}</p>
+                    <p className="text-gray-600">{note.example_ja}</p>
+                  </div>
+                )}
+              </div>
+            )}
           </div>
         </div>
       )}
