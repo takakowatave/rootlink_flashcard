@@ -9,6 +9,7 @@ import { HiChevronRight, HiSearch } from 'react-icons/hi'
 import { HiXMark } from 'react-icons/hi2'
 import { FaShareNodes } from 'react-icons/fa6'
 import { supabase } from '@/lib/supabaseClient'
+import NewBadge from '@/components/NewBadge'
 import { recordActivity, getActivityLog, calcStreak, getUserPlan } from '@/lib/supabaseApi'
 import PlantStatus from '@/components/PlantStatus'
 import { getPlantImageSrc, resolveGrowth } from '@/lib/plantGrowth'
@@ -19,7 +20,7 @@ import Footer from '@/components/Footer'
 import ShareMenu from '@/components/ShareMenu'
 import { shareViaClipboardAndX } from '@/lib/shareToX'
 import { isNativePlatform } from '@/lib/isNativePlatform'
-import { LABEL_ORDER, CONVERSATION_LABEL, toShortName, getDeckImage, sortDecksByDifficulty, deckCardTitle } from '@/lib/deckDisplay'
+import { LABEL_ORDER, CONVERSATION_LABEL, toShortName, getDeckImage, sortDecksByDifficulty, deckCardTitle, isNewDeck } from '@/lib/deckDisplay'
 import {
   fetchReviewCandidates,
   filterByPeriod,
@@ -40,6 +41,7 @@ type Deck = {
   label: string
   word_count: number
   is_premium: boolean
+  created_at: string
   is_official: boolean
   owner_user_id: string | null
 }
@@ -409,6 +411,7 @@ type DeckItem = {
   title: string
   imageSrc?: string
   wordCount?: number
+  isNew?: boolean
   href: string
 }
 
@@ -424,10 +427,15 @@ function DeckSection({
   const locale = useDisplayLocale()
   const d = messages[locale].dashboard
   if (items.length === 0) return null
+  // 全部新しいなら見出しに 1 つだけ。一部だけ新しいときはそのカードに出す
+  const allNew = items.every(i => i.isNew)
   return (
     <section className="flex flex-col gap-3">
       <div className="flex items-center justify-between">
-        <h2 className="text-xl font-bold text-gray-950">{title}</h2>
+        <h2 className="flex items-center gap-2 text-xl font-bold text-gray-950">
+          {title}
+          {allNew && <NewBadge />}
+        </h2>
         {moreHref && (
           <Link
             href={moreHref}
@@ -446,6 +454,7 @@ function DeckSection({
             title={item.title}
             imageSrc={item.imageSrc}
             wordCount={item.wordCount}
+            isNew={!allNew && item.isNew}
             href={item.href}
             className="shrink-0 w-[146px] sm:w-[180px]"
           />
@@ -517,7 +526,7 @@ export default function Dashboard() {
       const [savedData, quizData, decksData, dates, profileData] = await Promise.all([
         supabase.from('saved_words').select('id', { count: 'exact', head: true }).eq('user_id', user.id),
         supabase.from('quiz_results').select('word, correct, answered_at, deck_id').eq('user_id', user.id).gte('answered_at', oneYearAgo).order('answered_at', { ascending: false }).limit(5000),
-        supabase.from('decks').select('id, slug, name, label, word_count, is_premium, is_official, owner_user_id').order('label').order('name').limit(100),
+        supabase.from('decks').select('id, slug, name, label, word_count, is_premium, is_official, owner_user_id, created_at').order('label').order('name').limit(100),
         getActivityLog(user.id),
         supabase.from('profiles').select('acquisition_source').eq('id', user.id).maybeSingle(),
       ])
@@ -644,6 +653,7 @@ export default function Dashboard() {
           title: card.title,
           imageSrc: getDeckImage(d.label, shortName),
           wordCount: d.word_count,
+          isNew: isNewDeck(d.created_at),
             href: `/decks/${d.slug ?? d.id}`,
         }
       })
