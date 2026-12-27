@@ -3,10 +3,13 @@ import Link from 'next/link'
 import { STORE_LINKS } from '@/lib/storeLinks'
 import type { Metadata } from 'next'
 import type { ReactNode } from 'react'
-import { ChekiDemo, ExpressionDemo, QuizDemo, Reveal } from './LpInteractive'
+import { fetchPostsByAuthor } from '@/lib/blogQueries'
+import BlogCarousel from '@/components/blog/BlogCarousel'
+import { ChekiDemo, ExpressionDemo, IllustrationMarquee, QuizDemo, Reveal } from './LpInteractive'
 
 // Cuppa English「イギリス英語表現集」アプリ（iOS / Android）の LP。
-// SEO 記事（/cuppa・ブログ）から内部リンクで集めるため RootLink 内に置く。
+// SEO 記事（ブログ）から内部リンクで集めるため RootLink 内に置く。2026-12-27 に /cuppa をこの LP にまとめた
+// （/cuppa は next.config.js でここへ転送。ブログ記事の一覧はページ下部に置く）。
 // 構成は RootLink の LP（LPHero → LPAbout → LPFeatures → LPDecks → LPCta）にそろえ、
 // 配色だけアプリと同じ水色（tailwind の cuppa.*）にしている。画像は public/cuppa-app/。
 // 出典となる作品名は出さない（ユーザー方針）。
@@ -167,7 +170,13 @@ function StoreBadges({ className }: { className: string }) {
   )
 }
 
-export default function CuppaAppLandingPage() {
+export const revalidate = 60
+
+// 「すべての記事を見る」の行き先。会話表現タグは Cuppa の記事だけに付いている
+const ALL_POSTS_HREF = `/blog/tag/${encodeURIComponent('会話表現')}`
+
+export default async function CuppaAppLandingPage() {
+  const posts = await fetchPostsByAuthor('cuppa-english')
   return (
     <main>
       {/* ── Hero。主役はアプリ画面（スマホ2台）。見出しで「アプリ」と明言する。
@@ -220,6 +229,18 @@ export default function CuppaAppLandingPage() {
             <DecoImg name="flower" className="absolute -right-3 top-2 w-10 rotate-12 md:-right-6 md:w-12" />
           </div>
         </div>
+      </section>
+
+      {/* ── イラストの帯。かわいいイラストを売りにしたいので MV のすぐ下で大きく流す ── */}
+      <section className="w-full overflow-hidden bg-cuppa-surface pb-4 pt-10 md:pt-14">
+        <Reveal className="px-4 text-center">
+          <p className="text-[22px] font-bold leading-snug text-cuppa md:text-[30px]">
+            <span className="inline-block">表現ごとの場面が</span>
+            <span className="inline-block">イラストで浮かぶ</span>
+          </p>
+        </Reveal>
+        <IllustrationMarquee />
+        <p className="px-4 text-center text-[12px] text-[#8a97a8]">アプリに入っているイラストの一部です</p>
       </section>
 
       {/* ── About（LPAbout と同じ: 中央見出し、文章＋スマホ） ── */}
@@ -352,8 +373,23 @@ export default function CuppaAppLandingPage() {
         <StoreBadges className="flex items-center justify-center gap-2 pb-8 pt-6 md:hidden" />
       </section>
 
+      {/* ── ブログ（旧 /cuppa の記事一覧）。購入ボタンより目立たないよう CTA の後ろに控えめに置く ── */}
+      {posts.length > 0 && (
+        <section id="blog" className="scroll-mt-20 bg-white px-4 pb-6 pt-14">
+          <div className="mx-auto flex max-w-[600px] flex-col gap-3">
+            <div className="flex items-center justify-between">
+              <h2 className="text-lg font-bold text-gray-950">イギリス英語の表現ブログ</h2>
+              <Link href={ALL_POSTS_HREF} className="text-sm font-medium text-cuppa hover:text-cuppa-hover">
+                すべて見る →
+              </Link>
+            </div>
+            <BlogCarousel posts={posts} />
+          </div>
+        </section>
+      )}
+
       <nav className="flex flex-wrap justify-center gap-x-6 gap-y-2 bg-white py-6 text-sm text-cuppa-dark">
-        <Link href="/cuppa" className="hover:underline">
+        <Link href={ALL_POSTS_HREF} className="hover:underline">
           イギリス英語の表現ブログ
         </Link>
         <Link href="/cuppa/app/privacy" className="hover:underline">
