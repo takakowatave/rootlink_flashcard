@@ -6,9 +6,11 @@ import { MPEGDecoder } from 'mpg123-decoder'
 
 const WINDOW_MS = 10
 const SILENCE_DB = -34
-/** 本当に声が止まると -60dB 以下まで下がる。fifth の th のような弱い子音は -40〜-50dB で止まるので、ここで見分ける */
-const DEEP_SILENCE_DB = -55
+/** 短い無音は、ここまで下がったものだけを切れ目とみなす。fifth の th のような弱い子音は -40〜-50dB で止まる */
+const DEEP_SILENCE_DB = -50
 const MIN_PAUSE_MS = 160
+/** これ以上続く無音は、かすかな雑音が残っていて深く下がらなくても切れ目とみなす */
+const LONG_PAUSE_MS = 200
 /** 句読点の位置（文字数の割合）と切れ目の位置（時間の割合）のずれをここまで許す */
 const PUNCTUATION_TOLERANCE = 0.2
 
@@ -34,7 +36,7 @@ export function findPauses(samples: Float32Array, sampleRate: number): Pause[] |
     const start = voiced[i] + 1
     const ms = (end - start) * WINDOW_MS
     const stopped = levels.slice(start, end).some((level) => level <= deepThreshold)
-    return ms >= MIN_PAUSE_MS && stopped ? [{ ms, position: ((start + end) / 2 - first) / length }] : []
+    return ms >= LONG_PAUSE_MS || (ms >= MIN_PAUSE_MS && stopped) ? [{ ms, position: ((start + end) / 2 - first) / length }] : []
   })
 }
 
