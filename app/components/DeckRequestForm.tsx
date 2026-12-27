@@ -112,7 +112,7 @@ export default function DeckRequestForm() {
 
   return (
     <>
-      <CardShell>
+      <CardShell fullWidth>
         <div className="flex flex-col items-center gap-4 py-6 px-4">
           <img
             src="/deck-request.png"
