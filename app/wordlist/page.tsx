@@ -4,10 +4,11 @@ import { useState, useEffect } from "react"
 import EntryCard from "@/components/EntryCard"
 import PhraseCard from "@/components/PhraseCard"
 import Button from "@/components/Button"
-import QuizSession, { buildQuizCards, shuffleCards } from "@/components/QuizSession"
+import QuizSession, { buildQuizCards } from "@/components/QuizSession"
 import type { QuizEntry } from "@/components/QuizSession"
 import { type QuizScope } from "@/components/QuizScopeSelector"
-import { classifyQuizStatus, type WordStatus } from "@/lib/quizScope"
+import { classifyQuizStatus, prioritizeUntouched, type WordStatus } from "@/lib/quizScope"
+import { fetchQuizHistory } from "@/lib/quizHistory"
 import QuizProgressPanel from "@/components/QuizProgressPanel"
 import { fetchSavedWordsMeta, fetchWordDictionaries, fetchSavedPhrases, toggleSaveStatus, saveQuizResult, type SavedPhraseRow, type SavedWordMetaRow } from "@/lib/supabaseApi"
 import { fetchQuizSettings, saveQuizSettings, QUIZ_SETTINGS_DEFAULTS } from "@/lib/quizSettings"
@@ -94,6 +95,7 @@ export default function WordListPage() {
   const [visibleCount, setVisibleCount] = useState(INITIAL_VISIBLE)
   const [wordStatus, setWordStatus] = useState<Map<string, WordStatus>>(new Map())
   const [wrongCounts, setWrongCounts] = useState<Map<string, number>>(new Map())
+  const [lastSeen, setLastSeen] = useState<Map<string, string>>(new Map())
   const [quizEntries, setQuizEntries] = useState<QuizEntry[] | null>(null)
   const [quizScope, setQuizScope] = useState<QuizScope>('all')
   const [quizDefaultMode, setQuizDefaultMode] = useState<'example' | 'word'>(QUIZ_SETTINGS_DEFAULTS.defaultMode)
@@ -106,17 +108,8 @@ export default function WordListPage() {
 
   const loadStatus = async (keys: string[], userId: string) => {
     if (keys.length === 0) { setWordStatus(new Map()); setWrongCounts(new Map()); return }
-    const { data: qr } = await supabase
-      .from('quiz_results')
-      .select('word, correct, answered_at')
-      .eq('user_id', userId)
-      .in('word', keys)
-      .order('answered_at', { ascending: false })
-      .limit(10000)
-    const { status, wrongCount } = classifyQuizStatus(
-      (qr ?? []) as { word: string; correct: boolean }[],
-      keys,
-    )
+    const { status, wrongCount, lastSeen: seen } = classifyQuizStatus(await fetchQuizHistory(userId), keys)
+    setLastSeen(seen)
     setWordStatus(status)
     setWrongCounts(wrongCount)
   }
@@ -293,10 +286,10 @@ export default function WordListPage() {
   const startQuiz = async () => {
     const sourceEntries = scopeSource[quizScope]
     const take = Math.min(quizCount, sourceEntries.length)
-    // 先に shuffle して、実際に出題する候補 (take*2 くらい) の dict を足りない分だけ取る。
+    // 先に出題順に並べて、実際に出題する候補 (take*2 くらい) の dict を足りない分だけ取る。
     // 「はじめる」を押したときにだけ発生する 1 リクエスト。
-    const shuffled = shuffleCards([...sourceEntries]).slice(0, Math.min(sourceEntries.length, take * 2))
-    const missing = shuffled
+    const ordered = prioritizeUntouched(sourceEntries, lastSeen).slice(0, take * 2)
+    const missing = ordered
       .filter((e) => !e.phrase_card_id && !e.dictionary)
       .map((e) => e.word)
     if (missing.length > 0) {
@@ -306,13 +299,13 @@ export default function WordListPage() {
         for (const [k, v] of fetched) m.set(k, v)
         return m
       })
-      for (const e of shuffled) {
+      for (const e of ordered) {
         if (!e.dictionary && fetched.has(e.word)) e.dictionary = fetched.get(e.word) ?? null
       }
     }
-    const cards = buildQuizCards(shuffled).slice(0, take)
+    const cards = buildQuizCards(ordered).slice(0, take)
     const sessionEntries: QuizEntry[] = cards.map(
-      (c) => shuffled.find((e) => e.word === c.word) ?? { word: c.word, dictionary: null }
+      (c) => ordered.find((e) => e.word === c.word) ?? { word: c.word, dictionary: null }
     )
     setQuizEntries(sessionEntries)
   }
@@ -329,6 +322,7 @@ export default function WordListPage() {
   const handleQuizAnswer = async (word: string, correct: boolean) => {
     await saveQuizResult(word, correct)
     setWordStatus((prev) => new Map(prev).set(word, correct ? 'mastered' : 'review'))
+    setLastSeen((prev) => new Map(prev).set(word, new Date().toISOString()))
     if (!correct) setWrongCounts((prev) => new Map(prev).set(word, (prev.get(word) ?? 0) + 1))
   }
 
