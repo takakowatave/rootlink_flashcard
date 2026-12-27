@@ -9,6 +9,7 @@ import { HiChevronRight, HiSearch } from 'react-icons/hi'
 import { HiXMark } from 'react-icons/hi2'
 import { FaShareNodes } from 'react-icons/fa6'
 import { supabase } from '@/lib/supabaseClient'
+import NewBadge from '@/components/NewBadge'
 import { recordActivity, getActivityLog, calcStreak, getUserPlan } from '@/lib/supabaseApi'
 import PlantStatus from '@/components/PlantStatus'
 import { getPlantImageSrc, resolveGrowth } from '@/lib/plantGrowth'
@@ -19,7 +20,7 @@ import Footer from '@/components/Footer'
 import ShareMenu from '@/components/ShareMenu'
 import { shareViaClipboardAndX } from '@/lib/shareToX'
 import { isNativePlatform } from '@/lib/isNativePlatform'
-import { LABEL_ORDER, toShortName, getDeckImage, sortDecksByDifficulty, deckCardTitle } from '@/lib/deckDisplay'
+import { LABEL_ORDER, CONVERSATION_LABEL, toShortName, getDeckImage, sortDecksByDifficulty, deckCardTitle, isNewDeck } from '@/lib/deckDisplay'
 import {
   fetchReviewCandidates,
   filterByPeriod,
@@ -40,6 +41,8 @@ type Deck = {
   label: string
   word_count: number
   is_premium: boolean
+  created_at: string
+  is_official: boolean
   owner_user_id: string | null
 }
 
@@ -408,7 +411,7 @@ type DeckItem = {
   title: string
   imageSrc?: string
   wordCount?: number
-  isPremium?: boolean
+  isNew?: boolean
   href: string
 }
 
@@ -424,10 +427,15 @@ function DeckSection({
   const locale = useDisplayLocale()
   const d = messages[locale].dashboard
   if (items.length === 0) return null
+  // 全部新しいなら見出しに 1 つだけ。一部だけ新しいときはそのカードに出す
+  const allNew = items.every(i => i.isNew)
   return (
     <section className="flex flex-col gap-3">
       <div className="flex items-center justify-between">
-        <h2 className="text-xl font-bold text-gray-950">{title}</h2>
+        <h2 className="flex items-center gap-2 text-xl font-bold text-gray-950">
+          {title}
+          {allNew && <NewBadge />}
+        </h2>
         {moreHref && (
           <Link
             href={moreHref}
@@ -446,7 +454,7 @@ function DeckSection({
             title={item.title}
             imageSrc={item.imageSrc}
             wordCount={item.wordCount}
-            isPremium={item.isPremium}
+            isNew={!allNew && item.isNew}
             href={item.href}
             className="shrink-0 w-[146px] sm:w-[180px]"
           />
@@ -487,7 +495,6 @@ export default function Dashboard() {
   const [activityDates, setActivityDates] = useState<string[]>([])
   const [decks, setDecks] = useState<Deck[]>([])
   const [activeDeckIds, setActiveDeckIds] = useState<string[]>([])
-  const [plan, setPlan] = useState<'premium' | 'free'>('free')
   const [levelUpTo, setLevelUpTo] = useState<number | null>(null)
   const [showStreakModal, setShowStreakModal] = useState(false)
   const [reviewCounts, setReviewCounts] = useState<Record<ReviewPeriod, number>>({
@@ -518,8 +525,8 @@ export default function Dashboard() {
 
       const [savedData, quizData, decksData, dates, profileData] = await Promise.all([
         supabase.from('saved_words').select('id', { count: 'exact', head: true }).eq('user_id', user.id),
-        supabase.from('quiz_results').select('word, correct, answered_at').eq('user_id', user.id).gte('answered_at', oneYearAgo).order('answered_at', { ascending: false }).limit(5000),
-        supabase.from('decks').select('id, slug, name, label, word_count, is_premium, owner_user_id').order('label').order('name').limit(100),
+        supabase.from('quiz_results').select('word, correct, answered_at, deck_id').eq('user_id', user.id).gte('answered_at', oneYearAgo).order('answered_at', { ascending: false }).limit(5000),
+        supabase.from('decks').select('id, slug, name, label, word_count, is_premium, is_official, owner_user_id, created_at').order('label').order('name').limit(100),
         getActivityLog(user.id),
         supabase.from('profiles').select('acquisition_source').eq('id', user.id).maybeSingle(),
       ])
@@ -540,7 +547,6 @@ export default function Dashboard() {
       }
       if (decksData.data) setDecks(decksData.data as Deck[])
       const userPlan = await getUserPlan()
-      setPlan(userPlan)
 
       // 最新ブログ記事 (ブログ動線バナー用)。失敗しても他をブロックしない。
       fetchLatestPost().then(setLatestPost).catch(() => setLatestPost(null))
@@ -565,8 +571,9 @@ export default function Dashboard() {
         const deckIdByWord = new Map(deckWordRows.map(r => [r.word, r.deck_id]))
         const seen = new Set<string>()
         const ordered: string[] = []
-        for (const { word } of (quizData.data ?? [])) {
-          const deckId = deckIdByWord.get(word)
+        for (const { word, deck_id } of (quizData.data ?? [])) {
+          // 同じ表現が複数のデッキに入るので、解いたデッキの記録があればそちらを使う
+          const deckId = deck_id ?? deckIdByWord.get(word)
           if (deckId && !seen.has(deckId)) { seen.add(deckId); ordered.push(deckId) }
         }
         setActiveDeckIds(ordered)
@@ -618,7 +625,7 @@ export default function Dashboard() {
   }
   const activeDeckItems: DeckItem[] = activeDeckIds
     .map(id => decks.find(d => d.id === id))
-    .filter((d): d is Deck => d !== undefined)
+    .filter((d): d is Deck => d !== undefined && (d.is_official || d.owner_user_id !== null))
     .map(d => {
       const shortName = toShortName(d.name, d.label)
       // シリーズ系 (英会話 Cuppa English 等) はカード用に短縮タイトルを使い label を伏せる。
@@ -629,15 +636,14 @@ export default function Dashboard() {
         title: card.title,
         imageSrc: getDeckImage(d.label, shortName),
         wordCount: d.word_count,
-        isPremium: d.is_premium && plan === 'free',
         href: `${d.owner_user_id ? '/my-decks' : '/decks'}/${d.slug ?? d.id}`,
       }
     })
   // 本人だけに見えるデッキ（瞬間英作文）。ほかの人には RLS で返ってこない
   const ownDecks = decks.filter(d => d.owner_user_id)
   const historyItems = activeDeckItems.slice(0, 5)
-  const examItems: DeckItem[] = LABEL_ORDER.flatMap(label =>
-    sortDecksByDifficulty(decks.filter(d => d.label === label))
+  const deckItemsFor = (label: string): DeckItem[] =>
+    sortDecksByDifficulty(decks.filter(d => d.is_official && d.label === label))
       .map(d => {
         const shortName = toShortName(d.name, d.label)
         const card = deckCardTitle(d.name, d.label)
@@ -647,11 +653,12 @@ export default function Dashboard() {
           title: card.title,
           imageSrc: getDeckImage(d.label, shortName),
           wordCount: d.word_count,
-          isPremium: d.is_premium && plan === 'free',
-          href: `/decks/${d.slug ?? d.id}`,
+          isNew: isNewDeck(d.created_at),
+            href: `/decks/${d.slug ?? d.id}`,
         }
       })
-  )
+  const conversationItems = deckItemsFor(CONVERSATION_LABEL)
+  const examItems = LABEL_ORDER.flatMap(deckItemsFor)
 
   return (
     <>
@@ -781,6 +788,10 @@ export default function Dashboard() {
             <DeckSection title={d.historyTitle} items={historyItems} />
 
             {latestPost && <BlogLatestBanner post={latestPost} />}
+
+            {displayLocale === 'ja' && (
+              <DeckSection title={d.conversationTitle} items={conversationItems} moreHref="/decks" />
+            )}
 
             {displayLocale === 'ja' && (
               <DeckSection title={d.examPrepTitle} items={examItems} moreHref="/decks" />

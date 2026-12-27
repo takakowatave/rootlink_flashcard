@@ -122,6 +122,7 @@ export type Messages = {
   deckDetail: {
     breadcrumbList: string
     noQuizWords: string
+    noneInScope: string
     notFound: string
     continueLast: string
     startChapter1: string
@@ -129,6 +130,8 @@ export type Messages = {
     noWordData: string
     start: string
     allChapters: string
+    recentSentences: (count: number) => string
+    allSentences: string
   }
   wordlist: {
     breadcrumb: string
@@ -174,6 +177,8 @@ export type Messages = {
     correct: (n: number) => string
     retry: (n: number) => string
     speakingPrompt: string
+    speakingPhrase: string
+    speakingSubject: string
     showAnswer: string
     showHint: string
     listen: string
@@ -202,6 +207,7 @@ export type Messages = {
     createWordlistTitle: string
     reviewTitle: string
     historyTitle: string
+    conversationTitle: string
     examPrepTitle: string
     myWordlistTitle: string
     moreSuffix: string
@@ -239,6 +245,7 @@ export type Messages = {
     yearlyCta: string
     processing: string
     featureDecks: (count: number, totalWords: string) => string
+    conversationDecks: (count: number) => string
     featureDecksLoading: string
     featureUnlimited: string
     freePlanLimit: (n: number) => string
@@ -381,6 +388,7 @@ const ja: Messages = {
   deckDetail: {
     breadcrumbList: '教材一覧',
     noQuizWords: 'クイズできる単語がありませんでした',
+    noneInScope: '選んだ範囲の問題は残っていません',
     notFound: 'デッキが見つかりません',
     continueLast: '前回の続き',
     startChapter1: 'Chapter 01からはじめる',
@@ -388,6 +396,8 @@ const ja: Messages = {
     noWordData: '単語データがまだありません',
     start: 'はじめる',
     allChapters: '全章を解く',
+    recentSentences: (count) => `最近の${count}文`,
+    allSentences: 'すべての文から解く',
   },
   wordlist: {
     breadcrumb: 'My単語帳',
@@ -433,6 +443,8 @@ const ja: Messages = {
     correct: (n: number) => `わかった（${n}語）`,
     retry: (n: number) => `${n}問を復習`,
     speakingPrompt: '英語で言ってみよう',
+    speakingPhrase: '覚えるべき表現',
+    speakingSubject: '主語',
     showAnswer: '答えを見る',
     showHint: 'ヒントを見る',
     listen: '英文を聞く',
@@ -461,6 +473,7 @@ const ja: Messages = {
     createWordlistTitle: '辞書から単語帳を作成',
     reviewTitle: '復習',
     historyTitle: '履歴',
+    conversationTitle: '会話表現',
     examPrepTitle: '試験対策',
     myWordlistTitle: 'My単語帳',
     moreSuffix: 'もっと見る',
@@ -498,6 +511,7 @@ const ja: Messages = {
     yearlyCta: '年額プランで始める',
     processing: '処理中...',
     featureDecks: (count: number, totalWords: string) => `✓ 有料デッキ${count}本(${totalWords}語)が使い放題`,
+    conversationDecks: (count: number) => `会話表現（${count}デッキ）`,
     featureDecksLoading: '✓ 有料デッキが使い放題',
     featureUnlimited: '✓ 辞書で調べた単語を無制限に保存',
     freePlanLimit: (n: number) => `無料プランは${n}件まで`,
@@ -652,6 +666,7 @@ const en: Messages = {
   deckDetail: {
     breadcrumbList: 'Decks',
     noQuizWords: 'No words available to quiz',
+    noneInScope: 'Nothing left in the selected range',
     notFound: 'Deck not found',
     continueLast: 'Continue where you left off',
     startChapter1: 'Start with Chapter 01',
@@ -659,6 +674,8 @@ const en: Messages = {
     noWordData: 'No word data yet',
     start: 'Start',
     allChapters: 'All chapters',
+    recentSentences: (count) => `Latest ${count} sentences`,
+    allSentences: 'All sentences',
   },
   wordlist: {
     breadcrumb: 'My Wordlist',
@@ -704,6 +721,8 @@ const en: Messages = {
     correct: (n: number) => `Correct (${n})`,
     retry: (n: number) => `Review ${n}`,
     speakingPrompt: 'Say it in English',
+    speakingPhrase: 'Phrase to learn',
+    speakingSubject: 'Subject:',
     showAnswer: 'Show answer',
     showHint: 'Show hint',
     listen: 'Listen to the sentence',
@@ -732,6 +751,7 @@ const en: Messages = {
     createWordlistTitle: 'Build your wordlist from the dictionary',
     reviewTitle: 'Review',
     historyTitle: 'Recently viewed',
+    conversationTitle: 'Conversation',
     examPrepTitle: 'Exam prep',
     myWordlistTitle: 'My Wordlist',
     moreSuffix: 'See more',
@@ -769,6 +789,7 @@ const en: Messages = {
     yearlyCta: 'Start yearly plan',
     processing: 'Processing...',
     featureDecks: (count: number, totalWords: string) => `✓ Unlimited access to ${count} paid decks (${totalWords} words)`,
+    conversationDecks: (count: number) => `Conversation (${count} decks)`,
     featureDecksLoading: '✓ Unlimited access to paid decks',
     featureUnlimited: '✓ Save unlimited words from the dictionary',
     freePlanLimit: (n: number) => `Free plan is limited to ${n} words`,

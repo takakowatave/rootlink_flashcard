@@ -1,17 +1,21 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import { STORE_LINKS } from '@/lib/storeLinks'
 import type { Metadata } from 'next'
 import type { ReactNode } from 'react'
+import { fetchPostsByAuthor } from '@/lib/blogQueries'
+import BlogCarousel from '@/components/blog/BlogCarousel'
+import { ChekiDemo, ExpressionDemo, IllustrationMarquee, QuizDemo, Reveal } from './LpInteractive'
 
 // Cuppa English「イギリス英語表現集」アプリ（iOS / Android）の LP。
-// SEO 記事（/cuppa・ブログ）から内部リンクで集めるため RootLink 内に置く。
+// SEO 記事（ブログ）から内部リンクで集めるため RootLink 内に置く。2026-12-27 に /cuppa をこの LP にまとめた
+// （/cuppa は next.config.js でここへ転送。ブログ記事の一覧はページ下部に置く）。
 // 構成は RootLink の LP（LPHero → LPAbout → LPFeatures → LPDecks → LPCta）にそろえ、
 // 配色だけアプリと同じ水色（tailwind の cuppa.*）にしている。画像は public/cuppa-app/。
 // 出典となる作品名は出さない（ユーザー方針）。
 
-// ストア公開前なので空。公開後に URL を入れるとバッジがリンクになる
-const APP_STORE_URL = ''
-const GOOGLE_PLAY_URL = ''
+// 公開後に storeLinks.ts へ URL を入れるとバッジがリンクになる
+const { app_store: APP_STORE_URL, google_play: GOOGLE_PLAY_URL } = STORE_LINKS.cuppa
 const PRICE = '800円'
 
 export const metadata: Metadata = {
@@ -45,27 +49,28 @@ const GRID_BG_STRONG = {
 }
 const FEATURES_BG = { backgroundImage: 'linear-gradient(41deg, rgba(85,115,154,0.10) 5%, rgba(128,153,181,0.06) 100%)' }
 
-const FEATURES: { src: string; w: number; h: number; title: string; body: string }[] = [
+// title は改行してよい位置で区切る（「言い/方つき」のような変な折り返しを防ぐ）
+const FEATURES: { visual: ReactNode; title: string[]; body: ReactNode }[] = [
   {
-    src: '/cuppa-app/feat-us.webp',
-    w: 828,
-    h: 541,
-    title: '全表現に、アメリカ英語での言い方つき',
-    body: '「イギリスではこう言うけど、アメリカならこう」。どの表現にも🇺🇸アメリカ英語での言い方と例文がついていて、違いを日本語で説明しています。',
+    visual: <ExpressionDemo />,
+    title: ['イギリス英語と', 'アメリカ英語を', '比べられる'],
+    body: (
+      <>
+        「こんなところで会うとは」は<span className="whitespace-nowrap">イギリスなら</span>{' '}
+        <span className="whitespace-nowrap">Fancy seeing you here</span>、<span className="whitespace-nowrap">アメリカなら</span>{' '}
+        <span className="whitespace-nowrap">Funny running into you here</span>。イギリス英語の表現のほとんどにアメリカでの言い方を並べて、違いを日本語で解説しています。
+      </>
+    ),
   },
   {
-    src: '/cuppa-app/feat-ill.webp',
-    w: 780,
-    h: 780,
-    title: '使う場面が浮かぶイラスト',
-    body: '表現ごとに、使う場面を描いたイラストがついています。言葉と場面をセットで覚えるから、実際の会話で思い出せます。',
+    visual: <ChekiDemo />,
+    title: ['使う場面が', '浮かぶイラスト'],
+    body: 'よく使う表現には、使う場面を描いたイラストがついています。言葉と場面をセットで覚えるので、会話の中で思い出しやすくなります。',
   },
   {
-    src: '/cuppa-app/feat-quiz.webp',
-    w: 828,
-    h: 608,
-    title: '和訳を見て答える英作文クイズ',
-    body: '和訳を見て、英文の空欄を自分で言う形式です。頭文字のヒントはオン・オフでき、覚えた・まだを記録して苦手な表現だけをくり返せます。',
+    visual: <QuizDemo />,
+    title: ['和訳を見て答える', '英作文クイズ'],
+    body: '和訳を見て英文の空欄を自分で言うクイズです。頭文字のヒントはオンとオフを選べます。覚えたかどうかを記録するので、苦手な表現だけをくり返せます。',
   },
 ]
 
@@ -99,7 +104,8 @@ function DecoImg({ name, className, priority = false }: { name: Deco; className:
       width={320}
       height={320}
       priority={priority}
-      className={`pointer-events-none select-none object-contain drop-shadow-[0_6px_10px_rgba(61,90,122,0.18)] ${className}`}
+      style={{ animationDelay: `${(name.length * 0.37) % 2}s` }}
+      className={`pointer-events-none select-none object-contain drop-shadow-[0_6px_10px_rgba(61,90,122,0.18)] motion-safe:animate-[cuppaSway_3.6s_ease-in-out_infinite] ${className}`}
     />
   )
 }
@@ -107,11 +113,11 @@ function DecoImg({ name, className, priority = false }: { name: Deco; className:
 // 見出しの左右にクレイ素材を添える
 function DecoHeading({ left, right, children, className = '' }: { left: Deco; right: Deco; children: ReactNode; className?: string }) {
   return (
-    <div className={`flex items-center justify-center gap-3 md:gap-5 ${className}`}>
+    <Reveal className={`flex items-center justify-center gap-3 md:gap-5 ${className}`}>
       <DecoImg name={left} className="size-10 -rotate-12 md:size-14" />
       <h2 className="text-center text-[28px] font-bold leading-tight text-cuppa md:text-[42px]">{children}</h2>
       <DecoImg name={right} className="size-10 rotate-12 md:size-14" />
-    </div>
+    </Reveal>
   )
 }
 
@@ -164,7 +170,13 @@ function StoreBadges({ className }: { className: string }) {
   )
 }
 
-export default function CuppaAppLandingPage() {
+export const revalidate = 60
+
+// 「すべての記事を見る」の行き先。会話表現タグは Cuppa の記事だけに付いている
+const ALL_POSTS_HREF = `/blog/tag/${encodeURIComponent('会話表現')}`
+
+export default async function CuppaAppLandingPage() {
+  const posts = await fetchPostsByAuthor('cuppa-english')
   return (
     <main>
       {/* ── Hero。主役はアプリ画面（スマホ2台）。見出しで「アプリ」と明言する。
@@ -219,50 +231,63 @@ export default function CuppaAppLandingPage() {
         </div>
       </section>
 
+      {/* ── イラストの帯。かわいいイラストを売りにしたいので MV のすぐ下で大きく流す ── */}
+      <section className="w-full overflow-hidden bg-cuppa-surface pb-4 pt-10 md:pt-14">
+        <Reveal className="px-4 text-center">
+          <p className="text-[22px] font-bold leading-snug text-cuppa md:text-[30px]">
+            <span className="inline-block">使う場面が</span>
+            <span className="inline-block">イラストで浮かぶ</span>
+          </p>
+        </Reveal>
+        <IllustrationMarquee />
+        <p className="px-4 text-center text-[12px] text-[#8a97a8]">アプリに入っているイラストの一部です</p>
+      </section>
+
       {/* ── About（LPAbout と同じ: 中央見出し、文章＋スマホ） ── */}
       <section className="flex w-full flex-col items-center gap-8 bg-white pb-[42px] pt-[42px] md:gap-10 md:pb-[60px] md:pt-[60px]">
-        <DecoHeading left="teabag" right="flower">米英の違いまで、日本語でわかる</DecoHeading>
-        <div className="flex w-full max-w-[800px] flex-col items-center gap-8 px-4 md:flex-row-reverse md:items-start md:gap-12 md:px-6 lg:px-0">
+        <DecoHeading left="teabag" right="flower">
+          <span className="inline-block">米英の違いまで、</span><span className="inline-block">日本語でわかる</span>
+        </DecoHeading>
+        <Reveal className="flex w-full max-w-[800px] flex-col items-center gap-8 px-4 md:flex-row-reverse md:items-start md:gap-12 md:px-6 lg:px-0">
           <div className="flex flex-col gap-5 text-center md:gap-6 md:pt-4 md:text-left">
             <p className="text-[16px] leading-[32px] tracking-[0.64px] text-[#333] md:text-[18px]">
               Cuppa English は、<strong className="text-[#494f56]">イギリスならではの会話表現を、アメリカ英語との違いまで日本語で解説する</strong>
               表現集アプリです。
             </p>
             <p className="text-[16px] leading-[34px] tracking-[0.64px] text-[#333] md:text-[18px] md:leading-[38px]">
-              英米どちらでも通じる職場の表現も収録。全表現に音声とイラストがつき、新しい表現は起動時に自動で届きます。ログイン不要で、{PRICE}の買い切りです。
+              英米どちらでも通じる職場の表現も収録。全表現に音声がつき、よく使う表現にはイラストもあります。新しい表現は起動時に自動で届きます。ログイン不要で{PRICE}の買い切りです。
             </p>
             <p className="text-[22px] font-bold leading-[36px] tracking-[0.88px] text-cuppa md:text-[23px]">
               イギリス英語の味わいと、どこでも通じる実用表現を一つのアプリで。
             </p>
           </div>
           <PhoneShot className="w-[240px] md:w-[280px]" priority />
-        </div>
+        </Reveal>
       </section>
 
       {/* ── Features（LPFeatures と同じ: 3つの特徴を左右交互） ── */}
       <section className="flex w-full flex-col items-center gap-[32px] py-[42px] md:gap-[42px] md:py-[80px]" style={FEATURES_BG}>
-        <DecoHeading left="cookie" right="star">見て、聞いて、書いて身につく</DecoHeading>
+        <DecoHeading left="cookie" right="star">
+          <span className="inline-block">見て、聞いて、</span><span className="inline-block">書いて身につく</span>
+        </DecoHeading>
         <div className="flex w-full max-w-[1000px] flex-col gap-[48px] px-4 md:gap-[72px] md:px-6 lg:px-0">
           {FEATURES.map((f, i) => (
-            <div
-              key={f.title}
+            <Reveal
+              key={f.title.join('')}
               className={`flex flex-col items-center gap-6 md:flex-row md:gap-14 ${i % 2 === 1 ? 'md:flex-row-reverse' : ''}`}
             >
               <div className="w-full max-w-[460px] shrink-0 md:w-[460px]">
-                <Image
-                  src={f.src}
-                  alt={f.title}
-                  width={f.w}
-                  height={f.h}
-                  className="h-auto w-full"
-                  sizes="(max-width: 768px) 100vw, 460px"
-                />
+                {f.visual}
               </div>
               <div className="flex flex-1 flex-col items-center gap-4 text-[#333] md:items-start">
-                <p className="w-full text-center text-[26px] font-bold leading-[38px] md:text-left md:text-[32px] md:leading-[46px]">{f.title}</p>
+                <p className="w-full text-center text-[26px] font-bold leading-[38px] md:text-left md:text-[32px] md:leading-[46px]">
+                  {f.title.map((t) => (
+                    <span key={t} className="inline-block">{t}</span>
+                  ))}
+                </p>
                 <p className="text-[17px] leading-[30px] tracking-[0.64px] md:text-[19px] md:leading-[34px]">{f.body}</p>
               </div>
-            </div>
+            </Reveal>
           ))}
         </div>
       </section>
@@ -271,12 +296,14 @@ export default function CuppaAppLandingPage() {
       <section className="bg-white px-6 py-20">
         <div className="mx-auto max-w-[860px]">
           <div className="mb-14 text-center">
-            <DecoHeading left="books" right="heart" className="mb-4">職場の英語も、これ1つで</DecoHeading>
+            <DecoHeading left="books" right="heart" className="mb-4">
+              <span className="inline-block">職場の英語も、</span><span className="inline-block">これ1つで</span>
+            </DecoHeading>
             <p className="text-[15px] leading-relaxed text-gray-500">
               イギリス英語と職場の表現、2つのデッキを収録。あいさつや旅行など、シーンごとにも学べます。
             </p>
           </div>
-          <div className="flex flex-col gap-10">
+          <Reveal className="flex flex-col gap-10">
             <div className="grid gap-3 sm:grid-cols-2">
               {DECKS.map((d) => (
                 <div key={d.title} className="flex flex-col gap-1 rounded-2xl border border-cuppa-light bg-cuppa-subtle p-5">
@@ -296,13 +323,13 @@ export default function CuppaAppLandingPage() {
                 </div>
               ))}
             </div>
-          </div>
+          </Reveal>
         </div>
       </section>
 
       {/* ── Kindle 本（近日公開）。本のページデザインをそのまま見せる ── */}
       <section className="px-6 py-20" style={FEATURES_BG}>
-        <div className="mx-auto flex max-w-[900px] flex-col items-center gap-10 md:flex-row md:gap-14">
+        <Reveal className="mx-auto flex max-w-[900px] flex-col items-center gap-10 md:flex-row md:gap-14">
           <div className="flex shrink-0 items-end gap-4">
             <Image
               src="/cuppa-app/kindle-expression.webp"
@@ -325,15 +352,33 @@ export default function CuppaAppLandingPage() {
             </p>
             <p className="text-sm text-gray-500">Kindle Unlimited 対応・アプリの公開後に発売予定</p>
           </div>
-        </div>
+        </Reveal>
       </section>
+
+      {/* ── ブログ（旧 /cuppa の記事一覧）。アプリの案内がページの一番下に来るよう CTA の手前に置く（12/27 ユーザー指示） ── */}
+      {posts.length > 0 && (
+        <section id="blog" className="scroll-mt-20 bg-white px-4 py-14">
+          <div className="mx-auto flex max-w-[600px] flex-col gap-3">
+            <div className="flex items-center justify-between">
+              <h2 className="text-lg font-bold text-gray-950">イギリス英語の表現ブログ</h2>
+              <Link href={ALL_POSTS_HREF} className="text-sm font-medium text-cuppa hover:text-cuppa-hover">
+                すべて見る →
+              </Link>
+            </div>
+            <BlogCarousel posts={posts} />
+          </div>
+        </section>
+      )}
 
       {/* ── CTA（LPCta と同じ: 濃い背景、スマホ＋ストアバッジ） ── */}
       <section className="flex w-full flex-col items-center overflow-hidden pt-[32px] md:pt-[60px]" style={GRID_BG_STRONG}>
         <div className="flex w-full max-w-[800px] flex-col items-center gap-8 px-5 md:flex-row md:items-end md:gap-12 md:px-6 lg:px-0">
           <div className="order-1 flex flex-col gap-3 text-center md:order-2 md:text-left">
-            <p className="text-[34px] font-bold leading-none text-white md:text-[44px]">アプリは近日公開</p>
-            <p className="text-[20px] font-bold leading-tight text-white md:text-[26px]">iPhone / Android・{PRICE}の買い切り</p>
+            <p className="text-[34px] font-bold leading-none text-white md:text-[44px]">iPhone版が出ました</p>
+            <p className="text-[20px] font-bold leading-tight text-white md:text-[26px]">
+              <span className="inline-block">{PRICE}の買い切り</span>
+              <span className="mt-1 block text-[16px] font-medium text-white/85 md:ml-3 md:mt-0 md:inline-block md:text-[18px]">Android版は近日公開</span>
+            </p>
             <StoreBadges className="hidden flex-wrap items-center gap-4 pb-[80px] md:flex" />
           </div>
           <div className="order-2 h-[300px] w-[240px] overflow-hidden md:order-1 md:h-[360px] md:w-[270px]">
@@ -344,7 +389,7 @@ export default function CuppaAppLandingPage() {
       </section>
 
       <nav className="flex flex-wrap justify-center gap-x-6 gap-y-2 bg-white py-6 text-sm text-cuppa-dark">
-        <Link href="/cuppa" className="hover:underline">
+        <Link href={ALL_POSTS_HREF} className="hover:underline">
           イギリス英語の表現ブログ
         </Link>
         <Link href="/cuppa/app/privacy" className="hover:underline">

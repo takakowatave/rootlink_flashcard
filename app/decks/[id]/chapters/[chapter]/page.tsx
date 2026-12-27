@@ -36,8 +36,8 @@ export default async function ChapterPage({ params }: { params: { id: string; ch
     permanentRedirect(canonicalPath(deck, chapter))
   }
 
-  const { chapterEntries, totalWords } = await getChapterEntriesSSR(deck.id, chapter)
-  const total = chapterCount(totalWords)
+  const { chapterEntries, totalWords } = await getChapterEntriesSSR(deck.id, chapter, deck.label)
+  const total = chapterCount(totalWords, deck.label)
   if (chapter > total) notFound()
 
   return (

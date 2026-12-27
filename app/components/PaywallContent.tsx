@@ -8,7 +8,7 @@ import TermsContent from "@/components/TermsContent"
 import PrivacyContent from "@/components/PrivacyContent"
 import { supabase } from "@/lib/supabaseClient"
 import { FREE_PLAN_LIMIT } from "@/lib/supabaseApi"
-import { toShortName, sortDecksByDifficulty } from "@/lib/deckDisplay"
+import { CONVERSATION_LABEL, toShortName, sortDecksByDifficulty } from "@/lib/deckDisplay"
 import { useDisplayLocale } from "@/lib/useDisplayLocale"
 import { messages } from "@/lib/i18n/messages"
 
@@ -50,6 +50,8 @@ type PaidDeckSummary = {
   count: number
   totalWords: number
   displayNames: string[]
+  /** 会話表現は場面ごとに本数が多いので、名前を並べずに 1 つにまとめて出す */
+  conversationCount: number
 }
 
 export default function PaywallContent({
@@ -76,6 +78,12 @@ export default function PaywallContent({
   // 自動更新についての開閉。初期は閉じる。
   const [autoRenewOpen, setAutoRenewOpen] = useState(false)
   const [paidDecks, setPaidDecks] = useState<PaidDeckSummary | null>(null)
+  const paidDeckNames = paidDecks
+    ? [
+        ...paidDecks.displayNames,
+        ...(paidDecks.conversationCount > 0 ? [p.conversationDecks(paidDecks.conversationCount)] : []),
+      ]
+    : []
 
   useEffect(() => {
     let cancelled = false
@@ -94,8 +102,11 @@ export default function PaywallContent({
         const rows = data as { name: string; label: string; word_count: number | null; is_premium: boolean }[]
         const sorted = sortDecksByDifficulty(rows)
         const totalWords = sorted.reduce((sum, d) => sum + (d.word_count ?? 0), 0)
-        const displayNames = sorted.map((d) => `${d.label} ${toShortName(d.name, d.label)}`.trim())
-        setPaidDecks({ count: sorted.length, totalWords, displayNames })
+        const conversationCount = sorted.filter((d) => d.label === CONVERSATION_LABEL).length
+        const displayNames = sorted
+          .filter((d) => d.label !== CONVERSATION_LABEL)
+          .map((d) => `${d.label} ${toShortName(d.name, d.label)}`)
+        setPaidDecks({ count: sorted.length, totalWords, displayNames, conversationCount })
       })
     return () => {
       cancelled = true
@@ -195,9 +206,9 @@ export default function PaywallContent({
                     ? p.featureDecks(paidDecks.count, paidDecks.totalWords.toLocaleString())
                     : p.featureDecksLoading}
                 </span>
-                {paidDecks && paidDecks.displayNames.length > 0 && (
+                {paidDecks && paidDeckNames.length > 0 && (
                   <span className="block pl-4 text-xs text-gray-500 mt-0.5">
-                    {paidDecks.displayNames.join(locale === 'ja' ? '、' : ', ')}
+                    {paidDeckNames.join(locale === 'ja' ? '、' : ', ')}
                   </span>
                 )}
               </li>

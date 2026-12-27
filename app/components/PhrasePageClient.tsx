@@ -19,7 +19,7 @@ import { useAuthReload } from '@/lib/useAuthReload'
 import Badge from '@/components/Badge'
 import WordTopBar from '@/components/WordTopBar'
 import PhraseDetailSections, { type PhraseExtraExample, type PhraseSimilar, type RelatedPhraseLink } from '@/components/PhraseDetailSections'
-import FeaturedDeckCard from '@/components/FeaturedDeckCard'
+import AppDownloadCta from '@/components/AppDownloadCta'
 
 type PhraseSense = {
   sense_id: string
@@ -76,7 +76,7 @@ function getComponentWords(phrase: string): string[] {
     .filter(w => /^[a-zA-Z]+$/.test(w) && !STOP_WORDS.has(w.toLowerCase()))
 }
 
-export default function PhrasePageClient({ card, containingDecks, linkableComponentWords, relatedPhrases, embedded = false }: { card: PhraseCard; containingDecks?: ContainingDeck[]; linkableComponentWords?: string[]; relatedPhrases?: { title: string; items: RelatedPhraseLink[]; similarHrefs?: Record<string, string> }; embedded?: boolean }) {
+export default function PhrasePageClient({ card, containingDecks, linkableComponentWords, relatedPhrases, illustrationSrc, embedded = false }: { card: PhraseCard; containingDecks?: ContainingDeck[]; linkableComponentWords?: string[]; relatedPhrases?: { title: string; items: RelatedPhraseLink[]; similarHrefs?: Record<string, string> }; illustrationSrc?: string; embedded?: boolean }) {
   const [isSaved, setIsSaved] = useState(false)
   const [userId, setUserId] = useState<string | null>(null)
   const [showSignupModal, setShowSignupModal] = useState(false)
@@ -223,6 +223,15 @@ export default function PhrasePageClient({ card, containingDecks, linkableCompon
       {showSignupModal && <SignupRequiredModal onClose={() => setShowSignupModal(false)} />}
       {!embedded && <WordTopBar query={displayPhrase(card.phrase)} displayLocale={displayLocale} />}
       <CardShell>
+        {illustrationSrc && (
+          // イラストは正方形。Cuppa English アプリの詳細画面と同じく上下の余白を落として 4:3 で見せる
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            src={illustrationSrc}
+            alt={`${displayPhrase(card.phrase)} のイラスト`}
+            className="w-full aspect-[4/3] object-cover rounded-lg bg-surface mb-3"
+          />
+        )}
         {/* タイトル + 再生 + ブックマーク */}
         <CardHeader
           title={displayPhrase(card.phrase)}
@@ -332,16 +341,9 @@ export default function PhrasePageClient({ card, containingDecks, linkableCompon
       </CardShell>
       <ReportContentLink kind="phrase" content={card.phrase} />
 
-      {/* イギリス英語の表現だけ Cuppa English アプリへ案内する */}
-      {showDetailSections && isBritish && (
+      {!embedded && (
         <section className="w-full mx-auto max-w-[600px] px-4 mt-4">
-          <FeaturedDeckCard
-            title="アプリ Cuppa English"
-            description="この表現をイラスト・音声・英作文クイズで覚える"
-            imageSrc="/cuppa-app/icon.png"
-            href="/cuppa/app"
-            ctaLabel="アプリを見る"
-          />
+          <AppDownloadCta placement={isBritish ? 'phrase_british' : 'phrase'} />
         </section>
       )}
 

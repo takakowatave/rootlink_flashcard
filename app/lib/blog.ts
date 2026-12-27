@@ -40,9 +40,9 @@ export function extractHeadings(markdown: string): Heading[] {
   return headings
 }
 
-// 本文中の `<phrase-card id="uuid" />` から phrase_card ID を全部抜き出す
+// 本文中の `<phrase-card id="uuid" />` と `<phrase-illustration id="uuid" />` から phrase_card ID を全部抜き出す
 export function extractPhraseCardIds(markdown: string): string[] {
-  const re = /<phrase-card\s+id=["']([^"']+)["']\s*\/?>/gi
+  const re = /<phrase-(?:card|illustration)\s+id=["']([^"']+)["']\s*\/?>/gi
   const ids = new Set<string>()
   let m: RegExpExecArray | null
   while ((m = re.exec(markdown)) !== null) {

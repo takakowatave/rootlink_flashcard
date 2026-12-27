@@ -8,6 +8,7 @@ import Link from 'next/link'
 import toast from 'react-hot-toast'
 import EntryCard from '@/components/EntryCard'
 import DeckScrollStrip from '@/components/DeckScrollStrip'
+import AppDownloadCta from '@/components/AppDownloadCta'
 import ReportContentLink from '@/components/ReportContentLink'
 import UpgradeModal from '@/components/UpgradeModal'
 import NativePaywall from '@/components/NativePaywall'
@@ -669,6 +670,7 @@ export default function WordPageClient({
   containingDecks,
   initialEtymologyRelatedWords,
   etymologyLinkableWords,
+  phrasesUsingWord,
   deckId,
 }: {
   word: string
@@ -694,12 +696,13 @@ export default function WordPageClient({
     shortName: string
     wordCount: number
     imageSrc?: string
-    isPremium: boolean
   }>
   /** 語源ツリーの仲間の単語 (SSR で取得。part_text 小文字 → 単語) */
   initialEtymologyRelatedWords?: Record<string, string[]>
   /** そのうち dictionary_cache を持つ語。これだけ <a href> にする */
   etymologyLinkableWords?: string[]
+  /** この単語を含む公開中の熟語（SSRで取得、よく使う順に最大12件） */
+  phrasesUsingWord?: Array<{ phrase: string; href: string }>
 }) {
   // pin は /word/[word]/page.tsx を ISR 化したため searchParams を server で読まない。
   // URL (?pin=senseId) はマウント後に拾う。`useSearchParams()` は静的ページで
@@ -1288,6 +1291,31 @@ const grammarTags = useMemo<GrammarTagsBySense>(() => {
       <ReportContentLink kind="word" content={word} />
     )}
 
+    {/* 「〇〇を使った表現」: 熟語ページへの内部リンク。チップは熟語ページの「似た意味の表現」と同じ見た目。
+        アプリの案内カードより上に置く。日本語表示のときだけ出す（収録デッキ欄と同じ扱い）。 */}
+    {displayLocale === 'ja' && phrasesUsingWord && phrasesUsingWord.length > 0 && (
+      <section className="w-full mx-auto max-w-[600px] px-4 mt-4">
+        <h2 className="text-xl font-bold text-gray-950 mb-3">{word} を使った表現</h2>
+        <div className="flex flex-wrap gap-2">
+          {phrasesUsingWord.map((l) => (
+            <Link
+              key={l.href}
+              href={l.href}
+              className="rounded-lg border border-line px-2.5 py-1 text-sm text-primary hover:bg-primary-subtle"
+            >
+              {l.phrase}
+            </Link>
+          ))}
+        </div>
+      </section>
+    )}
+
+    {!noCard && dictionary && (
+      <section className="w-full mx-auto max-w-[600px] px-4 mt-4">
+        <AppDownloadCta placement="word" />
+      </section>
+    )}
+
     {/* 収録デッキカルーセル (単語カード直下)。該当なしなら何も出さない
         (フッターリンク集化を回避)。DeckScrollStrip は Dashboard / /decks /
         LP と共通のコンポーネント。Notion issue 3d2d…-7fcfc
@@ -1302,7 +1330,6 @@ const grammarTags = useMemo<GrammarTagsBySense>(() => {
             title: d.shortName,
             imageSrc: d.imageSrc,
             wordCount: d.wordCount,
-            // 章単位の課金へ移行済みなので王冠バッジは出さない (/decks 一覧と揃える)
             href: `/decks/${d.slug}`,
           }))}
         />

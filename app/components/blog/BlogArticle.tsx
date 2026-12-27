@@ -2,6 +2,7 @@ import type { ReactNode } from 'react'
 import Link from 'next/link'
 import BlogContent from '@/blog/BlogContent'
 import Button from '@/components/Button'
+import AppDownloadCta from '@/components/AppDownloadCta'
 import AuthorBox from '@/components/AuthorBox'
 import BlogProse from '@/components/blog/BlogProse'
 import { BlogDate, BlogMetaText, BlogTagList } from '@/components/blog/BlogMeta'
@@ -25,11 +26,12 @@ type Props = {
   highlightTerms?: string[]
   // 自動生成のカバー画像。hero_image_url がなければこれを使う
   coverSrc?: string
+  // イラストの表紙。あれば写真より優先する
+  illustrationCoverSrc?: string
   // 日付の横に出す注記（プレビューの「下書き・未公開」など）
   dateNote?: ReactNode
-  // 記事末尾 CTA でリンクさせるデッキ slug。指定があると
-  // 「この記事の表現が入ったデッキで勉強しよう」+「デッキを見る」→ /decks/[slug] に切り替わる。
-  // null / undefined なら従来の登録誘導 CTA を出す。枠 / 色 は共通。
+  // 記事末尾でリンクさせるデッキ slug。指定があると
+  // 「この記事の表現が入ったデッキで勉強しよう」+「デッキを見る」をアプリの案内の上に出す。
   ctaDeckSlug?: string | null
 }
 
@@ -45,13 +47,14 @@ export default function BlogArticle({
   next = null,
   highlightTerms = [],
   coverSrc,
+  illustrationCoverSrc,
   dateNote,
   ctaDeckSlug,
 }: Props) {
   // 記事ヘッダー画像は thumb_image_url (Unsplash 等の写真) を優先。
   // 自動生成の OGP (coverSrc = /blog/[slug]/cover.png) は文字情報が多くて
   // 本文中に出すと「もじもじしい」ため、SNS シェア用に限定。
-  const heroSrc = post.hero_image_url ?? post.thumb_image_url ?? coverSrc ?? null
+  const heroSrc = illustrationCoverSrc ?? post.hero_image_url ?? post.thumb_image_url ?? coverSrc ?? null
   // タグは最大 3 つに制限 (SP で画面が狭いときの行溢れ対策)。
   const limitedTags = post.tags?.slice(0, 3) ?? null
   return (
@@ -99,30 +102,18 @@ export default function BlogArticle({
         </div>
       </div>
 
-      {/* 末尾 CTA
-          ctaDeckSlug 指定があればデッキ誘導に切り替える。枠・色・ボタンサイズは共通で、
-          文言と遷移先のみ変更 (kiko 指示: 見た目は変えない、表示するかしないかのロジックだけ)。 */}
-      <div className="mt-10 rounded-2xl border border-line bg-primary-subtle px-5 py-6 text-center">
-        {ctaDeckSlug ? (
-          <>
-            <p className="mb-3 text-base text-gray-800">この記事の表現が入ったデッキで勉強しよう</p>
-            <Link href={`/decks/${ctaDeckSlug}`}>
-              <Button variant="primary" size="md" radius="lg">
-                デッキを見る
-              </Button>
-            </Link>
-          </>
-        ) : (
-          <>
-            <p className="mb-3 text-base text-gray-800">気に入った表現は、RootLink に保存して復習しよう。</p>
-            <Link href="/signup">
-              <Button variant="primary" size="md" radius="lg">
-                無料で始める
-              </Button>
-            </Link>
-          </>
-        )}
-      </div>
+      {/* 末尾 CTA: デッキ指定があればデッキ誘導、続けてアプリの案内（全記事共通） */}
+      {ctaDeckSlug && (
+        <div className="mt-10 rounded-2xl border border-line bg-primary-subtle px-5 py-6 text-center">
+          <p className="mb-3 text-base text-gray-800">この記事の表現が入ったデッキで勉強しよう</p>
+          <Link href={`/decks/${ctaDeckSlug}`}>
+            <Button variant="primary" size="md" radius="lg">
+              デッキを見る
+            </Button>
+          </Link>
+        </div>
+      )}
+      <AppDownloadCta placement="blog" className="mt-10" />
 
       {/* 前後ナビ */}
       {(prev || next) && (

@@ -3,10 +3,17 @@
 import { useState } from 'react'
 import DeckClient from '@/decks/[id]/DeckClient'
 import { chapterCount } from '@/lib/chapters'
+import { buildSpeakingSections } from '@/lib/speaking'
 import { useDisplayLocale } from '@/lib/useDisplayLocale'
 import { messages } from '@/lib/i18n/messages'
 import { fetchOwnedDeck, type OwnedDeckData } from '@/lib/supabaseApi'
 import { useAuthReload } from '@/lib/useAuthReload'
+
+function countChapters({ deck, entries }: OwnedDeckData): number {
+  return entries.some(e => e.speaking)
+    ? buildSpeakingSections(entries, 'ja').length
+    : chapterCount(entries.length, deck.label)
+}
 
 // 本人だけに見えるデッキ。iOS / Android アプリはサーバー側から常に未ログインに見えるので、
 // /decks/[id] のような SSR ではなく、端末のログイン状態で読む。
@@ -28,7 +35,7 @@ export default function OwnedDeck({ slug, chapter }: { slug: string; chapter?: n
     }
   })
 
-  if (typeof data === 'string' || (chapter != null && chapter > chapterCount(data.entries.length))) {
+  if (typeof data === 'string' || (chapter != null && chapter > countChapters(data))) {
     return (
       <p className="py-20 text-center text-gray-400">
         {data === 'loading' ? t.quizSession.loading : data === 'failed' ? t.common.actionFailed : t.deckDetail.notFound}
