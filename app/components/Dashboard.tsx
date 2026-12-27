@@ -417,25 +417,24 @@ type DeckItem = {
 
 function DeckSection({
   title,
-  isNew,
   items,
   moreHref,
 }: {
   title: string
-  /** 見出しの横に NEW を出す */
-  isNew?: boolean
   items: DeckItem[]
   moreHref?: string
 }) {
   const locale = useDisplayLocale()
   const d = messages[locale].dashboard
   if (items.length === 0) return null
+  // 全部新しいなら見出しに 1 つだけ。一部だけ新しいときはそのカードに出す
+  const allNew = items.every(i => i.isNew)
   return (
     <section className="flex flex-col gap-3">
       <div className="flex items-center justify-between">
         <h2 className="flex items-center gap-2 text-xl font-bold text-gray-950">
           {title}
-          {isNew && <NewBadge />}
+          {allNew && <NewBadge />}
         </h2>
         {moreHref && (
           <Link
@@ -455,7 +454,7 @@ function DeckSection({
             title={item.title}
             imageSrc={item.imageSrc}
             wordCount={item.wordCount}
-            isNew={item.isNew}
+            isNew={!allNew && item.isNew}
             href={item.href}
             className="shrink-0 w-[146px] sm:w-[180px]"
           />
@@ -791,7 +790,7 @@ export default function Dashboard() {
             {latestPost && <BlogLatestBanner post={latestPost} />}
 
             {displayLocale === 'ja' && (
-              <DeckSection title={d.conversationTitle} isNew={conversationItems.every(i => i.isNew)} items={conversationItems} moreHref="/decks" />
+              <DeckSection title={d.conversationTitle} items={conversationItems} moreHref="/decks" />
             )}
 
             {displayLocale === 'ja' && (

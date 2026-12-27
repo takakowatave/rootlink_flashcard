@@ -51,11 +51,13 @@ export default async function DecksPage() {
           {DECKS_PAGE_LABEL_ORDER.map(label => {
             const group = sortDecksByDifficulty(decks.filter(d => d.label === label))
             if (group.length === 0) return null
+            // 全部新しいなら見出しに 1 つだけ。一部だけ新しいときはそのカードに出す
+            const allNew = group.every(d => isNewDeck(d.created_at))
             return (
               <DeckScrollStrip
                 key={label}
                 label={label}
-                labelIsNew={group.every(d => isNewDeck(d.created_at))}
+                labelIsNew={allNew}
                 items={group.map(deck => {
                   const shortName = toShortName(deck.name, deck.label)
                   return {
@@ -63,7 +65,7 @@ export default async function DecksPage() {
                     ...deckCardTitle(deck.name, deck.label),
                     imageSrc: getDeckImage(deck.label, shortName),
                     wordCount: deck.word_count,
-                    isNew: isNewDeck(deck.created_at),
+                    isNew: !allNew && isNewDeck(deck.created_at),
                     href: `/decks/${deck.slug ?? deck.id}`,
                   }
                 })}
