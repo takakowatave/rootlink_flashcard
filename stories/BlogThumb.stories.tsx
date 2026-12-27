@@ -46,3 +46,8 @@ export const WithThumbImage: Story = {
     thumbImageUrl: 'https://images.unsplash.com/photo-1660233868899-f800885dca59?w=800&q=70&auto=format&fit=crop',
   },
 }
+
+// イラストの表紙がある記事。写真より優先し、中央の1枚に寄せて見せる。
+export const WithIllustrationCover: Story = {
+  args: { slug: 'cuppa-english-dudley-birthday-phrases' },
+}
