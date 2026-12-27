@@ -148,6 +148,10 @@ RETURNING id, slug;
 
 markdown 本文は参考用に `/tmp/hp-{slug}-post.md` にも書き出す（プレビュールートで確認が本命だが、markdown ソース確認したい場合用）。
 
+### 8.5 表紙と本文のイラストを付ける
+
+イギリス英語の記事はすべて、表紙と本文に表現イラストを付けて出す（2026-12-27 kiko 指定）。手順は `docs/blog-illustrations.md`。
+
 ### 9. プレビュー案内
 
 INSERT 後、kiko には `/blog/preview/{slug}` の URL を提示する。プレビューページに公開用 SQL が埋め込まれるので、kiko が確認 OK なら「公開して」と発話 → その後 Claude Code が `UPDATE posts SET published_at = NOW() WHERE slug = '...'` を execute_sql で実行する。
