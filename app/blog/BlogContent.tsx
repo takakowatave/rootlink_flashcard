@@ -37,7 +37,8 @@ type Token =
 function tokenize(source: string): Token[] {
   const tokens: Token[] = []
   type Match =
-    | { start: number; end: number; kind: 'phrase' | 'illustration'; id: string }
+    | { start: number; end: number; kind: 'phrase'; id: string }
+    | { start: number; end: number; kind: 'illustration'; id: string }
     | { start: number; end: number; kind: 'word'; word: string; senseIndex?: number }
     | { start: number; end: number; kind: 'wordlist'; words: string[] }
   const matches: Match[] = []
