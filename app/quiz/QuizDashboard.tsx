@@ -140,7 +140,7 @@ export default function QuizDashboard({ onStart, onBack, initialMode = 'all' }: 
         .select('phrase_cards(phrase)')
         .eq('user_id', userId)
         .limit(5000),
-      fetchQuizHistory(userId),
+      fetchQuizHistory(userId).catch((e) => { console.error('fetchQuizHistory failed', e); return [] }),
       fetchRecentQuizWords(userId, plan, 20),
     ])
     setRecentCount(recent.length)

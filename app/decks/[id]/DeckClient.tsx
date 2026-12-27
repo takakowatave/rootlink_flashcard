@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { supabase } from '@/lib/supabaseClient'
-import { fetchDeckWords, fetchWordDictionaries, getUserPlan, saveQuizResult, toggleSaveStatus, type DeckWordEntry } from '@/lib/supabaseApi'
+import { fetchDeckWords, fetchOwnedDeck, fetchWordDictionaries, getUserPlan, saveQuizResult, toggleSaveStatus, type DeckWordEntry } from '@/lib/supabaseApi'
 import { fetchQuizSettings, saveQuizSettings, QUIZ_SETTINGS_DEFAULTS } from '@/lib/quizSettings'
 import Button from '@/components/Button'
 import PageHeader from '@/components/PageHeader'
@@ -18,7 +18,7 @@ import { messages } from '@/lib/i18n/messages'
 import QuizSession, { buildQuizCards } from '@/components/QuizSession'
 import type { QuizEntry } from '@/components/QuizSession'
 import { type QuizScope } from '@/components/QuizScopeSelector'
-import { classifyQuizStatus, classifyForDonut, prioritizeUntouched, type WordStatus } from '@/lib/quizScope'
+import { classifyQuizStatus, classifyForDonut, filterKeysByScope, prioritizeUntouched, type WordStatus } from '@/lib/quizScope'
 import { fetchQuizHistory } from '@/lib/quizHistory'
 import QuizProgressPanel from '@/components/QuizProgressPanel'
 import ChapterListItem from '@/components/ChapterListItem'
@@ -125,8 +125,8 @@ export default function DeckClient({
   const isSpeaking = initialEntries.some(e => e.speaking)
   // 瞬間英作文は 50 語ごとの章ではなく、会話した月ごとに分ける
   const sections = useMemo(
-    () => (isSpeaking ? buildSpeakingSections(initialEntries, displayLocale) : null),
-    [isSpeaking, initialEntries, displayLocale],
+    () => (isSpeaking ? buildSpeakingSections(entries, displayLocale) : null),
+    [isSpeaking, entries, displayLocale],
   )
   const sectionNoByWord = useMemo(
     () => new Map((sections ?? []).flatMap((s, i) => s.words.map(word => [word, i + 1] as const))),
@@ -139,13 +139,11 @@ export default function DeckClient({
   const chapterLabel = (n: number) => sections?.[n - 1]?.label ?? `Chapter ${String(n).padStart(2, '0')}`
 
   const loadStatus = useCallback(async (data: DeckWordEntry[], userId: string) => {
-    const { status, wrongCount, lastSeen: seen } = classifyQuizStatus(
-      await fetchQuizHistory(userId),
-      data.map(e => e.word),
-    )
-    setLastSeen(seen)
-    setWordStatus(status)
-    setWrongCounts(wrongCount)
+    const progress = classifyQuizStatus(await fetchQuizHistory(userId), data.map(e => e.word))
+    setLastSeen(progress.lastSeen)
+    setWordStatus(progress.status)
+    setWrongCounts(progress.wrongCount)
+    return progress
   }, [])
 
   const loadSavedWords = useCallback(async (userId: string, deckWords: string[]) => {
@@ -208,7 +206,9 @@ export default function DeckClient({
       // 「前回の続き」CTA はデッキ画面でしか使わないので、章画面では lastPlayedChapter
       // のフェッチをスキップして 1 リクエスト削る。
       const results = await Promise.all([
-        data.length > 0 ? loadStatus(data, uid) : Promise.resolve(),
+        data.length > 0
+          ? loadStatus(data, uid).catch(e => console.error('学習の記録を読めませんでした:', e))
+          : Promise.resolve(),
         loadSavedWords(uid, isSpeaking ? [] : data.map(e => e.word)),
         chapter == null ? loadLastPlayedChapter(uid, data) : Promise.resolve(),
         getUserPlan(),
@@ -334,14 +334,49 @@ export default function DeckClient({
     }
   }, [userId])
 
-  const startQuizWith = useCallback(async (sourceEntries: DeckWordEntry[]) => {
+  // 画面を開いたままでも古い文や解いた文を出さないよう、始めるたびに文と記録を読み直す。
+  // 読めなければ手元のもので選ぶ (答えた分は handleQuizAnswer が反映済み)。
+  const loadLatest = useCallback(async () => {
+    let latestEntries = entries
+    let progress = { status: wordStatus, wrongCount: wrongCounts, lastSeen }
+    if (!userId) return { latestEntries, progress }
+    try {
+      if (isSpeaking && deck.slug) {
+        latestEntries = (await fetchOwnedDeck(deck.slug, userId))?.entries ?? entries
+        setEntries(latestEntries)
+      }
+      const saved = await loadStatus(latestEntries, userId)
+      // 答えた直後で、まだ保存が届いていない分を足す
+      const unsaved = Array.from(lastSeen).filter(([word]) => !saved.lastSeen.has(word))
+      progress = {
+        ...saved,
+        status: new Map([...saved.status, ...unsaved.map(([word]) => [word, wordStatus.get(word) ?? 'review'] as const)]),
+        lastSeen: new Map([...saved.lastSeen, ...unsaved]),
+      }
+      setWordStatus(progress.status)
+      setLastSeen(progress.lastSeen)
+    } catch (e) {
+      console.error('最新の問題を読めませんでした:', e)
+    }
+    return { latestEntries, progress }
+  }, [entries, wordStatus, wrongCounts, lastSeen, userId, isSpeaking, deck.slug, loadStatus])
+
+  const isStarting = useRef(false)
+  const startQuizWith = useCallback(async (pool: DeckWordEntry[]) => {
     if (!isAuthed) {
       const ok = await ensureNativeGuestSession()
       if (!ok) { setShowSignupModal(true); return }
       return
     }
     if (isLocked) { await openPaywall(); return }
-    if (sourceEntries.length === 0) return
+    if (pool.length === 0 || isStarting.current) return
+    isStarting.current = true
+    const { latestEntries, progress } = await loadLatest().finally(() => { isStarting.current = false })
+    const inScope = new Set(
+      filterKeysByScope(pool.map(e => e.word), progress.status, progress.wrongCount, quizScope),
+    )
+    const sourceEntries = latestEntries.filter(e => inScope.has(e.word))
+    if (sourceEntries.length === 0) { toast(dt.noneInScope); return }
     const take = Math.min(quizCount, sourceEntries.length)
 
     // デッキ画面 (chapter==null) は SSR で dictionary_cache を読まない軽量版を使っているので、
@@ -349,7 +384,7 @@ export default function DeckClient({
     // ぶん (take*2 程度) だけ辞書を fetch して buildQuizCards に渡さないと 0 件になって
     // QuizSession が空配列で落ちる (Notion issue 3e4d9703-…-338a0f)。章画面は SSR で
     // その章の 50 語ぶんの dict が入っているので追加 fetch は要らない。
-    const ordered = prioritizeUntouched(sourceEntries, lastSeen, e => e.speaking?.phrase.toLowerCase() ?? e.word)
+    const ordered = prioritizeUntouched(sourceEntries, progress.lastSeen, e => e.speaking?.phrase.toLowerCase() ?? e.word)
       .slice(0, take * 2)
     // フレーズエントリは phrase_cards から中身が入るので dictionary_cache を追加取得しない
     // (words 経由の解決も走らないので Oxford 経路には触れない)。
@@ -370,26 +405,20 @@ export default function DeckClient({
       enriched.find(e => e.word === c.word) ?? { word: c.word, dictionary: null }
     )
     setQuizEntries(sessionEntries)
-  }, [isAuthed, isLocked, openPaywall, quizCount, lastSeen, dt])
-  const startQuiz = () => startQuizWith(scopeSource[quizScope])
+  }, [isAuthed, isLocked, openPaywall, quizCount, quizScope, loadLatest, dt])
+  const startQuiz = () => startQuizWith(availableEntries)
 
   // 瞬間英作文のデッキ画面の一番上に出す、新しい文だけのまとまり
   const recentSentences = useMemo(
     () => (isSpeaking ? [...entries].sort((a, b) => a.position - b.position).slice(0, RECENT_SPEAKING_COUNT) : []),
     [isSpeaking, entries],
   )
-  const startRecentSentences = () => {
-    const inScope = new Set(scopeSource[quizScope].map(e => e.word))
-    const targets = recentSentences.filter(e => inScope.has(e.word))
-    if (isAuthed && targets.length === 0) { toast(dt.noneInScope); return }
-    return startQuizWith(targets)
-  }
 
   const handleQuizAnswer = useCallback(async (word: string, correct: boolean) => {
-    await saveQuizResult(word, correct, deck.id)
     setWordStatus(prev => new Map(prev).set(word, correct ? 'mastered' : 'review'))
     setLastSeen(prev => new Map(prev).set(word, new Date().toISOString()))
     if (!correct) setWrongCounts(prev => new Map(prev).set(word, (prev.get(word) ?? 0) + 1))
+    await saveQuizResult(word, correct, deck.id)
   }, [deck.id, deck.label])
 
   // デッキ画面での「前回の続き」CTA: 前回チャプター or チャプター 1
@@ -573,7 +602,7 @@ export default function DeckClient({
                     label={dt.recentSentences(recentSentences.length)}
                     mastered={recentSentences.filter(e => wordStatus.get(e.word) === 'mastered').length}
                     total={recentSentences.length}
-                    onClick={startRecentSentences}
+                    onClick={() => startQuizWith(recentSentences)}
                   />
                 </CardShell>
               )}
