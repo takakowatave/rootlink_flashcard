@@ -436,7 +436,7 @@ export default function CuppaAppLandingPage() {
             <p className="text-[34px] font-bold leading-none text-white md:text-[44px]">iPhone版が出ました</p>
             <p className="text-[20px] font-bold leading-tight text-white md:text-[26px]">
               <span className="inline-block">{PRICE}の買い切り</span>
-              <span className="inline-block text-[16px] font-medium text-white/85 md:ml-3 md:text-[18px]">Android版は近日公開</span>
+              <span className="mt-1 block text-[16px] font-medium text-white/85 md:ml-3 md:mt-0 md:inline-block md:text-[18px]">Android版は近日公開</span>
             </p>
             <StoreBadges className="hidden flex-wrap items-center gap-4 pb-[80px] md:flex" />
           </div>
