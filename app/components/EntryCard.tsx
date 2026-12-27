@@ -14,7 +14,11 @@ import { useTtsAudio, playAudioAtRate, fetchTtsAudioUrl } from '@/lib/useTtsAudi
 import { useWordDetail } from '@/lib/wordDetailStack'
 import { resolveWord } from '@/lib/resolveClient'
 import { emitQuotaExceeded } from '@/lib/quotaExceeded'
+import { useEnglishVariant } from '@/lib/EnglishVariantProvider'
+import { useHeadwordVariant } from '@/lib/useHeadwordVariant'
 import Badge from '@/components/Badge'
+import VariantTag from '@/components/VariantTag'
+import VariantToggle from '@/components/VariantToggle'
 
 type Pronunciation = {
   phoneticSpelling?: string
@@ -111,6 +115,9 @@ export default function EntryCard({
     initialUrl: pronunciation.audioFile ?? null,
   })
 
+  const { variant, setVariant } = useEnglishVariant()
+  const shown = useHeadwordVariant(headword, pronunciation?.phoneticSpelling, usSpelling)
+
   const wordDetail = useWordDetail()
   const [navigatingDerivative, setNavigatingDerivative] = useState<string | null>(null)
 
@@ -189,10 +196,10 @@ export default function EntryCard({
 
         {/* ── HEADER ── */}
         <CardHeader
-          title={headword}
+          title={shown.spelling}
           audioLoading={headwordAudio.loading}
           onPlayAudio={playAudio}
-          audioUnavailable={headwordAudio.unavailable}
+          audioUnavailable={!shown.canPlayUkAudio || headwordAudio.unavailable}
           isSaved={isBookmarked}
           onSave={onSave}
           onShare={onShare}
@@ -209,18 +216,20 @@ export default function EntryCard({
           tutorialAttr
         />
 
-        {/* IPA ＋ 米綴り */}
-        {(pronunciation?.phoneticSpelling || usSpelling) && (
+        {/* IPA ＋ もう一方の綴り ＋ 英米切り替え */}
+        {(pronunciation?.phoneticSpelling || shown.ipa || shown.other) && (
           <div className="flex items-center gap-3 flex-wrap">
-            {pronunciation?.phoneticSpelling && (
-              <span className="text-base font-medium text-muted">
-                /{pronunciation.phoneticSpelling}/
+            {shown.ipa && (
+              <span className="inline-flex items-center gap-1.5 text-base font-medium text-muted">
+                {shown.isUkFallback && <VariantTag variant="uk" />}
+                /{shown.ipa}/
               </span>
             )}
-            {usSpelling && (
+            {!compact && <VariantToggle value={variant} onChange={setVariant} />}
+            {shown.other && (
               <span className="inline-flex items-center gap-1.5 text-base font-medium text-muted">
-                <span className="rounded-md border border-current px-1.5 py-px text-xs leading-tight">US</span>
-                {usSpelling}
+                <VariantTag variant={shown.other.variant} />
+                {shown.other.spelling}
               </span>
             )}
           </div>

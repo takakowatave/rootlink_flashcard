@@ -18,6 +18,8 @@ import DeleteAccountModal from "@/components/DeleteAccountModal";
 import toast from "react-hot-toast";
 import type { Profile } from "@/types/Profile";
 import LanguageToggle from "@/components/LanguageToggle";
+import VariantToggle from "@/components/VariantToggle";
+import { useEnglishVariant } from "@/lib/EnglishVariantProvider";
 import UpgradeModal from "@/components/UpgradeModal";
 import NativePaywall from "@/components/NativePaywall";
 import { getPlantImageSrc } from "@/lib/plantGrowth";
@@ -169,6 +171,7 @@ export default function EditProfileModal({
   const [showUpgradeModal, setShowUpgradeModal] = useState(false);
   const [paywallVariant, setPaywallVariant] = useState<Exclude<PaywallVariant, "none"> | null>(null);
   const [displayLocale, setDisplayLocale] = useState<DisplayLocale>("ja");
+  const { variant, setVariant } = useEnglishVariant();
   const L = displayLocale === 'en'
     ? {
         settings: 'Settings',
@@ -191,6 +194,9 @@ export default function EditProfileModal({
         nextRenewal: (d: string) => `Next renewal: ${d}`,
         dictLanguage: 'Dictionary display language',
         dictLanguageHelp: 'Switch between English-only and Japanese gloss modes.',
+        englishVariant: 'Spelling and pronunciation',
+        englishVariantHelp: 'Changes headword spelling, phonetic symbols and audio.',
+        englishVariantLabels: { uk: 'British', us: 'American' },
         notifications: 'Notifications',
         notifOffTitle: 'Notifications are off',
         notifOffBody: 'Enable notifications in your device settings to receive reminders.',
@@ -232,6 +238,9 @@ export default function EditProfileModal({
         nextRenewal: (d: string) => `次回更新日: ${d}`,
         dictLanguage: '辞書の表示言語',
         dictLanguageHelp: '英英モードと和英モードの切り替えができます。',
+        englishVariant: '英語のスペルと発音',
+        englishVariantHelp: '見出しのスペル、発音記号、音声が変わります。',
+        englishVariantLabels: { uk: 'イギリス', us: 'アメリカ' },
         notifications: '通知',
         notifOffTitle: '通知がオフになっています',
         notifOffBody: 'リマインダーを受け取るには、端末の設定で通知を許可してください。',
@@ -834,6 +843,15 @@ export default function EditProfileModal({
                   <LanguageToggle value={displayLocale} onChange={handleLocaleChange} />
                 </SettingsRow>
               )}
+
+              <SettingsRow label={L.englishVariant} helperText={L.englishVariantHelp}>
+                <VariantToggle
+                  value={variant}
+                  onChange={setVariant}
+                  labels={L.englishVariantLabels}
+                  ariaLabel={L.englishVariant}
+                />
+              </SettingsRow>
             </SettingsSection>
 
             {!isAnonymous && isNativeOrPreview(isNativePlatform()) && (

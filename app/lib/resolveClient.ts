@@ -5,10 +5,12 @@
  * - クライアントから /resolve を叩く共通関数
  * - Supabase セッションがあれば Authorization: Bearer を付ける
  *   （サーバー側が cache miss 時に user_id で日次カウントするため）
+ * - アメリカ綴り（tumor）は辞書の見出し（tumour）に直して送る
  * - エラーも含めて呼び出し側が status コードを扱えるよう、throw せず { ok, status, data } を返す
  */
 
 import { supabase } from './supabaseClient'
+import { toDictionarySpelling } from './usSpelling'
 
 const API_BASE =
   process.env.NEXT_PUBLIC_CLOUDRUN_API_URL ??
@@ -38,7 +40,7 @@ export async function resolveWord(
 
   const res = await fetch(`${API_BASE}/resolve`, {
     method: 'POST',
-    body: JSON.stringify({ query }),
+    body: JSON.stringify({ query: toDictionarySpelling(query) }),
     ...init,
     headers,
   })
