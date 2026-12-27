@@ -4,17 +4,22 @@ export type QuizScope = 'all' | 'unseen' | 'review' | 'hard' | 'recent'
 export type QuizResultRow = {
   word: string
   correct: boolean
+  answered_at: string
 }
 
 /**
  * quiz_results 行 (answered_at desc で取得済みであること) を集計して
- * word ごとの status / wrongCount を返す。
+ * word ごとの status / wrongCount / lastSeen (最後に答えた日時) を返す。
  */
 export function classifyQuizStatus(rows: QuizResultRow[], keys: string[]) {
   const latestByWord = new Map<string, boolean>()
+  const lastSeen = new Map<string, string>()
   const wrongByWord = new Map<string, number>()
   for (const row of rows) {
-    if (!latestByWord.has(row.word)) latestByWord.set(row.word, row.correct)
+    if (!latestByWord.has(row.word)) {
+      latestByWord.set(row.word, row.correct)
+      lastSeen.set(row.word, row.answered_at)
+    }
     if (!row.correct) wrongByWord.set(row.word, (wrongByWord.get(row.word) ?? 0) + 1)
   }
   const status = new Map<string, WordStatus>()
@@ -22,7 +27,7 @@ export function classifyQuizStatus(rows: QuizResultRow[], keys: string[]) {
     const latest = latestByWord.get(k)
     status.set(k, latest === undefined ? 'unseen' : latest ? 'mastered' : 'review')
   }
-  return { status, wrongCount: wrongByWord }
+  return { status, wrongCount: wrongByWord, lastSeen }
 }
 
 /**
@@ -63,4 +68,26 @@ export function filterKeysByScope(
     )
   }
   return keys.filter((k) => status.get(k) === 'unseen')
+}
+
+/**
+ * 出題する順に並べる。どの出題範囲でも、一度も答えていないものを先に (その中はランダム)、
+ * 足りないぶんは最後に答えてから時間がたったものから出す。
+ * groupOf を渡すと、同じグループ (同じ表現の別の文など) を答えていれば触れたものとして扱う。
+ */
+export function prioritizeUntouched<T extends { word: string }>(
+  entries: T[],
+  lastSeen: Map<string, string>,
+  groupOf: (entry: T) => string = (e) => e.word,
+): T[] {
+  const seenByGroup = new Map<string, string>()
+  for (const e of entries) {
+    const at = lastSeen.get(e.word)
+    const group = groupOf(e)
+    if (at && at > (seenByGroup.get(group) ?? '')) seenByGroup.set(group, at)
+  }
+  return entries
+    .map((entry) => ({ entry, seenAt: seenByGroup.get(groupOf(entry)) ?? '', random: Math.random() }))
+    .sort((a, b) => (a.seenAt === b.seenAt ? a.random - b.random : a.seenAt < b.seenAt ? -1 : 1))
+    .map(({ entry }) => entry)
 }
