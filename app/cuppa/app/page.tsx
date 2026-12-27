@@ -149,8 +149,9 @@ const FEATURES: { visual: ReactNode; title: string[]; body: ReactNode }[] = [
     title: ['イギリス英語と', 'アメリカ英語を', '比べられる'],
     body: (
       <>
-        「こんなところで会うとは」はイギリスなら<span className="whitespace-nowrap"> Fancy seeing you here</span>、アメリカなら
-        <span className="whitespace-nowrap"> Funny running into you here</span>。イギリス英語の表現のほとんどにアメリカでの言い方を並べて、違いを日本語で解説しています。
+        「こんなところで会うとは」は<span className="whitespace-nowrap">イギリスなら</span>{' '}
+        <span className="whitespace-nowrap">Fancy seeing you here</span>、<span className="whitespace-nowrap">アメリカなら</span>{' '}
+        <span className="whitespace-nowrap">Funny running into you here</span>。イギリス英語の表現のほとんどにアメリカでの言い方を並べて、違いを日本語で解説しています。
       </>
     ),
   },
@@ -318,7 +319,9 @@ export default function CuppaAppLandingPage() {
 
       {/* ── About（LPAbout と同じ: 中央見出し、文章＋スマホ） ── */}
       <section className="flex w-full flex-col items-center gap-8 bg-white pb-[42px] pt-[42px] md:gap-10 md:pb-[60px] md:pt-[60px]">
-        <DecoHeading left="teabag" right="flower">米英の違いまで、日本語でわかる</DecoHeading>
+        <DecoHeading left="teabag" right="flower">
+          <span className="inline-block">米英の違いまで、</span><span className="inline-block">日本語でわかる</span>
+        </DecoHeading>
         <div className="flex w-full max-w-[800px] flex-col items-center gap-8 px-4 md:flex-row-reverse md:items-start md:gap-12 md:px-6 lg:px-0">
           <div className="flex flex-col gap-5 text-center md:gap-6 md:pt-4 md:text-left">
             <p className="text-[16px] leading-[32px] tracking-[0.64px] text-[#333] md:text-[18px]">
@@ -338,7 +341,9 @@ export default function CuppaAppLandingPage() {
 
       {/* ── Features（LPFeatures と同じ: 3つの特徴を左右交互） ── */}
       <section className="flex w-full flex-col items-center gap-[32px] py-[42px] md:gap-[42px] md:py-[80px]" style={FEATURES_BG}>
-        <DecoHeading left="cookie" right="star">見て、聞いて、書いて身につく</DecoHeading>
+        <DecoHeading left="cookie" right="star">
+          <span className="inline-block">見て、聞いて、</span><span className="inline-block">書いて身につく</span>
+        </DecoHeading>
         <div className="flex w-full max-w-[1000px] flex-col gap-[48px] px-4 md:gap-[72px] md:px-6 lg:px-0">
           {FEATURES.map((f, i) => (
             <div
@@ -365,7 +370,9 @@ export default function CuppaAppLandingPage() {
       <section className="bg-white px-6 py-20">
         <div className="mx-auto max-w-[860px]">
           <div className="mb-14 text-center">
-            <DecoHeading left="books" right="heart" className="mb-4">職場の英語も、これ1つで</DecoHeading>
+            <DecoHeading left="books" right="heart" className="mb-4">
+              <span className="inline-block">職場の英語も、</span><span className="inline-block">これ1つで</span>
+            </DecoHeading>
             <p className="text-[15px] leading-relaxed text-gray-500">
               イギリス英語と職場の表現、2つのデッキを収録。あいさつや旅行など、シーンごとにも学べます。
             </p>
@@ -427,7 +434,10 @@ export default function CuppaAppLandingPage() {
         <div className="flex w-full max-w-[800px] flex-col items-center gap-8 px-5 md:flex-row md:items-end md:gap-12 md:px-6 lg:px-0">
           <div className="order-1 flex flex-col gap-3 text-center md:order-2 md:text-left">
             <p className="text-[34px] font-bold leading-none text-white md:text-[44px]">iPhone版が出ました</p>
-            <p className="text-[20px] font-bold leading-tight text-white md:text-[26px]">{PRICE}の買い切り・Android版は近日公開</p>
+            <p className="text-[20px] font-bold leading-tight text-white md:text-[26px]">
+              <span className="inline-block">{PRICE}の買い切り</span>
+              <span className="inline-block text-[16px] font-medium text-white/85 md:ml-3 md:text-[18px]">Android版は近日公開</span>
+            </p>
             <StoreBadges className="hidden flex-wrap items-center gap-4 pb-[80px] md:flex" />
           </div>
           <div className="order-2 h-[300px] w-[240px] overflow-hidden md:order-1 md:h-[360px] md:w-[270px]">
