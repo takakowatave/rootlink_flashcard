@@ -141,7 +141,7 @@ export default function WordListPage() {
     const allKeys = [...words.map((w) => w.word), ...phrases.map((p) => p.phrase)]
     const [initialDicts] = await Promise.all([
       fetchWordDictionaries(initialWords),
-      allKeys.length > 0 ? loadStatus(allKeys, data.user.id) : Promise.resolve(),
+      allKeys.length > 0 ? loadStatus(allKeys, data.user.id).catch((e) => console.error('fetchQuizHistory failed', e)) : Promise.resolve(),
     ])
     setDictByWord((prev) => {
       const m = new Map(prev)
