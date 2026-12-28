@@ -1,0 +1,1521 @@
+[
+ {
+  "phrase": "dielectric constant",
+  "extra_examples": [
+   {
+    "en": "Water has a very high dielectric constant.",
+    "ja": "水は非常に高い誘電率を持つ。",
+    "ja_highlight": [
+     "誘電率"
+    ]
+   },
+   {
+    "en": "The dielectric constant of the material was measured in the lab.",
+    "ja": "その素材の誘電率が実験室で測定された。",
+    "ja_highlight": [
+     "誘電率"
+    ]
+   }
+  ],
+  "usage_note_ja": "専門用語で日常では使わない。最近は relative permittivity（比誘電率）という言い方も使われる。",
+  "similar_ja": [
+   {
+    "phrase": "relative permittivity",
+    "note_ja": "「比誘電率」ほぼ同じ意味"
+   }
+  ],
+  "origin_ja": "dielectric は「電気を通さずに間を隔てる（dia-）もの」という意味。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "Doppler effect",
+  "extra_examples": [
+   {
+    "en": "The Doppler effect explains why a siren sounds higher as it approaches.",
+    "ja": "近づく救急車のサイレンが高く聞こえるのはドップラー効果で説明できる。",
+    "ja_highlight": [
+     "ドップラー効果"
+    ]
+   },
+   {
+    "en": "Weather radar uses the Doppler effect to measure wind speed.",
+    "ja": "気象レーダーはドップラー効果を使って風速を測る。",
+    "ja_highlight": [
+     "ドップラー効果"
+    ]
+   }
+  ],
+  "usage_note_ja": "音の例（救急車のサイレン）で説明されることが多い。Doppler shift とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "Doppler shift",
+    "note_ja": "「ドップラー偏移」"
+   }
+  ],
+  "origin_ja": "19世紀に現象を説明したオーストリアの物理学者クリスティアン・ドップラーの名前から。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "galactic halo",
+  "extra_examples": [
+   {
+    "en": "The galactic halo contains some of the oldest stars.",
+    "ja": "銀河ハローには最も古い星のいくつかがある。",
+    "ja_highlight": [
+     "銀河ハロー"
+    ]
+   },
+   {
+    "en": "Dark matter may make up most of the galactic halo.",
+    "ja": "暗黒物質が銀河ハローの大部分を占めているのかもしれない。",
+    "ja_highlight": [
+     "銀河ハロー"
+    ]
+   }
+  ],
+  "usage_note_ja": "専門用語。halo だけでも文脈で通じる。",
+  "similar_ja": [
+   {
+    "phrase": "globular cluster",
+    "note_ja": "「球状星団」ハローに多く見られる"
+   }
+  ],
+  "origin_ja": "halo は聖人の頭の後ろに描かれる「光輪」。銀河をぐるりと取り巻く様子から。",
+  "related_phrases": [
+   "globular cluster"
+  ]
+ },
+ {
+  "phrase": "gamma ray",
+  "extra_examples": [
+   {
+    "en": "Gamma rays can pass through most materials.",
+    "ja": "ガンマ線はほとんどの物質を通り抜ける。",
+    "ja_highlight": [
+     "ガンマ線"
+    ]
+   },
+   {
+    "en": "Doctors use gamma rays to treat some cancers.",
+    "ja": "医者は一部のがんの治療にガンマ線を使う。",
+    "ja_highlight": [
+     "ガンマ線"
+    ]
+   }
+  ],
+  "usage_note_ja": "普通は複数形 gamma rays で使う。",
+  "similar_ja": [
+   {
+    "phrase": "X-ray",
+    "note_ja": "「エックス線」"
+   },
+   {
+    "phrase": "cosmic ray",
+    "note_ja": "「宇宙線」"
+   }
+  ],
+  "origin_ja": "ギリシャ文字のガンマ（γ）から。アルファ線、ベータ線に続いて3番目に見つかったため。",
+  "related_phrases": [
+   "cosmic ray"
+  ]
+ },
+ {
+  "phrase": "gene bank",
+  "extra_examples": [
+   {
+    "en": "The gene bank stores seeds from thousands of plants.",
+    "ja": "その遺伝子銀行は何千種もの植物の種子を保存している。",
+    "ja_highlight": [
+     "遺伝子銀行"
+    ]
+   },
+   {
+    "en": "Gene banks protect crops from disappearing forever.",
+    "ja": "遺伝子銀行は作物が永遠に消えてしまうのを防ぐ。",
+    "ja_highlight": [
+     "遺伝子銀行"
+    ]
+   }
+  ],
+  "usage_note_ja": "種子の保存庫は seed bank とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "seed bank",
+    "note_ja": "「種子銀行」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "genetic engineering",
+  "extra_examples": [
+   {
+    "en": "Genetic engineering has produced crops that resist disease.",
+    "ja": "遺伝子工学は病気に強い作物を生み出してきた。",
+    "ja_highlight": [
+     "遺伝子工学"
+    ]
+   },
+   {
+    "en": "Some people worry about the risks of genetic engineering.",
+    "ja": "遺伝子工学の危険を心配する人もいる。",
+    "ja_highlight": [
+     "遺伝子工学"
+    ]
+   }
+  ],
+  "usage_note_ja": "ニュースや議論でよく使う。遺伝子を組み換えた作物は GM crops。",
+  "similar_ja": [
+   {
+    "phrase": "genetic manipulation",
+    "note_ja": "「遺伝子操作」やや否定的な響き"
+   },
+   {
+    "phrase": "genetic modification",
+    "note_ja": "「遺伝子組み換え」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "genetic manipulation"
+  ]
+ },
+ {
+  "phrase": "genetic manipulation",
+  "extra_examples": [
+   {
+    "en": "The film is about the dangers of genetic manipulation.",
+    "ja": "その映画は遺伝子操作の危険を描いている。",
+    "ja_highlight": [
+     "遺伝子操作"
+    ]
+   },
+   {
+    "en": "Genetic manipulation of humans is banned in many countries.",
+    "ja": "人間の遺伝子操作は多くの国で禁止されている。",
+    "ja_highlight": [
+     "遺伝子操作"
+    ]
+   }
+  ],
+  "usage_note_ja": "manipulation（操る）には「都合よくいじる」という否定的な響きがあるので、批判的な文脈で好まれる。",
+  "similar_ja": [
+   {
+    "phrase": "genetic engineering",
+    "note_ja": "「遺伝子工学」中立的"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "genetic engineering"
+  ]
+ },
+ {
+  "phrase": "globular cluster",
+  "extra_examples": [
+   {
+    "en": "A globular cluster can contain hundreds of thousands of stars.",
+    "ja": "球状星団には何十万もの星が含まれることがある。",
+    "ja_highlight": [
+     "球状星団"
+    ]
+   },
+   {
+    "en": "Through the telescope, the globular cluster looked like a fuzzy ball.",
+    "ja": "望遠鏡で見ると、球状星団はぼんやりした球のように見えた。",
+    "ja_highlight": [
+     "球状星団"
+    ]
+   }
+  ],
+  "usage_note_ja": "専門用語。星がばらばらに集まった open cluster（散開星団）と区別する。",
+  "similar_ja": [
+   {
+    "phrase": "open cluster",
+    "note_ja": "「散開星団」"
+   }
+  ],
+  "origin_ja": "globular は「球（globe）のような」。",
+  "related_phrases": [
+   "galactic halo"
+  ]
+ },
+ {
+  "phrase": "gravitational collapse",
+  "extra_examples": [
+   {
+    "en": "A black hole can form after the gravitational collapse of a huge star.",
+    "ja": "巨大な星の重力崩壊のあとにブラックホールができることがある。",
+    "ja_highlight": [
+     "重力崩壊"
+    ]
+   },
+   {
+    "en": "Gravitational collapse happens when a star runs out of fuel.",
+    "ja": "重力崩壊は星が燃料を使い果たしたときに起こる。",
+    "ja_highlight": [
+     "重力崩壊"
+    ]
+   }
+  ],
+  "usage_note_ja": "専門用語。天文学の記事や解説番組で出てくる。",
+  "similar_ja": [
+   {
+    "phrase": "supernova",
+    "note_ja": "「超新星」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "black hole",
+   "white dwarf"
+  ]
+ },
+ {
+  "phrase": "Hubble's law",
+  "extra_examples": [
+   {
+    "en": "Hubble's law shows that the universe is expanding.",
+    "ja": "ハッブルの法則は宇宙が膨張していることを示している。",
+    "ja_highlight": [
+     "ハッブルの法則"
+    ]
+   },
+   {
+    "en": "Astronomers used Hubble's law to estimate the age of the universe.",
+    "ja": "天文学者はハッブルの法則を使って宇宙の年齢を推定した。",
+    "ja_highlight": [
+     "ハッブルの法則"
+    ]
+   }
+  ],
+  "usage_note_ja": "今は Hubble-Lemaître law（ハッブル＝ルメートルの法則）とも呼ばれる。",
+  "similar_ja": [
+   {
+    "phrase": "the big bang theory",
+    "note_ja": "「ビッグバン理論」"
+   }
+  ],
+  "origin_ja": "1929年に発表したアメリカの天文学者エドウィン・ハッブルの名前から。",
+  "related_phrases": [
+   "the big bang theory"
+  ]
+ },
+ {
+  "phrase": "inaugural address",
+  "extra_examples": [
+   {
+    "en": "The president's inaugural address lasted about twenty minutes.",
+    "ja": "大統領の就任演説は20分ほど続いた。",
+    "ja_highlight": [
+     "就任演説"
+    ]
+   },
+   {
+    "en": "Many people remember Kennedy's inaugural address.",
+    "ja": "ケネディの就任演説を覚えている人は多い。",
+    "ja_highlight": [
+     "就任演説"
+    ]
+   }
+  ],
+  "usage_note_ja": "主にアメリカ大統領の演説に使う。inaugural speech とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "inaugural speech",
+    "note_ja": "「就任演説」"
+   },
+   {
+    "phrase": "acceptance speech",
+    "note_ja": "「受諾演説」"
+   }
+  ],
+  "origin_ja": "inaugurate は「就任させる」。古代ローマで鳥の様子で吉凶を占ってから式を始めたことに由来する。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "inferior planet",
+  "extra_examples": [
+   {
+    "en": "Venus is an inferior planet.",
+    "ja": "金星は内惑星だ。",
+    "ja_highlight": [
+     "内惑星"
+    ]
+   },
+   {
+    "en": "An inferior planet is never far from the Sun in the sky.",
+    "ja": "内惑星は空で太陽から大きく離れることがない。",
+    "ja_highlight": [
+     "内惑星"
+    ]
+   }
+  ],
+  "usage_note_ja": "inferior は「劣った」ではなく「内側の、下の」という意味。日常会話では inner planet のほうが分かりやすい。",
+  "similar_ja": [
+   {
+    "phrase": "superior planet",
+    "note_ja": "「外惑星」反対の意味"
+   },
+   {
+    "phrase": "inner planet",
+    "note_ja": "「内側の惑星」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "superior planet"
+  ]
+ },
+ {
+  "phrase": "Kepler's laws",
+  "extra_examples": [
+   {
+    "en": "Kepler's laws describe how planets move around the Sun.",
+    "ja": "ケプラーの法則は惑星が太陽の周りをどう動くかを表している。",
+    "ja_highlight": [
+     "ケプラーの法則"
+    ]
+   },
+   {
+    "en": "Newton later explained Kepler's laws with his theory of gravity.",
+    "ja": "のちにニュートンは重力理論でケプラーの法則を説明した。",
+    "ja_highlight": [
+     "ケプラーの法則"
+    ]
+   }
+  ],
+  "usage_note_ja": "三つあるので複数形 laws になる。一つだけなら Kepler's first law など。",
+  "similar_ja": [
+   {
+    "phrase": "Newtonian mechanics",
+    "note_ja": "「ニュートン力学」"
+   }
+  ],
+  "origin_ja": "17世紀にこれらを発表したドイツの天文学者ヨハネス・ケプラーの名前から。",
+  "related_phrases": [
+   "Newtonian mechanics"
+  ]
+ },
+ {
+  "phrase": "light year",
+  "extra_examples": [
+   {
+    "en": "The star is about 100 light years away.",
+    "ja": "その星は約100光年離れている。",
+    "ja_highlight": [
+     "光年"
+    ]
+   },
+   {
+    "en": "It feels like light years since we last met.",
+    "ja": "最後に会ってから何光年もたった気がする。",
+    "ja_highlight": [
+     "光年"
+    ]
+   }
+  ],
+  "usage_note_ja": "距離の単位だが、会話では比喩で「ものすごく長い時間・差」を表すことがある（be light years ahead＝はるかに先を行く）。",
+  "similar_ja": [
+   {
+    "phrase": "parsec",
+    "note_ja": "「パーセク」天文学の距離の単位"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "Alpha Centauri"
+  ]
+ },
+ {
+  "phrase": "lunar module",
+  "extra_examples": [
+   {
+    "en": "The lunar module landed on the Moon in 1969.",
+    "ja": "1969年に月面着陸船が月に降り立った。",
+    "ja_highlight": [
+     "月面着陸船"
+    ]
+   },
+   {
+    "en": "Two astronauts climbed into the lunar module.",
+    "ja": "2人の宇宙飛行士が月面着陸船に乗りこんだ。",
+    "ja_highlight": [
+     "月面着陸船"
+    ]
+   }
+  ],
+  "usage_note_ja": "アポロ計画の話でよく出る。LM と略される。",
+  "similar_ja": [
+   {
+    "phrase": "spacecraft",
+    "note_ja": "「宇宙船」"
+   }
+  ],
+  "origin_ja": "lunar はラテン語の「月（luna）」から。",
+  "related_phrases": [
+   "lunar month"
+  ]
+ },
+ {
+  "phrase": "lunar month",
+  "extra_examples": [
+   {
+    "en": "A lunar month is about 29 and a half days long.",
+    "ja": "太陰月は約29日半だ。",
+    "ja_highlight": [
+     "太陰月"
+    ]
+   },
+   {
+    "en": "The festival is held on the first day of the lunar month.",
+    "ja": "その祭りは太陰月の1日目に行われる。",
+    "ja_highlight": [
+     "太陰月"
+    ]
+   }
+  ],
+  "usage_note_ja": "旧暦の話でよく出る。旧暦そのものは lunar calendar。",
+  "similar_ja": [
+   {
+    "phrase": "lunar calendar",
+    "note_ja": "「太陰暦、旧暦」"
+   }
+  ],
+  "origin_ja": "lunar はラテン語の「月（luna）」から。",
+  "related_phrases": [
+   "lunar module"
+  ]
+ },
+ {
+  "phrase": "magnetic field",
+  "extra_examples": [
+   {
+    "en": "The Earth's magnetic field protects us from the solar wind.",
+    "ja": "地球の磁場は私たちを太陽風から守っている。",
+    "ja_highlight": [
+     "磁場"
+    ]
+   },
+   {
+    "en": "An MRI scanner uses a strong magnetic field.",
+    "ja": "MRI装置は強い磁場を使う。",
+    "ja_highlight": [
+     "磁場"
+    ]
+   }
+  ],
+  "usage_note_ja": "日本語の「磁界」も同じもの。",
+  "similar_ja": [
+   {
+    "phrase": "magnetic pole",
+    "note_ja": "「磁極」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "magnetic pole",
+   "bow shock"
+  ]
+ },
+ {
+  "phrase": "magnetic pole",
+  "extra_examples": [
+   {
+    "en": "A compass needle points towards the magnetic pole.",
+    "ja": "方位磁針は磁極の方を指す。",
+    "ja_highlight": [
+     "磁極"
+    ]
+   },
+   {
+    "en": "The magnetic pole moves a little every year.",
+    "ja": "磁極は毎年少しずつ動いている。",
+    "ja_highlight": [
+     "磁極"
+    ]
+   }
+  ],
+  "usage_note_ja": "地図上の北極は geographic North Pole で、磁極とは別の場所にある。",
+  "similar_ja": [
+   {
+    "phrase": "magnetic field",
+    "note_ja": "「磁場」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "magnetic field"
+  ]
+ },
+ {
+  "phrase": "melting pot",
+  "extra_examples": [
+   {
+    "en": "New York has long been called a melting pot.",
+    "ja": "ニューヨークは昔から人種のるつぼと呼ばれてきた。",
+    "ja_highlight": [
+     "るつぼ"
+    ]
+   },
+   {
+    "en": "The city is a melting pot of cultures and cuisines.",
+    "ja": "その街は文化と料理のるつぼだ。",
+    "ja_highlight": [
+     "るつぼ"
+    ]
+   }
+  ],
+  "usage_note_ja": "人種に限らず、さまざまなものが混ざり合う場所に使う。混ざっても個性が残る社会は salad bowl と言うこともある。",
+  "similar_ja": [
+   {
+    "phrase": "salad bowl",
+    "note_ja": "「サラダボウル」それぞれの文化が残る社会のたとえ"
+   }
+  ],
+  "origin_ja": "金属を溶かして混ぜ合わせる「るつぼ（坩堝）」から。1908年の同名の劇で広まった。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "natural selection",
+  "extra_examples": [
+   {
+    "en": "Darwin's theory of natural selection changed biology.",
+    "ja": "ダーウィンの自然淘汰の理論は生物学を変えた。",
+    "ja_highlight": [
+     "自然淘汰"
+    ]
+   },
+   {
+    "en": "Natural selection explains why some animals have such good camouflage.",
+    "ja": "一部の動物が見事な保護色を持つ理由は自然淘汰で説明できる。",
+    "ja_highlight": [
+     "自然淘汰"
+    ]
+   }
+  ],
+  "usage_note_ja": "日本語では「自然選択」とも訳す。survival of the fittest（適者生存）とセットで語られることが多い。",
+  "similar_ja": [
+   {
+    "phrase": "survival of the fittest",
+    "note_ja": "「適者生存」"
+   },
+   {
+    "phrase": "evolution",
+    "note_ja": "「進化」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "Newtonian mechanics",
+  "extra_examples": [
+   {
+    "en": "Newtonian mechanics works well for everyday objects.",
+    "ja": "ニュートン力学は身の回りの物体にはよく当てはまる。",
+    "ja_highlight": [
+     "ニュートン力学"
+    ]
+   },
+   {
+    "en": "Einstein showed the limits of Newtonian mechanics.",
+    "ja": "アインシュタインはニュートン力学の限界を示した。",
+    "ja_highlight": [
+     "ニュートン力学"
+    ]
+   }
+  ],
+  "usage_note_ja": "classical mechanics（古典力学）とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "classical mechanics",
+    "note_ja": "「古典力学」"
+   },
+   {
+    "phrase": "quantum mechanics",
+    "note_ja": "「量子力学」"
+   }
+  ],
+  "origin_ja": "17世紀のイギリスの科学者アイザック・ニュートンの名前から。",
+  "related_phrases": [
+   "Kepler's laws"
+  ]
+ },
+ {
+  "phrase": "nuclear fusion",
+  "extra_examples": [
+   {
+    "en": "The Sun produces energy through nuclear fusion.",
+    "ja": "太陽は核融合によってエネルギーを生み出している。",
+    "ja_highlight": [
+     "核融合"
+    ]
+   },
+   {
+    "en": "Nuclear fusion could provide clean energy in the future.",
+    "ja": "核融合は将来クリーンなエネルギーをもたらすかもしれない。",
+    "ja_highlight": [
+     "核融合"
+    ]
+   }
+  ],
+  "usage_note_ja": "今の原子力発電所は nuclear fission（核分裂）。fusion は「融合」。",
+  "similar_ja": [
+   {
+    "phrase": "nuclear fission",
+    "note_ja": "「核分裂」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "photoelectric effect",
+  "extra_examples": [
+   {
+    "en": "Solar panels work because of the photoelectric effect.",
+    "ja": "太陽光パネルは光電効果によって動いている。",
+    "ja_highlight": [
+     "光電効果"
+    ]
+   },
+   {
+    "en": "Einstein won the Nobel Prize for explaining the photoelectric effect.",
+    "ja": "アインシュタインは光電効果の説明でノーベル賞を受けた。",
+    "ja_highlight": [
+     "光電効果"
+    ]
+   }
+  ],
+  "usage_note_ja": "専門用語。アインシュタインのノーベル賞の話でよく出る。",
+  "similar_ja": [
+   {
+    "phrase": "Planck's constant",
+    "note_ja": "「プランク定数」"
+   }
+  ],
+  "origin_ja": "photo（光）＋ electric（電気）から。",
+  "related_phrases": [
+   "Planck's constant"
+  ]
+ },
+ {
+  "phrase": "phylogenetic tree",
+  "extra_examples": [
+   {
+    "en": "The phylogenetic tree shows that birds are related to dinosaurs.",
+    "ja": "その系統樹は鳥類が恐竜の仲間であることを示している。",
+    "ja_highlight": [
+     "系統樹"
+    ]
+   },
+   {
+    "en": "Scientists drew a new phylogenetic tree using DNA data.",
+    "ja": "科学者たちはDNAのデータを使って新しい系統樹を描いた。",
+    "ja_highlight": [
+     "系統樹"
+    ]
+   }
+  ],
+  "usage_note_ja": "一般向けには family tree of life とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "family tree",
+    "note_ja": "「家系図」"
+   }
+  ],
+  "origin_ja": "phylogenetic はギリシャ語の「種族（phylon）」と「起源（genesis）」から。",
+  "related_phrases": [
+   "natural selection"
+  ]
+ },
+ {
+  "phrase": "Planck's constant",
+  "extra_examples": [
+   {
+    "en": "Planck's constant is a very small number.",
+    "ja": "プランク定数は非常に小さな数だ。",
+    "ja_highlight": [
+     "プランク定数"
+    ]
+   },
+   {
+    "en": "Since 2019 the kilogram has been defined using Planck's constant.",
+    "ja": "2019年からキログラムはプランク定数を使って定義されている。",
+    "ja_highlight": [
+     "プランク定数"
+    ]
+   }
+  ],
+  "usage_note_ja": "記号は h で表す。",
+  "similar_ja": [
+   {
+    "phrase": "photoelectric effect",
+    "note_ja": "「光電効果」"
+   }
+  ],
+  "origin_ja": "量子論の基礎を築いたドイツの物理学者マックス・プランクの名前から。",
+  "related_phrases": [
+   "photoelectric effect"
+  ]
+ },
+ {
+  "phrase": "planetary nebula",
+  "extra_examples": [
+   {
+    "en": "The Ring Nebula is a famous planetary nebula.",
+    "ja": "環状星雲は有名な惑星状星雲だ。",
+    "ja_highlight": [
+     "惑星状星雲"
+    ]
+   },
+   {
+    "en": "Our Sun will probably become a planetary nebula.",
+    "ja": "太陽はおそらく惑星状星雲になる。",
+    "ja_highlight": [
+     "惑星状星雲"
+    ]
+   }
+  ],
+  "usage_note_ja": "名前に planetary とあるが惑星とは関係ない。",
+  "similar_ja": [
+   {
+    "phrase": "white dwarf",
+    "note_ja": "「白色矮星」惑星状星雲の中心に残る星"
+   }
+  ],
+  "origin_ja": "昔の小さな望遠鏡では丸い円盤状に見え、惑星に似ていたことから名づけられた。",
+  "related_phrases": [
+   "white dwarf"
+  ]
+ },
+ {
+  "phrase": "poverty line",
+  "extra_examples": [
+   {
+    "en": "Millions of people live below the poverty line.",
+    "ja": "何百万人もが貧困線より下で暮らしている。",
+    "ja_highlight": [
+     "貧困線"
+    ]
+   },
+   {
+    "en": "The family's income fell below the poverty line.",
+    "ja": "その家族の収入は貧困線を下回った。",
+    "ja_highlight": [
+     "貧困線"
+    ]
+   }
+  ],
+  "usage_note_ja": "live below the poverty line の形でよく使う。poverty threshold とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "poverty threshold",
+    "note_ja": "「貧困の基準」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "predator control",
+  "extra_examples": [
+   {
+    "en": "Predator control is used to protect sheep from foxes.",
+    "ja": "捕食動物制御はヒツジをキツネから守るために行われる。",
+    "ja_highlight": [
+     "捕食動物制御"
+    ]
+   },
+   {
+    "en": "Some scientists question whether predator control really works.",
+    "ja": "捕食動物制御が本当に効果があるのか疑問視する科学者もいる。",
+    "ja_highlight": [
+     "捕食動物制御"
+    ]
+   }
+  ],
+  "usage_note_ja": "専門用語。動物保護の議論でよく出る。",
+  "similar_ja": [
+   {
+    "phrase": "culling",
+    "note_ja": "「間引き、駆除」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "pyroclastic flow",
+  "extra_examples": [
+   {
+    "en": "The pyroclastic flow destroyed everything in its path.",
+    "ja": "火砕流は通り道にあるものすべてを破壊した。",
+    "ja_highlight": [
+     "火砕流"
+    ]
+   },
+   {
+    "en": "Pompeii was buried by pyroclastic flows.",
+    "ja": "ポンペイは火砕流で埋もれた。",
+    "ja_highlight": [
+     "火砕流"
+    ]
+   }
+  ],
+  "usage_note_ja": "火山の噴火のニュースで使われる。",
+  "similar_ja": [
+   {
+    "phrase": "lava flow",
+    "note_ja": "「溶岩流」"
+   }
+  ],
+  "origin_ja": "pyro はギリシャ語の「火」、clastic は「砕けた」。",
+  "related_phrases": [
+   "composite volcano"
+  ]
+ },
+ {
+  "phrase": "radial velocity",
+  "extra_examples": [
+   {
+    "en": "We can measure a star's radial velocity from its light.",
+    "ja": "星の光からその視線速度を測ることができる。",
+    "ja_highlight": [
+     "視線速度"
+    ]
+   },
+   {
+    "en": "Many planets were found using the radial velocity method.",
+    "ja": "多くの惑星が視線速度法を使って見つかった。",
+    "ja_highlight": [
+     "視線速度"
+    ]
+   }
+  ],
+  "usage_note_ja": "系外惑星の発見方法として出てくる。",
+  "similar_ja": [
+   {
+    "phrase": "Doppler effect",
+    "note_ja": "「ドップラー効果」測定に使う"
+   }
+  ],
+  "origin_ja": "radial は「半径（radius）の方向の」。観測者から放射状に伸びる方向の速さという意味。",
+  "related_phrases": [
+   "Doppler effect"
+  ]
+ },
+ {
+  "phrase": "radiocarbon dating",
+  "extra_examples": [
+   {
+    "en": "Radiocarbon dating showed the bones were 5,000 years old.",
+    "ja": "放射性炭素年代測定で骨が5000年前のものと分かった。",
+    "ja_highlight": [
+     "放射性炭素年代測定"
+    ]
+   },
+   {
+    "en": "Radiocarbon dating only works for things that were once alive.",
+    "ja": "放射性炭素年代測定はかつて生きていたものにしか使えない。",
+    "ja_highlight": [
+     "放射性炭素年代測定"
+    ]
+   }
+  ],
+  "usage_note_ja": "carbon dating だけでも通じる。",
+  "similar_ja": [
+   {
+    "phrase": "carbon dating",
+    "note_ja": "「炭素年代測定」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "right ascension",
+  "extra_examples": [
+   {
+    "en": "Right ascension is measured in hours, minutes and seconds.",
+    "ja": "赤経は時・分・秒で表す。",
+    "ja_highlight": [
+     "赤経"
+    ]
+   },
+   {
+    "en": "Astronomers give a star's position by its right ascension and declination.",
+    "ja": "天文学者は星の位置を赤経と赤緯で表す。",
+    "ja_highlight": [
+     "赤経"
+    ]
+   }
+  ],
+  "usage_note_ja": "declination（赤緯）とセットで使う。",
+  "similar_ja": [
+   {
+    "phrase": "declination",
+    "note_ja": "「赤緯」"
+   }
+  ],
+  "origin_ja": "天球上で星が東の地平線から昇っていく（ascension）様子に由来する。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "shatter cone",
+  "extra_examples": [
+   {
+    "en": "Shatter cones are evidence of a meteorite impact.",
+    "ja": "衝撃円錐は隕石が衝突した証拠になる。",
+    "ja_highlight": [
+     "衝撃円錐"
+    ]
+   },
+   {
+    "en": "Geologists found shatter cones near the crater.",
+    "ja": "地質学者はクレーターの近くで衝撃円錐を見つけた。",
+    "ja_highlight": [
+     "衝撃円錐"
+    ]
+   }
+  ],
+  "usage_note_ja": "専門用語。",
+  "similar_ja": [
+   {
+    "phrase": "impact crater",
+    "note_ja": "「衝突クレーター」"
+   }
+  ],
+  "origin_ja": "shatter は「粉々に砕く」。衝撃で砕けた円錐（cone）の形から。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "shield volcano",
+  "extra_examples": [
+   {
+    "en": "Mauna Loa in Hawaii is a shield volcano.",
+    "ja": "ハワイのマウナロアは楯状火山だ。",
+    "ja_highlight": [
+     "楯状火山"
+    ]
+   },
+   {
+    "en": "Shield volcanoes have gentle slopes.",
+    "ja": "楯状火山はゆるやかな斜面を持つ。",
+    "ja_highlight": [
+     "楯状火山"
+    ]
+   }
+  ],
+  "usage_note_ja": "成層火山（composite volcano）と比べて語られることが多い。",
+  "similar_ja": [
+   {
+    "phrase": "composite volcano",
+    "note_ja": "「成層火山」"
+   },
+   {
+    "phrase": "cinder cone",
+    "note_ja": "「噴石丘」"
+   }
+  ],
+  "origin_ja": "横から見た形が、地面に伏せた戦士の楯（shield）に似ていることから。",
+  "related_phrases": [
+   "composite volcano",
+   "cinder cone"
+  ]
+ },
+ {
+  "phrase": "slash-and-burn agriculture",
+  "extra_examples": [
+   {
+    "en": "Slash-and-burn agriculture destroys large areas of rainforest.",
+    "ja": "焼畑農業は熱帯雨林の広い範囲を破壊する。",
+    "ja_highlight": [
+     "焼畑農業"
+    ]
+   },
+   {
+    "en": "Some communities still depend on slash-and-burn agriculture.",
+    "ja": "今も焼畑農業に頼っている地域もある。",
+    "ja_highlight": [
+     "焼畑農業"
+    ]
+   }
+  ],
+  "usage_note_ja": "slash-and-burn farming とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "shifting cultivation",
+    "note_ja": "「移動耕作」"
+   }
+  ],
+  "origin_ja": "slash（切り払う）して burn（焼く）という手順をそのまま名前にしている。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "soil conservation",
+  "extra_examples": [
+   {
+    "en": "Planting trees is one method of soil conservation.",
+    "ja": "木を植えるのは土壌保護の方法の一つだ。",
+    "ja_highlight": [
+     "土壌保護"
+    ]
+   },
+   {
+    "en": "Farmers are paid to practise soil conservation.",
+    "ja": "農家は土壌保護に取り組むことで補助金を受け取る。",
+    "ja_highlight": [
+     "土壌保護"
+    ]
+   }
+  ],
+  "usage_note_ja": "「土壌保全」とも訳す。",
+  "similar_ja": [
+   {
+    "phrase": "soil erosion",
+    "note_ja": "「土壌侵食」防ぎたいもの"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "soil fertility"
+  ]
+ },
+ {
+  "phrase": "soil fertility",
+  "extra_examples": [
+   {
+    "en": "Compost improves soil fertility.",
+    "ja": "堆肥は土壌肥沃度を高める。",
+    "ja_highlight": [
+     "土壌肥沃度"
+    ]
+   },
+   {
+    "en": "Years of farming reduced the soil fertility.",
+    "ja": "長年の耕作で土壌肥沃度が下がった。",
+    "ja_highlight": [
+     "土壌肥沃度"
+    ]
+   }
+  ],
+  "usage_note_ja": "日常会話なら fertile soil（肥えた土）と言うほうが自然。",
+  "similar_ja": [
+   {
+    "phrase": "fertile soil",
+    "note_ja": "「肥えた土」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "soil conservation"
+  ]
+ },
+ {
+  "phrase": "species diversity",
+  "extra_examples": [
+   {
+    "en": "Rainforests have the highest species diversity on Earth.",
+    "ja": "熱帯雨林は地球上で最も種の多様性が高い。",
+    "ja_highlight": [
+     "種の多様性"
+    ]
+   },
+   {
+    "en": "Pollution is reducing species diversity in the river.",
+    "ja": "汚染で川の種の多様性が減っている。",
+    "ja_highlight": [
+     "種の多様性"
+    ]
+   }
+  ],
+  "usage_note_ja": "もっと広い意味では biodiversity（生物多様性）を使う。",
+  "similar_ja": [
+   {
+    "phrase": "biodiversity",
+    "note_ja": "「生物多様性」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "superior planet",
+  "extra_examples": [
+   {
+    "en": "Mars is a superior planet.",
+    "ja": "火星は外惑星だ。",
+    "ja_highlight": [
+     "外惑星"
+    ]
+   },
+   {
+    "en": "A superior planet can be seen all night at opposition.",
+    "ja": "外惑星は衝のころ一晩中見える。",
+    "ja_highlight": [
+     "外惑星"
+    ]
+   }
+  ],
+  "usage_note_ja": "superior は「優れた」ではなく「外側の、上の」という意味。outer planet とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "inferior planet",
+    "note_ja": "「内惑星」反対の意味"
+   },
+   {
+    "phrase": "outer planet",
+    "note_ja": "「外側の惑星」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "inferior planet"
+  ]
+ },
+ {
+  "phrase": "the big bang theory",
+  "extra_examples": [
+   {
+    "en": "The big bang theory says the universe began about 13.8 billion years ago.",
+    "ja": "ビッグバン理論によると宇宙は約138億年前に始まった。",
+    "ja_highlight": [
+     "ビッグバン理論"
+    ]
+   },
+   {
+    "en": "Not everyone accepted the big bang theory at first.",
+    "ja": "はじめは誰もがビッグバン理論を受け入れたわけではなかった。",
+    "ja_highlight": [
+     "ビッグバン理論"
+    ]
+   }
+  ],
+  "usage_note_ja": "同名のアメリカのコメディドラマ（The Big Bang Theory）もある。",
+  "similar_ja": [
+   {
+    "phrase": "Hubble's law",
+    "note_ja": "「ハッブルの法則」"
+   }
+  ],
+  "origin_ja": "この理論に反対していた天文学者フレッド・ホイルが、1949年のラジオ番組で皮肉っぽく「大きなバン（爆発）」と呼んだのが名前の由来とされる。",
+  "related_phrases": [
+   "Hubble's law"
+  ]
+ },
+ {
+  "phrase": "the civil rights movement",
+  "extra_examples": [
+   {
+    "en": "Martin Luther King was a leader of the civil rights movement.",
+    "ja": "キング牧師は公民権運動の指導者だった。",
+    "ja_highlight": [
+     "公民権運動"
+    ]
+   },
+   {
+    "en": "The civil rights movement changed American society.",
+    "ja": "公民権運動はアメリカ社会を変えた。",
+    "ja_highlight": [
+     "公民権運動"
+    ]
+   }
+  ],
+  "usage_note_ja": "大文字で the Civil Rights Movement と書くこともある。",
+  "similar_ja": [
+   {
+    "phrase": "civil rights",
+    "note_ja": "「公民権」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "the Cretaceous period",
+  "extra_examples": [
+   {
+    "en": "Tyrannosaurus lived in the Cretaceous period.",
+    "ja": "ティラノサウルスは白亜紀に生きていた。",
+    "ja_highlight": [
+     "白亜紀"
+    ]
+   },
+   {
+    "en": "The Cretaceous period ended with a huge asteroid impact.",
+    "ja": "白亜紀は巨大な小惑星の衝突で終わった。",
+    "ja_highlight": [
+     "白亜紀"
+    ]
+   }
+  ],
+  "usage_note_ja": "恐竜の話でよく出る。the Jurassic period（ジュラ紀）の次の時代。",
+  "similar_ja": [
+   {
+    "phrase": "the Jurassic period",
+    "note_ja": "「ジュラ紀」"
+   }
+  ],
+  "origin_ja": "ラテン語の「チョーク（creta）」から。この時代の地層にチョーク（白亜）が多いため。",
+  "related_phrases": [
+   "the Palaeozoic era"
+  ]
+ },
+ {
+  "phrase": "the New Deal",
+  "extra_examples": [
+   {
+    "en": "The New Deal created millions of jobs.",
+    "ja": "ニューディール政策は何百万もの仕事を生み出した。",
+    "ja_highlight": [
+     "ニューディール政策"
+    ]
+   },
+   {
+    "en": "Historians still debate the success of the New Deal.",
+    "ja": "歴史家は今もニューディール政策の成果を議論している。",
+    "ja_highlight": [
+     "ニューディール政策"
+    ]
+   }
+  ],
+  "usage_note_ja": "今でも大規模な経済政策を Green New Deal のようにまねて呼ぶことがある。",
+  "similar_ja": [
+   {
+    "phrase": "the Great Depression",
+    "note_ja": "「大恐慌」"
+   }
+  ],
+  "origin_ja": "ルーズベルトが1932年の演説で「国民のための新しい取り引き（new deal）」と約束した言葉から。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "the Palaeozoic era",
+  "extra_examples": [
+   {
+    "en": "Fish first appeared in the Palaeozoic era.",
+    "ja": "魚は古生代に初めて現れた。",
+    "ja_highlight": [
+     "古生代"
+    ]
+   },
+   {
+    "en": "The Palaeozoic era ended with a mass extinction.",
+    "ja": "古生代は大量絶滅で終わった。",
+    "ja_highlight": [
+     "古生代"
+    ]
+   }
+  ],
+  "usage_note_ja": "Palaeozoic はイギリスのつづり。アメリカでは Paleozoic と書く。",
+  "similar_ja": [
+   {
+    "phrase": "the Precambrian era",
+    "note_ja": "「先カンブリア時代」その前の時代"
+   },
+   {
+    "phrase": "the Cretaceous period",
+    "note_ja": "「白亜紀」"
+   }
+  ],
+  "origin_ja": "ギリシャ語の「古い（palaios）」と「生命（zoe）」から。",
+  "related_phrases": [
+   "the Precambrian era",
+   "the Cretaceous period"
+  ]
+ },
+ {
+  "phrase": "the Precambrian era",
+  "extra_examples": [
+   {
+    "en": "Life began in the Precambrian era.",
+    "ja": "生命は先カンブリア時代に始まった。",
+    "ja_highlight": [
+     "先カンブリア時代"
+    ]
+   },
+   {
+    "en": "The Precambrian era makes up most of Earth's history.",
+    "ja": "先カンブリア時代は地球の歴史の大部分を占める。",
+    "ja_highlight": [
+     "先カンブリア時代"
+    ]
+   }
+  ],
+  "usage_note_ja": "正式な区分ではないので era ではなく Precambrian だけで言うことも多い。",
+  "similar_ja": [
+   {
+    "phrase": "the Palaeozoic era",
+    "note_ja": "「古生代」次の時代"
+   }
+  ],
+  "origin_ja": "カンブリア紀より前（pre-）という意味。カンブリアはウェールズの古い呼び名。",
+  "related_phrases": [
+   "the Palaeozoic era"
+  ]
+ },
+ {
+  "phrase": "the Senate",
+  "extra_examples": [
+   {
+    "en": "The bill was passed by the Senate.",
+    "ja": "その法案は上院で可決された。",
+    "ja_highlight": [
+     "上院"
+    ]
+   },
+   {
+    "en": "She was elected to the Senate in 2020.",
+    "ja": "彼女は2020年に上院議員に選ばれた。",
+    "ja_highlight": [
+     "上院"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの議会の話が多い。イギリスの上院は the House of Lords。",
+  "similar_ja": [
+   {
+    "phrase": "the House of Representatives",
+    "note_ja": "「下院」アメリカ"
+   },
+   {
+    "phrase": "the House of Lords",
+    "note_ja": "「貴族院」イギリスの上院"
+   }
+  ],
+  "origin_ja": "古代ローマの元老院（senatus）から。senex はラテン語の「年長者」。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "the solar system",
+  "extra_examples": [
+   {
+    "en": "Jupiter is the largest planet in the solar system.",
+    "ja": "木星は太陽系で最も大きな惑星だ。",
+    "ja_highlight": [
+     "太陽系"
+    ]
+   },
+   {
+    "en": "The probe has now left the solar system.",
+    "ja": "その探査機はもう太陽系を出た。",
+    "ja_highlight": [
+     "太陽系"
+    ]
+   }
+  ],
+  "usage_note_ja": "大文字で the Solar System と書くこともある。",
+  "similar_ja": [
+   {
+    "phrase": "galaxy",
+    "note_ja": "「銀河」"
+   }
+  ],
+  "origin_ja": "solar はラテン語の「太陽（sol）」から。",
+  "related_phrases": [
+   "superior planet",
+   "inferior planet"
+  ]
+ },
+ {
+  "phrase": "urban congestion",
+  "extra_examples": [
+   {
+    "en": "Urban congestion is a major problem in big cities.",
+    "ja": "都市の過密は大都市の大きな問題だ。",
+    "ja_highlight": [
+     "都市の過密"
+    ]
+   },
+   {
+    "en": "The new railway aims to reduce urban congestion.",
+    "ja": "新しい鉄道は都市の過密を減らすことを狙っている。",
+    "ja_highlight": [
+     "都市の過密"
+    ]
+   }
+  ],
+  "usage_note_ja": "特に交通渋滞を指すことが多い。congestion charge（渋滞税）はロンドンの有名な制度。",
+  "similar_ja": [
+   {
+    "phrase": "traffic congestion",
+    "note_ja": "「交通渋滞」"
+   },
+   {
+    "phrase": "overcrowding",
+    "note_ja": "「過密」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "urban fringe"
+  ]
+ },
+ {
+  "phrase": "urban fringe",
+  "extra_examples": [
+   {
+    "en": "Many new houses are being built on the urban fringe.",
+    "ja": "都市の周辺部に多くの新しい家が建てられている。",
+    "ja_highlight": [
+     "都市の周辺部"
+    ]
+   },
+   {
+    "en": "Farms on the urban fringe are slowly disappearing.",
+    "ja": "都市の周辺部の農地は少しずつ消えている。",
+    "ja_highlight": [
+     "都市の周辺部"
+    ]
+   }
+  ],
+  "usage_note_ja": "専門的な言い方。日常なら the outskirts（郊外）が自然。",
+  "similar_ja": [
+   {
+    "phrase": "the outskirts",
+    "note_ja": "「郊外、町はずれ」"
+   },
+   {
+    "phrase": "suburb",
+    "note_ja": "「郊外の住宅地」"
+   }
+  ],
+  "origin_ja": "fringe は布の端の「ふさ飾り」。そこから「端、周縁」の意味になった。",
+  "related_phrases": [
+   "urban congestion"
+  ]
+ },
+ {
+  "phrase": "variable star",
+  "extra_examples": [
+   {
+    "en": "Astronomers have studied this variable star for centuries.",
+    "ja": "天文学者は何世紀もこの変光星を研究してきた。",
+    "ja_highlight": [
+     "変光星"
+    ]
+   },
+   {
+    "en": "Some variable stars change brightness in just a few hours.",
+    "ja": "数時間で明るさが変わる変光星もある。",
+    "ja_highlight": [
+     "変光星"
+    ]
+   }
+  ],
+  "usage_note_ja": "専門用語。",
+  "similar_ja": [
+   {
+    "phrase": "binary star",
+    "note_ja": "「連星」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "binary star"
+  ]
+ }
+]

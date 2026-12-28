@@ -1,0 +1,1541 @@
+[
+ {
+  "phrase": "vascular plant",
+  "extra_examples": [
+   {
+    "en": "Ferns are vascular plants.",
+    "ja": "シダは維管束植物だ。",
+    "ja_highlight": [
+     "維管束植物"
+    ]
+   },
+   {
+    "en": "Mosses are not vascular plants.",
+    "ja": "コケは維管束植物ではない。",
+    "ja_highlight": [
+     "維管束植物"
+    ]
+   }
+  ],
+  "usage_note_ja": "生物の授業で出てくる用語。",
+  "similar_ja": [
+   {
+    "phrase": "flowering plant",
+    "note_ja": "「花の咲く植物」"
+   }
+  ],
+  "origin_ja": "vascular はラテン語の「小さな器（vasculum）」から。水を運ぶ管のこと。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "vernal equinox",
+  "extra_examples": [
+   {
+    "en": "The vernal equinox falls around 20 March.",
+    "ja": "春分は3月20日ごろだ。",
+    "ja_highlight": [
+     "春分"
+    ]
+   },
+   {
+    "en": "Japan celebrates the vernal equinox with a national holiday.",
+    "ja": "日本では春分は祝日になっている。",
+    "ja_highlight": [
+     "春分"
+    ]
+   }
+  ],
+  "usage_note_ja": "spring equinox とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "autumnal equinox",
+    "note_ja": "「秋分」"
+   },
+   {
+    "phrase": "summer solstice",
+    "note_ja": "「夏至」"
+   }
+  ],
+  "origin_ja": "vernal はラテン語の「春（ver）」から。equinox は「等しい夜」。",
+  "related_phrases": [
+   "autumnal equinox"
+  ]
+ },
+ {
+  "phrase": "white dwarf",
+  "extra_examples": [
+   {
+    "en": "A white dwarf is about the size of the Earth.",
+    "ja": "白色矮星は地球ほどの大きさだ。",
+    "ja_highlight": [
+     "白色矮星"
+    ]
+   },
+   {
+    "en": "Our Sun will end its life as a white dwarf.",
+    "ja": "太陽は白色矮星として一生を終える。",
+    "ja_highlight": [
+     "白色矮星"
+    ]
+   }
+  ],
+  "usage_note_ja": "dwarf の複数形は dwarfs（dwarves はファンタジーの小人に使うことが多い）。",
+  "similar_ja": [
+   {
+    "phrase": "red giant",
+    "note_ja": "「赤色巨星」その前の段階"
+   },
+   {
+    "phrase": "black hole",
+    "note_ja": "「ブラックホール」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "planetary nebula",
+   "black hole"
+  ]
+ },
+ {
+  "phrase": "acid rain",
+  "extra_examples": [
+   {
+    "en": "Acid rain has damaged forests across Europe.",
+    "ja": "酸性雨はヨーロッパ各地の森林に被害を与えてきた。",
+    "ja_highlight": [
+     "酸性雨"
+    ]
+   },
+   {
+    "en": "Old stone buildings are worn away by acid rain.",
+    "ja": "古い石造りの建物は酸性雨で削られる。",
+    "ja_highlight": [
+     "酸性雨"
+    ]
+   }
+  ],
+  "usage_note_ja": "1980年代によくニュースになった環境問題。",
+  "similar_ja": [
+   {
+    "phrase": "air pollution",
+    "note_ja": "「大気汚染」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "atmospheric pollution"
+  ]
+ },
+ {
+  "phrase": "amino acid",
+  "extra_examples": [
+   {
+    "en": "Proteins are made of amino acids.",
+    "ja": "タンパク質はアミノ酸でできている。",
+    "ja_highlight": [
+     "アミノ酸"
+    ]
+   },
+   {
+    "en": "Your body cannot make some amino acids.",
+    "ja": "体は一部のアミノ酸を作れない。",
+    "ja_highlight": [
+     "アミノ酸"
+    ]
+   }
+  ],
+  "usage_note_ja": "普通は複数形 amino acids で使う。",
+  "similar_ja": [
+   {
+    "phrase": "protein",
+    "note_ja": "「タンパク質」"
+   }
+  ],
+  "origin_ja": "アミノ基（amine）を持つ酸（acid）であることから。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "artesian well",
+  "extra_examples": [
+   {
+    "en": "The village gets its water from an artesian well.",
+    "ja": "その村は自噴井戸から水を得ている。",
+    "ja_highlight": [
+     "自噴井戸"
+    ]
+   },
+   {
+    "en": "Water rose naturally from the artesian well.",
+    "ja": "自噴井戸から水が自然に湧き上がった。",
+    "ja_highlight": [
+     "自噴井戸"
+    ]
+   }
+  ],
+  "usage_note_ja": "専門用語。",
+  "similar_ja": [
+   {
+    "phrase": "spring",
+    "note_ja": "「泉」"
+   }
+  ],
+  "origin_ja": "こうした井戸が多く掘られたフランスのアルトワ（Artois）地方の名前から。",
+  "related_phrases": [
+   "impermeable layer"
+  ]
+ },
+ {
+  "phrase": "artificial intelligence",
+  "extra_examples": [
+   {
+    "en": "Artificial intelligence is changing the way we work.",
+    "ja": "人工知能は私たちの働き方を変えている。",
+    "ja_highlight": [
+     "人工知能"
+    ]
+   },
+   {
+    "en": "The app uses artificial intelligence to translate speech.",
+    "ja": "そのアプリは人工知能を使って話し言葉を翻訳する。",
+    "ja_highlight": [
+     "人工知能"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話でもニュースでも普通は AI と略す。",
+  "similar_ja": [
+   {
+    "phrase": "machine learning",
+    "note_ja": "「機械学習」"
+   },
+   {
+    "phrase": "AI",
+    "note_ja": "「人工知能」の略"
+   }
+  ],
+  "origin_ja": "1956年にアメリカのダートマス大学で開かれた研究会で、ジョン・マッカーシーらがこの名前を使い始めた。",
+  "related_phrases": [
+   "cognitive science"
+  ]
+ },
+ {
+  "phrase": "assembly line",
+  "extra_examples": [
+   {
+    "en": "He worked on an assembly line for ten years.",
+    "ja": "彼は10年間組み立てラインで働いた。",
+    "ja_highlight": [
+     "組み立てライン"
+    ]
+   },
+   {
+    "en": "Ford used the assembly line to make cars cheaply.",
+    "ja": "フォードは流れ作業で車を安く作った。",
+    "ja_highlight": [
+     "流れ作業"
+    ]
+   }
+  ],
+  "usage_note_ja": "production line とも言う。比喩で「単調な大量生産」の意味にも使う。",
+  "similar_ja": [
+   {
+    "phrase": "production line",
+    "note_ja": "「生産ライン」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "atmospheric pollution",
+  "extra_examples": [
+   {
+    "en": "Atmospheric pollution is worst in winter.",
+    "ja": "大気汚染は冬に最もひどくなる。",
+    "ja_highlight": [
+     "大気汚染"
+    ]
+   },
+   {
+    "en": "The report links atmospheric pollution to heart disease.",
+    "ja": "その報告書は大気汚染と心臓病を結びつけている。",
+    "ja_highlight": [
+     "大気汚染"
+    ]
+   }
+  ],
+  "usage_note_ja": "日常会話では air pollution のほうが普通。",
+  "similar_ja": [
+   {
+    "phrase": "air pollution",
+    "note_ja": "「大気汚染」くだけた言い方"
+   },
+   {
+    "phrase": "smog",
+    "note_ja": "「スモッグ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "acid rain"
+  ]
+ },
+ {
+  "phrase": "atomic nucleus",
+  "extra_examples": [
+   {
+    "en": "The atomic nucleus contains protons and neutrons.",
+    "ja": "原子核には陽子と中性子がある。",
+    "ja_highlight": [
+     "原子核"
+    ]
+   },
+   {
+    "en": "Splitting the atomic nucleus releases energy.",
+    "ja": "原子核を分裂させるとエネルギーが出る。",
+    "ja_highlight": [
+     "原子核"
+    ]
+   }
+  ],
+  "usage_note_ja": "複数形は nuclei。nucleus だけでも文脈で通じる。",
+  "similar_ja": [
+   {
+    "phrase": "nuclear fusion",
+    "note_ja": "「核融合」"
+   }
+  ],
+  "origin_ja": "nucleus はラテン語の「木の実の核」から。",
+  "related_phrases": [
+   "nuclear fusion"
+  ]
+ },
+ {
+  "phrase": "buffer zone",
+  "extra_examples": [
+   {
+    "en": "The UN patrols the buffer zone between the two countries.",
+    "ja": "国連が両国の間の緩衝地帯を巡回している。",
+    "ja_highlight": [
+     "緩衝地帯"
+    ]
+   },
+   {
+    "en": "A buffer zone of trees protects the river from farm chemicals.",
+    "ja": "木々の緩衝地帯が川を農薬から守っている。",
+    "ja_highlight": [
+     "緩衝地帯"
+    ]
+   }
+  ],
+  "usage_note_ja": "国と国の間の地帯にも、自然保護の区域にも使う。",
+  "similar_ja": [
+   {
+    "phrase": "no man's land",
+    "note_ja": "「中間地帯」"
+   },
+   {
+    "phrase": "demilitarised zone",
+    "note_ja": "「非武装地帯」"
+   }
+  ],
+  "origin_ja": "buffer は衝撃をやわらげる「緩衝器」。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "cache memory",
+  "extra_examples": [
+   {
+    "en": "More cache memory makes the computer faster.",
+    "ja": "キャッシュメモリーが多いとコンピュータが速くなる。",
+    "ja_highlight": [
+     "キャッシュメモリー"
+    ]
+   },
+   {
+    "en": "The processor stores recent data in cache memory.",
+    "ja": "プロセッサーは最近のデータをキャッシュメモリーに保存する。",
+    "ja_highlight": [
+     "キャッシュメモリー"
+    ]
+   }
+  ],
+  "usage_note_ja": "cache だけでも通じる。発音は「キャッシュ」で cash と同じ。",
+  "similar_ja": [
+   {
+    "phrase": "RAM",
+    "note_ja": "「メモリー」"
+   }
+  ],
+  "origin_ja": "cache はフランス語の「隠し場所」から。",
+  "related_phrases": [
+   "hard disk"
+  ]
+ },
+ {
+  "phrase": "capillary action",
+  "extra_examples": [
+   {
+    "en": "Capillary action helps water move up through plants.",
+    "ja": "毛管現象は水が植物の中を上がっていくのを助ける。",
+    "ja_highlight": [
+     "毛管現象"
+    ]
+   },
+   {
+    "en": "A paper towel soaks up water by capillary action.",
+    "ja": "ペーパータオルは毛管現象で水を吸い上げる。",
+    "ja_highlight": [
+     "毛管現象"
+    ]
+   }
+  ],
+  "usage_note_ja": "capillarity とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "capillary vessel",
+    "note_ja": "「毛細血管」"
+   }
+  ],
+  "origin_ja": "capillary はラテン語の「髪の毛」から。髪のように細い管で起こる現象のため。",
+  "related_phrases": [
+   "capillary vessel"
+  ]
+ },
+ {
+  "phrase": "chemical reaction",
+  "extra_examples": [
+   {
+    "en": "Rust is the result of a chemical reaction.",
+    "ja": "さびは化学反応の結果だ。",
+    "ja_highlight": [
+     "化学反応"
+    ]
+   },
+   {
+    "en": "Baking a cake involves several chemical reactions.",
+    "ja": "ケーキを焼くときにはいくつかの化学反応が起こる。",
+    "ja_highlight": [
+     "化学反応"
+    ]
+   }
+  ],
+  "usage_note_ja": "比喩で「人と人がうまく合う」意味では chemistry を使う（chemical reaction ではない）。",
+  "similar_ja": [
+   {
+    "phrase": "chemistry",
+    "note_ja": "「相性」比喩で"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "climax community",
+  "extra_examples": [
+   {
+    "en": "An oak forest is a climax community in much of Britain.",
+    "ja": "イギリスの多くの地域ではオークの森が極相群落だ。",
+    "ja_highlight": [
+     "極相群落"
+    ]
+   },
+   {
+    "en": "It takes hundreds of years to reach a climax community.",
+    "ja": "極相群落に達するには何百年もかかる。",
+    "ja_highlight": [
+     "極相群落"
+    ]
+   }
+  ],
+  "usage_note_ja": "生態学の専門用語。",
+  "similar_ja": [
+   {
+    "phrase": "ecological succession",
+    "note_ja": "「生態遷移」"
+   }
+  ],
+  "origin_ja": "climax はギリシャ語の「はしご」。段階を上りきった最終の状態という意味。",
+  "related_phrases": [
+   "species diversity"
+  ]
+ },
+ {
+  "phrase": "cognitive science",
+  "extra_examples": [
+   {
+    "en": "She studied cognitive science at university.",
+    "ja": "彼女は大学で認知科学を学んだ。",
+    "ja_highlight": [
+     "認知科学"
+    ]
+   },
+   {
+    "en": "Cognitive science combines psychology and computer science.",
+    "ja": "認知科学は心理学とコンピュータ科学を組み合わせている。",
+    "ja_highlight": [
+     "認知科学"
+    ]
+   }
+  ],
+  "usage_note_ja": "大学の学部名としてよく見る。",
+  "similar_ja": [
+   {
+    "phrase": "psychology",
+    "note_ja": "「心理学」"
+   },
+   {
+    "phrase": "neuroscience",
+    "note_ja": "「神経科学」"
+   }
+  ],
+  "origin_ja": "cognitive はラテン語の「知る（cognoscere）」から。",
+  "related_phrases": [
+   "artificial intelligence"
+  ]
+ },
+ {
+  "phrase": "computer virus",
+  "extra_examples": [
+   {
+    "en": "My laptop got a computer virus from an email.",
+    "ja": "メールからパソコンがコンピュータウイルスに感染した。",
+    "ja_highlight": [
+     "コンピュータウイルス"
+    ]
+   },
+   {
+    "en": "Antivirus software protects you from computer viruses.",
+    "ja": "ウイルス対策ソフトはコンピュータウイルスから守ってくれる。",
+    "ja_highlight": [
+     "コンピュータウイルス"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では virus だけで言うことが多い。広く悪意のあるソフト全般は malware。",
+  "similar_ja": [
+   {
+    "phrase": "malware",
+    "note_ja": "「マルウェア」"
+   }
+  ],
+  "origin_ja": "生物のウイルスのように自分を複製して広がることから。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "crude oil",
+  "extra_examples": [
+   {
+    "en": "The price of crude oil rose sharply.",
+    "ja": "原油の価格が急に上がった。",
+    "ja_highlight": [
+     "原油"
+    ]
+   },
+   {
+    "en": "Crude oil is shipped to the refinery.",
+    "ja": "原油は精製所に運ばれる。",
+    "ja_highlight": [
+     "原油"
+    ]
+   }
+  ],
+  "usage_note_ja": "ニュースでは oil prices と言うことも多い。crude だけでも通じる。",
+  "similar_ja": [
+   {
+    "phrase": "petroleum",
+    "note_ja": "「石油」"
+   }
+  ],
+  "origin_ja": "crude は「加工していない、生の」。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "cubic feet per second",
+  "extra_examples": [
+   {
+    "en": "The river was flowing at 500 cubic feet per second.",
+    "ja": "川は毎秒500立方フィートで流れていた。",
+    "ja_highlight": [
+     "毎秒500立方フィート"
+    ]
+   },
+   {
+    "en": "Flow is measured in cubic feet per second.",
+    "ja": "流量は立方フィート毎秒で測られる。",
+    "ja_highlight": [
+     "立方フィート毎秒"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカで使う単位。イギリスや日本では cubic metres per second（立方メートル毎秒）が普通。",
+  "similar_ja": [
+   {
+    "phrase": "cubic metres per second",
+    "note_ja": "「立方メートル毎秒」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "domain name",
+  "extra_examples": [
+   {
+    "en": "We need to register a domain name for the shop.",
+    "ja": "店のためにドメイン名を登録する必要がある。",
+    "ja_highlight": [
+     "ドメイン名"
+    ]
+   },
+   {
+    "en": "The domain name was already taken.",
+    "ja": "そのドメイン名はもう使われていた。",
+    "ja_highlight": [
+     "ドメイン名"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では domain だけでもよい。",
+  "similar_ja": [
+   {
+    "phrase": "URL",
+    "note_ja": "「URL」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "ebb tide",
+  "extra_examples": [
+   {
+    "en": "The boat left on the ebb tide.",
+    "ja": "船は引き潮に乗って出ていった。",
+    "ja_highlight": [
+     "引き潮"
+    ]
+   },
+   {
+    "en": "At ebb tide you can walk to the island.",
+    "ja": "干潮のときは島まで歩いて渡れる。",
+    "ja_highlight": [
+     "干潮"
+    ]
+   }
+  ],
+  "usage_note_ja": "日常では low tide のほうが普通。ebb and flow（盛衰、浮き沈み）という言い方もある。",
+  "similar_ja": [
+   {
+    "phrase": "low tide",
+    "note_ja": "「干潮」"
+   },
+   {
+    "phrase": "flood tide",
+    "note_ja": "「満ち潮」反対の意味"
+   }
+  ],
+  "origin_ja": "ebb は古英語の「引く」から。",
+  "related_phrases": [
+   "flood tide"
+  ]
+ },
+ {
+  "phrase": "emission control",
+  "extra_examples": [
+   {
+    "en": "New emission controls will apply to all cars.",
+    "ja": "新しい排気規制がすべての車に適用される。",
+    "ja_highlight": [
+     "排気規制"
+    ]
+   },
+   {
+    "en": "The factory installed emission control equipment.",
+    "ja": "工場は排気規制のための装置を取りつけた。",
+    "ja_highlight": [
+     "排気規制"
+    ]
+   }
+  ],
+  "usage_note_ja": "emissions（排出物）は複数形で使うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "emissions standards",
+    "note_ja": "「排出基準」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "global warming"
+  ]
+ },
+ {
+  "phrase": "energy conservation",
+  "extra_examples": [
+   {
+    "en": "Energy conservation can lower your bills.",
+    "ja": "省エネは光熱費を下げることができる。",
+    "ja_highlight": [
+     "省エネ"
+    ]
+   },
+   {
+    "en": "The law of energy conservation is basic to physics.",
+    "ja": "エネルギー保存の法則は物理学の基本だ。",
+    "ja_highlight": [
+     "エネルギー保存"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話で「節電・省エネ」と言うなら saving energy のほうが自然。",
+  "similar_ja": [
+   {
+    "phrase": "energy saving",
+    "note_ja": "「省エネ」"
+   },
+   {
+    "phrase": "efficiency",
+    "note_ja": "「効率」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "environmental damage",
+  "extra_examples": [
+   {
+    "en": "Mining has caused serious environmental damage.",
+    "ja": "採掘は深刻な環境破壊を引き起こしてきた。",
+    "ja_highlight": [
+     "環境破壊"
+    ]
+   },
+   {
+    "en": "The company was fined for environmental damage.",
+    "ja": "その会社は環境破壊で罰金を科された。",
+    "ja_highlight": [
+     "環境破壊"
+    ]
+   }
+  ],
+  "usage_note_ja": "cause environmental damage の形でよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "environmental destruction",
+    "note_ja": "「環境破壊」より強い"
+   },
+   {
+    "phrase": "pollution",
+    "note_ja": "「汚染」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "global warming"
+  ]
+ },
+ {
+  "phrase": "evergreen tree",
+  "extra_examples": [
+   {
+    "en": "Pine is an evergreen tree.",
+    "ja": "マツは常緑樹だ。",
+    "ja_highlight": [
+     "常緑樹"
+    ]
+   },
+   {
+    "en": "Evergreen trees are often planted as hedges.",
+    "ja": "常緑樹は生け垣としてよく植えられる。",
+    "ja_highlight": [
+     "常緑樹"
+    ]
+   }
+  ],
+  "usage_note_ja": "evergreen だけで比喩的に「いつまでも人気がある」の意味にもなる。",
+  "similar_ja": [
+   {
+    "phrase": "deciduous tree",
+    "note_ja": "「落葉樹」反対の意味"
+   },
+   {
+    "phrase": "coniferous tree",
+    "note_ja": "「針葉樹」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "deciduous tree",
+   "coniferous tree"
+  ]
+ },
+ {
+  "phrase": "file compression",
+  "extra_examples": [
+   {
+    "en": "File compression makes it easier to send large files.",
+    "ja": "ファイル圧縮で大きなファイルを送りやすくなる。",
+    "ja_highlight": [
+     "ファイル圧縮"
+    ]
+   },
+   {
+    "en": "ZIP is a common format for file compression.",
+    "ja": "ZIPはファイル圧縮のよくある形式だ。",
+    "ja_highlight": [
+     "ファイル圧縮"
+    ]
+   }
+  ],
+  "usage_note_ja": "動詞なら compress a file、会話では zip a file とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "zip",
+    "note_ja": "「ZIPで圧縮する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "flood tide",
+  "extra_examples": [
+   {
+    "en": "The boats came in on the flood tide.",
+    "ja": "船は満ち潮に乗って入ってきた。",
+    "ja_highlight": [
+     "満ち潮"
+    ]
+   },
+   {
+    "en": "The beach disappears at flood tide.",
+    "ja": "満ち潮になると浜辺が消える。",
+    "ja_highlight": [
+     "満ち潮"
+    ]
+   }
+  ],
+  "usage_note_ja": "日常では high tide や rising tide のほうが普通。",
+  "similar_ja": [
+   {
+    "phrase": "high tide",
+    "note_ja": "「満潮」"
+   },
+   {
+    "phrase": "ebb tide",
+    "note_ja": "「引き潮」反対の意味"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "ebb tide"
+  ]
+ },
+ {
+  "phrase": "floppy disk",
+  "extra_examples": [
+   {
+    "en": "My dad still has a box of floppy disks.",
+    "ja": "父は今もフロッピーディスクを箱で持っている。",
+    "ja_highlight": [
+     "フロッピーディスク"
+    ]
+   },
+   {
+    "en": "The save icon looks like a floppy disk.",
+    "ja": "保存のアイコンはフロッピーディスクの形をしている。",
+    "ja_highlight": [
+     "フロッピーディスク"
+    ]
+   }
+  ],
+  "usage_note_ja": "今は使われないが、保存ボタンのアイコンとして形が残っている。",
+  "similar_ja": [
+   {
+    "phrase": "hard disk",
+    "note_ja": "「ハードディスク」"
+   }
+  ],
+  "origin_ja": "初期のものは中の円盤がペラペラ（floppy）と柔らかかったことから。",
+  "related_phrases": [
+   "hard disk"
+  ]
+ },
+ {
+  "phrase": "function key",
+  "extra_examples": [
+   {
+    "en": "Press the F5 function key to refresh the page.",
+    "ja": "ページを更新するにはF5のファンクションキーを押して。",
+    "ja_highlight": [
+     "ファンクションキー"
+    ]
+   },
+   {
+    "en": "The function keys are at the top of the keyboard.",
+    "ja": "ファンクションキーはキーボードの上の段にある。",
+    "ja_highlight": [
+     "ファンクションキー"
+    ]
+   }
+  ],
+  "usage_note_ja": "F1、F2 などはエフワン、エフツーと読む。",
+  "similar_ja": [
+   {
+    "phrase": "shortcut",
+    "note_ja": "「ショートカット」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "fuzzy logic",
+  "extra_examples": [
+   {
+    "en": "Some washing machines use fuzzy logic.",
+    "ja": "ファジー論理を使う洗濯機もある。",
+    "ja_highlight": [
+     "ファジー論理"
+    ]
+   },
+   {
+    "en": "Fuzzy logic deals with degrees of truth.",
+    "ja": "ファジー論理は真の度合いを扱う。",
+    "ja_highlight": [
+     "ファジー論理"
+    ]
+   }
+  ],
+  "usage_note_ja": "日本では1990年代に家電の「ファジー」機能として広まった。",
+  "similar_ja": [
+   {
+    "phrase": "artificial intelligence",
+    "note_ja": "「人工知能」"
+   }
+  ],
+  "origin_ja": "fuzzy は「ぼやけた、あいまいな」。",
+  "related_phrases": [
+   "artificial intelligence"
+  ]
+ },
+ {
+  "phrase": "global warming",
+  "extra_examples": [
+   {
+    "en": "Global warming is causing sea levels to rise.",
+    "ja": "地球温暖化で海面が上昇している。",
+    "ja_highlight": [
+     "地球温暖化"
+    ]
+   },
+   {
+    "en": "Scientists agree that humans are causing global warming.",
+    "ja": "科学者は人間が地球温暖化を引き起こしていることで一致している。",
+    "ja_highlight": [
+     "地球温暖化"
+    ]
+   }
+  ],
+  "usage_note_ja": "最近は climate change（気候変動）という言い方のほうがよく使われる。",
+  "similar_ja": [
+   {
+    "phrase": "climate change",
+    "note_ja": "「気候変動」"
+   },
+   {
+    "phrase": "greenhouse effect",
+    "note_ja": "「温室効果」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "greenhouse effect"
+  ]
+ },
+ {
+  "phrase": "greenhouse effect",
+  "extra_examples": [
+   {
+    "en": "Carbon dioxide adds to the greenhouse effect.",
+    "ja": "二酸化炭素は温室効果を強める。",
+    "ja_highlight": [
+     "温室効果"
+    ]
+   },
+   {
+    "en": "Without the greenhouse effect, Earth would be too cold for life.",
+    "ja": "温室効果がなければ地球は寒すぎて生物が住めない。",
+    "ja_highlight": [
+     "温室効果"
+    ]
+   }
+  ],
+  "usage_note_ja": "温室効果ガスは greenhouse gases。",
+  "similar_ja": [
+   {
+    "phrase": "global warming",
+    "note_ja": "「地球温暖化」"
+   }
+  ],
+  "origin_ja": "ガラスの温室（greenhouse）が中の熱を逃がさないことにたとえた。",
+  "related_phrases": [
+   "global warming",
+   "carbon dioxide"
+  ]
+ },
+ {
+  "phrase": "grizzly bear",
+  "extra_examples": [
+   {
+    "en": "We saw a grizzly bear in Yellowstone.",
+    "ja": "イエローストーンでハイイログマを見た。",
+    "ja_highlight": [
+     "ハイイログマ"
+    ]
+   },
+   {
+    "en": "Grizzly bears can run surprisingly fast.",
+    "ja": "ハイイログマは驚くほど速く走れる。",
+    "ja_highlight": [
+     "ハイイログマ"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では grizzly だけでも通じる。",
+  "similar_ja": [
+   {
+    "phrase": "brown bear",
+    "note_ja": "「ヒグマ」"
+   }
+  ],
+  "origin_ja": "grizzly は「白髪まじりの」。毛先が白っぽく見えることから。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "haemophilia B",
+  "extra_examples": [
+   {
+    "en": "Haemophilia B is rarer than haemophilia A.",
+    "ja": "B型血友病はA型より珍しい。",
+    "ja_highlight": [
+     "B型血友病"
+    ]
+   },
+   {
+    "en": "He was diagnosed with haemophilia B as a child.",
+    "ja": "彼は子どものころB型血友病と診断された。",
+    "ja_highlight": [
+     "B型血友病"
+    ]
+   }
+  ],
+  "usage_note_ja": "haemophilia はイギリスのつづり。アメリカでは hemophilia と書く。",
+  "similar_ja": [
+   {
+    "phrase": "haemophilia A",
+    "note_ja": "「A型血友病」"
+   }
+  ],
+  "origin_ja": "ギリシャ語の「血（haima）」と「好む（philia）」から。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "hard disk",
+  "extra_examples": [
+   {
+    "en": "My hard disk is almost full.",
+    "ja": "ハードディスクがほぼいっぱいだ。",
+    "ja_highlight": [
+     "ハードディスク"
+    ]
+   },
+   {
+    "en": "Back up your files in case the hard disk fails.",
+    "ja": "ハードディスクが壊れたときのためにファイルを保存しておいて。",
+    "ja_highlight": [
+     "ハードディスク"
+    ]
+   }
+  ],
+  "usage_note_ja": "hard drive とも言う。最近は SSD に置き換わりつつある。",
+  "similar_ja": [
+   {
+    "phrase": "hard drive",
+    "note_ja": "「ハードドライブ」"
+   },
+   {
+    "phrase": "floppy disk",
+    "note_ja": "「フロッピーディスク」"
+   }
+  ],
+  "origin_ja": "柔らかい floppy disk に対して、中の円盤が硬い（hard）ことから。",
+  "related_phrases": [
+   "floppy disk"
+  ]
+ },
+ {
+  "phrase": "hydroelectric power",
+  "extra_examples": [
+   {
+    "en": "Norway gets most of its electricity from hydroelectric power.",
+    "ja": "ノルウェーは電力の大部分を水力発電でまかなっている。",
+    "ja_highlight": [
+     "水力発電"
+    ]
+   },
+   {
+    "en": "The dam produces hydroelectric power.",
+    "ja": "そのダムは水力発電を行っている。",
+    "ja_highlight": [
+     "水力発電"
+    ]
+   }
+  ],
+  "usage_note_ja": "hydropower と短く言うことも多い。",
+  "similar_ja": [
+   {
+    "phrase": "hydropower",
+    "note_ja": "「水力」"
+   },
+   {
+    "phrase": "renewable energy",
+    "note_ja": "「再生可能エネルギー」"
+   }
+  ],
+  "origin_ja": "hydro はギリシャ語の「水」。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "impermeable layer",
+  "extra_examples": [
+   {
+    "en": "Clay forms an impermeable layer under the soil.",
+    "ja": "粘土は土の下で不浸透性層を作る。",
+    "ja_highlight": [
+     "不浸透性層"
+    ]
+   },
+   {
+    "en": "Water collects above the impermeable layer.",
+    "ja": "水は不浸透性層の上にたまる。",
+    "ja_highlight": [
+     "不浸透性層"
+    ]
+   }
+  ],
+  "usage_note_ja": "専門用語。",
+  "similar_ja": [
+   {
+    "phrase": "aquifer",
+    "note_ja": "「帯水層」"
+   }
+  ],
+  "origin_ja": "im-（〜でない）＋ permeable（しみ通る）。",
+  "related_phrases": [
+   "artesian well"
+  ]
+ },
+ {
+  "phrase": "information retrieval",
+  "extra_examples": [
+   {
+    "en": "Search engines are a type of information retrieval system.",
+    "ja": "検索エンジンは情報検索システムの一種だ。",
+    "ja_highlight": [
+     "情報検索"
+    ]
+   },
+   {
+    "en": "She is doing research on information retrieval.",
+    "ja": "彼女は情報検索の研究をしている。",
+    "ja_highlight": [
+     "情報検索"
+    ]
+   }
+  ],
+  "usage_note_ja": "専門用語。日常では search を使う。",
+  "similar_ja": [
+   {
+    "phrase": "search",
+    "note_ja": "「検索」"
+   }
+  ],
+  "origin_ja": "retrieve は「取り戻す、探して持ってくる」。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "infrared ray",
+  "extra_examples": [
+   {
+    "en": "Infrared rays cannot be seen by the human eye.",
+    "ja": "赤外線は人の目には見えない。",
+    "ja_highlight": [
+     "赤外線"
+    ]
+   },
+   {
+    "en": "The remote control sends infrared rays to the TV.",
+    "ja": "リモコンはテレビに赤外線を送る。",
+    "ja_highlight": [
+     "赤外線"
+    ]
+   }
+  ],
+  "usage_note_ja": "infrared だけで名詞・形容詞として使うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "ultraviolet ray",
+    "note_ja": "「紫外線」"
+   },
+   {
+    "phrase": "gamma ray",
+    "note_ja": "「ガンマ線」"
+   }
+  ],
+  "origin_ja": "infra はラテン語の「下の」。光の色の赤より下（波長が長い側）にあることから。",
+  "related_phrases": [
+   "gamma ray"
+  ]
+ },
+ {
+  "phrase": "iron ore",
+  "extra_examples": [
+   {
+    "en": "Australia exports huge amounts of iron ore.",
+    "ja": "オーストラリアは大量の鉄鉱石を輸出している。",
+    "ja_highlight": [
+     "鉄鉱石"
+    ]
+   },
+   {
+    "en": "Iron ore is melted to make steel.",
+    "ja": "鉄鉱石は溶かされて鋼鉄になる。",
+    "ja_highlight": [
+     "鉄鉱石"
+    ]
+   }
+  ],
+  "usage_note_ja": "ore は「鉱石」。or と同じ発音。",
+  "similar_ja": [
+   {
+    "phrase": "coal",
+    "note_ja": "「石炭」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "crude oil"
+  ]
+ },
+ {
+  "phrase": "log off",
+  "extra_examples": [
+   {
+    "en": "Remember to log off before you leave.",
+    "ja": "帰る前にログオフするのを忘れないで。",
+    "ja_highlight": [
+     "ログオフ"
+    ]
+   },
+   {
+    "en": "I logged off and shut down the computer.",
+    "ja": "ログオフしてパソコンの電源を切った。",
+    "ja_highlight": [
+     "ログオフ"
+    ]
+   }
+  ],
+  "usage_note_ja": "今は log out のほうが一般的。",
+  "similar_ja": [
+   {
+    "phrase": "log out",
+    "note_ja": "「ログアウトする」"
+   },
+   {
+    "phrase": "sign out",
+    "note_ja": "「サインアウトする」"
+   }
+  ],
+  "origin_ja": "船の航海日誌（log）に記録して出入りを残したことから。",
+  "related_phrases": [
+   "log on"
+  ]
+ },
+ {
+  "phrase": "log on",
+  "extra_examples": [
+   {
+    "en": "I can't log on to my account.",
+    "ja": "自分のアカウントにログオンできない。",
+    "ja_highlight": [
+     "ログオン"
+    ]
+   },
+   {
+    "en": "Log on with your staff ID.",
+    "ja": "職員番号でログオンしてください。",
+    "ja_highlight": [
+     "ログオン"
+    ]
+   }
+  ],
+  "usage_note_ja": "今は log in のほうが一般的。log on to の形で使う。",
+  "similar_ja": [
+   {
+    "phrase": "log in",
+    "note_ja": "「ログインする」"
+   },
+   {
+    "phrase": "sign in",
+    "note_ja": "「サインインする」"
+   }
+  ],
+  "origin_ja": "船の航海日誌（log）に記録して出入りを残したことから。",
+  "related_phrases": [
+   "log off"
+  ]
+ },
+ {
+  "phrase": "mercantile marine",
+  "extra_examples": [
+   {
+    "en": "He served in the mercantile marine during the war.",
+    "ja": "彼は戦時中商船隊に勤務した。",
+    "ja_highlight": [
+     "商船隊"
+    ]
+   },
+   {
+    "en": "The country's mercantile marine was the largest in the world.",
+    "ja": "その国の商船隊は世界最大だった。",
+    "ja_highlight": [
+     "商船隊"
+    ]
+   }
+  ],
+  "usage_note_ja": "古風な言い方。今のイギリスでは merchant navy が普通。",
+  "similar_ja": [
+   {
+    "phrase": "merchant navy",
+    "note_ja": "イギリスの「商船隊」"
+   },
+   {
+    "phrase": "merchant marine",
+    "note_ja": "アメリカの「商船隊」"
+   }
+  ],
+  "origin_ja": "mercantile は「商人（merchant）の、商業の」。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "nitric acid",
+  "extra_examples": [
+   {
+    "en": "Nitric acid is used to make fertilisers.",
+    "ja": "硝酸は肥料を作るのに使われる。",
+    "ja_highlight": [
+     "硝酸"
+    ]
+   },
+   {
+    "en": "Handle nitric acid with great care.",
+    "ja": "硝酸は十分注意して扱って。",
+    "ja_highlight": [
+     "硝酸"
+    ]
+   }
+  ],
+  "usage_note_ja": "専門用語。",
+  "similar_ja": [
+   {
+    "phrase": "sulphuric acid",
+    "note_ja": "「硫酸」"
+   }
+  ],
+  "origin_ja": "nitric は「窒素（nitrogen）の」。",
+  "related_phrases": [
+   "acid rain"
+  ]
+ },
+ {
+  "phrase": "nitrogen fixation",
+  "extra_examples": [
+   {
+    "en": "Beans help with nitrogen fixation in the soil.",
+    "ja": "マメは土の中の窒素固定を助ける。",
+    "ja_highlight": [
+     "窒素固定"
+    ]
+   },
+   {
+    "en": "Nitrogen fixation is carried out by bacteria.",
+    "ja": "窒素固定は細菌によって行われる。",
+    "ja_highlight": [
+     "窒素固定"
+    ]
+   }
+  ],
+  "usage_note_ja": "専門用語。生物の授業で出てくる。",
+  "similar_ja": [
+   {
+    "phrase": "soil fertility",
+    "note_ja": "「土壌肥沃度」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "soil fertility"
+  ]
+ },
+ {
+  "phrase": "operating system",
+  "extra_examples": [
+   {
+    "en": "Which operating system does your phone use?",
+    "ja": "あなたのスマホはどのオペレーティングシステムを使っているの？",
+    "ja_highlight": [
+     "オペレーティングシステム"
+    ]
+   },
+   {
+    "en": "You need to update the operating system.",
+    "ja": "オペレーティングシステムを更新する必要がある。",
+    "ja_highlight": [
+     "オペレーティングシステム"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では OS（オーエス）と略すのが普通。",
+  "similar_ja": [
+   {
+    "phrase": "software",
+    "note_ja": "「ソフトウェア」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "oyster bed",
+  "extra_examples": [
+   {
+    "en": "The bay is famous for its oyster beds.",
+    "ja": "その湾はカキ養殖場で有名だ。",
+    "ja_highlight": [
+     "カキ養殖場"
+    ]
+   },
+   {
+    "en": "Pollution has damaged the oyster beds.",
+    "ja": "汚染がカキ養殖場に被害を与えている。",
+    "ja_highlight": [
+     "カキ養殖場"
+    ]
+   }
+  ],
+  "usage_note_ja": "天然のカキの群生地にも使う。bed は「川や海の底」。",
+  "similar_ja": [
+   {
+    "phrase": "oyster farm",
+    "note_ja": "「カキ養殖場」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "ozone depletion",
+  "extra_examples": [
+   {
+    "en": "CFCs were the main cause of ozone depletion.",
+    "ja": "フロンがオゾン層破壊の主な原因だった。",
+    "ja_highlight": [
+     "オゾン層破壊"
+    ]
+   },
+   {
+    "en": "Ozone depletion has slowed since the 1990s.",
+    "ja": "オゾン層破壊は1990年代から鈍っている。",
+    "ja_highlight": [
+     "オゾン層破壊"
+    ]
+   }
+  ],
+  "usage_note_ja": "ozone hole（オゾンホール）とセットで語られることが多い。",
+  "similar_ja": [
+   {
+    "phrase": "ozone hole",
+    "note_ja": "「オゾンホール」"
+   },
+   {
+    "phrase": "ozone layer",
+    "note_ja": "「オゾン層」"
+   }
+  ],
+  "origin_ja": "depletion は「枯渇、減少」。",
+  "related_phrases": [
+   "ozone layer"
+  ]
+ },
+ {
+  "phrase": "ozone layer",
+  "extra_examples": [
+   {
+    "en": "The ozone layer protects us from UV rays.",
+    "ja": "オゾン層は紫外線から私たちを守っている。",
+    "ja_highlight": [
+     "オゾン層"
+    ]
+   },
+   {
+    "en": "Scientists say the ozone layer is slowly recovering.",
+    "ja": "科学者はオゾン層がゆっくり回復していると言う。",
+    "ja_highlight": [
+     "オゾン層"
+    ]
+   }
+  ],
+  "usage_note_ja": "the ozone layer と the を付けて使う。",
+  "similar_ja": [
+   {
+    "phrase": "ozone depletion",
+    "note_ja": "「オゾン層破壊」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "ozone depletion"
+  ]
+ },
+ {
+  "phrase": "prairie dog",
+  "extra_examples": [
+   {
+    "en": "Prairie dogs live in large underground towns.",
+    "ja": "プレーリードッグは地下に大きな町を作って暮らしている。",
+    "ja_highlight": [
+     "プレーリードッグ"
+    ]
+   },
+   {
+    "en": "A prairie dog stood up to look around.",
+    "ja": "プレーリードッグが立ち上がって周りを見回した。",
+    "ja_highlight": [
+     "プレーリードッグ"
+    ]
+   }
+  ],
+  "usage_note_ja": "犬ではなくリスの仲間。",
+  "similar_ja": [
+   {
+    "phrase": "groundhog",
+    "note_ja": "「ウッドチャック」"
+   }
+  ],
+  "origin_ja": "犬のように吠える鳴き声と、草原（prairie）に住むことから。",
+  "related_phrases": []
+ }
+]
