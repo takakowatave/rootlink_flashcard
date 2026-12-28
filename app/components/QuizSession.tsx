@@ -22,7 +22,7 @@ import type { EtymologyData, LocalizedEtymologyJa } from '@/types/Etymology'
 import type { SpeakingInfo } from '@/types/Speaking'
 import { useDisplayLocale } from '@/lib/useDisplayLocale'
 import { messages } from '@/lib/i18n/messages'
-import { useHeadwordVariant } from '@/lib/useHeadwordVariant'
+import { pickHeadwordAudio, useHeadwordVariant } from '@/lib/useHeadwordVariant'
 import Badge from '@/components/Badge'
 import VariantTag from '@/components/VariantTag'
 
@@ -225,14 +225,14 @@ function CardView({
   const t = messages[locale].quizSession
   const q = messages[locale].quiz
 
-  const headword = useTtsAudio(
+  const dictionaryHeadwordAudio = useTtsAudio(
     isPhrase
       ? { endpoint: '/audio/phrase/headword', body: { phrase_card_id: card.phrase_card_id! }, initialUrl: prefetchedHeadwordUrl ?? null }
       : { endpoint: '/audio', body: { word: card.word }, initialUrl: card.audioPath ?? prefetchedHeadwordUrl ?? null }
   )
   // 熟語（phrase_cards）は英米切り替えの対象外
   const shown = useHeadwordVariant(card.word, card.ipa, card.usSpelling)
-  const canPlayHeadword = isPhrase || shown.canPlayUkAudio
+  const headword = isPhrase ? dictionaryHeadwordAudio : pickHeadwordAudio(shown, dictionaryHeadwordAudio)
   const example = useTtsAudio(
     isPhrase
       ? { endpoint: '/audio/phrase', body: { phrase_card_id: card.phrase_card_id! }, playbackRate: 1.2, initialUrl: prefetchedExampleUrl ?? null }
@@ -267,10 +267,10 @@ function CardView({
   // 単語モードで自動再生 ON のとき、カード切替のたびに見出し語音声を再生する。
   useEffect(() => {
     if (!autoPlayHeadwordAudio || speaking) return
-    if (mode !== 'word' || !canPlayHeadword) return
+    if (mode !== 'word' || headword.unavailable) return
     headword.play().catch(() => {})
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [current, mode, autoPlayHeadwordAudio])
+  }, [current, mode, autoPlayHeadwordAudio, headword.unavailable])
 
   // 和訳はデータの強調部分（example_ja_highlight）で光らせる。無いカードだけ meaning から推定する
   const renderJaHighlighted = (ja: string) => {
@@ -399,7 +399,7 @@ function CardView({
                         /{shown.ipa}/
                       </span>
                     )}
-                    <button onClick={headword.play} disabled={headword.loading || !canPlayHeadword} className="p-1 hover:text-primary-dark transition-colors disabled:opacity-50">
+                    <button onClick={headword.play} disabled={headword.loading || headword.unavailable} className="p-1 hover:text-primary-dark transition-colors disabled:opacity-50">
                       {headword.loading
                         ? <svg className="size-4 animate-spin" fill="none" viewBox="0 0 24 24"><circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" /><path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z" /></svg>
                         : <HiSpeakerWave className="size-5" />}

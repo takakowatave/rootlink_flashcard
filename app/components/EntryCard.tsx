@@ -15,7 +15,7 @@ import { useWordDetail } from '@/lib/wordDetailStack'
 import { resolveWord } from '@/lib/resolveClient'
 import { emitQuotaExceeded } from '@/lib/quotaExceeded'
 import { useEnglishVariant } from '@/lib/EnglishVariantProvider'
-import { useHeadwordVariant } from '@/lib/useHeadwordVariant'
+import { pickHeadwordAudio, useHeadwordVariant } from '@/lib/useHeadwordVariant'
 import Badge from '@/components/Badge'
 import VariantTag from '@/components/VariantTag'
 import VariantToggle from '@/components/VariantToggle'
@@ -109,7 +109,7 @@ export default function EntryCard({
   onCardClick,
 }: Props) {
   // 見出し音声: Oxford 実録音があればそれを初期URLに、なければ TTS フォールバック
-  const headwordAudio = useTtsAudio({
+  const ukHeadwordAudio = useTtsAudio({
     endpoint: '/audio',
     body: { word: headword },
     initialUrl: pronunciation.audioFile ?? null,
@@ -117,6 +117,7 @@ export default function EntryCard({
 
   const { variant, setVariant } = useEnglishVariant()
   const shown = useHeadwordVariant(headword, pronunciation?.phoneticSpelling, usSpelling)
+  const headwordAudio = pickHeadwordAudio(shown, ukHeadwordAudio)
 
   const wordDetail = useWordDetail()
   const [navigatingDerivative, setNavigatingDerivative] = useState<string | null>(null)
@@ -199,7 +200,7 @@ export default function EntryCard({
           title={shown.spelling}
           audioLoading={headwordAudio.loading}
           onPlayAudio={playAudio}
-          audioUnavailable={!shown.canPlayUkAudio || headwordAudio.unavailable}
+          audioUnavailable={headwordAudio.unavailable}
           isSaved={isBookmarked}
           onSave={onSave}
           onShare={onShare}

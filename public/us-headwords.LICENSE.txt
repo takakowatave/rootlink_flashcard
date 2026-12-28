@@ -1,4 +1,4 @@
-us-ipa.json is derived from the CMU Pronouncing Dictionary (converted to IPA, with manual corrections).
+The phonetic symbols in us-headwords.json are derived from the CMU Pronouncing Dictionary (converted to IPA, with manual corrections).
 
 Copyright (C) 1993-2015 Carnegie Mellon University. All rights reserved.
 

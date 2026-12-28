@@ -18,7 +18,7 @@ import { POS_LABEL_JA, POS_LABEL_EN } from '@/lib/pos'
 import { useDisplayLocale } from '@/lib/useDisplayLocale'
 import { readLocalizedEtymologyJa } from '@/lib/etymologyDisplay'
 import type { SavedWordDictionary } from '@/types/Dictionary'
-import { useHeadwordVariant } from '@/lib/useHeadwordVariant'
+import { pickHeadwordAudio, useHeadwordVariant } from '@/lib/useHeadwordVariant'
 import Badge from '@/components/Badge'
 import VariantTag from '@/components/VariantTag'
 
@@ -102,13 +102,14 @@ export default function WordCardEmbed({ word, dictionary, senseIndex }: Props) {
   // 音声（見出し語）— Oxford の実録音があればそれ、なければ TTS
   const headwordAudioInitial = dictionary?.audio?.audioUrl
     ?? (dictionary?.audio?.audioPath ? `${SUPABASE_URL}/storage/v1/object/public/${dictionary.audio.audioPath}` : null)
-  const headwordAudio = useTtsAudio({
+  const ukHeadwordAudio = useTtsAudio({
     endpoint: '/audio',
     body: { word },
     initialUrl: headwordAudioInitial,
   })
 
   const shown = useHeadwordVariant(word, dictionary?.ipa ?? undefined, dictionary?.usSpelling)
+  const headwordAudio = pickHeadwordAudio(shown, ukHeadwordAudio)
 
   const [exampleAudioUrl, setExampleAudioUrl] = useState<string | null>(null)
   const [exampleAudioLoading, setExampleAudioLoading] = useState(false)
@@ -246,11 +247,11 @@ export default function WordCardEmbed({ word, dictionary, senseIndex }: Props) {
             <button
               type="button"
               onClick={(e) => { e.preventDefault(); e.stopPropagation(); playHeadwordAudio() }}
-              disabled={headwordAudio.loading || !shown.canPlayUkAudio}
+              disabled={headwordAudio.loading || headwordAudio.unavailable}
               className="shrink-0 disabled:cursor-not-allowed"
               aria-label={L.playAudio}
             >
-              <HiSpeakerWave className={`size-6 text-muted ${headwordAudio.loading ? 'animate-pulse' : shown.canPlayUkAudio ? '' : 'opacity-30'}`} />
+              <HiSpeakerWave className={`size-6 text-muted ${headwordAudio.loading ? 'animate-pulse' : headwordAudio.unavailable ? 'opacity-30' : ''}`} />
             </button>
           </div>
           <button
