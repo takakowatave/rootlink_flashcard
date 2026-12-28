@@ -14,7 +14,11 @@ export type EmbeddedPhrase = PhraseCardData & {
   illustrationSrc?: string
 }
 
-export default function PhraseCardEmbed({ phrase }: { phrase: EmbeddedPhrase }) {
+export default function PhraseCardEmbed({ phrase, linked = true }: {
+  phrase: EmbeddedPhrase
+  /** false ならカードを押しても熟語ページへ移動しない（クイズの途中など） */
+  linked?: boolean
+}) {
   const router = useRouter()
   const [isSaved, setIsSaved] = useState(false)
   const [userId, setUserId] = useState<string | null>(null)
@@ -74,7 +78,7 @@ export default function PhraseCardEmbed({ phrase }: { phrase: EmbeddedPhrase }) 
         card={phrase}
         isSaved={isSaved}
         onSave={handleSave}
-        onClick={() => router.push(href)}
+        onClick={linked ? () => router.push(href) : null}
         onPlayHeadword={headword.play}
         headwordAudioLoading={headword.loading}
         onPlayExample={example.play}

@@ -20,15 +20,17 @@ type Props = {
   wordCardMap?: Record<string, SavedWordDictionary | null>
 }
 
-// 本文中の <phrase-card id="..." /> と <word-card word="..." sense="..." /> を
+// 本文中の <phrase-card id="..." />、<phrase-illustration id="..." /> (絵だけ)、<word-card word="..." sense="..." /> を
 // 統一マーカーに置換 → split で分割 → 順番に埋め込みコンポーネントに差し替える。
 const PHRASE_CARD_RE = /<phrase-card\s+id=["']([^"']+)["']\s*(?:\/>|><\/phrase-card>)/gi
+const PHRASE_ILLUSTRATION_RE = /<phrase-illustration\s+id=["']([^"']+)["']\s*(?:\/>|><\/phrase-illustration>)/gi
 const WORD_CARD_RE = /<word-card\s+([^/>]+?)\s*(?:\/>|><\/word-card>)/gi
 const WORD_LIST_RE = /<word-list\s+words=["']([^"']+)["']\s*(?:\/>|><\/word-list>)/gi
 
 type Token =
   | { kind: 'md'; text: string }
   | { kind: 'phrase'; id: string }
+  | { kind: 'illustration'; id: string }
   | { kind: 'word'; word: string; senseIndex?: number }
   | { kind: 'wordlist'; words: string[] }
 
@@ -36,6 +38,7 @@ function tokenize(source: string): Token[] {
   const tokens: Token[] = []
   type Match =
     | { start: number; end: number; kind: 'phrase'; id: string }
+    | { start: number; end: number; kind: 'illustration'; id: string }
     | { start: number; end: number; kind: 'word'; word: string; senseIndex?: number }
     | { start: number; end: number; kind: 'wordlist'; words: string[] }
   const matches: Match[] = []
@@ -44,6 +47,10 @@ function tokenize(source: string): Token[] {
   PHRASE_CARD_RE.lastIndex = 0
   while ((m = PHRASE_CARD_RE.exec(source)) !== null) {
     matches.push({ start: m.index, end: m.index + m[0].length, kind: 'phrase', id: m[1] })
+  }
+  PHRASE_ILLUSTRATION_RE.lastIndex = 0
+  while ((m = PHRASE_ILLUSTRATION_RE.exec(source)) !== null) {
+    matches.push({ start: m.index, end: m.index + m[0].length, kind: 'illustration', id: m[1] })
   }
   WORD_CARD_RE.lastIndex = 0
   while ((m = WORD_CARD_RE.exec(source)) !== null) {
@@ -71,8 +78,8 @@ function tokenize(source: string): Token[] {
     if (match.start > cursor) {
       tokens.push({ kind: 'md', text: source.slice(cursor, match.start) })
     }
-    if (match.kind === 'phrase') {
-      tokens.push({ kind: 'phrase', id: match.id })
+    if (match.kind === 'phrase' || match.kind === 'illustration') {
+      tokens.push({ kind: match.kind, id: match.id })
     } else if (match.kind === 'wordlist') {
       tokens.push({ kind: 'wordlist', words: match.words })
     } else {
@@ -153,7 +160,9 @@ function MarkdownChunk({ text, terms }: { text: string; terms: string[] }) {
 export default function BlogContent({ content, phraseMap, wordCardMap = {}, highlightTerms = [] }: Props) {
   const tokens = tokenize(content)
   // イラストのある表現だけを数え、チェキの傾きを左右交互にする
-  const illustratedIds = tokens.flatMap((t) => (t.kind === 'phrase' && phraseMap[t.id]?.illustrationSrc ? [t.id] : []))
+  const illustrated = tokens.filter(
+    (t) => (t.kind === 'phrase' || t.kind === 'illustration') && phraseMap[t.id]?.illustrationSrc
+  )
 
   return (
     <>
@@ -161,20 +170,20 @@ export default function BlogContent({ content, phraseMap, wordCardMap = {}, high
         if (t.kind === 'md') {
           return <MarkdownChunk key={`md-${i}`} text={t.text} terms={highlightTerms} />
         }
-        if (t.kind === 'phrase') {
+        if (t.kind === 'phrase' || t.kind === 'illustration') {
           const phrase = phraseMap[t.id]
           if (!phrase) return null
           return (
-            <Fragment key={`pc-${i}-${t.id}`}>
+            <Fragment key={`${t.kind}-${i}-${t.id}`}>
               {phrase.illustrationSrc && (
                 <PhraseCheki
                   src={phrase.illustrationSrc}
                   phrase={phrase.phrase}
                   meaningJa={phrase.meaning_ja}
-                  index={illustratedIds.indexOf(t.id)}
+                  index={illustrated.indexOf(t)}
                 />
               )}
-              <PhraseCardEmbed phrase={phrase} />
+              {t.kind === 'phrase' && <PhraseCardEmbed phrase={phrase} />}
             </Fragment>
           )
         }

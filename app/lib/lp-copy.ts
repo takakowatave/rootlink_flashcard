@@ -24,6 +24,13 @@ type LpCopy = {
     pre1Label: string
     g1Label: string
   }
+  instagram: {
+    title: string
+    body: string
+    follow: string
+    watch: string
+    postAlt: (word: string) => string
+  }
   cta: {
     platform: string
     status: string
@@ -78,6 +85,13 @@ export const lpCopy: Record<DisplayLocale, LpCopy> = {
       pre1Label: '準1級',
       g1Label: '1級',
     },
+    instagram: {
+      title: 'Instagramで毎日1語',
+      body: '語源で単語を覚える3択クイズ動画を毎日投稿中',
+      follow: 'フォローする',
+      watch: '答えを見る',
+      postAlt: (word) => `${word} の意味はどれ？Instagramの3択クイズ動画`,
+    },
     cta: {
       platform: 'iOS / Android',
       status: '配信中',
@@ -129,6 +143,13 @@ export const lpCopy: Record<DisplayLocale, LpCopy> = {
       groups: { TOEIC: 'TOEIC', IELTS: 'IELTS', TOEFL: 'TOEFL', eiken: 'Eiken' },
       pre1Label: 'Pre-1',
       g1Label: 'Grade 1',
+    },
+    instagram: {
+      title: 'A word a day on Instagram',
+      body: 'Daily short quizzes that teach words by their roots (in Japanese).',
+      follow: 'Follow',
+      watch: 'See the answer',
+      postAlt: (word) => `What does ${word} mean? Quiz video on Instagram`,
     },
     cta: {
       platform: 'iOS / Android',

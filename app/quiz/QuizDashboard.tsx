@@ -8,11 +8,12 @@ import { HiX } from 'react-icons/hi'
 import QuizScopeSelector, { type QuizScope } from '@/components/QuizScopeSelector'
 import QuizStatusHelp from '@/components/QuizStatusHelp'
 import { classifyQuizStatus, classifyForDonut } from '@/lib/quizScope'
-import { fetchRecentQuizWords, getUserPlan } from '@/lib/supabaseApi'
+import { fetchQuizHistory } from '@/lib/quizHistory'
+import { fetchRecentQuizWords, fetchSavedPhrases, getUserPlan } from '@/lib/supabaseApi'
 import { useAuthReload } from '@/lib/useAuthReload'
 import { useDisplayLocale } from '@/lib/useDisplayLocale'
 import { messages } from '@/lib/i18n/messages'
-import { SPEAKING_KEY_PATTERN } from '@/lib/speaking'
+import { SPEAKING_KEY_REGEX } from '@/lib/speaking'
 
 const QUIZ_DASHBOARD_TUTORIAL_KEY = 'rootlink_quiz_dashboard_tutorial_v1_seen'
 
@@ -125,8 +126,8 @@ export default function QuizDashboard({ onStart, onBack, initialMode = 'all' }: 
     const plan = await getUserPlan()
     const [
       { data: savedWordRows },
-      { data: savedPhraseRows },
-      { data: historyRows },
+      savedPhrases,
+      history,
       recent,
     ] = await Promise.all([
       supabase
@@ -134,18 +135,8 @@ export default function QuizDashboard({ onStart, onBack, initialMode = 'all' }: 
         .select('words(word)')
         .eq('user_id', userId)
         .limit(5000),
-      supabase
-        .from('saved_phrase_cards')
-        .select('phrase_cards(phrase)')
-        .eq('user_id', userId)
-        .limit(5000),
-      supabase
-        .from('quiz_results')
-        .select('word')
-        .eq('user_id', userId)
-        .not('word', 'like', SPEAKING_KEY_PATTERN)
-        .order('answered_at', { ascending: false })
-        .limit(1000),
+      fetchSavedPhrases(userId),
+      fetchQuizHistory(userId).catch((e) => { console.error('fetchQuizHistory failed', e); return [] }),
       fetchRecentQuizWords(userId, plan, 20),
     ])
     setRecentCount(recent.length)
@@ -154,13 +145,11 @@ export default function QuizDashboard({ onStart, onBack, initialMode = 'all' }: 
     for (const r of (savedWordRows ?? []) as unknown as { words: { word: string } | null }[]) {
       if (r.words?.word) savedKeys.add(r.words.word)
     }
-    for (const r of (savedPhraseRows ?? []) as unknown as { phrase_cards: { phrase: string } | null }[]) {
-      if (r.phrase_cards?.phrase) savedKeys.add(r.phrase_cards.phrase)
-    }
+    for (const p of savedPhrases) savedKeys.add(p.phrase)
 
     // クイズ履歴のうち saved に無いもの (デッキ由来単語など) も出題母集団に含める
     const historyKeys = new Set<string>()
-    for (const r of (historyRows ?? []) as { word: string }[]) {
+    for (const r of history.filter((r) => !SPEAKING_KEY_REGEX.test(r.word)).slice(0, 1000)) {
       if (r.word && !savedKeys.has(r.word)) historyKeys.add(r.word)
     }
 
@@ -173,18 +162,7 @@ export default function QuizDashboard({ onStart, onBack, initialMode = 'all' }: 
       return
     }
 
-    const { data: qrRows } = await supabase
-      .from('quiz_results')
-      .select('word, correct, answered_at')
-      .eq('user_id', userId)
-      .in('word', allKeys)
-      .order('answered_at', { ascending: false })
-      .limit(10000)
-
-    const { status, wrongCount } = classifyQuizStatus(
-      (qrRows ?? []) as { word: string; correct: boolean }[],
-      allKeys,
-    )
+    const { status, wrongCount } = classifyQuizStatus(history, allKeys)
     const buckets = classifyForDonut(status, wrongCount, allKeys)
 
     setStats({

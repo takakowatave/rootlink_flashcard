@@ -6,6 +6,7 @@ import LPHero from '@/components/LPHero'
 import LPAbout from '@/components/LPAbout'
 import LPFeatures from '@/components/LPFeatures'
 import LPDecks from '@/components/LPDecks'
+import LPInstagram from '@/components/LPInstagram'
 import LPCta from '@/components/LPCta'
 import LPFooter from '@/components/LPFooter'
 import { HiSearch } from 'react-icons/hi'
@@ -94,6 +95,8 @@ export default function LPClient() {
       <LPAbout locale={locale} />
       <LPFeatures locale={locale} />
       {locale === 'ja' && <LPDecks locale={locale} />}
+      {/* 投稿が日本語なので日本語表示のときだけ出す */}
+      {locale === 'ja' && <LPInstagram locale={locale} />}
       <LPCta locale={locale} />
       <LPFooter locale={locale} />
 

@@ -46,20 +46,22 @@ export type PhraseCardData = {
 
 type Props = {
   card: PhraseCardData
-  isSaved: boolean
-  onSave: () => void
+  isSaved?: boolean
+  // 渡さないと保存ボタンを出さない（RootLink に登録の無い表現）
+  onSave?: () => void
   displayLocale?: DisplayLocale
   onPlayHeadword?: () => void
   headwordAudioLoading?: boolean
   onPlayExample?: () => void
   exampleAudioLoading?: boolean
-  onClick?: () => void
+  // null ならカードを押しても移動しない。未指定なら熟語ページへ移動する
+  onClick?: (() => void) | null
   bordered?: boolean
 }
 
 export default function PhraseCard({
   card,
-  isSaved,
+  isSaved = false,
   onSave,
   displayLocale: displayLocaleProp,
   onPlayHeadword,
@@ -100,7 +102,7 @@ export default function PhraseCard({
     : (primary?.explanation_en ?? card.explanation_en ?? null)
   const usEquivalent = card.locale === 'en-GB' ? card.us_equivalent : null
   const defaultHref = `/word/${stripPhraseParens(card.phrase).replace(/\s+/g, '_')}`
-  const handleCardClick = onClickProp ?? (() => router.push(defaultHref))
+  const handleCardClick = onClickProp === null ? undefined : (onClickProp ?? (() => router.push(defaultHref)))
 
   return (
     <CardShell onClick={handleCardClick} bordered={bordered}>
