@@ -89,6 +89,10 @@ async function resolveWordAnyCase(
   original: string,
 ): Promise<{ resolved: string; dictionary: RewrittenPayload } | null> {
   const lower = original.toLowerCase()
+  // 語だけで引けるものは辞書を待たずに始めておく (結果は cache() で Page が使い回す)。
+  // 待ち時間が減るうえ、DB への接続もここで開くので、続く語源の読み込みが接続待ちにならない。
+  void getDecksContainingWord(lower)
+  void getPhrasesUsingWord(lower)
   const hit = await resolveWord(lower)
   if (hit) return hit
   return original !== lower ? resolveWord(original) : null

@@ -35,11 +35,13 @@ export const getDeck = cache(async (idOrSlug: string): Promise<DeckRow | null> =
     },
   })
   const column = UUID_RE.test(idOrSlug) ? 'id' : 'slug'
-  const { data } = await supabase
+  const { data, error } = await supabase
     .from('decks')
     .select('id, slug, name, label, description, is_premium, word_count, is_official')
     .eq(column, idOrSlug)
     .maybeSingle()
+  // 読めなかっただけのときに「見つかりません」の画面を使い回させない
+  if (error) throw error
   return (data as DeckRow | null) ?? null
 })
 
