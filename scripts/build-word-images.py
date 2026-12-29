@@ -14,6 +14,18 @@ from PIL import Image, ImageChops
 
 W, H, PAD = 800, 600, 24
 
+# 単語ページには本の例文が無いので、絵だけでは意味を取り違える単語は出さない。描き直したら外す
+SKIP = {
+    # 意味と逆の場面 (例文が否定文など)、表情が合わない
+    "complicity", "futile", "replicate", "sufficient", "sustain", "transmission",
+    # 絵の乱れ (手が1本多い)
+    "malice",
+    # 絵だけでは意味が伝わらない
+    "abduction", "compel", "concur", "confluence", "contravene", "conversely", "dictate", "engender",
+    "expedient", "fluid", "impose", "inject", "malady", "malevolent", "pathological", "provision",
+    "resurrection", "retribution",
+}
+
 
 def fit(path: str) -> Image.Image:
     im = Image.open(path).convert("RGB")
@@ -36,7 +48,7 @@ def main() -> None:
     for folder in sources:
         for path in sorted(glob.glob(os.path.join(folder, "*.png"))):
             word = os.path.basename(path)[:-4]
-            if not word.startswith("root_"):
+            if not word.startswith("root_") and word not in SKIP:
                 seen.setdefault(word, path)
     for word, path in seen.items():
         fit(path).save(os.path.join(dest, f"{word}.webp"), quality=80, method=6)
