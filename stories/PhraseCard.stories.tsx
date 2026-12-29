@@ -29,12 +29,8 @@ const meta: Meta<typeof PhraseCard> = {
   argTypes: {
     displayLocale: { control: 'radio', options: ['ja', 'en'] },
     isSaved: { control: 'boolean' },
-    headwordAudioLoading: { control: 'boolean' },
-    exampleAudioLoading: { control: 'boolean' },
     onSave: { action: 'save' },
     onClick: { action: 'card-click' },
-    onPlayHeadword: { action: 'play-headword' },
-    onPlayExample: { action: 'play-example' },
   },
   decorators: [
     (Story) => (
@@ -53,8 +49,6 @@ export const Default: Story = {
     card: baseCard,
     isSaved: false,
     displayLocale: 'ja',
-    onPlayHeadword: () => {},
-    onPlayExample: () => {},
   },
 }
 
@@ -63,8 +57,6 @@ export const Saved: Story = {
     card: baseCard,
     isSaved: true,
     displayLocale: 'ja',
-    onPlayHeadword: () => {},
-    onPlayExample: () => {},
   },
 }
 
@@ -73,8 +65,6 @@ export const EnglishDisplay: Story = {
     card: baseCard,
     isSaved: false,
     displayLocale: 'en',
-    onPlayHeadword: () => {},
-    onPlayExample: () => {},
   },
 }
 
@@ -102,29 +92,6 @@ export const WithLocaleAndRegister: Story = {
     },
     isSaved: false,
     displayLocale: 'ja',
-    onPlayHeadword: () => {},
-    onPlayExample: () => {},
-  },
-}
-
-export const NoAudio: Story = {
-  name: 'No audio callbacks (embed context)',
-  args: {
-    card: baseCard,
-    isSaved: false,
-    displayLocale: 'ja',
-  },
-}
-
-export const LoadingAudio: Story = {
-  args: {
-    card: baseCard,
-    isSaved: false,
-    displayLocale: 'ja',
-    headwordAudioLoading: true,
-    exampleAudioLoading: true,
-    onPlayHeadword: () => {},
-    onPlayExample: () => {},
   },
 }
 
@@ -147,7 +114,6 @@ export const NoExample: Story = {
     },
     isSaved: false,
     displayLocale: 'ja',
-    onPlayHeadword: () => {},
   },
 }
 
@@ -178,8 +144,6 @@ export const WithNotes: Story = {
     },
     isSaved: false,
     displayLocale: 'ja',
-    onPlayHeadword: () => {},
-    onPlayExample: () => {},
   },
 }
 
@@ -210,14 +174,12 @@ export const BritishEnglishPhrasalVerb: Story = {
     },
     isSaved: false,
     displayLocale: 'ja',
-    onPlayHeadword: () => {},
-    onPlayExample: () => {},
   },
 }
 
 export const WithoutSave: Story = {
   name: '保存なし・移動なし (瞬間英作文の答え)',
-  args: { ...Default.args, onSave: undefined, onPlayHeadword: undefined, onPlayExample: undefined, onClick: null, bordered: true },
+  args: { ...Default.args, onSave: undefined, onClick: null, bordered: true },
 }
 
 export const WithIllustration: Story = {

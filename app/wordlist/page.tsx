@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react"
 import EntryCard from "@/components/EntryCard"
-import PhraseCardWithAudio from "@/components/PhraseCardWithAudio"
+import PhraseCard from "@/components/PhraseCard"
 import Button from "@/components/Button"
 import QuizSession, { buildQuizCards } from "@/components/QuizSession"
 import type { QuizEntry } from "@/components/QuizSession"
@@ -60,7 +60,7 @@ function PhraseListCard({
     senses: (row.senses ?? null) as never,
   }
   return (
-    <PhraseCardWithAudio
+    <PhraseCard
       card={card}
       isSaved={isSaved}
       onSave={onSave}

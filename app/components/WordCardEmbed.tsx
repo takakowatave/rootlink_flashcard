@@ -12,7 +12,8 @@ import { supabase } from '@/lib/supabaseClient'
 import { ensureNativeGuestSession } from '@/lib/ensureNativeGuestSession'
 import { fetchSavedWord, toggleSaveStatus } from '@/lib/supabaseApi'
 import { useAuthReload } from '@/lib/useAuthReload'
-import { useTtsAudio, playAudioAtRate, fetchTtsAudioUrl } from '@/lib/useTtsAudio'
+import { useTtsAudio } from '@/lib/useTtsAudio'
+import { wordExampleAudio } from '@/lib/exampleAudio'
 import { sendEvent } from '@/lib/ga'
 import { POS_LABEL_JA, POS_LABEL_EN } from '@/lib/pos'
 import { useDisplayLocale } from '@/lib/useDisplayLocale'
@@ -111,8 +112,6 @@ export default function WordCardEmbed({ word, dictionary, senseIndex }: Props) {
   const shown = useHeadwordVariant(word, dictionary?.ipa ?? undefined, dictionary?.usSpelling)
   const headwordAudio = pickHeadwordAudio(shown, ukHeadwordAudio)
 
-  const [exampleAudioUrl, setExampleAudioUrl] = useState<string | null>(null)
-  const [exampleAudioLoading, setExampleAudioLoading] = useState(false)
 
   const sense = useMemo(() => pickSense(dictionary, senseIndex), [dictionary, senseIndex])
 
@@ -170,23 +169,6 @@ export default function WordCardEmbed({ word, dictionary, senseIndex }: Props) {
   const playHeadwordAudio = async () => {
     sendEvent('word_card_audio_play', { word, kind: 'headword' })
     await headwordAudio.play()
-  }
-
-  const playExampleAudio = async () => {
-    if (!sense) return
-    sendEvent('word_card_audio_play', { word, kind: 'example' })
-    if (exampleAudioUrl) {
-      playAudioAtRate(exampleAudioUrl, 1.2)
-      return
-    }
-    setExampleAudioLoading(true)
-    const result = await fetchTtsAudioUrl('/audio/word/example', { word, sense_id: sense.senseId })
-    if (result.url) {
-      const audioUrl = result.url
-      setExampleAudioUrl(audioUrl)
-      playAudioAtRate(audioUrl, 1.2)
-    }
-    setExampleAudioLoading(false)
   }
 
   const headwordHref = `/word/${encodeURIComponent(word)}`
@@ -269,8 +251,8 @@ export default function WordCardEmbed({ word, dictionary, senseIndex }: Props) {
                 example={sense.exampleEn}
                 translation={sense.exampleJa}
                 displayLocale="ja"
-                onPlay={playExampleAudio}
-                isLoading={exampleAudioLoading}
+                audio={wordExampleAudio(word, sense.senseId)}
+                onPlay={() => sendEvent('word_card_audio_play', { word, kind: 'example' })}
               />
             )}
           </div>

@@ -1,7 +1,9 @@
 'use client'
 
 import type { ReactNode } from 'react'
-import { HiSpeakerWave } from 'react-icons/hi2'
+import AudioButton from '@/components/AudioButton'
+import ExampleAudioButton from '@/components/ExampleAudioButton'
+import type { ExampleAudio } from '@/lib/exampleAudio'
 import CardHeader from '@/components/CardHeader'
 import IllustratedText from '@/components/IllustratedText'
 import { splitJaHighlight } from '@/lib/jaHighlight'
@@ -38,23 +40,13 @@ export function QuizAudioRow({ onPlay, loading = false, disabled = false, label,
   onPlay: () => void
   loading?: boolean
   disabled?: boolean
-  label?: string
+  label: string
   children?: ReactNode
 }) {
   return (
     <div className={`mt-2 h-5 text-gray-400 ${children === undefined ? '' : 'flex items-center gap-2'}`}>
       {children}
-      <button
-        type="button"
-        onClick={onPlay}
-        disabled={loading || disabled}
-        aria-label={label}
-        className="p-1 hover:text-primary-dark transition-colors disabled:opacity-50"
-      >
-        {loading
-          ? <svg className="size-4 animate-spin" fill="none" viewBox="0 0 24 24"><circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" /><path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z" /></svg>
-          : <HiSpeakerWave className="size-5" />}
-      </button>
+      <AudioButton onPlay={onPlay} loading={loading} unavailable={disabled} label={label} className="p-1" />
     </div>
   )
 }
@@ -74,6 +66,8 @@ type Props = {
   onSave?: () => void
   meaning: string
   example?: ReactNode
+  /** 例文の音声。音声が無い例文のときだけ null を渡す */
+  exampleAudio: ExampleAudio | null
   exampleJa?: ReactNode
   /** 意味の右に出すイラスト */
   illustration?: { src: string; alt: string }
@@ -82,7 +76,7 @@ type Props = {
 }
 
 /** 答えのカード。見出し・意味・例文・解説の順に並べる */
-export default function QuizAnswer({ badge, title, isSaved = false, onSave, meaning, example, exampleJa, illustration, children }: Props) {
+export default function QuizAnswer({ badge, title, isSaved = false, onSave, meaning, example, exampleAudio, exampleJa, illustration, children }: Props) {
   return (
     <QuizAnswerSection>
       {badge}
@@ -92,7 +86,16 @@ export default function QuizAnswer({ badge, title, isSaved = false, onSave, mean
       </IllustratedText>
       {example && (
         <div className="mt-3 bg-gray-50 rounded-xl p-3 text-base">
-          <p className="text-gray-700 leading-relaxed">{example}</p>
+          <div className="flex items-start gap-2">
+            <p className="flex-1 min-w-0 text-gray-700 leading-relaxed">{example}</p>
+            {exampleAudio && (
+              <ExampleAudioButton
+                key={JSON.stringify(exampleAudio.body)}
+                audio={exampleAudio}
+                className="flex size-10 items-center justify-center -mr-1 -my-2"
+              />
+            )}
+          </div>
           {exampleJa && <p className="text-gray-400 mt-1.5 leading-relaxed">{exampleJa}</p>}
         </div>
       )}

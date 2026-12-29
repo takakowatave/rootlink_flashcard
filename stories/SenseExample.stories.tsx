@@ -1,5 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react'
 import SenseExample from '../app/components/SenseExample'
+import { phraseExampleAudio } from '../app/lib/exampleAudio'
 
 const meta: Meta<typeof SenseExample> = {
   title: 'Design System/SenseExample',
@@ -7,7 +8,6 @@ const meta: Meta<typeof SenseExample> = {
   parameters: { layout: 'padded' },
   argTypes: {
     displayLocale: { control: 'radio', options: ['ja', 'en'] },
-    isLoading: { control: 'boolean' },
     onPlay: { action: 'play' },
   },
 }
@@ -33,8 +33,7 @@ export const WithSpeakerAndTranslation_JA: Story = {
     example: 'Electric cars are really starting to take off in the UK.',
     translation: '電気自動車がイギリスで本当に普及し始めている。',
     displayLocale: 'ja',
-    isLoading: false,
-    onPlay: () => {},
+    audio: phraseExampleAudio('sample-1'),
   },
 }
 
@@ -49,13 +48,12 @@ export const WithSpeaker_EN: Story = {
     example: 'Electric cars are really starting to take off in the UK.',
     translation: '電気自動車がイギリスで本当に普及し始めている。',
     displayLocale: 'en',
-    isLoading: false,
-    onPlay: () => {},
+    audio: phraseExampleAudio('sample-1'),
   },
 }
 
 export const NoSpeaker: Story = {
-  name: 'No speaker (onPlay omitted)',
+  name: 'No speaker (音声が無い例文は audio に null)',
   render: (args) => (
     <InCardContext>
       <SenseExample {...args} />
@@ -65,21 +63,6 @@ export const NoSpeaker: Story = {
     example: 'Electric cars are really starting to take off in the UK.',
     translation: '電気自動車がイギリスで本当に普及し始めている。',
     displayLocale: 'ja',
-  },
-}
-
-export const Loading: Story = {
-  name: 'Loading state',
-  render: (args) => (
-    <InCardContext>
-      <SenseExample {...args} />
-    </InCardContext>
-  ),
-  args: {
-    example: 'Electric cars are really starting to take off in the UK.',
-    translation: '電気自動車がイギリスで本当に普及し始めている。',
-    displayLocale: 'ja',
-    isLoading: true,
-    onPlay: () => {},
+    audio: null,
   },
 }

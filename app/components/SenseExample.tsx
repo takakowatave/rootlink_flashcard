@@ -1,7 +1,8 @@
 'use client'
 
-import { HiSpeakerWave } from 'react-icons/hi2'
 import type { DisplayLocale } from '@/types/DisplayLocale'
+import ExampleAudioButton from '@/components/ExampleAudioButton'
+import type { ExampleAudio } from '@/lib/exampleAudio'
 import HighlightedText from '@/components/blog/HighlightedText'
 import { splitExampleHighlight } from '@/lib/phraseDisplay'
 import { splitJaHighlight } from '@/lib/jaHighlight'
@@ -10,8 +11,9 @@ type Props = {
   example: string | null | undefined
   translation: string | null | undefined
   displayLocale: DisplayLocale
+  // 例文の音声。音声が無い例文のときだけ null を渡す
+  audio: ExampleAudio | null
   onPlay?: () => void
-  isLoading?: boolean
   // 例文の中で強調する表現 (単純一致版)。phrase を使う場合は不要。
   highlights?: string[] | null
   // 熟語の見出し語。渡すと buildPhraseSpanRegex で活用・冠詞揺らぎ・連続スパンを吸収して
@@ -37,7 +39,7 @@ function renderTranslationWithMeaning(ja: string, meaning: string, explicit?: st
     : <span key={i}>{t}</span>)
 }
 
-export default function SenseExample({ example, translation, displayLocale, onPlay, isLoading, highlights, phrase, exampleHighlight, meaning, translationHighlight }: Props) {
+export default function SenseExample({ example, translation, displayLocale, audio, onPlay, highlights, phrase, exampleHighlight, meaning, translationHighlight }: Props) {
   const showTranslation = displayLocale === 'ja' && !!translation
   if (!example && !showTranslation) return null
 
@@ -52,15 +54,13 @@ export default function SenseExample({ example, translation, displayLocale, onPl
               ? renderExampleWithPhrase(example, phrase, exampleHighlight)
               : <HighlightedText terms={terms} termClassName="font-bold text-primary">{example}</HighlightedText>}
           </p>
-          {onPlay && (
-            <button
-              type="button"
-              onClick={(e) => { e.stopPropagation(); onPlay() }}
-              disabled={!!isLoading}
-              className="shrink-0 flex size-10 items-center justify-center -mr-1 -my-2.5"
-            >
-              <HiSpeakerWave className={`size-5 ${isLoading ? 'text-muted animate-pulse' : 'text-muted'}`} />
-            </button>
+          {audio && (
+            <ExampleAudioButton
+              key={JSON.stringify(audio.body)}
+              audio={audio}
+              onPlay={onPlay}
+              className="flex size-10 items-center justify-center -mr-1 -my-2.5"
+            />
           )}
         </div>
       )}

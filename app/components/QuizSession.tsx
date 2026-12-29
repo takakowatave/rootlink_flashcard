@@ -8,6 +8,7 @@ import EntryDetailModal, { BackModal } from '@/components/EntryDetailModal'
 import SpeakingCardBody from '@/components/SpeakingCardBody'
 import QuizAnswer, { QuizAudioRow, QuizHighlightedParts, QuizSentence, QuizTranslationText } from '@/components/QuizAnswer'
 import IllustratedText from '@/components/IllustratedText'
+import { phraseExampleAudio, wordExampleAudio } from '@/lib/exampleAudio'
 import EtymologyBlock from '@/components/EtymologyBlock'
 import LearnedPartWords from '@/components/LearnedPartWords'
 import { colors } from '@/lib/colors'
@@ -235,6 +236,7 @@ function CardView({
   const locale = useDisplayLocale()
   const t = messages[locale].quizSession
   const q = messages[locale].quiz
+  const audioLabel = messages[locale].common.audioPlay
 
   const dictionaryHeadwordAudio = useTtsAudio(
     isPhrase
@@ -244,20 +246,15 @@ function CardView({
   // 熟語（phrase_cards）は英米切り替えの対象外
   const shown = useHeadwordVariant(card.word, card.ipa, card.usSpelling)
   const headword = isPhrase ? dictionaryHeadwordAudio : pickHeadwordAudio(shown, dictionaryHeadwordAudio)
-  const example = useTtsAudio(
-    isPhrase
-      ? { endpoint: '/audio/phrase', body: { phrase_card_id: card.phrase_card_id! }, playbackRate: 1.2, initialUrl: prefetchedExampleUrl ?? null }
-      : {
-          endpoint: '/audio/word/example',
-          body: {
-            word: card.word,
-            sense_id: card.senseId ?? '',
-            ...(deckId ? { deck_id: deckId } : {}),
-          },
-          playbackRate: 1.2,
-          initialUrl: prefetchedExampleUrl ?? null,
-        }
-  )
+  const exampleAudio = isPhrase
+    ? phraseExampleAudio(card.phrase_card_id!, prefetchedExampleUrl)
+    : wordExampleAudio(card.word, card.senseId ?? '', deckId, prefetchedExampleUrl)
+  const example = useTtsAudio({
+    endpoint: exampleAudio.endpoint,
+    body: exampleAudio.body,
+    playbackRate: 1.2,
+    initialUrl: exampleAudio.url ?? null,
+  })
 
   useEffect(() => {
     setRevealed(false)
@@ -319,7 +316,7 @@ function CardView({
     return (
       <div>
         <QuizSentence><QuizHighlightedParts parts={parts} /></QuizSentence>
-        <QuizAudioRow onPlay={example.play} loading={example.loading} />
+        <QuizAudioRow onPlay={example.play} loading={example.loading} disabled={example.unavailable} label={audioLabel} />
         {revealed && card.exampleJa && (
           <div className="mt-4 flex flex-col gap-2">
             {localeBadge}
@@ -376,7 +373,7 @@ function CardView({
                     </Badge>
                   )}
                   <p className="text-4xl font-bold text-gray-800 tracking-wide">{isPhrase ? displayPhrase(card.word) : shown.spelling}</p>
-                  <QuizAudioRow onPlay={headword.play} loading={headword.loading} disabled={headword.unavailable}>
+                  <QuizAudioRow onPlay={headword.play} loading={headword.loading} disabled={headword.unavailable} label={audioLabel}>
                     {!isPhrase && shown.ipa && (
                       <span className="inline-flex items-center gap-1.5 text-base">
                         {shown.isUkFallback && <VariantTag variant="uk" />}
@@ -391,6 +388,7 @@ function CardView({
                   badge={localeBadge && <div className="mb-2">{localeBadge}</div>}
                   meaning={card.meaning}
                   example={card.example}
+                  exampleAudio={exampleAudio}
                   exampleJa={card.exampleJa}
                   illustration={illustrationSrc ? { src: illustrationSrc, alt: illustrationAlt } : undefined}
                 >
@@ -588,10 +586,9 @@ export default function QuizSession({
       }
 
       if (card.example) {
-        const endpoint = isPhrase ? '/audio/phrase' : '/audio/word/example'
-        const body = isPhrase
-          ? { phrase_card_id: card.phrase_card_id! }
-          : { word: card.word, sense_id: card.senseId ?? '', ...(deckId ? { deck_id: deckId } : {}) }
+        const { endpoint, body } = isPhrase
+          ? phraseExampleAudio(card.phrase_card_id!)
+          : wordExampleAudio(card.word, card.senseId ?? '', deckId)
         fetchTtsAudioUrl(endpoint, body).then((result) => {
           if (!result.url) return
           const audioUrl = result.url
