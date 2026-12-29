@@ -8,10 +8,12 @@ import MobileSearchOverlay from './MobileSearchOverlay'
 import TutorialOverlay from './TutorialOverlay'
 import OnboardingQuestions from './OnboardingQuestions'
 import QuotaExceededListener from './QuotaExceededListener'
+import NavigationProgress from './NavigationProgress'
 import { isNativePlatform } from '@/lib/isNativePlatform'
 import { currentPlatform } from '@/lib/currentPlatform'
 import { supabase } from '@/lib/supabaseClient'
 import { ensureRevenueCatConfigured } from '@/lib/revenuecat'
+import { getCurrentUser } from '@/lib/currentUser'
 import { recordActivity } from '@/lib/supabaseApi'
 import { isIdentityConflictError } from '@/lib/isIdentityConflictError'
 
@@ -108,7 +110,7 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     let cancelled = false
     const tick = async () => {
-      const { data: { user } } = await supabase.auth.getUser()
+      const user = await getCurrentUser()
       if (!user || cancelled) return
       await recordActivity(user.id)
       window.dispatchEvent(new Event('streak-updated'))
@@ -283,6 +285,7 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
       {!hideChrome && <TutorialOverlay />}
       {!hideChrome && <MobileSearchOverlay />}
       <QuotaExceededListener />
+      <NavigationProgress />
       {children}
       {!isLP && !hideChrome && (
         <div className={isWordDetail ? 'hidden md:contents' : 'contents'}>

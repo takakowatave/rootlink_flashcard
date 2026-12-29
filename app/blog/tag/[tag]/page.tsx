@@ -7,6 +7,11 @@ import BlogThumb from '@/components/blog/BlogThumb'
 import PostAuthorChip from '@/components/blog/PostAuthorChip'
 
 export const revalidate = 60
+// 空の generateStaticParams を返すと「最初のアクセスで作り、以後は使い回す」動作になる。
+// これが無いと revalidate を書いてあっても開くたびに作り直しになる。
+export async function generateStaticParams(): Promise<Array<{ tag: string }>> {
+  return []
+}
 
 type Params = { params: { tag: string } }
 

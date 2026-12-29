@@ -24,6 +24,8 @@ type Props = {
   highlights?: string[] | null
   // 熟語の見出し語。渡すと buildPhraseSpanRegex で example を活用対応で連続ハイライト。
   phrase?: string | null
+  // 例文の強調部分（phrase_cards の senses[].example_en_highlight）
+  exampleHighlight?: string[] | null
   // 和訳の強調部分（phrase_cards の senses[].example_ja_highlight）
   translationHighlight?: string[] | null
   explanation?: string | null
@@ -47,6 +49,7 @@ export default function SenseRow({
   tutorialPinAttr,
   highlights,
   phrase,
+  exampleHighlight,
   translationHighlight,
   explanation,
   note,
@@ -93,6 +96,7 @@ export default function SenseRow({
           isLoading={exampleLoading}
           highlights={highlights}
           phrase={phrase}
+          exampleHighlight={exampleHighlight}
           // meaning_ja ハイライトはフレーズ (phrase 指定時) のみ適用。
           // 単語カードは meaning=「災害」が example_ja「その災害で…」にそのまま含まれて
           // 緑に染まるため、phrase が無ければ渡さない。

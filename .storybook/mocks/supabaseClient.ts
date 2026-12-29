@@ -15,4 +15,5 @@ export const supabase = {
     onAuthStateChange: () => ({ data: { subscription: { unsubscribe: () => {} } } }),
   },
   from: () => chain,
+  rpc: async () => empty,
 }

@@ -1,4 +1,3 @@
-import { createClient } from '@supabase/supabase-js'
 import DeckScrollStrip from '@/components/DeckScrollStrip'
 import DeckRequestForm from '@/components/DeckRequestForm'
 import PageHeader from '@/components/PageHeader'
@@ -16,24 +15,23 @@ type Deck = {
   created_at: string
 }
 
+// 一覧は誰が見ても同じなので、開くたびに DB へ行かず 60 秒は使い回す (getDeck と同じ)
+async function fetchOfficialDecks(): Promise<Deck[]> {
+  const key = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
+  const res = await fetch(
+    `${process.env.NEXT_PUBLIC_SUPABASE_URL}/rest/v1/decks` +
+      '?select=id,slug,name,label,word_count,is_premium,created_at&is_official=eq.true&order=label.asc,name.asc&limit=100',
+    { headers: { apikey: key, Authorization: `Bearer ${key}` }, next: { revalidate: 60 } },
+  )
+  return res.ok ? ((await res.json()) as Deck[]) : []
+}
+
 // 章単位の課金へ移行したため、デッキカードでは premium 判定を出さない (常に全デッキを開ける)
 export default async function DecksPage() {
   const locale = detectServerLocale()
   const t = messages[locale].decksIndex
   const c = messages[locale].common
-  const supabase = createClient(
-    process.env.NEXT_PUBLIC_SUPABASE_URL!,
-    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
-  )
-
-  const { data: decksData } = await supabase
-    .from('decks')
-    .select('id, slug, name, label, word_count, is_premium, created_at')
-    .eq('is_official', true)
-    .order('label')
-    .order('name')
-    .limit(100)
-  const decks = (decksData ?? []) as Deck[]
+  const decks = await fetchOfficialDecks()
 
   return (
     <div className="bg-surface min-h-screen">

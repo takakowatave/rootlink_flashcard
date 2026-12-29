@@ -4,6 +4,13 @@ import DeckClient from '../../DeckClient'
 import { getDeck, getChapterEntriesSSR, UUID_RE, type DeckRow } from '../../deckSsr'
 import { chapterCount } from '@/lib/chapters'
 
+// 誰が見ても同じ画面なので、一度作ったら使い回す (ISR)。学習の記録や保存状態は DeckClient が端末で読む。
+// generateStaticParams が無いと revalidate を書いても毎回作り直しになる。
+export const revalidate = 60
+export async function generateStaticParams(): Promise<Array<{ id: string; chapter: string }>> {
+  return []
+}
+
 function canonicalPath(deck: DeckRow, chapter: number): string {
   return `/decks/${deck.slug ?? deck.id}/chapters/${chapter}`
 }

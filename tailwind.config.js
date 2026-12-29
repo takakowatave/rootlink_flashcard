@@ -6,6 +6,19 @@ module.exports = {
   ],
   theme: {
     extend: {
+      // 画面切り替え中の表示 (NavigationProgressBar)
+      keyframes: {
+        'nav-progress': {
+          '0%':   { transform: 'scaleX(0.08)' },
+          '20%':  { transform: 'scaleX(0.45)' },
+          '100%': { transform: 'scaleX(0.95)' },
+        },
+        'nav-spinner': { from: { opacity: '0' }, to: { opacity: '1' } },
+      },
+      animation: {
+        'nav-progress': 'nav-progress 8s ease-out both',
+        'nav-spinner':  'nav-spinner 150ms ease-out 400ms both',
+      },
       colors: {
         // Cuppa English アプリ（cuppaenglish リポ）と同じ水色。/cuppa/app の LP で使う
         cuppa: {

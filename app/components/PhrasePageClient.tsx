@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useMemo, useState } from 'react'
+import { getCurrentUser } from '@/lib/currentUser'
 import { supabase } from '@/lib/supabaseClient'
 import { DISPLAY_LOCALE_STORAGE_KEY, DISPLAY_LOCALE_EVENT_NAME } from '@/types/DisplayLocale'
 import type { DisplayLocale } from '@/types/DisplayLocale'
@@ -30,6 +31,7 @@ type PhraseSense = {
   example_en: string | null
   example_ja: string | null
   // 和訳の中で光らせる部分（表現に対応する日本語）。前から順に探す。無ければ meaning からの推定
+  example_en_highlight?: string[] | null
   example_ja_highlight?: string[] | null
 }
 
@@ -43,6 +45,7 @@ type PhraseCard = {
   example_en: string | null
   example_ja: string | null
   // 和訳の中で光らせる部分（表現に対応する日本語）。前から順に探す。無ければ meaning からの推定
+  example_en_highlight?: string[] | null
   example_ja_highlight?: string[] | null
   type: string | null
   register: string | null
@@ -169,8 +172,8 @@ export default function PhrasePageClient({ card, containingDecks, linkableCompon
   const handleSave = async () => {
     const ok = await ensureNativeGuestSession()
     if (!ok) { setShowSignupModal(true); return }
-    const { data } = await supabase.auth.getUser()
-    const uid = data.user?.id ?? userId
+    const user = await getCurrentUser()
+    const uid = user?.id ?? userId
     if (!uid) { setShowSignupModal(true); return }
     if (isSaved) {
       await supabase.from('saved_phrase_cards').delete().eq('user_id', uid).eq('phrase_card_id', card.id)
@@ -184,8 +187,8 @@ export default function PhrasePageClient({ card, containingDecks, linkableCompon
   const togglePin = async (senseId: string) => {
     const ok = await ensureNativeGuestSession()
     if (!ok) { setShowSignupModal(true); return }
-    const { data } = await supabase.auth.getUser()
-    const uid = data.user?.id ?? userId
+    const user = await getCurrentUser()
+    const uid = user?.id ?? userId
     if (!uid) { setShowSignupModal(true); return }
     const next = pinnedSenseId === senseId ? null : senseId
     setPinnedSenseId(next)
@@ -283,6 +286,7 @@ export default function PhrasePageClient({ card, containingDecks, linkableCompon
                 onTogglePin={() => togglePin(sense.sense_id)}
                 highlights={highlights}
                 phrase={card.phrase}
+                exampleHighlight={sense.example_en_highlight}
                 translationHighlight={sense.example_ja_highlight}
                 explanation={explanation}
                 usEquivalent={idx === 0 && !showDetailSections ? usEquivalent : null}

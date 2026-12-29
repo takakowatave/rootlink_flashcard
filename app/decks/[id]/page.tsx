@@ -4,6 +4,13 @@ import DeckClient from './DeckClient'
 import { toShortName, isSeriesLabel } from '@/lib/deckDisplay'
 import { getDeck, getDeckWordsMetaSSR, UUID_RE, type DeckRow } from './deckSsr'
 
+// 誰が見ても同じ画面なので、一度作ったら使い回す (ISR)。学習の記録や保存状態は DeckClient が端末で読む。
+// generateStaticParams が無いと revalidate を書いても毎回作り直しになる。
+export const revalidate = 60
+export async function generateStaticParams(): Promise<Array<{ id: string }>> {
+  return []
+}
+
 function buildTitleHead(label: string, shortName: string): string {
   if (label === 'TOEIC') return shortName === '頻出' ? 'TOEIC 頻出' : `TOEIC ${shortName}点`
   if (label === '英検') return `英検${shortName}`

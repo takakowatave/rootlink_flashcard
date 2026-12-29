@@ -1,10 +1,13 @@
 'use client'
 
 import { useCallback, useEffect, useState } from 'react'
-import { useRouter, useSearchParams } from 'next/navigation'
+import { useSearchParams } from 'next/navigation'
+import { useProgressRouter } from '@/lib/navigationProgress'
+import { getCurrentUser } from '@/lib/currentUser'
+import { pickQuizEntries } from '@/lib/quizPick'
 import { supabase } from '@/lib/supabaseClient'
 import {
-  fetchWordlists,
+  fetchSavedWordsMeta,
   fetchSavedPhrases,
   fetchQuizEntriesByWords,
   fetchRecentQuizWords,
@@ -45,7 +48,7 @@ type QuizClientProps = {
 }
 
 export default function QuizClient({ initialPeriodProp = null }: QuizClientProps = {}) {
-  const router = useRouter()
+  const router = useProgressRouter()
   const searchParams = useSearchParams()
   const locale = useDisplayLocale()
   const t = messages[locale].quizSession
@@ -99,12 +102,11 @@ export default function QuizClient({ initialPeriodProp = null }: QuizClientProps
     try {
       const ok = await ensureNativeGuestSession()
       if (!ok) { setShowSignupModal(true); return }
-      const { data } = await supabase.auth.getUser()
-      if (!data.user) { setShowSignupModal(true); return }
-      const userId = data.user.id
-      const plan = await getUserPlan()
+      const user = await getCurrentUser()
+      if (!user) { setShowSignupModal(true); return }
+      const userId = user.id
       const [candidates, history] = await Promise.all([
-        fetchReviewCandidates(userId, plan),
+        fetchReviewCandidates(userId, getUserPlan()),
         fetchQuizHistory(userId),
       ])
       const words = filterByPeriod(candidates, period).map((c) => c.word)
@@ -141,14 +143,13 @@ export default function QuizClient({ initialPeriodProp = null }: QuizClientProps
     setLoading(true)
     const ok = await ensureNativeGuestSession()
     if (!ok) { setShowSignupModal(true); setLoading(false); return }
-    const { data } = await supabase.auth.getUser()
-    if (!data.user) { setShowSignupModal(true); setLoading(false); return }
-    const userId = data.user.id
+    const user = await getCurrentUser()
+    if (!user) { setShowSignupModal(true); setLoading(false); return }
+    const userId = user.id
 
     // 「最近学習した単語」は履歴ベースで独立フロー
     if (quizMode === 'recent') {
-      const plan = await getUserPlan()
-      const recent = await fetchRecentQuizWords(userId, plan, 20)
+      const recent = await fetchRecentQuizWords(userId, getUserPlan(), 20)
       recent.sort((a, b) => {
         if (b.wrongCount !== a.wrongCount) return b.wrongCount - a.wrongCount
         return a.latestAt < b.latestAt ? 1 : -1
@@ -165,7 +166,7 @@ export default function QuizClient({ initialPeriodProp = null }: QuizClientProps
     }
 
     const [wordList, phraseList, history] = await Promise.all([
-      fetchWordlists(userId),
+      fetchSavedWordsMeta(userId),
       fetchSavedPhrases(userId),
       fetchQuizHistory(userId).catch((e) => { console.error('fetchQuizHistory failed', e); return null }),
     ])
@@ -173,7 +174,7 @@ export default function QuizClient({ initialPeriodProp = null }: QuizClientProps
     const savedEntries: QuizEntry[] = [
       ...wordList.map((w) => ({
         word: w.word,
-        dictionary: w.dictionary ?? null,
+        dictionary: null,
         pinned_sense_id: w.pinned_sense_id ?? null,
       })),
       ...phraseList.map((p) => ({
@@ -184,6 +185,7 @@ export default function QuizClient({ initialPeriodProp = null }: QuizClientProps
         phrase_meaning_en: p.meaning_en,
         phrase_example_en: p.example_en,
         phrase_example_ja: p.example_ja,
+        phrase_example_en_highlight: p.example_en_highlight,
         phrase_example_ja_highlight: p.example_ja_highlight,
         phrase_type: p.type,
       })),
@@ -199,11 +201,10 @@ export default function QuizClient({ initialPeriodProp = null }: QuizClientProps
           .filter((w) => !existingWords.has(w)),
       ),
     ]
-    let entries: QuizEntry[] = savedEntries
-    if (historyWords.length > 0) {
-      const extras = await fetchQuizEntriesByWords(historyWords)
-      entries = [...savedEntries, ...extras]
-    }
+    let entries: QuizEntry[] = [
+      ...savedEntries,
+      ...historyWords.map((word) => ({ word, dictionary: null })),
+    ]
 
     const keys = entries.map((e) => e.word)
     const { status, wrongCount, lastSeen } = classifyQuizStatus(history, keys)
@@ -212,10 +213,7 @@ export default function QuizClient({ initialPeriodProp = null }: QuizClientProps
       entries = entries.filter((e) => target.has(e.word))
     }
 
-    const cards = buildQuizCards(prioritizeUntouched(entries, lastSeen)).slice(0, settings.questionCount)
-    setSessionEntries(
-      cards.map((c) => entries.find((e) => e.word === c.word) ?? { word: c.word, dictionary: null }),
-    )
+    setSessionEntries(await pickQuizEntries(prioritizeUntouched(entries, lastSeen), settings.questionCount))
     setLoading(false)
     setShowDashboard(false)
   }, [settings.questionCount, locale])
@@ -225,12 +223,11 @@ export default function QuizClient({ initialPeriodProp = null }: QuizClientProps
     setLoading(true)
     const ok = await ensureNativeGuestSession()
     if (!ok) { setShowSignupModal(true); setLoading(false); return }
-    const { data } = await supabase.auth.getUser()
-    if (!data.user) { setShowSignupModal(true); setLoading(false); return }
-    const userId = data.user.id
-    const plan = await getUserPlan()
+    const user = await getCurrentUser()
+    if (!user) { setShowSignupModal(true); setLoading(false); return }
+    const userId = user.id
     const [candidates, history] = await Promise.all([
-      fetchReviewCandidates(userId, plan),
+      fetchReviewCandidates(userId, getUserPlan()),
       fetchQuizHistory(userId).catch((e) => { console.error('fetchQuizHistory failed', e); return null }),
     ])
     if (!history) { toast.error(messages[locale].common.actionFailed); setLoading(false); return }
@@ -260,6 +257,7 @@ export default function QuizClient({ initialPeriodProp = null }: QuizClientProps
           phrase_meaning_en: c.phrase.meaningEn,
           phrase_example_en: c.phrase.exampleEn,
           phrase_example_ja: c.phrase.exampleJa,
+          phrase_example_en_highlight: c.phrase.exampleEnHighlight,
           phrase_example_ja_highlight: c.phrase.exampleJaHighlight,
           phrase_type: c.phrase.type,
         })

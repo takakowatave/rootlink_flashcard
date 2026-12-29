@@ -1,22 +1,11 @@
+import { getCurrentUser } from '@/lib/currentUser'
+import { fetchPremiumDeckWords, type Plan } from '@/lib/premiumDeckWords'
 import { supabase } from "./supabaseClient";
 import type { WordInfo } from "@/types/WordInfo";
 import type { SavedWordDictionary } from "@/types/Dictionary";
 import type { SpeakingInfo } from "@/types/Speaking";
 import { SPEAKING_KEY_PATTERN } from "./speaking";
 import { applyDeckOverridesToDictionary } from "./dictionaryRender";
-
-type SavedWordQueryRow = {
-  id: string
-  word_id: string
-  pinned_sense_id: string | null
-  created_at: string | null
-  words: { id: string; word: string } | null
-}
-
-type DictionaryCacheQueryRow = {
-  word_id: string
-  payload: unknown
-}
 
 /* =========================================
  ① 保存トグル（DBは保存状態のみ）
@@ -26,8 +15,7 @@ export const FREE_PLAN_LIMIT = 100
 export const toggleSaveStatus = async (
   word: WordInfo
 ): Promise<{ success: boolean; limitReached?: boolean }> => {
-  const { data: auth } = await supabase.auth.getUser();
-  const user = auth?.user;
+  const user = await getCurrentUser();
   if (!user) return { success: false };
 
   // words の書き込みは /resolve (Cloud Run, service_role) が担当。
@@ -129,8 +117,7 @@ export const saveQuizResult = async (
   correct: boolean,
   deckId?: string | null
 ): Promise<void> => {
-  const { data: auth } = await supabase.auth.getUser()
-  const user = auth?.user
+  const user = await getCurrentUser()
   if (!user) return
 
   const { error } = await supabase.from("quiz_results").insert({
@@ -149,84 +136,21 @@ export const saveQuizResult = async (
  ④ Premium判定（subscriptions or is_tester）
 ========================================= */
 export const getUserPlan = async (): Promise<"premium" | "free"> => {
-  const { data: auth } = await supabase.auth.getUser()
-  const user = auth?.user
+  const user = await getCurrentUser()
   if (!user) return "free"
 
-  // is_tester チェック
-  const { data: profile } = await supabase
-    .from("profiles")
-    .select("is_tester")
-    .eq("id", user.id)
-    .maybeSingle()
+  const [{ data: profile }, { data: sub }] = await Promise.all([
+    supabase.from("profiles").select("is_tester").eq("id", user.id).maybeSingle(),
+    supabase.from("subscriptions").select("status").eq("user_id", user.id).maybeSingle(),
+  ])
 
   if (profile?.is_tester) return "premium"
 
-  // subscriptions チェック
   // Stripe status: active / trialing / past_due / canceled / incomplete / ...
   // premium 扱い: active と trialing のみ（past_due は支払い失敗中なので premium から外す）
-  const { data: sub } = await supabase
-    .from("subscriptions")
-    .select("status")
-    .eq("user_id", user.id)
-    .maybeSingle()
-
   if (sub?.status === "active" || sub?.status === "trialing") return "premium"
 
   return "free"
-}
-
-/* =========================================
- ⑤ etymology_parts テーブルから同じルートを持つ単語を取得
-    partText: "com" / "pon" など
-========================================= */
-export const fetchWordsByEtymologyPart = async (
-  partText: string
-): Promise<{ word: string; meaning: string }[]> => {
-  if (!partText) return []
-
-  const { data: partRows, error } = await supabase
-    .from('etymology_parts')
-    .select('word_id')
-    .ilike('text', partText)
-    .limit(50)
-
-  if (error || !partRows || partRows.length === 0) return []
-
-  const wordIds = [...new Set(
-    (partRows as { word_id: string }[]).map(r => r.word_id).filter(Boolean)
-  )]
-  if (wordIds.length === 0) return []
-
-  // word_id → word 文字列
-  const { data: wordRows } = await supabase
-    .from('words')
-    .select('id, word')
-    .in('id', wordIds)
-    .limit(6)
-
-  const words = ((wordRows ?? []) as { id: string; word: string }[]).filter(r => r.word)
-  if (words.length === 0) return []
-
-  // dictionary_cache から最初の meaning を取得
-  const ids = words.map(r => r.id)
-  const { data: cacheRows } = await supabase
-    .from('dictionary_cache')
-    .select('word_id, payload')
-    .in('word_id', ids)
-    .limit(ids.length)
-
-  type CacheRow = { word_id: string; payload: { senseGroups?: { senses?: { definition?: string }[] }[] } }
-  const meaningMap = new Map<string, string>()
-  for (const row of ((cacheRows ?? []) as CacheRow[])) {
-    const def = row.payload?.senseGroups?.[0]?.senses?.[0]?.definition
-    if (def) meaningMap.set(row.word_id, def)
-  }
-
-  return words.map(r => ({
-    word: r.word,
-    meaning: meaningMap.get(r.id) ?? '',
-  }))
 }
 
 /* =========================================
@@ -318,92 +242,24 @@ export const fetchWordDictionaries = async (
   return out
 }
 
-/* =========================================
- ② 保存一覧取得（saved_words + words + dictionary_cache を返す・フル版）
-    ※ join名ズレでも動く: 2クエリで dictionary_cache をマージ
-    /wordlist は fetchSavedWordsMeta + fetchWordDictionaries に移行済み。
-========================================= */
-export const fetchWordlists = async (userId: string) => {
-  // 1) saved_words -> words（ここは安定）
-  const { data: savedRows, error: savedErr } = await supabase
-    .from("saved_words")
-    .select(
-      `
-      id,
-      word_id,
-      pinned_sense_id,
-      created_at,
-      words (
-        id,
-        word
-      )
-    `
-    )
-    .eq("user_id", userId)
-    .order("created_at", { ascending: false })
-    .limit(5000)
-
-  if (savedErr) {
-    console.error("fetchWordlists saved_words error:", savedErr)
-    return []
-  }
-
-  // Supabase のジョイン結果は TypeScript の推論型と実態が乖離するため unknown 経由でキャスト
-  const savedTyped = (savedRows ?? []) as unknown as SavedWordQueryRow[]
-  const wordIds = savedTyped.map((row) => row.word_id).filter(Boolean)
-
-  if (wordIds.length === 0) {
-    return savedTyped.map((row) => ({
-      saved_id: row.id,
-      word_id: row.word_id,
-      word: row.words?.word ?? '',
-      dictionary: null as SavedWordDictionary | null,
-      pinned_sense_id: row.pinned_sense_id ?? null,
-      created_at: row.created_at ?? '',
-    }))
-  }
-
-  // 2) dictionary_cache を word_id でまとめて取得（relation名に依存しない）
-  const { data: rawRows, error: rawErr } = await supabase
-    .from("dictionary_cache")
-    .select("word_id, payload")
-    .in("word_id", wordIds)
-    .limit(wordIds.length)
-
-  if (rawErr) {
-    console.error("fetchWordlists dictionary_cache error:", rawErr)
-    // dictionary_cache が取れなくても一覧は返す（dictionary=null）
-    return savedTyped.map((row) => ({
-      saved_id: row.id,
-      word_id: row.word_id,
-      word: row.words?.word ?? '',
-      dictionary: null as SavedWordDictionary | null,
-      pinned_sense_id: row.pinned_sense_id ?? null,
-      created_at: row.created_at ?? '',
-    }))
-  }
-
-  const cacheTyped = (rawRows ?? []) as DictionaryCacheQueryRow[]
-  const payloadByWordId = new Map<string, SavedWordDictionary | null>()
-  cacheTyped.forEach((r) => {
-    if (r?.word_id) payloadByWordId.set(r.word_id, (r.payload as SavedWordDictionary) ?? null)
-  })
-
-  // 3) saved_words と dictionary_cache をマージして返す
-  return savedTyped.map((row) => ({
-    saved_id: row.id,
-    word_id: row.word_id,
-    word: row.words?.word ?? '',
-    dictionary: payloadByWordId.get(row.word_id) ?? null,
-    pinned_sense_id: row.pinned_sense_id ?? null,
-    created_at: row.created_at ?? '',
-  }))
+/** 1 語だけの保存状態。保存していなければ null */
+export const fetchSavedWord = async (
+  userId: string,
+  word: string,
+): Promise<{ saved_id: string; pinned_sense_id: string | null } | null> => {
+  const { data } = await supabase
+    .from('saved_words')
+    .select('id, pinned_sense_id, words!inner(word)')
+    .eq('user_id', userId)
+    .eq('words.word', word)
+    .limit(1)
+    .maybeSingle()
+  return data ? { saved_id: data.id, pinned_sense_id: data.pinned_sense_id ?? null } : null
 }
 
 /* =========================================
  word 文字列配列から QuizEntry (word + dictionary) を組み立てる
- - words → dictionary_cache の2クエリ方式 (fetchWordlists と同じ)
- - dictionary_cache に無い word は dictionary=null で返す
+ - words に無い word は返さない。dictionary_cache に無い word は dictionary=null で返す
 ========================================= */
 export type QuizEntryLite = {
   word: string
@@ -414,32 +270,8 @@ export type QuizEntryLite = {
 export const fetchQuizEntriesByWords = async (
   words: string[],
 ): Promise<QuizEntryLite[]> => {
-  if (words.length === 0) return []
-  const { data: wordRows } = await supabase
-    .from('words')
-    .select('id, word')
-    .in('word', words)
-    .limit(2000)
-  const rows = ((wordRows ?? []) as { id: string; word: string }[]).filter((r) => r.word)
-  if (rows.length === 0) return []
-
-  const ids = rows.map((r) => r.id)
-  const { data: cacheRows } = await supabase
-    .from('dictionary_cache')
-    .select('word_id, payload')
-    .in('word_id', ids)
-    .limit(2000)
-
-  const payloadByWordId = new Map<string, SavedWordDictionary | null>()
-  for (const r of ((cacheRows ?? []) as { word_id: string; payload: unknown }[])) {
-    if (r?.word_id) payloadByWordId.set(r.word_id, (r.payload as SavedWordDictionary) ?? null)
-  }
-
-  return rows.map((r) => ({
-    word: r.word,
-    dictionary: payloadByWordId.get(r.id) ?? null,
-    pinned_sense_id: null,
-  }))
+  const dicts = await fetchWordDictionaries(words)
+  return [...dicts].map(([word, dictionary]) => ({ word, dictionary, pinned_sense_id: null }))
 }
 
 /* =========================================
@@ -457,7 +289,7 @@ export type RecentQuizWord = {
 
 export const fetchRecentQuizWords = async (
   userId: string,
-  plan: 'premium' | 'free',
+  plan: Plan | Promise<Plan>,
   limit = 20,
 ): Promise<RecentQuizWord[]> => {
   const { data: qrRows } = await supabase
@@ -476,33 +308,9 @@ export const fetchRecentQuizWords = async (
     if (!r.correct) wrongByWord.set(r.word, (wrongByWord.get(r.word) ?? 0) + 1)
   }
 
-  let excluded = new Set<string>()
-  if (plan === 'free') {
-    const uniqueWords = [...new Set(qr.map((r) => r.word))]
-    const rows: { deck_id: string; word: string }[] = []
-    for (let i = 0; i < uniqueWords.length; i += 200) {
-      const { data } = await supabase
-        .from('deck_words')
-        .select('deck_id, word')
-        .in('word', uniqueWords.slice(i, i + 200))
-        .limit(2000)
-      if (data) rows.push(...(data as { deck_id: string; word: string }[]))
-    }
-    const deckIds = [...new Set(rows.map((r) => r.deck_id))]
-    if (deckIds.length > 0) {
-      const { data: deckMeta } = await supabase
-        .from('decks')
-        .select('id, is_premium')
-        .in('id', deckIds)
-        .limit(deckIds.length)
-      const premiumDecks = new Set(
-        ((deckMeta ?? []) as { id: string; is_premium: boolean }[])
-          .filter((d) => d.is_premium)
-          .map((d) => d.id),
-      )
-      excluded = new Set(rows.filter((r) => premiumDecks.has(r.deck_id)).map((r) => r.word))
-    }
-  }
+  const excluded = (await plan) === 'free'
+    ? await fetchPremiumDeckWords([...new Set(qr.map((r) => r.word))])
+    : new Set<string>()
 
   const seen = new Set<string>()
   const results: RecentQuizWord[] = []
@@ -520,68 +328,6 @@ export const fetchRecentQuizWords = async (
   return results
 }
 
-export const fetchHardQuizWords = async (
-  userId: string,
-  plan: 'premium' | 'free',
-): Promise<RecentQuizWord[]> => {
-  const { data: qrRows } = await supabase
-    .from('quiz_results')
-    .select('word, correct, answered_at')
-    .eq('user_id', userId)
-    .not('word', 'like', SPEAKING_KEY_PATTERN)
-    .order('answered_at', { ascending: false })
-    .limit(5000)
-  const qr = ((qrRows ?? []) as { word: string; correct: boolean; answered_at: string }[])
-    .filter((r) => r.word)
-  if (qr.length === 0) return []
-
-  const wrongByWord = new Map<string, number>()
-  const latestByWord = new Map<string, string>()
-  for (const r of qr) {
-    if (!r.correct) wrongByWord.set(r.word, (wrongByWord.get(r.word) ?? 0) + 1)
-    if (!latestByWord.has(r.word)) latestByWord.set(r.word, r.answered_at)
-  }
-
-  const hardWords = [...wrongByWord.entries()]
-    .filter(([, n]) => n >= 2)
-    .map(([word]) => word)
-  if (hardWords.length === 0) return []
-
-  let excluded = new Set<string>()
-  if (plan === 'free') {
-    const rows: { deck_id: string; word: string }[] = []
-    for (let i = 0; i < hardWords.length; i += 200) {
-      const { data } = await supabase
-        .from('deck_words')
-        .select('deck_id, word')
-        .in('word', hardWords.slice(i, i + 200))
-        .limit(2000)
-      if (data) rows.push(...(data as { deck_id: string; word: string }[]))
-    }
-    const deckIds = [...new Set(rows.map((r) => r.deck_id))]
-    if (deckIds.length > 0) {
-      const { data: deckMeta } = await supabase
-        .from('decks')
-        .select('id, is_premium')
-        .in('id', deckIds)
-      const premiumDecks = new Set(
-        ((deckMeta ?? []) as { id: string; is_premium: boolean }[])
-          .filter((d) => d.is_premium)
-          .map((d) => d.id),
-      )
-      excluded = new Set(rows.filter((r) => premiumDecks.has(r.deck_id)).map((r) => r.word))
-    }
-  }
-
-  return hardWords
-    .filter((w) => !excluded.has(w))
-    .map((word) => ({
-      word,
-      wrongCount: wrongByWord.get(word) ?? 0,
-      latestAt: latestByWord.get(word) ?? '',
-    }))
-}
-
 /* =========================================
  保存フレーズ一覧取得（saved_phrase_cards + phrase_cards）
 ========================================= */
@@ -593,6 +339,7 @@ export type SavedPhraseRow = {
   meaning_en: string | null
   example_en: string | null
   example_ja: string | null
+  example_en_highlight: string[] | null
   example_ja_highlight: string[] | null
   type: string | null
   register: string | null
@@ -612,6 +359,7 @@ export const fetchSavedPhrases = async (userId: string): Promise<SavedPhraseRow[
       meaning_en: string | null
       example_en: string | null
       example_ja: string | null
+      example_en_highlight: string[] | null
       example_ja_highlight: string[] | null
       type: string | null
       register: string | null
@@ -633,7 +381,7 @@ export const fetchSavedPhrases = async (userId: string): Promise<SavedPhraseRow[
         id,
         phrase_card_id,
         phrase_cards (
-          id, phrase, meaning_ja, meaning_en, example_en, example_ja, example_ja_highlight,
+          id, phrase, meaning_ja, meaning_en, example_en, example_ja, example_ja_highlight, example_en_highlight:senses->0->example_en_highlight,
           type, register, locale, senses, skip_reason, owner_user_id, created_at
         )
       `)
@@ -661,6 +409,7 @@ export const fetchSavedPhrases = async (userId: string): Promise<SavedPhraseRow[
       meaning_en: r.phrase_cards!.meaning_en,
       example_en: r.phrase_cards!.example_en,
       example_ja: r.phrase_cards!.example_ja,
+      example_en_highlight: r.phrase_cards!.example_en_highlight ?? null,
       example_ja_highlight: r.phrase_cards!.example_ja_highlight ?? null,
       type: r.phrase_cards!.type,
       register: r.phrase_cards!.register,
@@ -691,6 +440,7 @@ export type DeckWordEntry = {
   phrase_meaning_en?: string | null
   phrase_example_en?: string | null
   phrase_example_ja?: string | null
+  phrase_example_en_highlight?: string[] | null
   phrase_example_ja_highlight?: string[] | null
   phrase_type?: string | null
   // 瞬間英作文の行だけに入る
@@ -716,6 +466,7 @@ type PhraseCardsRow = {
   meaning_en: string | null
   example_en: string | null
   example_ja: string | null
+  example_en_highlight: string[] | null
   example_ja_highlight: string[] | null
   type: string | null
 }
@@ -787,7 +538,7 @@ export const fetchDeckWords = async (deckId: string): Promise<DeckWordEntry[]> =
     phraseIds.length > 0
       ? supabase
           .from('phrase_cards')
-          .select('id, phrase, meaning_ja, meaning_en, example_en, example_ja, example_ja_highlight, type')
+          .select('id, phrase, meaning_ja, meaning_en, example_en, example_ja, example_ja_highlight, example_en_highlight:senses->0->example_en_highlight, type')
           .in('id', phraseIds)
           .limit(phraseIds.length)
           .then(({ data }) => (data ?? []) as PhraseCardsRow[])
@@ -832,6 +583,7 @@ export const fetchDeckWords = async (deckId: string): Promise<DeckWordEntry[]> =
         phrase_meaning_en: p?.meaning_en ?? null,
         phrase_example_en: p?.example_en ?? null,
         phrase_example_ja: p?.example_ja ?? null,
+        phrase_example_en_highlight: p?.example_en_highlight ?? null,
         phrase_example_ja_highlight: p?.example_ja_highlight ?? null,
         phrase_type: p?.type ?? null,
       }
@@ -868,24 +620,55 @@ function localDateStr(): string {
   return new Date().toLocaleDateString('sv')
 }
 
-export async function recordActivity(userId: string): Promise<void> {
+// 同じ人・同じ日の記録と読み込みは 1 回で足りる。画面を移るたびに AppShell / Header /
+// Dashboard がそれぞれ呼ぶので、結果を使い回す。失敗したときは次の呼び出しでやり直す。
+const recordedDays = new Map<string, Promise<boolean>>()
+const activityLogs = new Map<string, Promise<string[] | null>>()
+
+export async function recordActivity(userId: string): Promise<boolean> {
   const today = localDateStr()
-  await supabase
-    .from('user_activity_log')
-    .upsert({ user_id: userId, activity_date: today }, { onConflict: 'user_id,activity_date' })
+  const key = `${userId}:${today}`
+  let recorded = recordedDays.get(key)
+  if (!recorded) {
+    recorded = (async () => {
+      const { error } = await supabase
+        .from('user_activity_log')
+        .upsert({ user_id: userId, activity_date: today }, { onConflict: 'user_id,activity_date' })
+      if (error) recordedDays.delete(key)
+      return !error
+    })()
+    recordedDays.set(key, recorded)
+  }
+  return recorded
 }
 
-export async function getActivityLog(userId: string): Promise<string[]> {
+async function readActivityLog(userId: string): Promise<string[] | null> {
   const oneYearAgo = new Date()
   oneYearAgo.setFullYear(oneYearAgo.getFullYear() - 1)
-  const { data } = await supabase
+  const { data, error } = await supabase
     .from('user_activity_log')
     .select('activity_date')
     .eq('user_id', userId)
     .gte('activity_date', oneYearAgo.toLocaleDateString('sv'))
     .order('activity_date', { ascending: false })
     .limit(400)
-  return (data ?? []).map(r => r.activity_date as string)
+  return error ? null : (data ?? []).map(r => r.activity_date as string)
+}
+
+/** ログインした日を新しい順に返す。今日の分もここで記録する */
+export async function getActivityLog(userId: string): Promise<string[]> {
+  const today = localDateStr()
+  const key = `${userId}:${today}`
+  let log = activityLogs.get(key)
+  if (!log) {
+    log = Promise.all([readActivityLog(userId), recordActivity(userId)]).then(([dates, recorded]) => {
+      if (!dates || !recorded) activityLogs.delete(key)
+      if (!dates) return null
+      return recorded && !dates.includes(today) ? [today, ...dates] : dates
+    })
+    activityLogs.set(key, log)
+  }
+  return (await log) ?? []
 }
 
 export function calcStreak(dates: string[]): number {

@@ -1,3 +1,4 @@
+import { fetchPremiumDeckWords, type Plan } from './premiumDeckWords'
 import { supabase } from '@/lib/supabaseClient'
 import { SPEAKING_KEY_PATTERN } from '@/lib/speaking'
 
@@ -15,6 +16,7 @@ export type ReviewCandidate = {
     meaningEn: string | null
     exampleEn: string | null
     exampleJa: string | null
+    exampleEnHighlight: string[] | null
     exampleJaHighlight: string[] | null
     type: string | null
   }
@@ -36,7 +38,7 @@ async function fetchSavedPhraseRows(userId: string): Promise<unknown[]> {
   for (let from = 0; ; from += PAGE_SIZE) {
     const { data, error } = await supabase
       .from('saved_phrase_cards')
-      .select('created_at, phrase_cards(id, phrase, meaning_ja, meaning_en, example_en, example_ja, example_ja_highlight, type)')
+      .select('created_at, phrase_cards(id, phrase, meaning_ja, meaning_en, example_en, example_ja, example_ja_highlight, example_en_highlight:senses->0->example_en_highlight, type)')
       .eq('user_id', userId)
       .order('id')
       .range(from, from + PAGE_SIZE - 1)
@@ -54,7 +56,7 @@ async function fetchSavedPhraseRows(userId: string): Promise<unknown[]> {
 // premium deck に含まれる word を除外。
 export async function fetchReviewCandidates(
   userId: string,
-  plan: 'free' | 'premium',
+  plan: Plan | Promise<Plan>,
 ): Promise<ReviewCandidate[]> {
   const [qrRes, swRes, spRows] = await Promise.all([
     supabase
@@ -81,6 +83,7 @@ export async function fetchReviewCandidates(
     meaning_en: string | null
     example_en: string | null
     example_ja: string | null
+    example_en_highlight: string[] | null
     example_ja_highlight: string[] | null
     type: string | null
   }
@@ -143,6 +146,7 @@ export async function fetchReviewCandidates(
       meaningEn: r.pc.meaning_en,
       exampleEn: r.pc.example_en,
       exampleJa: r.pc.example_ja,
+      exampleEnHighlight: r.pc.example_en_highlight ?? null,
       exampleJaHighlight: r.pc.example_ja_highlight ?? null,
       type: r.pc.type,
     }
@@ -164,36 +168,11 @@ export async function fetchReviewCandidates(
 
   let candidates = [...map.values()]
 
-  if (plan === 'free') {
-    const quizOnlyWords = candidates.filter((c) => c.source === 'quiz').map((c) => c.word)
-    if (quizOnlyWords.length > 0) {
-      const rows: { deck_id: string; word: string }[] = []
-      for (let i = 0; i < quizOnlyWords.length; i += 200) {
-        const { data } = await supabase
-          .from('deck_words')
-          .select('deck_id, word')
-          .in('word', quizOnlyWords.slice(i, i + 200))
-          .limit(2000)
-        if (data) rows.push(...(data as { deck_id: string; word: string }[]))
-      }
-      const deckIds = [...new Set(rows.map((r) => r.deck_id))]
-      if (deckIds.length > 0) {
-        const { data: deckMeta } = await supabase
-          .from('decks')
-          .select('id, is_premium')
-          .in('id', deckIds)
-          .limit(deckIds.length)
-        const premiumDecks = new Set(
-          ((deckMeta ?? []) as { id: string; is_premium: boolean }[])
-            .filter((d) => d.is_premium)
-            .map((d) => d.id),
-        )
-        const excluded = new Set(
-          rows.filter((r) => premiumDecks.has(r.deck_id)).map((r) => r.word),
-        )
-        if (excluded.size > 0) candidates = candidates.filter((c) => !excluded.has(c.word))
-      }
-    }
+  if ((await plan) === 'free') {
+    const excluded = await fetchPremiumDeckWords(
+      candidates.filter((c) => c.source === 'quiz').map((c) => c.word),
+    )
+    if (excluded.size > 0) candidates = candidates.filter((c) => !excluded.has(c.word))
   }
 
   return candidates
