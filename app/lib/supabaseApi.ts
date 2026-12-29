@@ -339,6 +339,7 @@ export type SavedPhraseRow = {
   meaning_en: string | null
   example_en: string | null
   example_ja: string | null
+  example_en_highlight: string[] | null
   example_ja_highlight: string[] | null
   type: string | null
   register: string | null
@@ -358,6 +359,7 @@ export const fetchSavedPhrases = async (userId: string): Promise<SavedPhraseRow[
       meaning_en: string | null
       example_en: string | null
       example_ja: string | null
+      example_en_highlight: string[] | null
       example_ja_highlight: string[] | null
       type: string | null
       register: string | null
@@ -379,7 +381,7 @@ export const fetchSavedPhrases = async (userId: string): Promise<SavedPhraseRow[
         id,
         phrase_card_id,
         phrase_cards (
-          id, phrase, meaning_ja, meaning_en, example_en, example_ja, example_ja_highlight,
+          id, phrase, meaning_ja, meaning_en, example_en, example_ja, example_ja_highlight, example_en_highlight:senses->0->example_en_highlight,
           type, register, locale, senses, skip_reason, owner_user_id, created_at
         )
       `)
@@ -407,6 +409,7 @@ export const fetchSavedPhrases = async (userId: string): Promise<SavedPhraseRow[
       meaning_en: r.phrase_cards!.meaning_en,
       example_en: r.phrase_cards!.example_en,
       example_ja: r.phrase_cards!.example_ja,
+      example_en_highlight: r.phrase_cards!.example_en_highlight ?? null,
       example_ja_highlight: r.phrase_cards!.example_ja_highlight ?? null,
       type: r.phrase_cards!.type,
       register: r.phrase_cards!.register,
@@ -437,6 +440,7 @@ export type DeckWordEntry = {
   phrase_meaning_en?: string | null
   phrase_example_en?: string | null
   phrase_example_ja?: string | null
+  phrase_example_en_highlight?: string[] | null
   phrase_example_ja_highlight?: string[] | null
   phrase_type?: string | null
   // 瞬間英作文の行だけに入る
@@ -462,6 +466,7 @@ type PhraseCardsRow = {
   meaning_en: string | null
   example_en: string | null
   example_ja: string | null
+  example_en_highlight: string[] | null
   example_ja_highlight: string[] | null
   type: string | null
 }
@@ -533,7 +538,7 @@ export const fetchDeckWords = async (deckId: string): Promise<DeckWordEntry[]> =
     phraseIds.length > 0
       ? supabase
           .from('phrase_cards')
-          .select('id, phrase, meaning_ja, meaning_en, example_en, example_ja, example_ja_highlight, type')
+          .select('id, phrase, meaning_ja, meaning_en, example_en, example_ja, example_ja_highlight, example_en_highlight:senses->0->example_en_highlight, type')
           .in('id', phraseIds)
           .limit(phraseIds.length)
           .then(({ data }) => (data ?? []) as PhraseCardsRow[])
@@ -578,6 +583,7 @@ export const fetchDeckWords = async (deckId: string): Promise<DeckWordEntry[]> =
         phrase_meaning_en: p?.meaning_en ?? null,
         phrase_example_en: p?.example_en ?? null,
         phrase_example_ja: p?.example_ja ?? null,
+        phrase_example_en_highlight: p?.example_en_highlight ?? null,
         phrase_example_ja_highlight: p?.example_ja_highlight ?? null,
         phrase_type: p?.type ?? null,
       }

@@ -10,7 +10,7 @@ import CardHeader from '@/components/CardHeader'
 import SenseExample from '@/components/SenseExample'
 import PhraseNotes from '@/components/PhraseNotes'
 import { TYPE_LABEL, REGISTER_LABEL, LOCALE_LABEL, pickLabel } from '@/lib/phraseLabels'
-import { stripPhraseParens, displayPhrase, phraseHighlightTerms } from '@/lib/phraseDisplay'
+import { stripPhraseParens, displayPhrase, pickPhraseContent } from '@/lib/phraseDisplay'
 import Badge from '@/components/Badge'
 
 export type PhraseCardSense = {
@@ -19,6 +19,8 @@ export type PhraseCardSense = {
   meaning_en: string | null
   example_en: string | null
   example_ja: string | null
+  // 例文の中で光らせる部分。見出しと例文の言葉が違うとき（once every ... と once every six months など）に入れる
+  example_en_highlight?: string[] | null
   // 和訳の中で光らせる部分（表現に対応する日本語）。前から順に探す。無ければ meaning からの推定
   example_ja_highlight?: string[] | null
   explanation_ja?: string | null
@@ -32,6 +34,8 @@ export type PhraseCardData = {
   meaning_en: string | null
   example_en: string | null
   example_ja: string | null
+  // 例文の中で光らせる部分。見出しと例文の言葉が違うとき（once every ... と once every six months など）に入れる
+  example_en_highlight?: string[] | null
   // 和訳の中で光らせる部分（表現に対応する日本語）。前から順に探す。無ければ meaning からの推定
   example_ja_highlight?: string[] | null
   type: string | null
@@ -84,23 +88,13 @@ export default function PhraseCard({
     return () => window.removeEventListener(DISPLAY_LOCALE_EVENT_NAME, handler)
   }, [displayLocaleProp])
 
-  const primary = card.senses?.[0]
-  const meaning = displayLocale === 'ja'
-    ? (primary?.meaning_ja ?? card.meaning_ja ?? card.meaning_en ?? '')
-    : (primary?.meaning_en ?? card.meaning_en ?? card.meaning_ja ?? '')
-  const example = primary?.example_en ?? card.example_en
-  const exampleJa = primary?.example_ja ?? card.example_ja
-  const exampleJaHighlight = primary ? primary.example_ja_highlight : card.example_ja_highlight
+  const { meaning, example, exampleHighlight, exampleJa, exampleJaHighlight, explanation, usEquivalent } = pickPhraseContent(card, displayLocale)
 
   const typeLabel = pickLabel(TYPE_LABEL, card.type, displayLocale)
   const registerLabel = card.register && card.register !== 'neutral'
     ? pickLabel(REGISTER_LABEL, card.register, displayLocale)
     : null
   const localeLabel = pickLabel(LOCALE_LABEL, card.locale, displayLocale)
-  const explanation = displayLocale === 'ja'
-    ? (primary?.explanation_ja ?? card.explanation_ja ?? null)
-    : (primary?.explanation_en ?? card.explanation_en ?? null)
-  const usEquivalent = card.locale === 'en-GB' ? card.us_equivalent : null
   const defaultHref = `/word/${stripPhraseParens(card.phrase).replace(/\s+/g, '_')}`
   const handleCardClick = onClickProp === null ? undefined : (onClickProp ?? (() => router.push(defaultHref)))
 
@@ -146,6 +140,7 @@ export default function PhraseCard({
             onPlay={onPlayExample}
             isLoading={exampleAudioLoading}
             phrase={card.phrase}
+            exampleHighlight={exampleHighlight}
             meaning={meaning}
             translationHighlight={displayLocale === 'ja' ? exampleJaHighlight : null}
           />

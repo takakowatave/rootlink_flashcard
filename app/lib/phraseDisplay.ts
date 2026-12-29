@@ -1,10 +1,34 @@
+import type { DisplayLocale } from '@/types/DisplayLocale'
+import type { PhraseCardData } from '@/components/PhraseCard'
+import { splitByHighlight } from '@/lib/speaking'
+
+/** 表現カードの 1 つ目の意味から、表示言語に合う意味・例文・解説を取り出す */
+export function pickPhraseContent(card: PhraseCardData, displayLocale: DisplayLocale) {
+  const primary = card.senses?.[0]
+  const isJa = displayLocale === 'ja'
+  return {
+    meaning: isJa
+      ? (primary?.meaning_ja ?? card.meaning_ja ?? card.meaning_en ?? '')
+      : (primary?.meaning_en ?? card.meaning_en ?? card.meaning_ja ?? ''),
+    example: primary?.example_en ?? card.example_en,
+    exampleHighlight: primary ? primary.example_en_highlight : card.example_en_highlight,
+    exampleJa: primary?.example_ja ?? card.example_ja,
+    exampleJaHighlight: primary ? primary.example_ja_highlight : card.example_ja_highlight,
+    explanation: isJa
+      ? (primary?.explanation_ja ?? card.explanation_ja ?? null)
+      : (primary?.explanation_en ?? card.explanation_en ?? null),
+    usEquivalent: card.locale === 'en-GB' ? card.us_equivalent : null,
+  }
+}
+
 export function stripPhraseParens(phrase: string): string {
   return phrase.replace(/\s*\([^)]*\)\s*$/, '').trim()
 }
 
 // 学習者向け表示用: 辞書 slot (sth/sb/one's) を ~ (単一) / A・B・C... (複数) に置換
 export function displayPhrase(phrase: string): string {
-  const stripped = stripPhraseParens(phrase)
+  // 瞬間英作文の見出しは空きを ... で書く。数に関わらず ~ にする
+  const stripped = stripPhraseParens(phrase).replace(/\.{2,}|…/g, '~')
   const slotRegex = /\b(?:one's|sth|sb)\b/gi
   const matchCount = (stripped.match(slotRegex) ?? []).length
   if (matchCount <= 1) return stripped.replace(slotRegex, '~')
@@ -55,7 +79,7 @@ const IRREGULAR_VERBS: Record<string, string[]> = {
   break:['broke','broken','breaks','breaking'],bring:['brought','brings','bringing'],buy:['bought','buys','buying'],
   come:['came','comes','coming'],do:['did','done','does','doing'],draw:['drew','drawn','draws','drawing'],
   drive:['drove','driven','drives','driving'],eat:['ate','eaten','eats','eating'],fall:['fell','fallen','falls','falling'],
-  feel:['felt','feels','feeling'],find:['found','finds','finding'],forget:['forgot','forgotten','forgets','forgetting'],
+  hang:['hung','hangs','hanging'],feel:['felt','feels','feeling'],find:['found','finds','finding'],forget:['forgot','forgotten','forgets','forgetting'],
   get:['got','gotten','gets','getting'],give:['gave','given','gives','giving'],go:['went','gone','goes','going'],
   have:['had','has','having',"'ve","'d"],hold:['held','holds','holding'],keep:['kept','keeps','keeping'],
   know:['knew','known','knows','knowing'],leave:['left','leaves','leaving'],let:['lets','letting'],
@@ -148,7 +172,9 @@ export function buildPhraseSpanRegex(phrase: string): string {
 }
 
 function buildPhraseSpanRegexStrict(phrase: string): string {
-  const stripped = stripPhraseParens(phrase)
+  // 見出しの空きは something のほか ~・...・A と B（switch from A to B）でも書く
+  const base = stripPhraseParens(phrase).replace(/~|\.{2,}|…/g, ' something ')
+  const stripped = /\bA\b.*\bB\b/.test(base) ? base.replace(/\b[AB]\b/g, 'something') : base
   const parts0 = stripped.split(PHRASE_SLOT_PATTERN).map(p => p.trim()).filter(Boolean)
   // 末尾の "do" (「agree to do」等の不定詞プレースホルダ) を落とす
   const parts = parts0.map(p => p.replace(/\s+do\s*$/, '').trim()).filter(Boolean)
@@ -167,4 +193,18 @@ function buildPhraseSpanRegexStrict(phrase: string): string {
   // スロット位置は 0〜3 語の filler を許容 (省略も OK)
   const SLOT_SEP = `(?:\\s+${FILLER})?\\s+`
   return `\\b${partPatterns.join(SLOT_SEP)}\\b`
+}
+
+/**
+ * 正規表現の本体に合う部分とそれ以外に分ける。split は合った部分を奇数番目に返すので、順番で見分ける
+ * （切り出した「'm used to」を単独で照合し直すと、前の I が無いため合わない）
+ */
+export function splitByPattern(text: string, pattern: string): Array<[string, boolean]> {
+  return text.split(new RegExp(`(${pattern})`, 'gi')).map((part, i) => [part, i % 2 === 1])
+}
+
+/** 例文を [テキスト, 表現にあたる部分か] に分ける。強調部分のデータがあればそれを、無ければ見出しから推定する */
+export function splitExampleHighlight(text: string, phrase: string, explicit?: string[] | null): Array<[string, boolean]> {
+  if (explicit?.length) return splitByHighlight(text, explicit)
+  return splitByPattern(text, buildPhraseSpanRegex(phrase))
 }

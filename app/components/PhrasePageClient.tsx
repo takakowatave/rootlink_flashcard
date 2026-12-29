@@ -31,6 +31,7 @@ type PhraseSense = {
   example_en: string | null
   example_ja: string | null
   // 和訳の中で光らせる部分（表現に対応する日本語）。前から順に探す。無ければ meaning からの推定
+  example_en_highlight?: string[] | null
   example_ja_highlight?: string[] | null
 }
 
@@ -44,6 +45,7 @@ type PhraseCard = {
   example_en: string | null
   example_ja: string | null
   // 和訳の中で光らせる部分（表現に対応する日本語）。前から順に探す。無ければ meaning からの推定
+  example_en_highlight?: string[] | null
   example_ja_highlight?: string[] | null
   type: string | null
   register: string | null
@@ -284,6 +286,7 @@ export default function PhrasePageClient({ card, containingDecks, linkableCompon
                 onTogglePin={() => togglePin(sense.sense_id)}
                 highlights={highlights}
                 phrase={card.phrase}
+                exampleHighlight={sense.example_en_highlight}
                 translationHighlight={sense.example_ja_highlight}
                 explanation={explanation}
                 usEquivalent={idx === 0 && !showDetailSections ? usEquivalent : null}

@@ -16,6 +16,7 @@ export type ReviewCandidate = {
     meaningEn: string | null
     exampleEn: string | null
     exampleJa: string | null
+    exampleEnHighlight: string[] | null
     exampleJaHighlight: string[] | null
     type: string | null
   }
@@ -37,7 +38,7 @@ async function fetchSavedPhraseRows(userId: string): Promise<unknown[]> {
   for (let from = 0; ; from += PAGE_SIZE) {
     const { data, error } = await supabase
       .from('saved_phrase_cards')
-      .select('created_at, phrase_cards(id, phrase, meaning_ja, meaning_en, example_en, example_ja, example_ja_highlight, type)')
+      .select('created_at, phrase_cards(id, phrase, meaning_ja, meaning_en, example_en, example_ja, example_ja_highlight, example_en_highlight:senses->0->example_en_highlight, type)')
       .eq('user_id', userId)
       .order('id')
       .range(from, from + PAGE_SIZE - 1)
@@ -82,6 +83,7 @@ export async function fetchReviewCandidates(
     meaning_en: string | null
     example_en: string | null
     example_ja: string | null
+    example_en_highlight: string[] | null
     example_ja_highlight: string[] | null
     type: string | null
   }
@@ -144,6 +146,7 @@ export async function fetchReviewCandidates(
       meaningEn: r.pc.meaning_en,
       exampleEn: r.pc.example_en,
       exampleJa: r.pc.example_ja,
+      exampleEnHighlight: r.pc.example_en_highlight ?? null,
       exampleJaHighlight: r.pc.example_ja_highlight ?? null,
       type: r.pc.type,
     }
