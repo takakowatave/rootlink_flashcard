@@ -35,11 +35,13 @@ export const getDeck = cache(async (idOrSlug: string): Promise<DeckRow | null> =
     },
   })
   const column = UUID_RE.test(idOrSlug) ? 'id' : 'slug'
-  const { data } = await supabase
+  const { data, error } = await supabase
     .from('decks')
     .select('id, slug, name, label, description, is_premium, word_count, is_official')
     .eq(column, idOrSlug)
     .maybeSingle()
+  // 読めなかっただけのときに「見つかりません」の画面を使い回させない
+  if (error) throw error
   return (data as DeckRow | null) ?? null
 })
 
@@ -267,7 +269,7 @@ export const getChapterEntriesSSR = cache(
       const from = (chapterNo - 1) * size
       const to = from + size - 1
 
-      const [allRows, chapterDict] = await Promise.all([
+      const [allRows, [chapterDict, phraseCards]] = await Promise.all([
         fetchDeckWordRows(deckId),
         // 該当章の word[] は allRows を待たずに、position 範囲を DB 側で filter → words 経由で dict 取得
         // フレーズ行 (phrase_card_id set) は word で辞書検索しないので除外する。
@@ -281,28 +283,19 @@ export const getChapterEntriesSSR = cache(
             headers: SUPABASE_HEADERS,
             next: { revalidate: DAY, tags: [deckMetaTag(deckId), 'deck-words'] },
           })
-          if (!res.ok) return new Map<string, SavedWordDictionary | null>()
+          if (!res.ok) return [new Map<string, SavedWordDictionary | null>(), new Map<string, SsrPhraseCardRow>()] as const
           const rows = (await res.json()) as Array<{ word: string; phrase_card_id: string | null }>
           const words = rows.filter((r) => !r.phrase_card_id).map((r) => r.word)
-          return fetchDictionariesFor(words, [
-            deckMetaTag(deckId),
-            chapterDictTag(deckId, chapterNo),
-            'deck-dictionaries',
+          const phraseIds = rows.map((r) => r.phrase_card_id).filter((id): id is string => !!id)
+          const tags = [deckMetaTag(deckId), chapterDictTag(deckId, chapterNo)]
+          // フレーズ行の中身は phrase_cards から取る (Oxford / dictionary_cache を触らない)
+          return Promise.all([
+            fetchDictionariesFor(words, [...tags, 'deck-dictionaries']),
+            fetchPhraseCardsFor(phraseIds, [...tags, 'deck-phrases']),
           ])
         })(),
       ])
       if (allRows.length === 0) return { chapterEntries: [], totalWords: 0 }
-
-      // フレーズ行の中身は phrase_cards から取る (Oxford / dictionary_cache を触らない)。
-      // 章内のフレーズだけに絞って引く: 章外の phrase_card_id はここでは要らない。
-      const phraseIdsInChapter = allRows
-        .filter((r) => r.position >= from && r.position <= to && r.phrase_card_id)
-        .map((r) => r.phrase_card_id as string)
-      const phraseCards = await fetchPhraseCardsFor(phraseIdsInChapter, [
-        deckMetaTag(deckId),
-        chapterDictTag(deckId, chapterNo),
-        'deck-phrases',
-      ])
 
       const chapterEntries: DeckWordEntry[] = allRows.map((row) => {
         const light = rowToLightEntry(row)

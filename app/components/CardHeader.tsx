@@ -11,6 +11,7 @@ type Props = {
   title: string
   // 渡すと見出しをリンクにする（見出しタグは付けない。記事の中に置くカード用）
   titleHref?: string
+  // 画面を移らずモーダルを開くときに渡す。読み込みバーは出さない
   onTitleClick?: (e: ReactMouseEvent) => void
   audioLoading?: boolean
   onPlayAudio?: () => void
@@ -72,7 +73,7 @@ export default function CardHeader({
     <div className="flex items-center justify-between py-1">
       <div className="flex items-center gap-2.5 min-w-0">
         {titleHref
-          ? <a href={titleHref} onClick={onTitleClick} className="text-2xl font-semibold leading-8 text-black hover:underline">{title}</a>
+          ? <a href={titleHref} onClick={onTitleClick} data-no-progress={onTitleClick ? true : undefined} className="text-2xl font-semibold leading-8 text-black hover:underline">{title}</a>
           : <Heading className="text-2xl font-semibold leading-8 text-black">{title}</Heading>}
         {onPlayAudio && (
           <button

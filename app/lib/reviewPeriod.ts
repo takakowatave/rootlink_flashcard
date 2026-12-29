@@ -1,3 +1,4 @@
+import { fetchPremiumDeckWords, type Plan } from './premiumDeckWords'
 import { supabase } from '@/lib/supabaseClient'
 import { SPEAKING_KEY_PATTERN } from '@/lib/speaking'
 
@@ -55,7 +56,7 @@ async function fetchSavedPhraseRows(userId: string): Promise<unknown[]> {
 // premium deck に含まれる word を除外。
 export async function fetchReviewCandidates(
   userId: string,
-  plan: 'free' | 'premium',
+  plan: Plan | Promise<Plan>,
 ): Promise<ReviewCandidate[]> {
   const [qrRes, swRes, spRows] = await Promise.all([
     supabase
@@ -167,36 +168,11 @@ export async function fetchReviewCandidates(
 
   let candidates = [...map.values()]
 
-  if (plan === 'free') {
-    const quizOnlyWords = candidates.filter((c) => c.source === 'quiz').map((c) => c.word)
-    if (quizOnlyWords.length > 0) {
-      const rows: { deck_id: string; word: string }[] = []
-      for (let i = 0; i < quizOnlyWords.length; i += 200) {
-        const { data } = await supabase
-          .from('deck_words')
-          .select('deck_id, word')
-          .in('word', quizOnlyWords.slice(i, i + 200))
-          .limit(2000)
-        if (data) rows.push(...(data as { deck_id: string; word: string }[]))
-      }
-      const deckIds = [...new Set(rows.map((r) => r.deck_id))]
-      if (deckIds.length > 0) {
-        const { data: deckMeta } = await supabase
-          .from('decks')
-          .select('id, is_premium')
-          .in('id', deckIds)
-          .limit(deckIds.length)
-        const premiumDecks = new Set(
-          ((deckMeta ?? []) as { id: string; is_premium: boolean }[])
-            .filter((d) => d.is_premium)
-            .map((d) => d.id),
-        )
-        const excluded = new Set(
-          rows.filter((r) => premiumDecks.has(r.deck_id)).map((r) => r.word),
-        )
-        if (excluded.size > 0) candidates = candidates.filter((c) => !excluded.has(c.word))
-      }
-    }
+  if ((await plan) === 'free') {
+    const excluded = await fetchPremiumDeckWords(
+      candidates.filter((c) => c.source === 'quiz').map((c) => c.word),
+    )
+    if (excluded.size > 0) candidates = candidates.filter((c) => !excluded.has(c.word))
   }
 
   return candidates

@@ -1,13 +1,14 @@
 'use client'
 
 import { useEffect, useRef } from 'react'
+import { getCurrentUser } from './currentUser'
 import { supabase } from './supabaseClient'
 
 // マウント時 + SIGNED_IN / SIGNED_OUT の度に callback を再実行する共有フック。
 //
 // 元パターン (e9fcdd7 で修正した signup flow と同じ):
 //   useEffect(() => { void load() }, [])
-//   → getUser() の結果を1回だけ見て、後でログインしても再取得されず
+//   → ログイン状態を1回だけ見て、後でログインしても再取得されず
 //     「未ログインです」状態のまま画面が固まっていた。
 //
 // 使う側は callback を毎レンダー変えられる（内部で ref を差し替える）ので、
@@ -27,11 +28,15 @@ export function useAuthReload(callback: Callback): void {
 
   useEffect(() => {
     let cancelled = false
+    let lastUserId: string | null | undefined
 
     const runWithUser = async (event: AuthReloadEvent) => {
-      const { data: { user } } = await supabase.auth.getUser()
+      const userId = (await getCurrentUser())?.id ?? null
       if (cancelled) return
-      await callbackRef.current(user?.id ?? null, event)
+      // SIGNED_IN は開いた直後やタブに戻っただけでも来る。同じ人なら読み直さない
+      if (event === 'SIGNED_IN' && userId === lastUserId) return
+      lastUserId = userId
+      await callbackRef.current(userId, event)
     }
 
     void runWithUser('mount')
@@ -41,7 +46,7 @@ export function useAuthReload(callback: Callback): void {
       if (event === 'SIGNED_IN') {
         void runWithUser('SIGNED_IN')
       } else if (event === 'SIGNED_OUT') {
-        // getUser を叩き直しても null なので、そのまま null で通知する
+        lastUserId = null
         void callbackRef.current(null, 'SIGNED_OUT')
       }
     })

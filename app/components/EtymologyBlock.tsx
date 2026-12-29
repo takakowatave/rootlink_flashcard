@@ -1,8 +1,9 @@
 'use client'
 
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { useRouter } from 'next/navigation'
+import { useProgressRouter } from '@/lib/navigationProgress'
 import { MdRemoveCircle, MdAddCircle } from 'react-icons/md'
+import { fetchWordGlosses } from '@/lib/wordGloss'
 import { supabase } from '@/lib/supabaseClient'
 import { readLocalizedEtymologyJa, isRedundantEtymologyDescription } from '@/lib/etymologyDisplay'
 import { useWordDetail } from '@/lib/wordDetailStack'
@@ -10,7 +11,6 @@ import { resolveWord } from '@/lib/resolveClient'
 import { emitQuotaExceeded } from '@/lib/quotaExceeded'
 import type { EtymologyData, EtymologyPart, LocalizedEtymologyJa } from '@/types/Etymology'
 import type { DisplayLocale } from '@/types/DisplayLocale'
-import type { RewrittenPayload } from '@/types/Dictionary'
 
 export { readLocalizedEtymologyJa }
 
@@ -78,7 +78,7 @@ export default function EtymologyBlock({
     [etymologyData],
   )
 
-  const router = useRouter()
+  const router = useProgressRouter()
   const wordDetail = useWordDetail()
   const [navigatingWord, setNavigatingWord] = useState<string | null>(null)
   const [partWordMap, setPartWordMap] = useState<Record<string, string[]>>(() => initialRelatedWords ?? {})
@@ -148,29 +148,27 @@ export default function EtymologyBlock({
     ;(async () => {
       const { data: wordRows } = await supabase
         .from('words')
-        .select('id, word')
+        // 使うのは語源の部分だけなので、辞書データの本体は読まない
+        .select(
+          'word, dictionary_cache!inner(en:payload->>etymology, ja:payload->locales->ja->etymology->>description, structure:payload->etymologyData->structure)',
+        )
         .in('word', lookupWords)
         .limit(lookupWords.length)
-      const rows = (wordRows ?? []) as { id: string; word: string }[]
-      if (rows.length === 0) return
-      const idToWord = new Map(rows.map(r => [r.id, r.word.toLowerCase()]))
-      const ids = rows.map(r => r.id)
-      const { data: cacheRows } = await supabase
-        .from('dictionary_cache')
-        .select('word_id, payload')
-        .in('word_id', ids)
-        .limit(ids.length)
+      const rows = (wordRows ?? []) as unknown as {
+        word: string
+        dictionary_cache: { en: string | null; ja: string | null; structure: EtymologyData['structure'] | null } | null
+      }[]
       const partsCandidates: { word: string; parts: EtymologyPart[] }[] = []
       const descCandidates: { word: string; en: string; ja: string }[] = []
       const rootDescCandidates: { word: string; en: string; ja: string }[] = []
-      for (const c of (cacheRows ?? []) as { word_id: string; payload: RewrittenPayload }[]) {
-        const w = idToWord.get(c.word_id)
-        if (!w) continue
+      for (const { word, dictionary_cache: c } of rows) {
+        if (!c) continue
+        const w = word.toLowerCase()
+        const enRaw = c.en?.trim() ?? ''
+        const jaRaw = c.ja?.trim() ?? ''
         if (!familySet.has(w)) {
           const root = rootCandidates.find(r => r.word === w)
           if (!root) continue
-          const enRaw = c.payload?.etymology?.trim() ?? ''
-          const jaRaw = c.payload?.locales?.ja?.etymology?.description?.trim() ?? ''
           if (!enRaw || isBrokenDescription(enRaw, w)) continue
           const enLower = enRaw.toLowerCase()
           if (!root.tokens.some(t => enLower.includes(t))) continue
@@ -178,7 +176,7 @@ export default function EtymologyBlock({
           rootDescCandidates.push({ word: w, en: enRaw, ja: jaOk })
           continue
         }
-        const structure = c.payload?.etymologyData?.structure
+        const structure = c.structure
         if (structure && structure.type === 'parts') {
           const parts = structure.parts.filter(p => p.text || p.meaning)
           if (parts.length > 0) {
@@ -186,8 +184,6 @@ export default function EtymologyBlock({
             if (!containsFamilyMember) partsCandidates.push({ word: w, parts })
           }
         }
-        const enRaw = c.payload?.etymology?.trim() ?? ''
-        const jaRaw = c.payload?.locales?.ja?.etymology?.description?.trim() ?? ''
         const enOk = enRaw && !isBrokenDescription(enRaw, w) ? enRaw : ''
         const jaOk = jaRaw && !isBrokenDescription(jaRaw, w) ? jaRaw : ''
         if (enOk || jaOk) descCandidates.push({ word: w, en: enOk, ja: jaOk })
@@ -248,40 +244,15 @@ export default function EtymologyBlock({
     const missing = Array.from(allWords).filter(w => !(w in wordMeaning))
     if (missing.length === 0) return
     let cancelled = false
-    ;(async () => {
-      const { data: wordRows } = await supabase
-        .from('words')
-        .select('id, word')
-        .in('word', missing)
-        .limit(missing.length)
-      const rows = (wordRows ?? []) as { id: string; word: string }[]
-      if (rows.length === 0) return
-      const idToWord = new Map(rows.map(r => [r.id, r.word.toLowerCase()]))
-      const ids = rows.map(r => r.id)
-      const { data: cacheRows } = await supabase
-        .from('dictionary_cache')
-        .select('word_id, payload')
-        .in('word_id', ids)
-        .limit(ids.length)
-      const next: Record<string, { ja?: string; en?: string }> = {}
-      for (const c of (cacheRows ?? []) as { word_id: string; payload: RewrittenPayload }[]) {
-        const w = idToWord.get(c.word_id)
-        if (!w) continue
-        const firstGroup = c.payload?.senseGroups?.[0]
-        const senseId = firstGroup?.senses?.[0]?.senseId ?? ''
-        const ja = c.payload?.locales?.ja?.senses?.[senseId]?.meaning?.trim() || ''
-        const en = firstGroup?.senses?.[0]?.definition?.trim() || ''
-        if (ja || en) {
-          next[w] = {
-            ja: ja || undefined,
-            en: en || undefined,
-          }
-        }
-      }
-      if (!cancelled && Object.keys(next).length > 0) {
-        setWordMeaning(prev => ({ ...prev, ...next }))
-      }
-    })()
+    fetchWordGlosses(missing).then(glosses => {
+      if (cancelled) return
+      // 意味が無かった語も空で記録して、同じ語を聞き直さない
+      setWordMeaning(prev => ({
+        ...prev,
+        ...Object.fromEntries(missing.map(w => [w, {}])),
+        ...Object.fromEntries(glosses),
+      }))
+    })
     return () => { cancelled = true }
   }, [partWordMap, wordMeaning])
 
@@ -405,12 +376,10 @@ export default function EtymologyBlock({
                     {filteredWords.map((rw, wi) => {
                       const wm = wordMeaning[rw.toLowerCase()]
                       // displayLocale に合わせてグロス言語を選ぶ。
-                      // relatedWordMeanings は fetchWordsByEtymologyPart 由来で常に EN 定義。
-                      // JA モードで JA 訳が引けなかったら EN 定義を最後の砦にする (無表示より情報がある方が良い)。
                       const meaning =
                         displayLocale === 'ja'
-                          ? (wm?.ja || part.relatedWordMeanings?.[rw] || '')
-                          : (wm?.en || part.relatedWordMeanings?.[rw] || '')
+                          ? (wm?.ja || '')
+                          : (wm?.en || '')
                       return (
                         <div key={wi} className="flex items-center gap-2 min-w-0" style={{ height: ITEM_H }}>
                           <div className="group/chip relative shrink-0">
@@ -464,6 +433,7 @@ export default function EtymologyBlock({
                                 return (
                                   <a
                                     href={`/word/${encodeURIComponent(rw)}`}
+                                    data-no-progress
                                     aria-disabled={navigatingWord !== null}
                                     onClick={(e) => {
                                       if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return

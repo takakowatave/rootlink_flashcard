@@ -1,6 +1,6 @@
 'use client'
 
-import { useRouter } from 'next/navigation'
+import { useProgressRouter } from '@/lib/navigationProgress'
 import type { PhraseCardData } from '@/components/PhraseCard'
 import PhraseCardWithAudio from '@/components/PhraseCardWithAudio'
 import SignupRequiredModal from '@/components/SignupRequiredModal'
@@ -13,7 +13,7 @@ export type EmbeddedPhrase = PhraseCardData & {
 }
 
 export default function PhraseCardEmbed({ phrase }: { phrase: EmbeddedPhrase }) {
-  const router = useRouter()
+  const router = useProgressRouter()
   const { isSaved, toggleSave, signupRequired, closeSignup } = usePhraseSave(phrase.id)
 
   const href = `/word/${stripPhraseParens(phrase.phrase).replace(/\s+/g, '_')}`

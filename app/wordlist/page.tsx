@@ -14,6 +14,7 @@ import { fetchSavedWordsMeta, fetchWordDictionaries, fetchSavedPhrases, toggleSa
 import { fetchQuizSettings, saveQuizSettings, QUIZ_SETTINGS_DEFAULTS } from "@/lib/quizSettings"
 import { unsavePhraseCard } from "@/lib/phraseSave"
 import toast from "react-hot-toast"
+import { getCurrentUser } from '@/lib/currentUser'
 import { supabase } from "@/lib/supabaseClient"
 import type { SavedWordDictionary } from "@/types/Dictionary"
 import type { DisplayLocale } from "@/types/DisplayLocale"
@@ -104,14 +105,14 @@ export default function WordListPage() {
   const load = async () => {
     const ok = await ensureNativeGuestSession()
     if (!ok) { setShowSignupModal(true); return }
-    const { data } = await supabase.auth.getUser()
-    if (!data.user) { setShowSignupModal(true); return }
-    setUserId(data.user.id)
+    const user = await getCurrentUser()
+    if (!user) { setShowSignupModal(true); return }
+    setUserId(user.id)
     // 1) 単語のメタ (dictionary_cache は含まない) と、フレーズ / 設定を並列で
     const [words, phrases, settings] = await Promise.all([
-      fetchSavedWordsMeta(data.user.id),
-      fetchSavedPhrases(data.user.id),
-      fetchQuizSettings(data.user.id),
+      fetchSavedWordsMeta(user.id),
+      fetchSavedPhrases(user.id),
+      fetchQuizSettings(user.id),
     ])
     setWordList(words)
     setPhraseList(phrases)
@@ -128,13 +129,23 @@ export default function WordListPage() {
     const allKeys = [...words.map((w) => w.word), ...phrases.map((p) => p.phrase)]
     const [initialDicts] = await Promise.all([
       fetchWordDictionaries(initialWords),
-      allKeys.length > 0 ? loadStatus(allKeys, data.user.id).catch((e) => console.error('fetchQuizHistory failed', e)) : Promise.resolve(),
+      allKeys.length > 0 ? loadStatus(allKeys, user.id).catch((e) => console.error('fetchQuizHistory failed', e)) : Promise.resolve(),
     ])
     setDictByWord((prev) => {
       const m = new Map(prev)
       for (const [k, v] of initialDicts) m.set(k, v)
       return m
     })
+  }
+
+  // 保存・ピン留めを変えたあとは、変わりうる単語の一覧だけを読み直す
+  const reloadWords = async () => {
+    if (!userId) return
+    const words = await fetchSavedWordsMeta(userId)
+    // 記録を読んでいない語が増えていたら、学習の状態も含めて読み直す
+    if (words.some((w) => !wordStatus.has(w.word))) { void load(); return }
+    setWordList(words)
+    setSavedWords(words.map((w) => w.word))
   }
 
   // マウント時と、後からログイン・ログアウトしたときに再実行する。
@@ -189,11 +200,11 @@ export default function WordListPage() {
   }, [wordList, visibleCount, dictByWord])
 
   const handleToggleSave = async (word: SavedWordRow) => {
-    const { data } = await supabase.auth.getUser()
-    if (!data.user) { toast.error(t.common.loginRequired); return }
+    const user = await getCurrentUser()
+    if (!user) { toast.error(t.common.loginRequired); return }
     const result = await toggleSaveStatus(word)
     if (!result.success) { toast.error(t.common.actionFailed); return }
-    await load()
+    await reloadWords()
     toast.success(t.common.updated)
   }
 
@@ -217,7 +228,7 @@ export default function WordListPage() {
 
   const handleCloseModal = () => {
     setSelectedItem(null)
-    load()
+    void reloadWords()
   }
 
   // 保存済み単語は全部クイズ / scope 対象にする (以前は dict 未ロードで !!w.dictionary=false

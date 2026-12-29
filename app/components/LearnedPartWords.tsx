@@ -1,12 +1,13 @@
 'use client'
 
 import { useEffect, useMemo, useState } from 'react'
+import { getCurrentUser } from '@/lib/currentUser'
+import { fetchWordGlosses } from '@/lib/wordGloss'
 import { supabase } from '@/lib/supabaseClient'
 import { toggleSaveStatus } from '@/lib/supabaseApi'
 import EtymologyPartBadge from '@/components/EtymologyPartBadge'
 import SavedWordRow from '@/components/SavedWordRow'
 import type { EtymologyData, EtymologyPart } from '@/types/Etymology'
-import type { RewrittenPayload } from '@/types/Dictionary'
 import { useDisplayLocale } from '@/lib/useDisplayLocale'
 
 export type LearnedWord = {
@@ -41,7 +42,7 @@ export default function LearnedPartWords({ headword, etymologyData }: Props) {
     let cancelled = false
 
     ;(async () => {
-      const { data: { user } } = await supabase.auth.getUser()
+      const user = await getCurrentUser()
       if (!user) return
 
       const [savedRes, quizRes] = await Promise.all([
@@ -81,38 +82,7 @@ export default function LearnedPartWords({ headword, etymologyData }: Props) {
       for (const list of wordsByPart.values()) list.forEach(w => allWordsSet.add(w))
       const allWords = Array.from(allWordsSet)
 
-      const wordMeta = new Map<string, { pos?: string; meaningJa?: string }>()
-      if (allWords.length > 0) {
-        const { data: wordRows } = await supabase
-          .from('words')
-          .select('id, word')
-          .in('word', allWords)
-          .limit(allWords.length)
-        const idToWord = new Map<string, string>()
-        const ids: string[] = []
-        for (const r of (wordRows ?? []) as { id: string; word: string }[]) {
-          idToWord.set(r.id, r.word.toLowerCase())
-          ids.push(r.id)
-        }
-        if (ids.length > 0) {
-          const { data: cacheRows } = await supabase
-            .from('dictionary_cache')
-            .select('word_id, payload')
-            .in('word_id', ids)
-            .limit(ids.length)
-          for (const r of (cacheRows ?? []) as { word_id: string; payload: RewrittenPayload }[]) {
-            const w = idToWord.get(r.word_id)
-            if (!w) continue
-            const firstGroup = r.payload?.senseGroups?.[0]
-            const pos = firstGroup?.partOfSpeech
-            const senseId = firstGroup?.senses?.[0]?.senseId ?? ''
-            const meaningJa = r.payload?.locales?.ja?.senses?.[senseId]?.meaning
-              ?? firstGroup?.senses?.[0]?.definition
-              ?? undefined
-            wordMeta.set(w, { pos, meaningJa: meaningJa ?? undefined })
-          }
-        }
-      }
+      const wordMeta = await fetchWordGlosses(allWords)
 
       const nextGroups: LearnedPartGroup[] = parts
         .map(part => {
@@ -120,7 +90,7 @@ export default function LearnedPartWords({ headword, etymologyData }: Props) {
           const words: LearnedWord[] = list.slice(0, 3).map(w => ({
             word: w,
             pos: wordMeta.get(w)?.pos,
-            meaningJa: wordMeta.get(w)?.meaningJa,
+            meaningJa: wordMeta.get(w)?.ja ?? wordMeta.get(w)?.en,
             isSaved: savedSet.has(w),
           }))
           return { part, words }

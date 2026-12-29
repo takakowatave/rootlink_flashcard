@@ -1,9 +1,10 @@
 'use client'
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { useRouter } from 'next/navigation'
+import { useProgressRouter } from '@/lib/navigationProgress'
+import { getCurrentUser } from '@/lib/currentUser'
 import { supabase } from '@/lib/supabaseClient'
-import { fetchDeckWords, fetchOwnedDeck, fetchWordDictionaries, getUserPlan, saveQuizResult, toggleSaveStatus, type DeckWordEntry } from '@/lib/supabaseApi'
+import { fetchDeckWords, fetchOwnedDeck, fetchSavedWordsMeta, fetchWordDictionaries, getUserPlan, saveQuizResult, toggleSaveStatus, type DeckWordEntry } from '@/lib/supabaseApi'
 import { fetchQuizSettings, saveQuizSettings, QUIZ_SETTINGS_DEFAULTS } from '@/lib/quizSettings'
 import Button from '@/components/Button'
 import PageHeader from '@/components/PageHeader'
@@ -66,7 +67,7 @@ export default function DeckClient({
   /** 章へのリンクの前半。本人だけのデッキは /my-decks */
   basePath?: string
 }) {
-  const router = useRouter()
+  const router = useProgressRouter()
   const [entries, setEntries] = useState<DeckWordEntry[]>(initialEntries)
   const [loading, setLoading] = useState(initialEntries.length === 0)
   const [wordStatus, setWordStatus] = useState<Map<string, WordStatus>>(new Map())
@@ -148,28 +149,9 @@ export default function DeckClient({
 
   const loadSavedWords = useCallback(async (userId: string, deckWords: string[]) => {
     if (deckWords.length === 0) { setSavedWords(new Set()); return }
-    const wordRows: Array<{ id: string; word: string }> = []
-    const IN_CHUNK = 200
-    for (let i = 0; i < deckWords.length; i += IN_CHUNK) {
-      const { data } = await supabase
-        .from('words')
-        .select('id, word')
-        .in('word', deckWords.slice(i, i + IN_CHUNK))
-      wordRows.push(...((data ?? []) as Array<{ id: string; word: string }>))
-    }
-    if (wordRows.length === 0) { setSavedWords(new Set()); return }
-    const idToWord = new Map(wordRows.map(r => [r.id, r.word]))
-    const wordIds = wordRows.map(r => r.id)
-    const savedIds: string[] = []
-    for (let i = 0; i < wordIds.length; i += IN_CHUNK) {
-      const { data } = await supabase
-        .from('saved_words')
-        .select('word_id')
-        .eq('user_id', userId)
-        .in('word_id', wordIds.slice(i, i + IN_CHUNK))
-      savedIds.push(...((data ?? []).map(r => r.word_id as string)))
-    }
-    setSavedWords(new Set(savedIds.map(id => idToWord.get(id) ?? '').filter(Boolean)))
+    const inDeck = new Set(deckWords)
+    const saved = await fetchSavedWordsMeta(userId)
+    setSavedWords(new Set(saved.map(r => r.word).filter(w => inDeck.has(w))))
   }, [])
 
   const loadLastPlayedChapter = useCallback(async (userId: string, allEntries: DeckWordEntry[]) => {
@@ -193,16 +175,16 @@ export default function DeckClient({
     // client 側では再取得しない。ユーザー固有状態 (auth / quiz_results / saved_words /
     // last chapter / plan / settings) だけを並列で叩く。initialEntries が空のとき
     // (SSR 失敗など) のみ fallback として fetchDeckWords する。
-    const [{ data: authData }, refreshedEntries] = await Promise.all([
-      supabase.auth.getUser(),
+    const [user, refreshedEntries] = await Promise.all([
+      getCurrentUser(),
       initialEntries.length === 0 ? fetchDeckWords(deck.id) : Promise.resolve(null),
     ])
     const data = refreshedEntries ?? initialEntries
     if (refreshedEntries) setEntries(refreshedEntries)
-    setIsAuthed(!!authData.user)
-    if (authData.user) {
-      setUserId(authData.user.id)
-      const uid = authData.user.id
+    setIsAuthed(!!user)
+    if (user) {
+      setUserId(user.id)
+      const uid = user.id
       // 「前回の続き」CTA はデッキ画面でしか使わないので、章画面では lastPlayedChapter
       // のフェッチをスキップして 1 リクエスト削る。
       const results = await Promise.all([
@@ -721,6 +703,7 @@ export default function DeckClient({
                 <a
                   key={entry.word}
                   href={`/word/${encodeURIComponent(entry.word)}`}
+                  data-no-progress
                   onClick={(e) => {
                     if (e.defaultPrevented) return
                     if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return

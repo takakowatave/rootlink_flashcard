@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import { useRouter } from 'next/navigation'
+import { useProgressRouter } from '@/lib/navigationProgress'
 import { DISPLAY_LOCALE_STORAGE_KEY, DISPLAY_LOCALE_EVENT_NAME } from '@/types/DisplayLocale'
 import type { DisplayLocale } from '@/types/DisplayLocale'
 import { detectDisplayLocale } from '@/lib/displayLocale'
@@ -75,7 +75,7 @@ export default function PhraseCard({
   onClick: onClickProp,
   bordered = false,
 }: Props) {
-  const router = useRouter()
+  const router = useProgressRouter()
   const [displayLocale, setDisplayLocale] = useState<DisplayLocale>(() => displayLocaleProp ?? detectDisplayLocale())
 
   useEffect(() => {

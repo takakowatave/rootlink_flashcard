@@ -123,7 +123,6 @@ export default function QuizDashboard({ onStart, onBack, initialMode = 'all' }: 
       return
     }
 
-    const plan = await getUserPlan()
     const [
       { data: savedWordRows },
       savedPhrases,
@@ -137,7 +136,7 @@ export default function QuizDashboard({ onStart, onBack, initialMode = 'all' }: 
         .limit(5000),
       fetchSavedPhrases(userId),
       fetchQuizHistory(userId).catch((e) => { console.error('fetchQuizHistory failed', e); return [] }),
-      fetchRecentQuizWords(userId, plan, 20),
+      fetchRecentQuizWords(userId, getUserPlan(), 20),
     ])
     setRecentCount(recent.length)
 

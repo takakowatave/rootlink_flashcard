@@ -1,6 +1,6 @@
 'use client'
 
-import { useRouter } from 'next/navigation'
+import { useProgressRouter } from '@/lib/navigationProgress'
 import { useState, useEffect, useRef } from 'react'
 import LPHero from '@/components/LPHero'
 import LPAbout from '@/components/LPAbout'
@@ -22,7 +22,7 @@ const API_BASE =
 // セッションあれば Dashboard」の判定は HomePageClientFallback に移した。
 // LPClient は純粋に Web ランディング描画だけを担当する。
 export default function LPClient() {
-  const router = useRouter()
+  const router = useProgressRouter()
   const [value, setValue] = useState('')
   const [error, setError] = useState<string | null>(null)
   const [isLoading, setIsLoading] = useState(false)

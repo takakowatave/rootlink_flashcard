@@ -4,6 +4,7 @@ import { createContext, useContext, useEffect, useState, type ReactNode } from '
 import type { DisplayLocale } from '@/types/DisplayLocale'
 import { DISPLAY_LOCALE_EVENT_NAME, DISPLAY_LOCALE_STORAGE_KEY } from '@/types/DisplayLocale'
 import { detectDisplayLocale, writeLocaleCookie } from '@/lib/displayLocale'
+import { getCurrentUser } from '@/lib/currentUser'
 import { supabase } from '@/lib/supabaseClient'
 
 // サーバー側で detectServerLocale() の結果を initialLocale として受け取り、
@@ -28,12 +29,12 @@ export function LocaleProvider({ initialLocale, children }: { initialLocale: Dis
 
     // ログイン済みなら profiles.display_locale を読み、設定済みならそちらを採用。
     let cancelled = false
-    supabase.auth.getUser().then(async ({ data }) => {
-      if (cancelled || !data.user) return
+    getCurrentUser().then(async (user) => {
+      if (cancelled || !user) return
       const { data: profile } = await supabase
         .from('profiles')
         .select('display_locale')
-        .eq('id', data.user.id)
+        .eq('id', user.id)
         .maybeSingle<{ display_locale: DisplayLocale | null }>()
       if (cancelled) return
       const saved = profile?.display_locale

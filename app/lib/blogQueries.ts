@@ -41,8 +41,12 @@ export function applyPublishedFilter<Q>(q: Q): Q {
 
 // REST 直叩き経路 (fetch(`${SUPABASE_URL}/rest/v1/posts?...`)) に付ける URL クエリ文字列。
 // & プレフィックスは付けないので、呼び出し側で `&` か `?` の後に連結する。
+// 時刻は 5 分単位に切り捨てる。ミリ秒のままだと URL が毎回変わって Data Cache に一度も当たらず、
+// 単語ページを作るたびに全記事の本文を取り直すことになる。
+const PUBLISHED_URL_STEP_MS = 5 * 60 * 1000
 export function publishedFilterUrl(): string {
-  return `published_at=not.is.null&published_at=lte.${encodeURIComponent(publishedNowIso())}`
+  const now = new Date(Math.floor(Date.now() / PUBLISHED_URL_STEP_MS) * PUBLISHED_URL_STEP_MS).toISOString()
+  return `published_at=not.is.null&published_at=lte.${encodeURIComponent(now)}`
 }
 
 // 本文に埋め込まれた phrase-card / word-card をまとめて取得する。

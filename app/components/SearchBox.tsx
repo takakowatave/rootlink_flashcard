@@ -1,8 +1,10 @@
 'use client'
 
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { usePathname, useRouter } from 'next/navigation'
+import { usePathname } from 'next/navigation'
+import { useProgressRouter } from '@/lib/navigationProgress'
 import { HiSearch } from 'react-icons/hi'
+import { prepareWordPage } from '@/lib/openWordPage'
 import { supabase } from '@/lib/supabaseClient'
 import { displayPhrase } from '@/lib/phraseDisplay'
 import { PHRASES_PUBLIC } from '@/lib/featureFlags'
@@ -41,7 +43,7 @@ export default function SearchBox({
   const [suggestions, setSuggestions] = useState<Suggestion[]>([])
   const [showSuggestions, setShowSuggestions] = useState(false)
   const [activeIndex, setActiveIndex] = useState(-1)
-  const router = useRouter()
+  const router = useProgressRouter()
   const pathname = usePathname()
   const debounceRef = useRef<ReturnType<typeof setTimeout> | null>(null)
   const wrapperRef = useRef<HTMLDivElement>(null)
@@ -105,14 +107,8 @@ export default function SearchBox({
       return
     }
     // 単語ページ上での検索は履歴を積まずに replace (連続検索の戻る先を dashboard に)。
-    // /word/[word] は ISR なので、直前に /resolve で詰めた辞書が 404 cache に化けないよう
-    // そのパスだけ revalidate してから遷移する。失敗は無視 (最長 24h で自然に治る)。
     const url = `/word/${label.replace(/\s+/g, '_')}`
-    fetch('/api/revalidate-word', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ word: label }),
-    }).catch(() => {}).finally(() => {
+    prepareWordPage(url).finally(() => {
       if (pathname.startsWith('/word/')) {
         router.replace(url)
       } else {
