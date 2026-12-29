@@ -3,16 +3,15 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { HiX } from 'react-icons/hi'
-import { HiSpeakerWave } from 'react-icons/hi2'
 import Button from '@/components/Button'
 import EntryDetailModal from '@/components/EntryDetailModal'
 import SpeakingCardBody, { HighlightedSentence } from '@/components/SpeakingCardBody'
+import QuizAnswer, { QuizAudioRow, QuizHighlightedParts, QuizSentence, QuizTranslationText } from '@/components/QuizAnswer'
 import EtymologyBlock from '@/components/EtymologyBlock'
 import LearnedPartWords from '@/components/LearnedPartWords'
 import { colors } from '@/lib/colors'
 import { readLocalizedEtymologyJa } from '@/lib/etymologyDisplay'
-import { buildPhraseSpanRegex, displayPhrase } from '@/lib/phraseDisplay'
-import { splitJaHighlight } from '@/lib/jaHighlight'
+import { displayPhrase, splitByPattern, splitExampleHighlight } from '@/lib/phraseDisplay'
 import { fetchTtsAudioUrl, useTtsAudio } from '@/lib/useTtsAudio'
 import { getPosLabel } from '@/lib/pos'
 import { speakingDetailEntry } from '@/lib/speaking'
@@ -39,6 +38,8 @@ export type QuizCard = {
   meaningEn: string
   example?: string
   exampleJa?: string
+  // 例文の強調部分（phrase_cards の senses[].example_en_highlight）。無ければ見出しから推定
+  exampleEnHighlight?: string[] | null
   // 和訳の強調部分（phrase_cards.example_ja_highlight）。無ければ meaning から推定
   exampleJaHighlight?: string[] | null
   senseId?: string
@@ -61,6 +62,7 @@ export type QuizEntry = {
   phrase_meaning_en?: string | null
   phrase_example_en?: string | null
   phrase_example_ja?: string | null
+  phrase_example_en_highlight?: string[] | null
   phrase_example_ja_highlight?: string[] | null
   phrase_type?: string | null
   // 瞬間英作文（deck_words の行がそのまま 1 文）
@@ -105,6 +107,7 @@ export function buildQuizCards(entries: QuizEntry[]): QuizCard[] {
         meaningEn: item.phrase_meaning_en ?? '',
         example: item.phrase_example_en ?? undefined,
         exampleJa: item.phrase_example_ja ?? undefined,
+        exampleEnHighlight: item.phrase_example_en_highlight ?? null,
         exampleJaHighlight: item.phrase_example_ja_highlight ?? null,
         phrase_card_id: item.phrase_card_id,
       })
@@ -272,18 +275,20 @@ function CardView({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [current, mode, autoPlayHeadwordAudio, headword.unavailable])
 
-  // 和訳はデータの強調部分（example_ja_highlight）で光らせる。無いカードだけ meaning から推定する
-  const renderJaHighlighted = (ja: string) => {
-    if (!card.meaning && !card.exampleJaHighlight) return <>{ja}</>
-    return (
-      <>
-        {splitJaHighlight(card.meaning, ja, card.exampleJaHighlight).map(([t, hit], i) =>
-          hit ? <span key={i} className="text-quiz-review">{t}</span> : <span key={i}>{t}</span>
-        )}
-      </>
-    )
-  }
-
+  // 語源パーツ・由来と、同じパーツを持つ学習済みの単語（該当なしなら出ない）
+  const etymologyNotes = (
+    <>
+      <EtymologyBlock
+        headword={card.word}
+        etymologyData={card.etymologyData ?? null}
+        localizedEtymologyJa={card.localizedEtymologyJa ?? null}
+        etymology={card.etymology ?? ''}
+        displayLocale="ja"
+        withTutorialAttr={false}
+      />
+      <LearnedPartWords headword={card.word} etymologyData={card.etymologyData ?? null} />
+    </>
+  )
 
   const renderExample = () => {
     const text = card.example
@@ -295,49 +300,22 @@ function CardView({
     // 残った部分がすべて強調される。
     const hw = card.word.toLowerCase().trim()
     const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
-    const pattern = isPhrase
-      ? buildPhraseSpanRegex(hw)
-      : hw.length <= 3
-        ? `\\b${escape(hw)}[a-z]{0,3}\\b`
-        : `\\b${escape(hw.slice(0, Math.max(4, hw.length - 2)))}[a-z]*\\b`
-    const regex = new RegExp(`(${pattern})`, 'gi')
-    const parts = text.split(regex)
-    const isMatch = (s: string) => new RegExp(`^(?:${pattern})$`, 'i').test(s)
+    const pattern = hw.length <= 3
+      ? `\\b${escape(hw)}[a-z]{0,3}\\b`
+      : `\\b${escape(hw.slice(0, Math.max(4, hw.length - 2)))}[a-z]*\\b`
+    const parts = isPhrase
+      ? splitExampleHighlight(text, card.word, card.exampleEnHighlight)
+      : splitByPattern(text, pattern)
     return (
       <div>
-        <p className="text-2xl font-bold text-gray-800 leading-relaxed">
-          {parts.map((part, i) =>
-            isMatch(part)
-              ? <span key={i} className="text-quiz-review">{part}</span>
-              : part
-          )}
-        </p>
-        <div className="mt-2 h-5 text-gray-400">
-          <button onClick={example.play} disabled={example.loading} className="p-1 hover:text-primary-dark transition-colors disabled:opacity-50">
-            {example.loading
-              ? <svg className="size-4 animate-spin" fill="none" viewBox="0 0 24 24"><circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" /><path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z" /></svg>
-              : <HiSpeakerWave className="size-5" />}
-          </button>
-        </div>
+        <QuizSentence><QuizHighlightedParts parts={parts} /></QuizSentence>
+        <QuizAudioRow onPlay={example.play} loading={example.loading} />
         {revealed && card.exampleJa && (
-          <p className="text-gray-600 text-base mt-2 leading-relaxed">{renderJaHighlighted(card.exampleJa)}</p>
+          <p className="text-gray-600 text-base mt-2 leading-relaxed">
+            <QuizTranslationText text={card.exampleJa} meaning={card.meaning} highlight={card.exampleJaHighlight} />
+          </p>
         )}
-        {revealed && (
-          <>
-            <EtymologyBlock
-              headword={card.word}
-              etymologyData={card.etymologyData ?? null}
-              localizedEtymologyJa={card.localizedEtymologyJa ?? null}
-              etymology={card.etymology ?? ''}
-              displayLocale="ja"
-              withTutorialAttr={false}
-            />
-            <LearnedPartWords
-              headword={card.word}
-              etymologyData={card.etymologyData ?? null}
-            />
-          </>
-        )}
+        {revealed && etymologyNotes}
       </div>
     )
   }
@@ -352,7 +330,7 @@ function CardView({
           <div className="flex-1 h-3 bg-line rounded-full overflow-hidden">
             <div className="h-full bg-primary rounded-full transition-all duration-300" style={{ width: `${(current / total) * 100}%` }} />
           </div>
-          <p className="text-sm text-[#90a1b9] tabular-nums whitespace-nowrap">
+          <p className="text-sm text-muted tabular-nums whitespace-nowrap">
             {current} / {total}
           </p>
         </div>
@@ -392,46 +370,20 @@ function CardView({
                     </Badge>
                   )}
                   <p className="text-4xl font-bold text-gray-800 tracking-wide">{isPhrase ? displayPhrase(card.word) : shown.spelling}</p>
-                  <div className="flex items-center gap-2 mt-2 h-5 text-gray-400">
+                  <QuizAudioRow onPlay={headword.play} loading={headword.loading} disabled={headword.unavailable}>
                     {!isPhrase && shown.ipa && (
                       <span className="inline-flex items-center gap-1.5 text-base">
                         {shown.isUkFallback && <VariantTag variant="uk" />}
                         /{shown.ipa}/
                       </span>
                     )}
-                    <button onClick={headword.play} disabled={headword.loading || headword.unavailable} className="p-1 hover:text-primary-dark transition-colors disabled:opacity-50">
-                      {headword.loading
-                        ? <svg className="size-4 animate-spin" fill="none" viewBox="0 0 24 24"><circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" /><path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z" /></svg>
-                        : <HiSpeakerWave className="size-5" />}
-                    </button>
-                  </div>
+                  </QuizAudioRow>
                 </div>
               )}
               {revealed && mode === 'word' && (
-                <div className="mt-5 pt-4 border-t border-line">
-                  {/* 既存の意味・例文 (従来の解説内容)。この順を保ったまま下に etymology を続ける */}
-                  <p className="text-xl font-semibold text-gray-800">{card.meaning}</p>
-                  {card.example && (
-                    <div className="mt-3 bg-gray-50 rounded-xl p-3 text-base">
-                      <p className="text-gray-700 leading-relaxed">{card.example}</p>
-                      {card.exampleJa && <p className="text-gray-400 mt-1.5 leading-relaxed">{card.exampleJa}</p>}
-                    </div>
-                  )}
-                  {/* 1. 語源パーツ + 2. 語源の説明文 (どちらも EtymologyBlock) */}
-                  <EtymologyBlock
-                    headword={card.word}
-                    etymologyData={card.etymologyData ?? null}
-                    localizedEtymologyJa={card.localizedEtymologyJa ?? null}
-                    etymology={card.etymology ?? ''}
-                    displayLocale="ja"
-                    withTutorialAttr={false}
-                  />
-                  {/* 3. 「過去に学習した同パーツを持つ単語」(該当なしなら自動で非表示) */}
-                  <LearnedPartWords
-                    headword={card.word}
-                    etymologyData={card.etymologyData ?? null}
-                  />
-                </div>
+                <QuizAnswer meaning={card.meaning} example={card.example} exampleJa={card.exampleJa}>
+                  {etymologyNotes}
+                </QuizAnswer>
               )}
               </>
             )}

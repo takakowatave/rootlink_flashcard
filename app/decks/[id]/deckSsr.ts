@@ -73,6 +73,7 @@ type SsrPhraseCardRow = {
   meaning_en: string | null
   example_en: string | null
   example_ja: string | null
+  example_en_highlight: string[] | null
   example_ja_highlight: string[] | null
   type: string | null
 }
@@ -148,7 +149,7 @@ async function fetchPhraseCardsFor(
   const inList = phraseIds.map((id) => `"${id}"`).join(',')
   const url =
     `${SUPABASE_URL}/rest/v1/phrase_cards` +
-    `?select=id,meaning_ja,meaning_en,example_en,example_ja,example_ja_highlight,type` +
+    `?select=id,meaning_ja,meaning_en,example_en,example_ja,example_ja_highlight,example_en_highlight:senses->0->example_en_highlight,type` +
     `&id=in.(${encodeURIComponent(inList)})`
   const res = await fetch(url, { headers: SUPABASE_HEADERS, next: { revalidate: DAY, tags } })
   if (!res.ok) return new Map()
@@ -170,6 +171,7 @@ function applyPhraseData(
       phrase_meaning_en: p?.meaning_en ?? null,
       phrase_example_en: p?.example_en ?? null,
       phrase_example_ja: p?.example_ja ?? null,
+      phrase_example_en_highlight: p?.example_en_highlight ?? null,
       phrase_example_ja_highlight: p?.example_ja_highlight ?? null,
       phrase_type: p?.type ?? null,
     }
@@ -313,6 +315,7 @@ export const getChapterEntriesSSR = cache(
             phrase_meaning_en: p?.meaning_en ?? null,
             phrase_example_en: p?.example_en ?? null,
             phrase_example_ja: p?.example_ja ?? null,
+            phrase_example_en_highlight: p?.example_en_highlight ?? null,
             phrase_example_ja_highlight: p?.example_ja_highlight ?? null,
             phrase_type: p?.type ?? null,
           }

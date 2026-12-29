@@ -3,6 +3,8 @@ export type SpeakingNote = {
   explanation: string
   example_en: string | null
   example_ja: string | null
+  /** 例文のうち表現にあたる部分。見出しと言葉が違う文に入れる */
+  example_en_highlight?: string[]
   /** 例文の和訳のうち表現にあたる部分 */
   example_ja_highlight?: string[]
 }
