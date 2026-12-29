@@ -8,6 +8,7 @@ import MobileSearchOverlay from './MobileSearchOverlay'
 import TutorialOverlay from './TutorialOverlay'
 import OnboardingQuestions from './OnboardingQuestions'
 import QuotaExceededListener from './QuotaExceededListener'
+import NavigationProgress from './NavigationProgress'
 import { isNativePlatform } from '@/lib/isNativePlatform'
 import { currentPlatform } from '@/lib/currentPlatform'
 import { supabase } from '@/lib/supabaseClient'
@@ -283,6 +284,7 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
       {!hideChrome && <TutorialOverlay />}
       {!hideChrome && <MobileSearchOverlay />}
       <QuotaExceededListener />
+      <NavigationProgress />
       {children}
       {!isLP && !hideChrome && (
         <div className={isWordDetail ? 'hidden md:contents' : 'contents'}>

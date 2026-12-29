@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { useRouter } from 'next/navigation'
+import { useProgressRouter } from '@/lib/navigationProgress'
 import { MdRemoveCircle, MdAddCircle } from 'react-icons/md'
 import { supabase } from '@/lib/supabaseClient'
 import { readLocalizedEtymologyJa, isRedundantEtymologyDescription } from '@/lib/etymologyDisplay'
@@ -78,7 +78,7 @@ export default function EtymologyBlock({
     [etymologyData],
   )
 
-  const router = useRouter()
+  const router = useProgressRouter()
   const wordDetail = useWordDetail()
   const [navigatingWord, setNavigatingWord] = useState<string | null>(null)
   const [partWordMap, setPartWordMap] = useState<Record<string, string[]>>(() => initialRelatedWords ?? {})
@@ -464,6 +464,7 @@ export default function EtymologyBlock({
                                 return (
                                   <a
                                     href={`/word/${encodeURIComponent(rw)}`}
+                                    data-no-progress
                                     aria-disabled={navigatingWord !== null}
                                     onClick={(e) => {
                                       if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return

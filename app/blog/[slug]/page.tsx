@@ -1,3 +1,4 @@
+import { cache } from 'react'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
@@ -17,12 +18,17 @@ import { blogIllustrationCoverSrc } from '@/lib/blogCover'
 import { getAuthorByKey } from '@/lib/blogAuthor'
 
 export const revalidate = 60
+// 空の generateStaticParams を返すと「最初のアクセスで作り、以後は使い回す」動作になる。
+// これが無いと revalidate を書いてあっても開くたびに作り直しになる。
+export async function generateStaticParams(): Promise<Array<{ slug: string }>> {
+  return []
+}
 
 type Params = { params: { slug: string } }
 
 // 未来日付 (予約投稿) は applyPublishedFilter で弾かれるので、直アクセス時も
 // 一致行が返らず notFound() に落ちる。
-async function fetchPost(slug: string): Promise<Post | null> {
+const fetchPost = cache(async (slug: string): Promise<Post | null> => {
   const { data } = await applyPublishedFilter(
     supabase
       .from('posts')
@@ -31,7 +37,7 @@ async function fetchPost(slug: string): Promise<Post | null> {
     .eq('slug', slug)
     .maybeSingle()
   return (data as Post | null) ?? null
-}
+})
 
 function buildDescription(post: Post): string {
   const manual = post.meta_description?.trim()

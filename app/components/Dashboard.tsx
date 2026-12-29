@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import { useRouter } from 'next/navigation'
+import { useProgressRouter } from '@/lib/navigationProgress'
 import Link from 'next/link'
 import toast from 'react-hot-toast'
 import confetti from 'canvas-confetti'
@@ -485,7 +485,7 @@ const REVIEW_PERIOD_LABEL_EN: Record<ReviewPeriod, string> = {
 }
 
 export default function Dashboard() {
-  const router = useRouter()
+  const router = useProgressRouter()
   const [streak, setStreak] = useState(0)
   // null = 未取得。Supabase から返るまで 0 扱いにすると savedCount>0 の
   // ユーザーにも WordlistEmptyCard が一瞬映る。フェッチ完了までは分岐を保留する。

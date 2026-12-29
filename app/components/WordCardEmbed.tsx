@@ -211,6 +211,7 @@ export default function WordCardEmbed({ word, dictionary, senseIndex }: Props) {
           <div className="py-2">
             <a
               href={headwordHref}
+              data-no-progress
               onClick={handleHeadwordClick}
               className="text-2xl font-semibold text-primary hover:underline"
             >
@@ -239,6 +240,7 @@ export default function WordCardEmbed({ word, dictionary, senseIndex }: Props) {
           <div className="flex items-center gap-2.5 min-w-0">
             <a
               href={headwordHref}
+              data-no-progress
               onClick={handleHeadwordClick}
               className="text-2xl font-semibold leading-8 text-black hover:underline"
             >

@@ -1,7 +1,7 @@
 'use client'
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { useRouter } from 'next/navigation'
+import { useProgressRouter } from '@/lib/navigationProgress'
 import { HiX } from 'react-icons/hi'
 import { HiSpeakerWave } from 'react-icons/hi2'
 import Button from '@/components/Button'
@@ -497,7 +497,7 @@ function ResultScreen({
 }) {
   const locale = useDisplayLocale()
   const t = messages[locale].quizSession
-  const router = useRouter()
+  const router = useProgressRouter()
   const correct = results.filter(Boolean).length
   const total = cards.length
   const correctCards = cards.filter((_, i) => results[i])

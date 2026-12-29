@@ -1,7 +1,8 @@
 'use client'
 
 import { useEffect, useRef, useState, useTransition } from 'react'
-import { usePathname, useRouter } from 'next/navigation'
+import { usePathname } from 'next/navigation'
+import { useProgressRouter } from '@/lib/navigationProgress'
 import { supabase } from '@/lib/supabaseClient'
 import { PHRASES_PUBLIC } from '@/lib/featureFlags'
 import { guardQuery } from '@/lib/queryGuard'
@@ -16,7 +17,7 @@ import { messages } from '@/lib/i18n/messages'
 // isBackHeader (/wordlist, /word/*, /decks*) の SP で祖先ごと
 // display:none になり反応しないので AppShell 直下に独立配置する。
 export default function MobileSearchOverlay() {
-  const router = useRouter()
+  const router = useProgressRouter()
   const pathname = usePathname()
   const locale = useDisplayLocale()
   const t = messages[locale].search

@@ -1,7 +1,8 @@
 'use client'
 
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { usePathname, useRouter } from 'next/navigation'
+import { usePathname } from 'next/navigation'
+import { useProgressRouter } from '@/lib/navigationProgress'
 import { HiSearch } from 'react-icons/hi'
 import { supabase } from '@/lib/supabaseClient'
 import { displayPhrase } from '@/lib/phraseDisplay'
@@ -41,7 +42,7 @@ export default function SearchBox({
   const [suggestions, setSuggestions] = useState<Suggestion[]>([])
   const [showSuggestions, setShowSuggestions] = useState(false)
   const [activeIndex, setActiveIndex] = useState(-1)
-  const router = useRouter()
+  const router = useProgressRouter()
   const pathname = usePathname()
   const debounceRef = useRef<ReturnType<typeof setTimeout> | null>(null)
   const wrapperRef = useRef<HTMLDivElement>(null)

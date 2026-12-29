@@ -1,7 +1,8 @@
 'use client'
 
 import { useCallback, useEffect, useState } from 'react'
-import { useRouter, useSearchParams } from 'next/navigation'
+import { useSearchParams } from 'next/navigation'
+import { useProgressRouter } from '@/lib/navigationProgress'
 import { supabase } from '@/lib/supabaseClient'
 import {
   fetchWordlists,
@@ -45,7 +46,7 @@ type QuizClientProps = {
 }
 
 export default function QuizClient({ initialPeriodProp = null }: QuizClientProps = {}) {
-  const router = useRouter()
+  const router = useProgressRouter()
   const searchParams = useSearchParams()
   const locale = useDisplayLocale()
   const t = messages[locale].quizSession

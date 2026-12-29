@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import { useRouter } from 'next/navigation'
+import { useProgressRouter } from '@/lib/navigationProgress'
 import { supabase } from '@/lib/supabaseClient'
 import PhraseCard, { type PhraseCardData } from '@/components/PhraseCard'
 import SignupRequiredModal from '@/components/SignupRequiredModal'
@@ -19,7 +19,7 @@ export default function PhraseCardEmbed({ phrase, linked = true }: {
   /** false ならカードを押しても熟語ページへ移動しない（クイズの途中など） */
   linked?: boolean
 }) {
-  const router = useRouter()
+  const router = useProgressRouter()
   const [isSaved, setIsSaved] = useState(false)
   const [userId, setUserId] = useState<string | null>(null)
   const [showModal, setShowModal] = useState(false)

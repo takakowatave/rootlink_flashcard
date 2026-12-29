@@ -2,6 +2,7 @@
 
 import DeckCard from '@/components/DeckCard'
 import DeckLabelBadge from '@/components/DeckLabelBadge'
+import { DECK_CARD_WIDTH_CLASS } from '@/components/deckCardWidth'
 
 export type DeckStripItem = {
   key: string
@@ -34,7 +35,7 @@ export default function DeckScrollStrip({
   label,
   labelIsNew,
   items,
-  cardWidthClass = 'w-[146px] sm:w-[180px]',
+  cardWidthClass = DECK_CARD_WIDTH_CLASS,
 }: Props) {
   if (items.length === 0) return null
   return (

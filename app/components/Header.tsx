@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { useRouter, usePathname } from "next/navigation";
+import { usePathname } from "next/navigation";
+import { useProgressRouter } from "@/lib/navigationProgress";
 import { supabase } from "@/lib/supabaseClient";
 import { getActivityLog, calcStreak, recordActivity } from "@/lib/supabaseApi";
 import { FaUserCircle } from "react-icons/fa";
@@ -19,7 +20,7 @@ import { useDisplayLocale } from "@/lib/useDisplayLocale";
 import { messages } from "@/lib/i18n/messages";
 
 const Header = () => {
-  const router = useRouter();
+  const router = useProgressRouter();
   const pathname = usePathname();
   const locale = useDisplayLocale();
   const m = messages[locale].header;

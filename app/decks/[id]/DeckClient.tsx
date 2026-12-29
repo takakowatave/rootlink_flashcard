@@ -1,7 +1,7 @@
 'use client'
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { useRouter } from 'next/navigation'
+import { useProgressRouter } from '@/lib/navigationProgress'
 import { supabase } from '@/lib/supabaseClient'
 import { fetchDeckWords, fetchOwnedDeck, fetchWordDictionaries, getUserPlan, saveQuizResult, toggleSaveStatus, type DeckWordEntry } from '@/lib/supabaseApi'
 import { fetchQuizSettings, saveQuizSettings, QUIZ_SETTINGS_DEFAULTS } from '@/lib/quizSettings'
@@ -66,7 +66,7 @@ export default function DeckClient({
   /** 章へのリンクの前半。本人だけのデッキは /my-decks */
   basePath?: string
 }) {
-  const router = useRouter()
+  const router = useProgressRouter()
   const [entries, setEntries] = useState<DeckWordEntry[]>(initialEntries)
   const [loading, setLoading] = useState(initialEntries.length === 0)
   const [wordStatus, setWordStatus] = useState<Map<string, WordStatus>>(new Map())
@@ -720,6 +720,7 @@ export default function DeckClient({
                 <a
                   key={entry.word}
                   href={`/word/${encodeURIComponent(entry.word)}`}
+                  data-no-progress
                   onClick={(e) => {
                     if (e.defaultPrevented) return
                     if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return
