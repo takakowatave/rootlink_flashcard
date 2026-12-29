@@ -19,6 +19,7 @@ export type ReviewCandidate = {
     exampleEnHighlight: string[] | null
     exampleJaHighlight: string[] | null
     type: string | null
+    locale: string | null
   }
 }
 
@@ -38,7 +39,7 @@ async function fetchSavedPhraseRows(userId: string): Promise<unknown[]> {
   for (let from = 0; ; from += PAGE_SIZE) {
     const { data, error } = await supabase
       .from('saved_phrase_cards')
-      .select('created_at, phrase_cards(id, phrase, meaning_ja, meaning_en, example_en, example_ja, example_ja_highlight, example_en_highlight:senses->0->example_en_highlight, type)')
+      .select('created_at, phrase_cards(id, phrase, meaning_ja, meaning_en, example_en, example_ja, example_ja_highlight, example_en_highlight:senses->0->example_en_highlight, type, locale)')
       .eq('user_id', userId)
       .order('id')
       .range(from, from + PAGE_SIZE - 1)
@@ -86,6 +87,7 @@ export async function fetchReviewCandidates(
     example_en_highlight: string[] | null
     example_ja_highlight: string[] | null
     type: string | null
+    locale: string | null
   }
 
   const qr = ((qrRes.data ?? []) as { word: string; correct: boolean; answered_at: string }[])
@@ -149,6 +151,7 @@ export async function fetchReviewCandidates(
       exampleEnHighlight: r.pc.example_en_highlight ?? null,
       exampleJaHighlight: r.pc.example_ja_highlight ?? null,
       type: r.pc.type,
+      locale: r.pc.locale,
     }
     const cur = map.get(r.pc.phrase)
     if (cur) {

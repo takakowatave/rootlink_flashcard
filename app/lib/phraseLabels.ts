@@ -10,6 +10,7 @@ export const TYPE_LABEL: Record<string, LocalizedLabel> = {
   collocation:       { en: 'Collocation',       ja: 'コロケーション' },
   pattern:           { en: 'Pattern',           ja: '構文パターン' },
   slang:             { en: 'Slang',             ja: 'スラング' },
+  word:              { en: 'Word',              ja: '単語' },
 }
 
 export const REGISTER_LABEL: Record<string, LocalizedLabel> = {

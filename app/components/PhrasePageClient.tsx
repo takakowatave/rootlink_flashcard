@@ -10,7 +10,7 @@ import { detectDisplayLocale, detectPhrasePageLocale } from '@/lib/displayLocale
 import SignupRequiredModal from '@/components/SignupRequiredModal'
 import { ensureNativeGuestSession } from '@/lib/ensureNativeGuestSession'
 import Link from 'next/link'
-import { TYPE_LABEL, REGISTER_LABEL, LOCALE_LABEL, pickLabel } from '@/lib/phraseLabels'
+import PhraseBadges from '@/components/PhraseBadges'
 import SenseRow from '@/components/SenseRow'
 import CardShell from '@/components/CardShell'
 import CardHeader from '@/components/CardHeader'
@@ -18,7 +18,6 @@ import ReportContentLink from '@/components/ReportContentLink'
 import DeckScrollStrip from '@/components/DeckScrollStrip'
 import { stripPhraseParens, displayPhrase, phraseHighlightTerms } from '@/lib/phraseDisplay'
 import { useAuthReload } from '@/lib/useAuthReload'
-import Badge from '@/components/Badge'
 import WordTopBar from '@/components/WordTopBar'
 import PhraseDetailSections, { type PhraseExtraExample, type PhraseSimilar, type RelatedPhraseLink } from '@/components/PhraseDetailSections'
 import AppDownloadCta from '@/components/AppDownloadCta'
@@ -202,11 +201,6 @@ export default function PhrasePageClient({ card, containingDecks, linkableCompon
     }
   }
 
-  const typeLabel = pickLabel(TYPE_LABEL, card.type, displayLocale)
-  const registerLabel = card.register && card.register !== 'neutral'
-    ? pickLabel(REGISTER_LABEL, card.register, displayLocale)
-    : null
-  const localeLabel = pickLabel(LOCALE_LABEL, card.locale, displayLocale)
   const componentWords = getComponentWords(card.phrase)
   // dictionary_cache を持つ語だけリンクにする。キャッシュに無い語を踏むと /word/ が 404 になる
   const linkableSet = useMemo(
@@ -235,23 +229,12 @@ export default function PhrasePageClient({ card, containingDecks, linkableCompon
           headingLevel="h1"
         />
 
-        {/* メタバッジ */}
-        {(typeLabel || localeLabel || registerLabel) && (
-          <div className="flex flex-wrap items-center gap-2 mb-2">
-            {typeLabel && (
-              <Badge>{typeLabel}</Badge>
-            )}
-            {localeLabel && (
-              <Badge>{localeLabel}</Badge>
-            )}
-            {registerLabel && (
-              <Badge>{registerLabel}</Badge>
-            )}
-          </div>
-        )}
+        <div className="my-2">
+          <PhraseBadges type={card.type} locale={card.locale} register={card.register} displayLocale={displayLocale} />
+        </div>
 
         {/* Senses ループ */}
-        <div className="flex flex-col gap-5">
+        <div className="flex flex-col gap-6">
           {senses.map((sense, idx) => {
             const meaning = displayLocale === 'ja'
               ? (sense.meaning_ja ?? sense.meaning_en ?? '')

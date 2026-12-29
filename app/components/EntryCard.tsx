@@ -8,6 +8,8 @@ import type { DisplayLocale } from '@/types/DisplayLocale'
 import CardShell from '@/components/CardShell'
 import CardHeader from '@/components/CardHeader'
 import SenseRow from '@/components/SenseRow'
+import PhraseBadges from '@/components/PhraseBadges'
+import { isBritishSense } from '@/lib/britishSenses'
 import SenseExample from '@/components/SenseExample'
 import EtymologyBlock from '@/components/EtymologyBlock'
 import { useTtsAudio, playAudioAtRate, fetchTtsAudioUrl } from '@/lib/useTtsAudio'
@@ -264,9 +266,12 @@ export default function EntryCard({
 
               return [(
                 <div key={pos}>
-                  <Badge>
-                    {getPosLabel(pos, displayLocale)}
-                  </Badge>
+                  <div className="flex flex-wrap items-center gap-2">
+                    <Badge>
+                      {getPosLabel(pos, displayLocale)}
+                    </Badge>
+                    {isBritishSense(sense.senseId) && <PhraseBadges locale="en-GB" displayLocale={displayLocale} />}
+                  </div>
                   <p className="mt-2 text-base font-medium text-black">{sense.meaning}</p>
                   <SenseExample
                     example={sense.example}
@@ -302,6 +307,7 @@ export default function EntryCard({
                       onPlayExample={() => playExampleAudio(sense.senseId)}
                       exampleLoading={!!exampleAudioLoading[sense.senseId]}
                       grammarTags={grammarTags[sense.senseId]}
+                      region={isBritishSense(sense.senseId) ? 'en-GB' : null}
                       showPinButton
                       isPinned={pinnedSenseId === sense.senseId}
                       onTogglePin={() => onTogglePin(sense.senseId)}

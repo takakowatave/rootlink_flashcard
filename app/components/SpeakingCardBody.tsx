@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react'
 import Badge from '@/components/Badge'
+import PhraseBadges from '@/components/PhraseBadges'
 import Button from '@/components/Button'
 import type { PhraseCardData } from '@/components/PhraseCard'
 import PhraseNotes from '@/components/PhraseNotes'
@@ -113,7 +114,12 @@ function SpeakingAnswer({ cardKey, phrase: card, registered }: {
     <>
       {signupRequired && <SignupRequiredModal onClose={closeSignup} />}
       <QuizAnswer
-        badge={<Badge>{messages[locale].quizSession.speakingPhrase}</Badge>}
+        badge={
+          <div className="flex flex-wrap items-center gap-2">
+            <Badge>{messages[locale].quizSession.speakingPhrase}</Badge>
+            <PhraseBadges locale={card.locale} displayLocale={locale} />
+          </div>
+        }
         title={displayPhrase(card.phrase)}
         isSaved={isSaved}
         onSave={toggleSave}

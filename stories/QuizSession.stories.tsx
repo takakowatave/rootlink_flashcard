@@ -109,3 +109,11 @@ export const PhraseWithIllustration: Story = {
     entries: [{ word: 'get cold feet', dictionary: null, phrase_card_id: '3a1e7fd6-e919-47a7-9899-89c7ed47ea8f' }],
   },
 }
+
+export const PhraseBritish: Story = {
+  name: 'フレーズ (イギリス英語のラベル)',
+  args: {
+    initialCards: [{ word: 'loads of', meaning: 'たくさんの〜', meaningEn: '', example: 'She had taken loads of photos of my windows.', exampleJa: '彼女は私の部屋の窓の写真をたくさん撮っていました。', phraseLocale: 'en-GB', phrase_card_id: 'story-british' }],
+    entries: [{ word: 'loads of', dictionary: null, phrase_card_id: 'story-british', phrase_locale: 'en-GB' }],
+  },
+}

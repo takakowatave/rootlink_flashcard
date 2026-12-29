@@ -78,6 +78,7 @@ type SsrPhraseCardRow = {
   example_en_highlight: string[] | null
   example_ja_highlight: string[] | null
   type: string | null
+  locale: string | null
 }
 
 const deckWordsUrl = (deckId: string) =>
@@ -151,7 +152,7 @@ async function fetchPhraseCardsFor(
   const inList = phraseIds.map((id) => `"${id}"`).join(',')
   const url =
     `${SUPABASE_URL}/rest/v1/phrase_cards` +
-    `?select=id,meaning_ja,meaning_en,example_en,example_ja,example_ja_highlight,example_en_highlight:senses->0->example_en_highlight,type` +
+    `?select=id,meaning_ja,meaning_en,example_en,example_ja,example_ja_highlight,example_en_highlight:senses->0->example_en_highlight,type,locale` +
     `&id=in.(${encodeURIComponent(inList)})`
   const res = await fetch(url, { headers: SUPABASE_HEADERS, next: { revalidate: DAY, tags } })
   if (!res.ok) return new Map()
@@ -176,6 +177,7 @@ function applyPhraseData(
       phrase_example_en_highlight: p?.example_en_highlight ?? null,
       phrase_example_ja_highlight: p?.example_ja_highlight ?? null,
       phrase_type: p?.type ?? null,
+      phrase_locale: p?.locale ?? null,
     }
   })
 }
@@ -311,6 +313,7 @@ export const getChapterEntriesSSR = cache(
             phrase_example_en_highlight: p?.example_en_highlight ?? null,
             phrase_example_ja_highlight: p?.example_ja_highlight ?? null,
             phrase_type: p?.type ?? null,
+            phrase_locale: p?.locale ?? null,
           }
         }
         const raw = chapterDict.get(row.word) ?? null

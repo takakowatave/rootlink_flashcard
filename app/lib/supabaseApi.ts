@@ -443,6 +443,7 @@ export type DeckWordEntry = {
   phrase_example_en_highlight?: string[] | null
   phrase_example_ja_highlight?: string[] | null
   phrase_type?: string | null
+  phrase_locale?: string | null
   // 瞬間英作文の行だけに入る
   speaking?: SpeakingInfo | null
   audio_url?: string | null
@@ -469,6 +470,7 @@ type PhraseCardsRow = {
   example_en_highlight: string[] | null
   example_ja_highlight: string[] | null
   type: string | null
+  locale: string | null
 }
 
 // 2,000 語超のデッキ (英検 1 級 ≈ 2,200 語) にも耐えられるよう、
@@ -538,7 +540,7 @@ export const fetchDeckWords = async (deckId: string): Promise<DeckWordEntry[]> =
     phraseIds.length > 0
       ? supabase
           .from('phrase_cards')
-          .select('id, phrase, meaning_ja, meaning_en, example_en, example_ja, example_ja_highlight, example_en_highlight:senses->0->example_en_highlight, type')
+          .select('id, phrase, meaning_ja, meaning_en, example_en, example_ja, example_ja_highlight, example_en_highlight:senses->0->example_en_highlight, type, locale')
           .in('id', phraseIds)
           .limit(phraseIds.length)
           .then(({ data }) => (data ?? []) as PhraseCardsRow[])
@@ -586,6 +588,7 @@ export const fetchDeckWords = async (deckId: string): Promise<DeckWordEntry[]> =
         phrase_example_en_highlight: p?.example_en_highlight ?? null,
         phrase_example_ja_highlight: p?.example_ja_highlight ?? null,
         phrase_type: p?.type ?? null,
+        phrase_locale: p?.locale ?? null,
       }
     }
     const rawDictionary =

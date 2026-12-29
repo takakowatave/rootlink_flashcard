@@ -255,6 +255,7 @@ export default function WordListPage() {
     phrase_example_en_highlight: p.example_en_highlight,
     phrase_example_ja_highlight: p.example_ja_highlight,
     phrase_type: p.type,
+    phrase_locale: p.locale,
   }))
   // 単語 / 熟語の切り替えは、進捗・クイズの出題範囲・一覧のすべてに効かせる
   const showWords = entryKind !== 'phrase'

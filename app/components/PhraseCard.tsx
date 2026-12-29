@@ -10,9 +10,8 @@ import CardHeader from '@/components/CardHeader'
 import SenseExample from '@/components/SenseExample'
 import IllustratedText from '@/components/IllustratedText'
 import PhraseNotes from '@/components/PhraseNotes'
-import { TYPE_LABEL, REGISTER_LABEL, LOCALE_LABEL, pickLabel } from '@/lib/phraseLabels'
+import PhraseBadges from '@/components/PhraseBadges'
 import { stripPhraseParens, displayPhrase, pickPhraseContent } from '@/lib/phraseDisplay'
-import Badge from '@/components/Badge'
 
 export type PhraseCardSense = {
   sense_id: string
@@ -94,11 +93,6 @@ export default function PhraseCard({
 
   const { meaning, example, exampleHighlight, exampleJa, exampleJaHighlight, explanation, usEquivalent } = pickPhraseContent(card, displayLocale)
 
-  const typeLabel = pickLabel(TYPE_LABEL, card.type, displayLocale)
-  const registerLabel = card.register && card.register !== 'neutral'
-    ? pickLabel(REGISTER_LABEL, card.register, displayLocale)
-    : null
-  const localeLabel = pickLabel(LOCALE_LABEL, card.locale, displayLocale)
   const defaultHref = `/word/${stripPhraseParens(card.phrase).replace(/\s+/g, '_')}`
   const handleCardClick = onClickProp === null ? undefined : (onClickProp ?? (() => router.push(defaultHref)))
 
@@ -116,20 +110,7 @@ export default function PhraseCard({
 
       <div className="mt-2 flex flex-col gap-4">
         <div>
-          {/* メタ */}
-          {(typeLabel || localeLabel || registerLabel) && (
-            <div className="flex flex-wrap items-center gap-2">
-              {typeLabel && (
-                <Badge>{typeLabel}</Badge>
-              )}
-              {localeLabel && (
-                <Badge>{localeLabel}</Badge>
-              )}
-              {registerLabel && (
-                <Badge>{registerLabel}</Badge>
-              )}
-            </div>
-          )}
+          <PhraseBadges type={card.type} locale={card.locale} register={card.register} displayLocale={displayLocale} />
 
           <IllustratedText illustrationSrc={illustrationSrc} alt={`${displayPhrase(card.phrase)} のイラスト`}>
             {/* 意味 */}
