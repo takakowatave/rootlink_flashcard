@@ -138,6 +138,12 @@ export type Messages = {
     title: string
     subtitle: string
     emptyCta: string
+    kindLabel: string
+    kindAll: string
+    kindWord: string
+    kindPhrase: string
+    emptyWord: string
+    emptyPhrase: string
   }
   quiz: {
     start: string
@@ -404,6 +410,12 @@ const ja: Messages = {
     title: 'My単語帳',
     subtitle: '辞書から単語を検索してオリジナルの単語帳をつくれます。',
     emptyCta: '辞書から単語を検索してオリジナルの単語帳をつくろう',
+    kindLabel: '単語と熟語の切り替え',
+    kindAll: 'すべて',
+    kindWord: '単語',
+    kindPhrase: '熟語',
+    emptyWord: '保存した単語はまだありません',
+    emptyPhrase: '保存した熟語はまだありません',
   },
   quiz: {
     start: 'はじめる',
@@ -682,6 +694,12 @@ const en: Messages = {
     title: 'My Wordlist',
     subtitle: 'Search the dictionary to build your own wordlist.',
     emptyCta: 'Search the dictionary to start building your wordlist',
+    kindLabel: 'Words or phrases',
+    kindAll: 'All',
+    kindWord: 'Words',
+    kindPhrase: 'Phrases',
+    emptyWord: 'No saved words yet',
+    emptyPhrase: 'No saved phrases yet',
   },
   quiz: {
     start: 'Start',

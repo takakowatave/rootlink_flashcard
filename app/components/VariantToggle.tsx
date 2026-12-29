@@ -1,5 +1,6 @@
 'use client'
 
+import SegmentedToggle from '@/components/SegmentedToggle'
 import { ENGLISH_VARIANTS, type EnglishVariant } from '@/types/EnglishVariant'
 
 type Props = {
@@ -20,28 +21,11 @@ export default function VariantToggle({
   ariaLabel = 'UK / US',
 }: Props) {
   return (
-    <div
-      className="inline-flex items-center rounded-full border border-line bg-zinc-100 p-1 w-fit"
-      role="group"
-      aria-label={ariaLabel}
-    >
-      {ENGLISH_VARIANTS.map((variant) => (
-        <button
-          key={variant}
-          type="button"
-          // カード全体のタップ（モーダルを開く）に伝えない
-          onClick={(e) => { e.stopPropagation(); onChange(variant) }}
-          aria-pressed={value === variant}
-          className={[
-            'rounded-full px-3 py-1 text-xs font-medium transition',
-            value === variant
-              ? 'bg-white text-zinc-900 shadow-sm'
-              : 'text-zinc-500 hover:text-primary-dark',
-          ].join(' ')}
-        >
-          {labels[variant]}
-        </button>
-      ))}
-    </div>
+    <SegmentedToggle
+      options={ENGLISH_VARIANTS.map((variant) => ({ value: variant, label: labels[variant] }))}
+      value={value}
+      onChange={onChange}
+      ariaLabel={ariaLabel}
+    />
   )
 }

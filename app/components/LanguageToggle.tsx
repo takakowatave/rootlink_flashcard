@@ -1,6 +1,13 @@
 'use client'
 
+import SegmentedToggle, { type SegmentedToggleOption } from '@/components/SegmentedToggle'
+
 type DisplayLocale = 'en' | 'ja'
+
+const OPTIONS: SegmentedToggleOption<DisplayLocale>[] = [
+  { value: 'en', label: 'EN' },
+  { value: 'ja', label: 'JA' },
+]
 
 type LanguageToggleProps = {
   value: DisplayLocale
@@ -13,40 +20,12 @@ export default function LanguageToggle({
   onChange,
 }: LanguageToggleProps) {
   return (
-    <div
-      className="inline-flex self-start items-center rounded-full border border-line bg-zinc-100 p-1 w-fit"
-      role="group"
-      aria-label="Language toggle"
-    >
-      {/* 英英モードに切り替えるボタン */}
-      <button
-        type="button"
-        onClick={() => onChange('en')}
-        aria-pressed={value === 'en'}
-        className={[
-          'rounded-full px-3 py-1 text-xs font-medium transition',
-          value === 'en'
-            ? 'bg-white text-zinc-900 shadow-sm'
-            : 'text-zinc-500 hover:text-primary-dark',
-        ].join(' ')}
-      >
-        EN
-      </button>
-
-      {/* 日英モードに切り替えるボタン */}
-      <button
-        type="button"
-        onClick={() => onChange('ja')}
-        aria-pressed={value === 'ja'}
-        className={[
-          'rounded-full px-3 py-1 text-xs font-medium transition',
-          value === 'ja'
-            ? 'bg-white text-zinc-900 shadow-sm'
-            : 'text-zinc-500 hover:text-primary-dark',
-        ].join(' ')}
-      >
-        JA
-      </button>
-    </div>
+    <SegmentedToggle
+      options={OPTIONS}
+      value={value}
+      onChange={onChange}
+      ariaLabel="Language toggle"
+      className="self-start"
+    />
   )
 }

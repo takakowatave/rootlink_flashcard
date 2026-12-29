@@ -22,6 +22,7 @@ import { DISPLAY_LOCALE_STORAGE_KEY, DISPLAY_LOCALE_EVENT_NAME } from "@/types/D
 import { detectDisplayLocale } from "@/lib/displayLocale"
 import { messages } from "@/lib/i18n/messages"
 import SignupRequiredModal from "@/components/SignupRequiredModal"
+import SegmentedToggle from "@/components/SegmentedToggle"
 import PageHeader from "@/components/PageHeader"
 import CardShell from "@/components/CardShell"
 import WordDetailModal from "@/components/WordDetailModal"
@@ -81,6 +82,8 @@ function PhraseListCard({
   )
 }
 
+type EntryKind = 'all' | 'word' | 'phrase'
+
 const INITIAL_VISIBLE = 30
 const LOAD_MORE_STEP = 30
 
@@ -93,6 +96,7 @@ export default function WordListPage() {
   const [savedPhraseIds, setSavedPhraseIds] = useState<Set<string>>(new Set())
   const [selectedItem, setSelectedItem] = useState<SavedWordRow | null>(null)
   const [showSignupModal, setShowSignupModal] = useState(false)
+  const [entryKind, setEntryKind] = useState<EntryKind>('all')
   const [visibleCount, setVisibleCount] = useState(INITIAL_VISIBLE)
   const [wordStatus, setWordStatus] = useState<Map<string, WordStatus>>(new Map())
   const [wrongCounts, setWrongCounts] = useState<Map<string, number>>(new Map())
@@ -265,9 +269,16 @@ export default function WordListPage() {
     phrase_example_ja_highlight: p.example_ja_highlight,
     phrase_type: p.type,
   }))
-  const allEntries: QuizEntry[] = [...wordEntries, ...phraseEntries]
+  // 単語 / 熟語の切り替えは、進捗・クイズの出題範囲・一覧のすべてに効かせる
+  const showWords = entryKind !== 'phrase'
+  const showPhrases = entryKind !== 'word'
+  const allEntries: QuizEntry[] = [
+    ...(showWords ? wordEntries : []),
+    ...(showPhrases ? phraseEntries : []),
+  ]
   const availableCount = allEntries.length
-  const totalItems = wordList.length + phraseList.length
+  const totalItems = allEntries.length
+  const hasSavedItems = wordList.length + phraseList.length > 0
 
   const hardEntries = allEntries.filter((e) => (wrongCounts.get(e.word) ?? 0) >= 2)
   const reviewEntries = allEntries.filter(
@@ -289,12 +300,13 @@ export default function WordListPage() {
     recent: allEntries,
   }
 
-  // scope 変更で対象数が減ったら count を max に丸める
-  useEffect(() => {
-    const max = Math.min(100, scopeSource[quizScope].length)
-    if (max > 0 && quizCount > max) setQuizCount(max)
-  }, [quizScope, scopeSource, quizCount])
+  const handleKindChange = (kind: EntryKind) => {
+    setEntryKind(kind)
+    setVisibleCount(INITIAL_VISIBLE)
+  }
 
+  // quizCount は対象数が減っても書き換えない (単語 / 熟語を戻したときに元の問題数で解けるように)。
+  // 対象数を超えるぶんはここと設定画面の表示で丸める。
   const startQuiz = async () => {
     const sourceEntries = scopeSource[quizScope]
     const take = Math.min(quizCount, sourceEntries.length)
@@ -377,6 +389,20 @@ export default function WordListPage() {
           <>
             <h2 className="text-lg font-bold text-gray-950">{t.wordlist.title}</h2>
             <p className="text-sm text-gray-600 mt-1">{t.wordlist.subtitle}</p>
+            {hasSavedItems && (
+              <div className="mt-3">
+                <SegmentedToggle
+                  options={[
+                    { value: 'all', label: t.wordlist.kindAll },
+                    { value: 'word', label: t.wordlist.kindWord },
+                    { value: 'phrase', label: t.wordlist.kindPhrase },
+                  ]}
+                  value={entryKind}
+                  onChange={handleKindChange}
+                  ariaLabel={t.wordlist.kindLabel}
+                />
+              </div>
+            )}
           </>
         }
         mastered={masteredCount}
@@ -417,7 +443,7 @@ export default function WordListPage() {
           <div className="px-4">
             <div className="h-[188px] w-full" aria-hidden />
           </div>
-        ) : totalItems === 0 ? (
+        ) : !hasSavedItems ? (
           <CardShell>
             <div className="flex flex-col items-center gap-4 py-6 px-4">
               <p className="font-bold text-base text-center text-default">
@@ -441,12 +467,18 @@ export default function WordListPage() {
               </button>
             </div>
           </CardShell>
+        ) : totalItems === 0 ? (
+          <CardShell>
+            <p className="py-6 text-sm text-center text-gray-600">
+              {entryKind === 'phrase' ? t.wordlist.emptyPhrase : t.wordlist.emptyWord}
+            </p>
+          </CardShell>
         ) : (
           <>
             <div className="flex flex-col gap-3 px-4">
               {[
-                ...wordList.map((w) => ({ kind: 'word' as const, sortAt: w.created_at ?? '', word: w })),
-                ...phraseList.map((p) => ({ kind: 'phrase' as const, sortAt: p.created_at, phrase: p })),
+                ...(showWords ? wordList : []).map((w) => ({ kind: 'word' as const, sortAt: w.created_at ?? '', word: w })),
+                ...(showPhrases ? phraseList : []).map((p) => ({ kind: 'phrase' as const, sortAt: p.created_at, phrase: p })),
               ]
                 .sort((a, b) => b.sortAt.localeCompare(a.sortAt))
                 .slice(0, visibleCount)
