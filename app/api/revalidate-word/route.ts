@@ -4,8 +4,8 @@ import { revalidatePath } from 'next/cache'
 /**
  * `/word/[word]` の ISR キャッシュを明示的に purge する。
  *
- * 呼び出し元: Header / SearchBox / MobileSearchOverlay の検索成功後、
- * 遷移直前にクライアントから叩く。以前は `?fresh=1` で SSR を dynamic 化して
+ * 呼び出し元: prepareWordPage (検索から単語ページへ移る直前)。「見つかりません」の画面が
+ * 残っているときだけ叩く。以前は `?fresh=1` で SSR を dynamic 化して
  * Data Cache を bypass していたが、ページ全体を ISR に変えたので
  * cache の方を invalidate する方式に差し替えた。
  *

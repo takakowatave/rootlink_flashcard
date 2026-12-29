@@ -23,7 +23,9 @@ export async function middleware(request: NextRequest) {
     }
   )
 
-  await supabase.auth.getUser()
+  // 期限の切れたセッションを更新するだけ。getUser() は画面のたびに認証サーバーまで往復する。
+  // ここでは誰かを判定していないので getSession() で足りる (管理画面は app/admin 側で確かめる)。
+  await supabase.auth.getSession()
 
   // ?lang=en / ?lang=ja が付いていたら Cookie に書き、layout.tsx が同じリクエスト内で
   // <html lang> と各ページの SSR 内容を正しい locale で返せるようにする。

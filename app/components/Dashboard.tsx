@@ -8,9 +8,10 @@ import confetti from 'canvas-confetti'
 import { HiChevronRight, HiSearch } from 'react-icons/hi'
 import { HiXMark } from 'react-icons/hi2'
 import { FaShareNodes } from 'react-icons/fa6'
+import { getCurrentUser } from '@/lib/currentUser'
 import { supabase } from '@/lib/supabaseClient'
 import NewBadge from '@/components/NewBadge'
-import { recordActivity, getActivityLog, calcStreak, getUserPlan } from '@/lib/supabaseApi'
+import { getActivityLog, calcStreak, getUserPlan } from '@/lib/supabaseApi'
 import PlantStatus from '@/components/PlantStatus'
 import { getPlantImageSrc, resolveGrowth } from '@/lib/plantGrowth'
 import SharedDeckCard from '@/components/DeckCard'
@@ -516,12 +517,21 @@ export default function Dashboard() {
 
   useEffect(() => {
     const load = async () => {
-      const { data: { user } } = await supabase.auth.getUser()
+      const user = await getCurrentUser()
       if (!user) return
 
       const oneYearAgo = new Date(Date.now() - 365 * 24 * 60 * 60 * 1000).toISOString()
 
-      await recordActivity(user.id)
+      // 待ち合わせのいらないものは先に全部始めておく。1 つずつ待つと往復の分だけ遅くなる
+      fetchLatestPost().then(setLatestPost).catch(() => setLatestPost(null))
+      fetchReviewCandidates(user.id, getUserPlan())
+        .then((candidates) => setReviewCounts({
+          yesterday: filterByPeriod(candidates, 'yesterday').length,
+          week: filterByPeriod(candidates, 'week').length,
+          month: filterByPeriod(candidates, 'month').length,
+          all: candidates.length,
+        }))
+        .catch((e) => console.error('fetchReviewCandidates failed', e))
 
       const [savedData, quizData, decksData, dates, profileData] = await Promise.all([
         supabase.from('saved_words').select('id', { count: 'exact', head: true }).eq('user_id', user.id),
@@ -546,38 +556,6 @@ export default function Dashboard() {
         setQuizAttemptCount(quizData.data.length)
       }
       if (decksData.data) setDecks(decksData.data as Deck[])
-      const userPlan = await getUserPlan()
-
-      // 最新ブログ記事 (ブログ動線バナー用)。失敗しても他をブロックしない。
-      fetchLatestPost().then(setLatestPost).catch(() => setLatestPost(null))
-
-      // 復習カード用の期間別件数
-      const candidates = await fetchReviewCandidates(user.id, userPlan)
-      setReviewCounts({
-        yesterday: filterByPeriod(candidates, 'yesterday').length,
-        week: filterByPeriod(candidates, 'week').length,
-        month: filterByPeriod(candidates, 'month').length,
-        all: candidates.length,
-      })
-
-      // quiz済み単語からアクティブなデッキIDを特定（最近学習した順）
-      const quizWords = [...new Set((quizData.data ?? []).map(r => r.word))].slice(0, 500)
-      if (quizWords.length > 0) {
-        const deckWordRows: { deck_id: string; word: string }[] = []
-        for (let i = 0; i < quizWords.length; i += 200) {
-          const { data } = await supabase.from('deck_words').select('deck_id, word').in('word', quizWords.slice(i, i + 200)).limit(2000)
-          if (data) deckWordRows.push(...data)
-        }
-        const deckIdByWord = new Map(deckWordRows.map(r => [r.word, r.deck_id]))
-        const seen = new Set<string>()
-        const ordered: string[] = []
-        for (const { word, deck_id } of (quizData.data ?? [])) {
-          // 同じ表現が複数のデッキに入るので、解いたデッキの記録があればそちらを使う
-          const deckId = deck_id ?? deckIdByWord.get(word)
-          if (deckId && !seen.has(deckId)) { seen.add(deckId); ordered.push(deckId) }
-        }
-        setActiveDeckIds(ordered)
-      }
 
       // レベルアップ検出: クイズを完了した直後の Dashboard 訪問時のみ判定発火。
       // ランダムなリロード / 日次ログインでは発火させない。
@@ -608,6 +586,28 @@ export default function Dashboard() {
           setShowStreakModal(true)
           localStorage.setItem(STREAK_MODAL_KEY, today)
         }
+      }
+
+      // quiz済み単語からアクティブなデッキIDを特定（最近学習した順）
+      const quizWords = [...new Set((quizData.data ?? []).map(r => r.word))].slice(0, 500)
+      if (quizWords.length > 0) {
+        // デッキの記録が無い古い行の語だけ、どのデッキの語かを調べる
+        const noDeck = new Set((quizData.data ?? []).filter(r => !r.deck_id).map(r => r.word))
+        const lookup = quizWords.filter(w => noDeck.has(w))
+        const chunks: string[][] = []
+        for (let i = 0; i < lookup.length; i += 200) chunks.push(lookup.slice(i, i + 200))
+        const deckWordRows = (await Promise.all(chunks.map(chunk =>
+          supabase.from('deck_words').select('deck_id, word').in('word', chunk).limit(2000)
+        ))).flatMap(({ data }) => (data ?? []) as { deck_id: string; word: string }[])
+        const deckIdByWord = new Map(deckWordRows.map(r => [r.word, r.deck_id]))
+        const seen = new Set<string>()
+        const ordered: string[] = []
+        for (const { word, deck_id } of (quizData.data ?? [])) {
+          // 同じ表現が複数のデッキに入るので、解いたデッキの記録があればそちらを使う
+          const deckId = deck_id ?? deckIdByWord.get(word)
+          if (deckId && !seen.has(deckId)) { seen.add(deckId); ordered.push(deckId) }
+        }
+        setActiveDeckIds(ordered)
       }
     }
 

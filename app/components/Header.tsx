@@ -1,11 +1,11 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
 import { useProgressRouter } from "@/lib/navigationProgress";
 import { supabase } from "@/lib/supabaseClient";
-import { getActivityLog, calcStreak, recordActivity } from "@/lib/supabaseApi";
+import { getActivityLog, calcStreak } from "@/lib/supabaseApi";
 import { FaUserCircle } from "react-icons/fa";
 import type { Profile } from "@/types/Profile";
 import EditProfileModal from "@/components/EditProfileModal";
@@ -15,6 +15,8 @@ import { PHRASES_PUBLIC } from "@/lib/featureFlags";
 import { guardQuery } from "@/lib/queryGuard";
 import { PROFILE_CREATED_EVENT } from "@/components/AppShell";
 import { resolveWord } from "@/lib/resolveClient";
+import { prepareWordPage } from "@/lib/openWordPage";
+import { getCurrentUser } from "@/lib/currentUser";
 import { emitQuotaExceeded } from "@/lib/quotaExceeded";
 import { useDisplayLocale } from "@/lib/useDisplayLocale";
 import { messages } from "@/lib/i18n/messages";
@@ -27,6 +29,7 @@ const Header = () => {
   const [authed, setAuthed] = useState<boolean | null>(null);
   const [isAnonymous, setIsAnonymous] = useState(false);
   const [profile, setProfile] = useState<Profile | null>(null);
+  const profileUserId = useRef<string | null>(null);
   const [currentStreak, setCurrentStreak] = useState(0);
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [searchValue, setSearchValue] = useState('');
@@ -39,22 +42,8 @@ const Header = () => {
   }, [pathname]);
 
   // 単語ページ上での検索は replace (履歴を積まない = 戻るで dashboard に戻れる)。
-  // /word/[word] は ISR 化しているので、直前に /resolve で dictionary_cache に入れた
-  // 新規語が 404 cache に化けないよう、遷移前にそのパスだけ明示的に revalidate する。
   const navigateAfterResolve = async (url: string) => {
-    const word = url.match(/^\/word\/([^/?#]+)/)?.[1]
-    if (word) {
-      try {
-        await fetch('/api/revalidate-word', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ word: decodeURIComponent(word).replace(/_/g, ' ') }),
-        })
-      } catch {
-        // 失敗しても遷移自体は続行。古い HTML が最長 24h 残るだけで、
-        // 続けて検索すれば次のナビで修復される。
-      }
-    }
+    await prepareWordPage(url)
     if (pathname.startsWith('/word/')) {
       router.replace(url);
     } else {
@@ -119,19 +108,20 @@ const Header = () => {
 
   useEffect(() => {
     const loadStreak = async () => {
-      const { data: { user } } = await supabase.auth.getUser();
+      const user = await getCurrentUser();
       if (!user) return;
-      await recordActivity(user.id)
       const dates = await getActivityLog(user.id)
       setCurrentStreak(calcStreak(dates));
     };
     const loadProfile = async () => {
-      const { data: { user } } = await supabase.auth.getUser();
+      const user = await getCurrentUser();
       setAuthed(!!user);
       setIsAnonymous(user?.is_anonymous === true);
-      if (!user) { setProfile(null); return; }
+      if (!user) { setProfile(null); profileUserId.current = null; return; }
+      // 画面を移るたびに読み直さない
+      if (profileUserId.current === user.id) return;
       const { data } = await supabase.from("profiles").select("*").eq("id", user.id).maybeSingle<Profile>();
-      if (data) setProfile(data);
+      if (data) { setProfile(data); profileUserId.current = user.id; }
     };
     loadProfile();
     loadStreak();

@@ -7,6 +7,7 @@ import {
   isEnglishVariant,
   type EnglishVariant,
 } from '@/types/EnglishVariant'
+import { getCurrentUser } from '@/lib/currentUser'
 import { supabase } from '@/lib/supabaseClient'
 
 // 英米切り替えの選択を全画面で共有する。
@@ -52,8 +53,8 @@ export function EnglishVariantProvider({ children }: { children: ReactNode }) {
       writeCache(saved)
     }
 
-    supabase.auth.getUser()
-      .then(({ data }) => (data.user ? loadSaved(data.user.id) : undefined))
+    getCurrentUser()
+      .then((user) => (user ? loadSaved(user.id) : undefined))
       .catch(() => {})
     return () => { cancelled = true }
   }, [])
@@ -62,10 +63,10 @@ export function EnglishVariantProvider({ children }: { children: ReactNode }) {
     touchedRef.current = true
     setVariantState(next)
     writeCache(next)
-    supabase.auth.getUser()
-      .then(async ({ data }) => {
-        if (!data.user) return
-        await supabase.from('profiles').update({ english_variant: next }).eq('id', data.user.id)
+    getCurrentUser()
+      .then(async (user) => {
+        if (!user) return
+        await supabase.from('profiles').update({ english_variant: next }).eq('id', user.id)
       })
       .catch(() => {})
   }, [])

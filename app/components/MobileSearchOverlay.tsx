@@ -8,6 +8,7 @@ import { PHRASES_PUBLIC } from '@/lib/featureFlags'
 import { guardQuery } from '@/lib/queryGuard'
 import SearchBox from './SearchBox'
 import { resolveWord } from '@/lib/resolveClient'
+import { prepareWordPage } from '@/lib/openWordPage'
 import { emitQuotaExceeded } from '@/lib/quotaExceeded'
 import { useDisplayLocale } from '@/lib/useDisplayLocale'
 import { messages } from '@/lib/i18n/messages'
@@ -86,23 +87,11 @@ export default function MobileSearchOverlay() {
   }, [open])
 
   // 単語ページから検索した場合は履歴を積まずに replace する
-  // (連続検索で戻るを押したら dashboard に戻れるように)。/word/[word] は ISR なので、
-  // /resolve 直後に埋めた辞書が 404 cache で隠れないよう該当パスを revalidate する。
+  // (連続検索で戻るを押したら dashboard に戻れるように)。
   // startTransition で包み、遷移完了 (新ページ描画完了) までモーダルを閉じない
   // → 遷移途中に直前ページが見える bug を防ぐ。close は上の useEffect で行う。
   const navigateAfterResolve = async (url: string) => {
-    const word = url.match(/^\/word\/([^/?#]+)/)?.[1]
-    if (word) {
-      try {
-        await fetch('/api/revalidate-word', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ word: decodeURIComponent(word).replace(/_/g, ' ') }),
-        })
-      } catch {
-        // 失敗しても遷移続行 (最長 24h で自然に治る)
-      }
-    }
+    await prepareWordPage(url)
     wasNavigating.current = true
     startTransition(() => {
       if (pathname.startsWith('/word/')) {

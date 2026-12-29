@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react'
 import { useProgressRouter } from '@/lib/navigationProgress'
+import { getCurrentUser } from '@/lib/currentUser'
 import { supabase } from '@/lib/supabaseClient'
 import PhraseCard, { type PhraseCardData } from '@/components/PhraseCard'
 import SignupRequiredModal from '@/components/SignupRequiredModal'
@@ -36,7 +37,7 @@ export default function PhraseCardEmbed({ phrase, linked = true }: {
 
   useEffect(() => {
     let alive = true
-    supabase.auth.getUser().then(async ({ data: { user } }) => {
+    getCurrentUser().then(async (user) => {
       if (!user || !alive) return
       setUserId(user.id)
       const { data } = await supabase
@@ -53,8 +54,8 @@ export default function PhraseCardEmbed({ phrase, linked = true }: {
   const handleSave = async () => {
     const ok = await ensureNativeGuestSession()
     if (!ok) { setShowModal(true); return }
-    const { data } = await supabase.auth.getUser()
-    const uid = data.user?.id ?? userId
+    const user = await getCurrentUser()
+    const uid = user?.id ?? userId
     if (!uid) { setShowModal(true); return }
     if (isSaved) {
       await supabase.from('saved_phrase_cards')

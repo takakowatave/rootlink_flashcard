@@ -20,7 +20,7 @@ import ShareMenu from '@/components/ShareMenu'
 import WordTopBar from '@/components/WordTopBar'
 import { buildShareText } from '@/lib/shareText'
 import { shareViaClipboardAndX, prefetchShareImage } from '@/lib/shareToX'
-import { toggleSaveStatus, fetchWordlists, updatePinnedSense, fetchWordsByEtymologyPart } from '@/lib/supabaseApi'
+import { toggleSaveStatus, fetchSavedWord, updatePinnedSense } from '@/lib/supabaseApi'
 import { useAuthReload } from '@/lib/useAuthReload'
 import { readLocalizedEtymologyJa } from '@/lib/etymologyDisplay'
 import { supabase } from '@/lib/supabaseClient'
@@ -143,12 +143,6 @@ type OxfordPayload = {
 }
 
 type DictionaryInput = OxfordPayload | RewrittenPayload | null | undefined
-
-type WordlistItem = {
-  word: string
-  saved_id?: string
-  pinned_sense_id?: string | null
-}
 
 // senseId ごとの grammatical note
 type GrammarTagsBySense = Record<string, string[]>
@@ -978,7 +972,7 @@ const grammarTags = useMemo<GrammarTagsBySense>(() => {
   const [isAuthed, setIsAuthed] = useState(false)
   const authedUserIdRef = useRef<string | null>(null)
   // 「このセッションでユーザーが明示的に押した保存状態」。
-  // mount 直後の fetchWordlists が DB の古いスナップショットを返して
+  // mount 直後の fetchSavedWord が DB の古いスナップショットを返して
   // 楽観更新を上書きする race condition を防ぐ (true=保存した / false=外した)。
   const saveIntentRef = useRef<Map<string, boolean>>(new Map())
 
@@ -997,8 +991,6 @@ const grammarTags = useMemo<GrammarTagsBySense>(() => {
   const shareBtnRef = useRef<HTMLButtonElement>(null)
   const [showCorrectionBanner, setShowCorrectionBanner] = useState(!!correctedFrom)
 
-  // etymology parts ごとにDBから同一ルートを持つ単語を取得して relatedWords を補完
-  const [enrichedEtymologyData, setEnrichedEtymologyData] = useState<EtymologyData | null>(null)
   // derivatives は AI が実在しない形も出すため、words テーブルに存在するものだけ表示
   // 初期値はサーバー側で filter 済み。SSR HTML に派生語リンクを出すために必要。
   const [existingDerivatives, setExistingDerivatives] = useState<string[]>(
@@ -1006,34 +998,8 @@ const grammarTags = useMemo<GrammarTagsBySense>(() => {
   )
 
   useEffect(() => {
-    if (etymologyData?.structure.type !== 'parts') {
-      setEnrichedEtymologyData(etymologyData)
-      return
-    }
-    const parts = etymologyData.structure.parts
-    Promise.all(parts.map(p => fetchWordsByEtymologyPart(p.text)))
-      .then(relatedPerPart => {
-        setEnrichedEtymologyData({
-          ...etymologyData,
-          structure: {
-            ...etymologyData.structure,
-            parts: parts.map((p, i) => {
-              const fetched = relatedPerPart[i]
-              if (fetched.length === 0) return p
-              const meanings: Record<string, string> = {}
-              fetched.forEach(({ word, meaning }) => { if (meaning) meanings[word] = meaning })
-              return {
-                ...p,
-                relatedWords: fetched.map(r => r.word),
-                relatedWordMeanings: meanings,
-              }
-            }),
-          },
-        } as EtymologyData)
-      })
-  }, [etymologyData])
-
-  useEffect(() => {
+    // サーバー側で確かめた一覧があるときは、同じことを DB に聞き直さない
+    if (initialExistingDerivatives) return
     if (derivatives.length === 0) {
       setExistingDerivatives([])
       return
@@ -1049,7 +1015,7 @@ const grammarTags = useMemo<GrammarTagsBySense>(() => {
         const found = new Set((data ?? []).map((r: { word: string }) => r.word.toLowerCase()))
         setExistingDerivatives(derivatives.filter(d => found.has(d.toLowerCase())))
       })
-  }, [derivatives])
+  }, [derivatives, initialExistingDerivatives])
 
   useEffect(() => {
     if (effectiveInitialPinnedSenseId) {
@@ -1081,18 +1047,13 @@ const grammarTags = useMemo<GrammarTagsBySense>(() => {
     }
     setIsAuthed(true)
     authedUserIdRef.current = userId
-    const list = (await fetchWordlists(userId)) as WordlistItem[]
-    // DB スナップショットに対し、ユーザーがこのセッションで明示的に押した保存状態を上書き適用。
+    const thisItem = await fetchSavedWord(userId, word)
+    // ユーザーがこのセッションで明示的に押した保存状態を優先する。
     // mount 時の非同期取得がタップ後に遅れて返ったときの保存ちらつきを防ぐ。
-    const serverSet = new Set(list.map((item) => item.word))
-    for (const [w, saved] of saveIntentRef.current) {
-      if (saved) serverSet.add(w)
-      else serverSet.delete(w)
-    }
-    setSavedWords([...serverSet])
-    const thisItem = list.find((item) => item.word === word)
+    const saved = saveIntentRef.current.get(word) ?? !!thisItem
+    setSavedWords(saved ? [word] : [])
     if (thisItem) {
-      setResolvedSavedId(thisItem.saved_id ?? null)
+      setResolvedSavedId(thisItem.saved_id)
       if (thisItem.pinned_sense_id) {
         setResolvedPinnedSenseId(thisItem.pinned_sense_id)
         setPinnedSenseId(thisItem.pinned_sense_id)
@@ -1117,7 +1078,7 @@ const grammarTags = useMemo<GrammarTagsBySense>(() => {
     const isSaved = savedWords.includes(word)
     const nextSaved = !isSaved
 
-    // ユーザーの意図を記録 (後続の fetchWordlists に上書きさせない)
+    // ユーザーの意図を記録 (後続の fetchSavedWord に上書きさせない)
     saveIntentRef.current.set(word, nextSaved)
 
     // 楽観的更新：API応答を待たずに即時UI反映
@@ -1261,7 +1222,7 @@ const grammarTags = useMemo<GrammarTagsBySense>(() => {
       pronunciation={pronunciation}
       usSpelling={dictionary && typeof dictionary === 'object' && 'usSpelling' in dictionary ? (dictionary as { usSpelling?: string }).usSpelling : undefined}
       etymology={etymology}
-      etymologyData={enrichedEtymologyData ?? etymologyData}
+      etymologyData={etymologyData}
       localizedEtymologyJa={localizedEtymologyJa}
       senses={displaySenses}
       lexicalUnits={lexicalUnits}
