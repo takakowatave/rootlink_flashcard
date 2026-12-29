@@ -14,7 +14,11 @@ import { useTtsAudio, playAudioAtRate, fetchTtsAudioUrl } from '@/lib/useTtsAudi
 import { useWordDetail } from '@/lib/wordDetailStack'
 import { resolveWord } from '@/lib/resolveClient'
 import { emitQuotaExceeded } from '@/lib/quotaExceeded'
+import { useEnglishVariant } from '@/lib/EnglishVariantProvider'
+import { pickHeadwordAudio, useHeadwordVariant } from '@/lib/useHeadwordVariant'
 import Badge from '@/components/Badge'
+import VariantTag from '@/components/VariantTag'
+import VariantToggle from '@/components/VariantToggle'
 
 type Pronunciation = {
   phoneticSpelling?: string
@@ -105,11 +109,15 @@ export default function EntryCard({
   onCardClick,
 }: Props) {
   // 見出し音声: Oxford 実録音があればそれを初期URLに、なければ TTS フォールバック
-  const headwordAudio = useTtsAudio({
+  const ukHeadwordAudio = useTtsAudio({
     endpoint: '/audio',
     body: { word: headword },
     initialUrl: pronunciation.audioFile ?? null,
   })
+
+  const { variant, setVariant } = useEnglishVariant()
+  const shown = useHeadwordVariant(headword, pronunciation?.phoneticSpelling, usSpelling)
+  const headwordAudio = pickHeadwordAudio(shown, ukHeadwordAudio)
 
   const wordDetail = useWordDetail()
   const [navigatingDerivative, setNavigatingDerivative] = useState<string | null>(null)
@@ -189,7 +197,7 @@ export default function EntryCard({
 
         {/* ── HEADER ── */}
         <CardHeader
-          title={headword}
+          title={shown.spelling}
           audioLoading={headwordAudio.loading}
           onPlayAudio={playAudio}
           audioUnavailable={headwordAudio.unavailable}
@@ -209,20 +217,16 @@ export default function EntryCard({
           tutorialAttr
         />
 
-        {/* IPA ＋ 米綴り */}
-        {(pronunciation?.phoneticSpelling || usSpelling) && (
+        {/* IPA ＋ 英米切り替え。選んでいないほうの綴りは出さない */}
+        {(pronunciation?.phoneticSpelling || shown.ipa || (!compact && shown.hasSpellingPair)) && (
           <div className="flex items-center gap-3 flex-wrap">
-            {pronunciation?.phoneticSpelling && (
-              <span className="text-base font-medium text-muted">
-                /{pronunciation.phoneticSpelling}/
-              </span>
-            )}
-            {usSpelling && (
+            {shown.ipa && (
               <span className="inline-flex items-center gap-1.5 text-base font-medium text-muted">
-                <span className="rounded-md border border-current px-1.5 py-px text-xs leading-tight">US</span>
-                {usSpelling}
+                {shown.isUkFallback && <VariantTag variant="uk" />}
+                /{shown.ipa}/
               </span>
             )}
+            {!compact && <VariantToggle value={variant} onChange={setVariant} />}
           </div>
         )}
 

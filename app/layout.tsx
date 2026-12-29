@@ -7,6 +7,7 @@ import { Analytics } from "@vercel/analytics/next";
 import { GoogleAnalytics } from "@next/third-parties/google";
 import type { Metadata, Viewport } from "next";
 import { LocaleProvider } from "@/lib/LocaleProvider";
+import { EnglishVariantProvider } from "@/lib/EnglishVariantProvider";
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -66,9 +67,11 @@ export default function RootLayout({
                 }}
             />
             <LocaleProvider initialLocale={locale}>
-                <AppShell>
-                    {children}
-                </AppShell>
+                <EnglishVariantProvider>
+                    <AppShell>
+                        {children}
+                    </AppShell>
+                </EnglishVariantProvider>
             </LocaleProvider>
             <DevBadge />
             <Analytics />

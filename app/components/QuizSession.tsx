@@ -22,7 +22,9 @@ import type { EtymologyData, LocalizedEtymologyJa } from '@/types/Etymology'
 import type { SpeakingInfo } from '@/types/Speaking'
 import { useDisplayLocale } from '@/lib/useDisplayLocale'
 import { messages } from '@/lib/i18n/messages'
+import { pickHeadwordAudio, useHeadwordVariant } from '@/lib/useHeadwordVariant'
 import Badge from '@/components/Badge'
+import VariantTag from '@/components/VariantTag'
 
 const QUIZ_CARD_TUTORIAL_KEY = 'rootlink_quiz_card_tutorial_v1_seen'
 
@@ -31,6 +33,7 @@ const QUIZ_CARD_TUTORIAL_KEY = 'rootlink_quiz_card_tutorial_v1_seen'
 export type QuizCard = {
   word: string
   ipa?: string
+  usSpelling?: string
   audioPath?: string
   meaning: string
   meaningEn: string
@@ -138,6 +141,7 @@ export function buildQuizCards(entries: QuizEntry[]): QuizCard[] {
     cards.push({
       word: item.word,
       ipa: d.ipa ?? undefined,
+      usSpelling: d.usSpelling,
       audioPath: audioFile,
       meaning,
       meaningEn: targetSense.definition ?? '',
@@ -221,11 +225,14 @@ function CardView({
   const t = messages[locale].quizSession
   const q = messages[locale].quiz
 
-  const headword = useTtsAudio(
+  const dictionaryHeadwordAudio = useTtsAudio(
     isPhrase
       ? { endpoint: '/audio/phrase/headword', body: { phrase_card_id: card.phrase_card_id! }, initialUrl: prefetchedHeadwordUrl ?? null }
       : { endpoint: '/audio', body: { word: card.word }, initialUrl: card.audioPath ?? prefetchedHeadwordUrl ?? null }
   )
+  // 熟語（phrase_cards）は英米切り替えの対象外
+  const shown = useHeadwordVariant(card.word, card.ipa, card.usSpelling)
+  const headword = isPhrase ? dictionaryHeadwordAudio : pickHeadwordAudio(shown, dictionaryHeadwordAudio)
   const example = useTtsAudio(
     isPhrase
       ? { endpoint: '/audio/phrase', body: { phrase_card_id: card.phrase_card_id! }, playbackRate: 1.2, initialUrl: prefetchedExampleUrl ?? null }
@@ -260,10 +267,10 @@ function CardView({
   // 単語モードで自動再生 ON のとき、カード切替のたびに見出し語音声を再生する。
   useEffect(() => {
     if (!autoPlayHeadwordAudio || speaking) return
-    if (mode !== 'word') return
+    if (mode !== 'word' || headword.unavailable) return
     headword.play().catch(() => {})
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [current, mode, autoPlayHeadwordAudio])
+  }, [current, mode, autoPlayHeadwordAudio, headword.unavailable])
 
   // 和訳はデータの強調部分（example_ja_highlight）で光らせる。無いカードだけ meaning から推定する
   const renderJaHighlighted = (ja: string) => {
@@ -384,10 +391,15 @@ function CardView({
                       {getPosLabel(card.pos, locale)}
                     </Badge>
                   )}
-                  <p className="text-4xl font-bold text-gray-800 tracking-wide">{isPhrase ? displayPhrase(card.word) : card.word}</p>
+                  <p className="text-4xl font-bold text-gray-800 tracking-wide">{isPhrase ? displayPhrase(card.word) : shown.spelling}</p>
                   <div className="flex items-center gap-2 mt-2 h-5 text-gray-400">
-                    {card.ipa && <span className="text-base">/{card.ipa}/</span>}
-                    <button onClick={headword.play} disabled={headword.loading} className="p-1 hover:text-primary-dark transition-colors disabled:opacity-50">
+                    {!isPhrase && shown.ipa && (
+                      <span className="inline-flex items-center gap-1.5 text-base">
+                        {shown.isUkFallback && <VariantTag variant="uk" />}
+                        /{shown.ipa}/
+                      </span>
+                    )}
+                    <button onClick={headword.play} disabled={headword.loading || headword.unavailable} className="p-1 hover:text-primary-dark transition-colors disabled:opacity-50">
                       {headword.loading
                         ? <svg className="size-4 animate-spin" fill="none" viewBox="0 0 24 24"><circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" /><path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z" /></svg>
                         : <HiSpeakerWave className="size-5" />}
@@ -453,6 +465,7 @@ function CardView({
 }
 
 function ResultRowContent({ card }: { card: QuizCard }) {
+  const { spelling } = useHeadwordVariant(card.word, undefined, card.usSpelling)
   if (card.speaking) {
     return (
       <span className="flex-1 min-w-0">
@@ -465,7 +478,7 @@ function ResultRowContent({ card }: { card: QuizCard }) {
   }
   return (
     <>
-      <span className="font-semibold text-gray-800 w-36 truncate">{card.phrase_card_id ? displayPhrase(card.word) : card.word}</span>
+      <span className="font-semibold text-gray-800 w-36 truncate">{card.phrase_card_id ? displayPhrase(card.word) : spelling}</span>
       <span className="text-gray-400 text-sm truncate flex-1">{card.meaning}</span>
       <span className="text-gray-300 text-base leading-none">›</span>
     </>

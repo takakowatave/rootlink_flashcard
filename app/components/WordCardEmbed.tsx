@@ -18,7 +18,9 @@ import { POS_LABEL_JA, POS_LABEL_EN } from '@/lib/pos'
 import { useDisplayLocale } from '@/lib/useDisplayLocale'
 import { readLocalizedEtymologyJa } from '@/lib/etymologyDisplay'
 import type { SavedWordDictionary } from '@/types/Dictionary'
+import { pickHeadwordAudio, useHeadwordVariant } from '@/lib/useHeadwordVariant'
 import Badge from '@/components/Badge'
+import VariantTag from '@/components/VariantTag'
 
 const SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL!
 
@@ -100,11 +102,14 @@ export default function WordCardEmbed({ word, dictionary, senseIndex }: Props) {
   // 音声（見出し語）— Oxford の実録音があればそれ、なければ TTS
   const headwordAudioInitial = dictionary?.audio?.audioUrl
     ?? (dictionary?.audio?.audioPath ? `${SUPABASE_URL}/storage/v1/object/public/${dictionary.audio.audioPath}` : null)
-  const headwordAudio = useTtsAudio({
+  const ukHeadwordAudio = useTtsAudio({
     endpoint: '/audio',
     body: { word },
     initialUrl: headwordAudioInitial,
   })
+
+  const shown = useHeadwordVariant(word, dictionary?.ipa ?? undefined, dictionary?.usSpelling)
+  const headwordAudio = pickHeadwordAudio(shown, ukHeadwordAudio)
 
   const [exampleAudioUrl, setExampleAudioUrl] = useState<string | null>(null)
   const [exampleAudioLoading, setExampleAudioLoading] = useState(false)
@@ -209,7 +214,7 @@ export default function WordCardEmbed({ word, dictionary, senseIndex }: Props) {
               onClick={handleHeadwordClick}
               className="text-2xl font-semibold text-primary hover:underline"
             >
-              {word}
+              {shown.spelling}
             </a>
             <p className="mt-1 text-sm text-muted">
               {L.open}
@@ -237,16 +242,16 @@ export default function WordCardEmbed({ word, dictionary, senseIndex }: Props) {
               onClick={handleHeadwordClick}
               className="text-2xl font-semibold leading-8 text-black hover:underline"
             >
-              {word}
+              {shown.spelling}
             </a>
             <button
               type="button"
               onClick={(e) => { e.preventDefault(); e.stopPropagation(); playHeadwordAudio() }}
-              disabled={headwordAudio.loading}
-              className="shrink-0"
+              disabled={headwordAudio.loading || headwordAudio.unavailable}
+              className="shrink-0 disabled:cursor-not-allowed"
               aria-label={L.playAudio}
             >
-              <HiSpeakerWave className={`size-6 ${headwordAudio.loading ? 'text-muted animate-pulse' : 'text-muted'}`} />
+              <HiSpeakerWave className={`size-6 text-muted ${headwordAudio.loading ? 'animate-pulse' : headwordAudio.unavailable ? 'opacity-30' : ''}`} />
             </button>
           </div>
           <button
@@ -262,9 +267,12 @@ export default function WordCardEmbed({ word, dictionary, senseIndex }: Props) {
         </div>
 
         {/* IPA */}
-        {dictionary.ipa && (
+        {shown.ipa && (
           <div className="flex items-center">
-            <span className="text-base font-medium text-muted">/{dictionary.ipa}/</span>
+            <span className="inline-flex items-center gap-1.5 text-base font-medium text-muted">
+              {shown.isUkFallback && <VariantTag variant="uk" />}
+              /{shown.ipa}/
+            </span>
           </div>
         )}
 

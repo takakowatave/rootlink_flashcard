@@ -12,6 +12,7 @@ import LPFooter from '@/components/LPFooter'
 import { HiSearch } from 'react-icons/hi'
 import { detectLpLocale } from '@/lib/getLpLocale'
 import type { DisplayLocale } from '@/types/DisplayLocale'
+import { toDictionarySpelling } from '@/lib/usSpelling'
 
 const API_BASE =
   process.env.NEXT_PUBLIC_CLOUDRUN_API_URL ??
@@ -63,7 +64,7 @@ export default function LPClient() {
       const res = await fetch(`${API_BASE}/resolve`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ query: trimmed }),
+        body: JSON.stringify({ query: toDictionarySpelling(trimmed) }),
       })
 
       if (!res.ok) { setError('NOT_EXIST'); setIsLoading(false); return }
