@@ -5,7 +5,7 @@ import { checkAdminServer } from '@/lib/adminAuth'
 // Cuppa 長尺動画ナレーション: Cloud Run の /audio/narration に proxy するだけ。
 // - 多層防御: Vercel 側で先に admin 判定 (403 を速く返す)
 // - 本物の認証は Cloud Run 側で Supabase Bearer + ADMIN_EMAILS を見ている
-// - OPENAI key は Cloud Run 側にしかない
+// - 音声は Cloud Run 側で作る
 // - 生成結果は Supabase Storage の公開 URL (audioUrl) を返す
 
 export const runtime = 'nodejs'

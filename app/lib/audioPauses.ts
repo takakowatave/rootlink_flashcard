@@ -6,9 +6,13 @@ import { MPEGDecoder } from 'mpg123-decoder'
 
 const WINDOW_MS = 10
 const SILENCE_DB = -34
+/** 短い無音は、ここまで下がったものだけを切れ目とみなす。fifth の th のような弱い子音は -40〜-50dB で止まる */
+const DEEP_SILENCE_DB = -50
 const MIN_PAUSE_MS = 160
+/** これ以上続く無音は、かすかな雑音が残っていて深く下がらなくても切れ目とみなす */
+const LONG_PAUSE_MS = 200
 /** 句読点の位置（文字数の割合）と切れ目の位置（時間の割合）のずれをここまで許す */
-const PUNCTUATION_TOLERANCE = 0.15
+const PUNCTUATION_TOLERANCE = 0.2
 
 export type Pause = { ms: number; position: number }
 
@@ -21,7 +25,9 @@ export function findPauses(samples: Float32Array, sampleRate: number): Pause[] |
     for (let k = i; k < i + size; k++) sum += samples[k] * samples[k]
     levels.push(Math.sqrt(sum / size))
   }
-  const threshold = levels.reduce((max, v) => Math.max(max, v), 0) * 10 ** (SILENCE_DB / 20)
+  const peak = levels.reduce((max, v) => Math.max(max, v), 0)
+  const threshold = peak * 10 ** (SILENCE_DB / 20)
+  const deepThreshold = peak * 10 ** (DEEP_SILENCE_DB / 20)
   const voiced = levels.flatMap((level, i) => (level > 0 && level >= threshold ? [i] : []))
   if (voiced.length < 2) return null
   const first = voiced[0]
@@ -29,7 +35,8 @@ export function findPauses(samples: Float32Array, sampleRate: number): Pause[] |
   return voiced.slice(1).flatMap((end, i) => {
     const start = voiced[i] + 1
     const ms = (end - start) * WINDOW_MS
-    return ms >= MIN_PAUSE_MS ? [{ ms, position: ((start + end) / 2 - first) / length }] : []
+    const stopped = levels.slice(start, end).some((level) => level <= deepThreshold)
+    return ms >= LONG_PAUSE_MS || (ms >= MIN_PAUSE_MS && stopped) ? [{ ms, position: ((start + end) / 2 - first) / length }] : []
   })
 }
 

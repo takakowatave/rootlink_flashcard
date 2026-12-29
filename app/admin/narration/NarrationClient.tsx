@@ -16,39 +16,11 @@ type Clip = {
   error?: string
 }
 
-// gpt-4o-mini-tts の全 voice に性別メモを付けた UI 用リスト。
-// 性別は OpenAI 公式 docs + 実聴の感触をベースにした参考値。
-const VOICES = [
-  { id: 'shimmer', label: 'shimmer (女性・やわらか)' },
-  { id: 'nova', label: 'nova (女性・若め)' },
-  { id: 'coral', label: 'coral (女性・あたたかみ)' },
-  { id: 'alloy', label: 'alloy (中性)' },
-  { id: 'sage', label: 'sage (中性)' },
-  { id: 'verse', label: 'verse (表現豊か)' },
-  { id: 'ash', label: 'ash (男性)' },
-  { id: 'ballad', label: 'ballad (男性・落ち着き)' },
-  { id: 'echo', label: 'echo (男性・クリア)' },
-  { id: 'fable', label: 'fable (男性・物語調)' },
-  { id: 'onyx', label: 'onyx (男性・低音)' },
-] as const
-type Voice = typeof VOICES[number]['id']
-
-const ACCENTS: Record<Accent, { label: string; prefix: string; instructions: string }> = {
-  JA: {
-    label: '日本語',
-    prefix: 'JA',
-    instructions: '自然な日本語で、落ち着いた先生の口調で読んでください。優しく、聞き手に語りかけるトーン。',
-  },
-  EN_GB: {
-    label: 'イギリス英語',
-    prefix: 'EN',
-    instructions: 'Speak in a clear, natural British English accent with standard Received Pronunciation. Natural narration pace.',
-  },
-  EN_US: {
-    label: 'アメリカ英語',
-    prefix: 'EN',
-    instructions: 'Speak in a clear, natural American English accent. Natural narration pace.',
-  },
+// 声は言語ごとに 1 つで、Cloud Run 側の googleSpeech.ts が決める。
+const ACCENTS: Record<Accent, { label: string; lang: string }> = {
+  JA: { label: '日本語', lang: 'ja-JP' },
+  EN_GB: { label: 'イギリス英語', lang: 'en-GB' },
+  EN_US: { label: 'アメリカ英語', lang: 'en-US' },
 }
 
 const DEFAULT_SCRIPT = `JA: こんにちは、Cuppa English です。
@@ -86,7 +58,6 @@ function makeFilename(index1: number, text: string): string {
 
 export default function NarrationClient() {
   const [script, setScript] = useState(DEFAULT_SCRIPT)
-  const [voice, setVoice] = useState<Voice>('shimmer')
   const [defaultAccent, setDefaultAccent] = useState<Accent>('JA')
   const [enAccent, setEnAccent] = useState<Accent>('EN_GB')
   const [speed, setSpeed] = useState(1.0)
@@ -105,8 +76,7 @@ export default function NarrationClient() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           text,
-          voice,
-          instructions: ACCENTS[accent].instructions,
+          lang: ACCENTS[accent].lang,
           speed,
         }),
       })
@@ -218,23 +188,12 @@ export default function NarrationClient() {
       <div className="max-w-[960px] mx-auto px-4 py-6 flex flex-col gap-4">
         <header className="flex items-center justify-between">
           <h1 className="text-lg font-bold text-gray-950">Narration (admin)</h1>
-          <span className="text-xs text-muted">gpt-4o-mini-tts · 500 call/day</span>
+          <span className="text-xs text-muted">Google Chirp 3 HD · 500 call/day</span>
         </header>
 
-        {/* 音声設定カード: voice / 英語アクセント / デフォルト言語 / speed */}
+        {/* 音声設定カード: 英語アクセント / デフォルト言語 / speed */}
         <section className="bg-white rounded-xl border border-line px-5 py-4 flex flex-col gap-4">
           <div className="flex flex-wrap items-center gap-4">
-            <label className="flex items-center gap-2 text-sm">
-              <span className="text-muted shrink-0">音声</span>
-              <select
-                value={voice}
-                onChange={e => setVoice(e.target.value as Voice)}
-                className="border border-line rounded-md px-3 h-9 text-sm bg-white"
-              >
-                {VOICES.map(v => <option key={v.id} value={v.id}>{v.label}</option>)}
-              </select>
-            </label>
-
             <label className="flex items-center gap-2 text-sm">
               <span className="text-muted shrink-0">英語アクセント</span>
               <select
