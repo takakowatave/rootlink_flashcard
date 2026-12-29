@@ -35,7 +35,7 @@ export default function VariantToggle({
           className={[
             'rounded-full px-3 py-1 text-xs font-medium transition',
             value === variant
-              ? 'bg-white text-zinc-900 shadow-sm'
+              ? 'bg-primary text-white shadow-sm'
               : 'text-zinc-500 hover:text-primary-dark',
           ].join(' ')}
         >

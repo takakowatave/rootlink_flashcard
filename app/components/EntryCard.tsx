@@ -217,8 +217,8 @@ export default function EntryCard({
           tutorialAttr
         />
 
-        {/* IPA ＋ もう一方の綴り ＋ 英米切り替え */}
-        {(pronunciation?.phoneticSpelling || shown.ipa || shown.other) && (
+        {/* IPA ＋ 英米切り替え。選んでいないほうの綴りは出さない */}
+        {(pronunciation?.phoneticSpelling || shown.ipa || (!compact && shown.hasSpellingPair)) && (
           <div className="flex items-center gap-3 flex-wrap">
             {shown.ipa && (
               <span className="inline-flex items-center gap-1.5 text-base font-medium text-muted">
@@ -227,12 +227,6 @@ export default function EntryCard({
               </span>
             )}
             {!compact && <VariantToggle value={variant} onChange={setVariant} />}
-            {shown.other && (
-              <span className="inline-flex items-center gap-1.5 text-base font-medium text-muted">
-                <VariantTag variant={shown.other.variant} />
-                {shown.other.spelling}
-              </span>
-            )}
           </div>
         )}
 

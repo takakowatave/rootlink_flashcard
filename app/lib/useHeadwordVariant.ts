@@ -4,7 +4,6 @@ import { useEffect, useState } from 'react'
 import { useEnglishVariant } from '@/lib/EnglishVariantProvider'
 import { toUsSpelling } from '@/lib/usSpelling'
 import { playAudioAtRate } from '@/lib/useTtsAudio'
-import type { EnglishVariant } from '@/types/EnglishVariant'
 
 // アメリカ式の発音記号と音声ファイル名（見出し語 → データ）。
 // 発音記号は CMU Pronouncing Dictionary を元に作り、品詞で読みが変わる語などは手で直した。
@@ -36,8 +35,8 @@ function loadUsHeadwords(): Promise<UsHeadwordMap> {
 export type HeadwordVariant = {
   spelling: string
   ipa?: string
-  /** もう一方の綴り。英米で同じなら undefined */
-  other?: { variant: EnglishVariant; spelling: string }
+  /** 英米で綴りが違うか */
+  hasSpellingPair: boolean
   /** アメリカ式を選んでいるが、この語のデータが無いのでイギリス式を見せている */
   isUkFallback: boolean
   /** 見出しの音声（イギリス発音）を鳴らしてよいか。アメリカ式の表示中に英音声は流さない */
@@ -62,9 +61,6 @@ export function useHeadwordVariant(headword: string, ukIpa?: string, dictionaryU
   const { variant } = useEnglishVariant()
   const [map, setMap] = useState<UsHeadwordMap | null>(usHeadwords)
   const [failed, setFailed] = useState(false)
-  // 対応表から補う綴りはマウント後に足す（SSR の単語ページの本文を変えないため）
-  const [mounted, setMounted] = useState(false)
-  useEffect(() => setMounted(true), [])
 
   useEffect(() => {
     if (variant !== 'us' || map) return
@@ -76,14 +72,14 @@ export function useHeadwordVariant(headword: string, ukIpa?: string, dictionaryU
     return () => { cancelled = true }
   }, [variant, map, headword])
 
-  const usSpelling = (mounted ? toUsSpelling(headword) : undefined) ?? dictionaryUsSpelling
-  const hasOther = !!usSpelling && usSpelling !== headword
+  const usSpelling = toUsSpelling(headword) ?? dictionaryUsSpelling
+  const hasSpellingPair = !!usSpelling && usSpelling !== headword
 
   if (variant === 'uk') {
     return {
       spelling: headword,
       ipa: ukIpa,
-      other: hasOther ? { variant: 'us', spelling: usSpelling } : undefined,
+      hasSpellingPair,
       isUkFallback: false,
       canPlayUkAudio: true,
     }
@@ -95,7 +91,7 @@ export function useHeadwordVariant(headword: string, ukIpa?: string, dictionaryU
   return {
     spelling: usSpelling ?? headword,
     ipa: found?.ipa ?? (isUkFallback ? ukIpa : undefined),
-    other: hasOther ? { variant: 'uk', spelling: headword } : undefined,
+    hasSpellingPair,
     isUkFallback,
     canPlayUkAudio: isUkFallback,
     usAudioUrl: found?.audio ? `${US_AUDIO_BASE}/${found.audio}.mp3` : undefined,
