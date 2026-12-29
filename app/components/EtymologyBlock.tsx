@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useProgressRouter } from '@/lib/navigationProgress'
 import { MdRemoveCircle, MdAddCircle } from 'react-icons/md'
-import CardIllustration from '@/components/CardIllustration'
+import IllustratedText from '@/components/IllustratedText'
 import { fetchWordGlosses } from '@/lib/wordGloss'
 import { supabase } from '@/lib/supabaseClient'
 import { readLocalizedEtymologyJa, isRedundantEtymologyDescription } from '@/lib/etymologyDisplay'
@@ -483,18 +483,13 @@ export default function EtymologyBlock({
         })}
       </div>
 
-      {/* 由来の説明とイラスト。説明が長いときは絵の下へ回り込む */}
+      {/* 由来の説明とイラスト */}
       {(hasEtymologyText || illustrationSrc) && (
-        <div className="flow-root">
-          {illustrationSrc && (
-            <div className="float-right ml-3 w-36">
-              <CardIllustration src={illustrationSrc} alt={`${headword} のイラスト`} />
-            </div>
-          )}
+        <IllustratedText illustrationSrc={illustrationSrc} alt={`${headword} のイラスト`}>
           {hasEtymologyText && (
             <p className="text-[14px] text-primary-hover leading-[20px]">{displayedEtymologyDescription}</p>
           )}
-        </div>
+        </IllustratedText>
       )}
     </div>
   )

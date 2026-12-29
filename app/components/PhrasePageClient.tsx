@@ -14,7 +14,6 @@ import { TYPE_LABEL, REGISTER_LABEL, LOCALE_LABEL, pickLabel } from '@/lib/phras
 import SenseRow from '@/components/SenseRow'
 import CardShell from '@/components/CardShell'
 import CardHeader from '@/components/CardHeader'
-import CardIllustration from '@/components/CardIllustration'
 import ReportContentLink from '@/components/ReportContentLink'
 import DeckScrollStrip from '@/components/DeckScrollStrip'
 import { stripPhraseParens, displayPhrase, phraseHighlightTerms } from '@/lib/phraseDisplay'
@@ -226,9 +225,6 @@ export default function PhrasePageClient({ card, containingDecks, linkableCompon
       {showSignupModal && <SignupRequiredModal onClose={() => setShowSignupModal(false)} />}
       {!embedded && <WordTopBar query={displayPhrase(card.phrase)} displayLocale={displayLocale} />}
       <CardShell>
-        {illustrationSrc && (
-          <CardIllustration src={illustrationSrc} alt={`${displayPhrase(card.phrase)} のイラスト`} className="mb-3" />
-        )}
         {/* タイトル + 再生 + ブックマーク */}
         <CardHeader
           title={displayPhrase(card.phrase)}
@@ -284,6 +280,7 @@ export default function PhrasePageClient({ card, containingDecks, linkableCompon
                 translationHighlight={sense.example_ja_highlight}
                 explanation={explanation}
                 usEquivalent={idx === 0 && !showDetailSections ? usEquivalent : null}
+                illustration={idx === 0 && illustrationSrc ? { src: illustrationSrc, alt: `${displayPhrase(card.phrase)} のイラスト` } : undefined}
               />
             )
           })}
