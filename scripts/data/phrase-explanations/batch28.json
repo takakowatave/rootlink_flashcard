@@ -1,0 +1,1588 @@
+[
+ {
+  "phrase": "protective colouring",
+  "extra_examples": [
+   {
+    "en": "The moth's protective colouring makes it hard to see on tree bark.",
+    "ja": "その蛾は保護色のおかげで木の幹の上では見つけにくい。",
+    "ja_highlight": [
+     "保護色"
+    ]
+   },
+   {
+    "en": "Many desert animals have sandy protective colouring.",
+    "ja": "砂漠の動物の多くは砂の色の保護色を持っている。",
+    "ja_highlight": [
+     "保護色"
+    ]
+   }
+  ],
+  "usage_note_ja": "colouring はイギリスのつづり。アメリカでは coloring。日常では camouflage のほうがよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "camouflage",
+    "note_ja": "「カモフラージュ、迷彩」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "radioactive substance",
+  "extra_examples": [
+   {
+    "en": "Radioactive substances must be stored safely.",
+    "ja": "放射性物質は安全に保管しなければならない。",
+    "ja_highlight": [
+     "放射性物質"
+    ]
+   },
+   {
+    "en": "The water was tested for radioactive substances.",
+    "ja": "その水は放射性物質の検査を受けた。",
+    "ja_highlight": [
+     "放射性物質"
+    ]
+   }
+  ],
+  "usage_note_ja": "ニュースでは radioactive material もよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "radioactive material",
+    "note_ja": "「放射性物質」"
+   },
+   {
+    "phrase": "nuclear waste",
+    "note_ja": "「核廃棄物」"
+   }
+  ],
+  "origin_ja": "radio は「放射」、active は「活発な」。放射線を活発に出すことから。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "reclaimed wastewater",
+  "extra_examples": [
+   {
+    "en": "Reclaimed wastewater is used to water parks.",
+    "ja": "再生水は公園の水やりに使われている。",
+    "ja_highlight": [
+     "再生水"
+    ]
+   },
+   {
+    "en": "Some cities now drink treated reclaimed wastewater.",
+    "ja": "処理した再生水を飲み水にしている都市もある。",
+    "ja_highlight": [
+     "再生水"
+    ]
+   }
+  ],
+  "usage_note_ja": "reclaimed water や recycled water とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "recycled water",
+    "note_ja": "「再生水」"
+   }
+  ],
+  "origin_ja": "reclaim は「取り戻す、再利用する」。",
+  "related_phrases": [
+   "sewage treatment plant"
+  ]
+ },
+ {
+  "phrase": "red tide",
+  "extra_examples": [
+   {
+    "en": "A red tide killed thousands of fish.",
+    "ja": "赤潮で何千匹もの魚が死んだ。",
+    "ja_highlight": [
+     "赤潮"
+    ]
+   },
+   {
+    "en": "Swimming was banned because of the red tide.",
+    "ja": "赤潮のため遊泳が禁止された。",
+    "ja_highlight": [
+     "赤潮"
+    ]
+   }
+  ],
+  "usage_note_ja": "専門家は harmful algal bloom（有害藻類の異常発生）と呼ぶことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "algal bloom",
+    "note_ja": "「藻類の大量発生」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "saline water",
+  "extra_examples": [
+   {
+    "en": "Most of the water on Earth is saline water.",
+    "ja": "地球上の水の大部分は塩水だ。",
+    "ja_highlight": [
+     "塩水"
+    ]
+   },
+   {
+    "en": "Rice does not grow well in saline water.",
+    "ja": "米は塩水ではよく育たない。",
+    "ja_highlight": [
+     "塩水"
+    ]
+   }
+  ],
+  "usage_note_ja": "日常では salt water と言う。",
+  "similar_ja": [
+   {
+    "phrase": "salt water",
+    "note_ja": "「塩水」"
+   },
+   {
+    "phrase": "fresh water",
+    "note_ja": "「淡水」反対の意味"
+   }
+  ],
+  "origin_ja": "saline はラテン語の「塩（sal）」から。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "sea urchin",
+  "extra_examples": [
+   {
+    "en": "Be careful not to step on a sea urchin.",
+    "ja": "ウニを踏まないように気をつけて。",
+    "ja_highlight": [
+     "ウニ"
+    ]
+   },
+   {
+    "en": "Sea urchin is a popular sushi topping in Japan.",
+    "ja": "日本ではウニは人気のある寿司ネタだ。",
+    "ja_highlight": [
+     "ウニ"
+    ]
+   }
+  ],
+  "usage_note_ja": "寿司のウニは英語圏でも uni と呼ぶことがある。",
+  "similar_ja": [
+   {
+    "phrase": "starfish",
+    "note_ja": "「ヒトデ」"
+   }
+  ],
+  "origin_ja": "urchin は古い英語で「ハリネズミ」。とげだらけの姿が似ていることから。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "sea wall",
+  "extra_examples": [
+   {
+    "en": "The town built a higher sea wall after the tsunami.",
+    "ja": "その町は津波のあとでもっと高い防潮堤を築いた。",
+    "ja_highlight": [
+     "防潮堤"
+    ]
+   },
+   {
+    "en": "Waves crashed against the sea wall.",
+    "ja": "波が防潮堤に打ちつけた。",
+    "ja_highlight": [
+     "防潮堤"
+    ]
+   }
+  ],
+  "usage_note_ja": "seawall と1語で書くこともある。",
+  "similar_ja": [
+   {
+    "phrase": "breakwater",
+    "note_ja": "「防波堤」"
+   },
+   {
+    "phrase": "embankment",
+    "note_ja": "「堤防」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "sewage treatment plant",
+  "extra_examples": [
+   {
+    "en": "The new sewage treatment plant will serve the whole city.",
+    "ja": "新しい下水処理場は街全体の下水を処理する。",
+    "ja_highlight": [
+     "下水処理場"
+    ]
+   },
+   {
+    "en": "Water from the sewage treatment plant flows into the river.",
+    "ja": "下水処理場からの水は川に流れこむ。",
+    "ja_highlight": [
+     "下水処理場"
+    ]
+   }
+  ],
+  "usage_note_ja": "sewage works（イギリス）や wastewater treatment plant とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "sewage works",
+    "note_ja": "イギリスの「下水処理場」"
+   },
+   {
+    "phrase": "wastewater treatment plant",
+    "note_ja": "「排水処理施設」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "reclaimed wastewater"
+  ]
+ },
+ {
+  "phrase": "spring tide",
+  "extra_examples": [
+   {
+    "en": "Spring tides happen around the full moon and new moon.",
+    "ja": "大潮は満月と新月のころに起こる。",
+    "ja_highlight": [
+     "大潮"
+    ]
+   },
+   {
+    "en": "The beach floods at spring tide.",
+    "ja": "大潮のときは浜が水につかる。",
+    "ja_highlight": [
+     "大潮"
+    ]
+   }
+  ],
+  "usage_note_ja": "名前に spring とあるが季節の春とは関係ない。",
+  "similar_ja": [
+   {
+    "phrase": "neap tide",
+    "note_ja": "「小潮」反対の意味"
+   },
+   {
+    "phrase": "high tide",
+    "note_ja": "「満潮」"
+   }
+  ],
+  "origin_ja": "spring は「湧き上がる」の意味で、潮が大きく満ちることから。",
+  "related_phrases": [
+   "flood tide",
+   "ebb tide"
+  ]
+ },
+ {
+  "phrase": "structural formula",
+  "extra_examples": [
+   {
+    "en": "Draw the structural formula of ethanol.",
+    "ja": "エタノールの構造式を書きなさい。",
+    "ja_highlight": [
+     "構造式"
+    ]
+   },
+   {
+    "en": "The structural formula shows how the atoms are joined.",
+    "ja": "構造式は原子がどうつながっているかを示している。",
+    "ja_highlight": [
+     "構造式"
+    ]
+   }
+  ],
+  "usage_note_ja": "化学の授業で使う用語。",
+  "similar_ja": [
+   {
+    "phrase": "chemical formula",
+    "note_ja": "「化学式」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "chemical reaction"
+  ]
+ },
+ {
+  "phrase": "sulphuric acid",
+  "extra_examples": [
+   {
+    "en": "Sulphuric acid is used in car batteries.",
+    "ja": "硫酸は車のバッテリーに使われている。",
+    "ja_highlight": [
+     "硫酸"
+    ]
+   },
+   {
+    "en": "Sulphuric acid can cause serious burns.",
+    "ja": "硫酸はひどいやけどを引き起こすことがある。",
+    "ja_highlight": [
+     "硫酸"
+    ]
+   }
+  ],
+  "usage_note_ja": "sulphuric はイギリスのつづり。アメリカでは sulfuric と書く。",
+  "similar_ja": [
+   {
+    "phrase": "nitric acid",
+    "note_ja": "「硝酸」"
+   }
+  ],
+  "origin_ja": "sulphur（硫黄）から。",
+  "related_phrases": [
+   "nitric acid",
+   "acid rain"
+  ]
+ },
+ {
+  "phrase": "summer solstice",
+  "extra_examples": [
+   {
+    "en": "Thousands gather at Stonehenge for the summer solstice.",
+    "ja": "夏至には何千人もがストーンヘンジに集まる。",
+    "ja_highlight": [
+     "夏至"
+    ]
+   },
+   {
+    "en": "The summer solstice is the longest day of the year.",
+    "ja": "夏至は一年で最も昼が長い日だ。",
+    "ja_highlight": [
+     "夏至"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスではストーンヘンジで夏至の朝日を見る集まりが有名。",
+  "similar_ja": [
+   {
+    "phrase": "winter solstice",
+    "note_ja": "「冬至」反対の意味"
+   },
+   {
+    "phrase": "vernal equinox",
+    "note_ja": "「春分」"
+   }
+  ],
+  "origin_ja": "solstice はラテン語の「太陽（sol）が止まる（sistere）」から。太陽の高さの変化が止まって見えることから。",
+  "related_phrases": [
+   "winter solstice",
+   "vernal equinox"
+  ]
+ },
+ {
+  "phrase": "surface tension",
+  "extra_examples": [
+   {
+    "en": "Surface tension lets some insects walk on water.",
+    "ja": "表面張力のおかげで水の上を歩ける虫もいる。",
+    "ja_highlight": [
+     "表面張力"
+    ]
+   },
+   {
+    "en": "Soap reduces the surface tension of water.",
+    "ja": "石けんは水の表面張力を弱める。",
+    "ja_highlight": [
+     "表面張力"
+    ]
+   }
+  ],
+  "usage_note_ja": "理科の用語。",
+  "similar_ja": [
+   {
+    "phrase": "capillary action",
+    "note_ja": "「毛管現象」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "capillary action"
+  ]
+ },
+ {
+  "phrase": "synthetic fibre",
+  "extra_examples": [
+   {
+    "en": "Nylon was the first synthetic fibre.",
+    "ja": "ナイロンは最初の合成繊維だった。",
+    "ja_highlight": [
+     "合成繊維"
+    ]
+   },
+   {
+    "en": "This jacket is made from synthetic fibres.",
+    "ja": "このジャケットは合成繊維でできている。",
+    "ja_highlight": [
+     "合成繊維"
+    ]
+   }
+  ],
+  "usage_note_ja": "fibre はイギリスのつづり。アメリカでは fiber。",
+  "similar_ja": [
+   {
+    "phrase": "natural fibre",
+    "note_ja": "「天然繊維」反対の意味"
+   }
+  ],
+  "origin_ja": "synthetic は「合成された」。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "the Indian Ocean",
+  "extra_examples": [
+   {
+    "en": "The Maldives are in the Indian Ocean.",
+    "ja": "モルディブはインド洋にある。",
+    "ja_highlight": [
+     "インド洋"
+    ]
+   },
+   {
+    "en": "The ship crossed the Indian Ocean.",
+    "ja": "船はインド洋を渡った。",
+    "ja_highlight": [
+     "インド洋"
+    ]
+   }
+  ],
+  "usage_note_ja": "海や大洋の名前には the を付ける。",
+  "similar_ja": [
+   {
+    "phrase": "the Pacific Ocean",
+    "note_ja": "「太平洋」"
+   },
+   {
+    "phrase": "the Atlantic Ocean",
+    "note_ja": "「大西洋」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "the Internet",
+  "extra_examples": [
+   {
+    "en": "I found the recipe on the Internet.",
+    "ja": "そのレシピはインターネットで見つけた。",
+    "ja_highlight": [
+     "インターネット"
+    ]
+   },
+   {
+    "en": "The Internet has changed how we shop.",
+    "ja": "インターネットは私たちの買い物の仕方を変えた。",
+    "ja_highlight": [
+     "インターネット"
+    ]
+   }
+  ],
+  "usage_note_ja": "最近は小文字で the internet と書くことが多い。on the Internet の形で使う。",
+  "similar_ja": [
+   {
+    "phrase": "online",
+    "note_ja": "「オンラインで」"
+   },
+   {
+    "phrase": "the World Wide Web",
+    "note_ja": "「ウェブ」"
+   }
+  ],
+  "origin_ja": "inter（間の）＋ network。ネットワーク同士をつなぐネットワークという意味。",
+  "related_phrases": [
+   "the World Wide Web"
+  ]
+ },
+ {
+  "phrase": "the World Wide Web",
+  "extra_examples": [
+   {
+    "en": "Tim Berners-Lee invented the World Wide Web in 1989.",
+    "ja": "ティム・バーナーズ＝リーは1989年にワールド・ワイド・ウェブを考案した。",
+    "ja_highlight": [
+     "ワールド・ワイド・ウェブ"
+    ]
+   },
+   {
+    "en": "The World Wide Web runs on the Internet.",
+    "ja": "ワールド・ワイド・ウェブはインターネットの上で動いている。",
+    "ja_highlight": [
+     "ワールド・ワイド・ウェブ"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では the web と言う。URL の www はこの略。",
+  "similar_ja": [
+   {
+    "phrase": "the Internet",
+    "note_ja": "「インターネット」"
+   }
+  ],
+  "origin_ja": "世界中（world wide）に張りめぐらされたクモの巣（web）のように文書がつながることから。",
+  "related_phrases": [
+   "the Internet"
+  ]
+ },
+ {
+  "phrase": "tide rip",
+  "extra_examples": [
+   {
+    "en": "Fishermen avoid the tide rip near the cape.",
+    "ja": "漁師は岬の近くの激潮水域を避ける。",
+    "ja_highlight": [
+     "激潮水域"
+    ]
+   },
+   {
+    "en": "Our boat was caught in a tide rip.",
+    "ja": "私たちの船は激潮水域にはまってしまった。",
+    "ja_highlight": [
+     "激潮水域"
+    ]
+   }
+  ],
+  "usage_note_ja": "専門的な言い方。rip だけでも通じる。",
+  "similar_ja": [
+   {
+    "phrase": "rip current",
+    "note_ja": "「離岸流」浜から沖へ流れる強い流れ"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "tropical rainforest",
+  "extra_examples": [
+   {
+    "en": "The Amazon is the largest tropical rainforest in the world.",
+    "ja": "アマゾンは世界最大の熱帯雨林だ。",
+    "ja_highlight": [
+     "熱帯雨林"
+    ]
+   },
+   {
+    "en": "Tropical rainforests are being cut down at an alarming rate.",
+    "ja": "熱帯雨林は驚くほどの速さで伐採されている。",
+    "ja_highlight": [
+     "熱帯雨林"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では rainforest だけで通じる。",
+  "similar_ja": [
+   {
+    "phrase": "rainforest",
+    "note_ja": "「雨林」"
+   },
+   {
+    "phrase": "jungle",
+    "note_ja": "「ジャングル」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "slash-and-burn agriculture",
+   "species diversity"
+  ]
+ },
+ {
+  "phrase": "watery grave",
+  "extra_examples": [
+   {
+    "en": "Hundreds of sailors went to a watery grave.",
+    "ja": "何百人もの水兵が水死した。",
+    "ja_highlight": [
+     "水死"
+    ]
+   },
+   {
+    "en": "The ship and its crew met a watery grave.",
+    "ja": "その船と乗組員は水死の運命をたどった。",
+    "ja_highlight": [
+     "水死"
+    ]
+   }
+  ],
+  "usage_note_ja": "文学的な言い方。go to a watery grave や meet a watery grave の形で使う。",
+  "similar_ja": [
+   {
+    "phrase": "drown",
+    "note_ja": "「溺れ死ぬ」"
+   }
+  ],
+  "origin_ja": "海の底を「水の墓」にたとえた言い方。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "winter solstice",
+  "extra_examples": [
+   {
+    "en": "The winter solstice falls around 21 December.",
+    "ja": "冬至は12月21日ごろだ。",
+    "ja_highlight": [
+     "冬至"
+    ]
+   },
+   {
+    "en": "In Japan people take a yuzu bath on the winter solstice.",
+    "ja": "日本では冬至にゆず湯に入る。",
+    "ja_highlight": [
+     "冬至"
+    ]
+   }
+  ],
+  "usage_note_ja": "冬至を過ぎると昼が長くなっていく。",
+  "similar_ja": [
+   {
+    "phrase": "summer solstice",
+    "note_ja": "「夏至」反対の意味"
+   },
+   {
+    "phrase": "autumnal equinox",
+    "note_ja": "「秋分」"
+   }
+  ],
+  "origin_ja": "solstice はラテン語の「太陽（sol）が止まる（sistere）」から。",
+  "related_phrases": [
+   "summer solstice",
+   "autumnal equinox"
+  ]
+ },
+ {
+  "phrase": "admission procedure",
+  "extra_examples": [
+   {
+    "en": "Please complete the admission procedures by 31 March.",
+    "ja": "3月31日までに入学手続きを済ませてください。",
+    "ja_highlight": [
+     "入学手続き"
+    ]
+   },
+   {
+    "en": "The admission procedure is different for international students.",
+    "ja": "留学生は入学手続きが異なる。",
+    "ja_highlight": [
+     "入学手続き"
+    ]
+   }
+  ],
+  "usage_note_ja": "admission procedures と複数形で使うことが多い。病院の「入院手続き」にも使う。",
+  "similar_ja": [
+   {
+    "phrase": "enrolment",
+    "note_ja": "「入学、登録」"
+   },
+   {
+    "phrase": "registration",
+    "note_ja": "「登録」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "admission requirement"
+  ]
+ },
+ {
+  "phrase": "admission requirement",
+  "extra_examples": [
+   {
+    "en": "What are the admission requirements for this course?",
+    "ja": "この課程の入学資格は何ですか。",
+    "ja_highlight": [
+     "入学資格"
+    ]
+   },
+   {
+    "en": "You need an IELTS score of 6.5 to meet the admission requirements.",
+    "ja": "入学要件を満たすにはIELTSで6.5が必要だ。",
+    "ja_highlight": [
+     "入学要件"
+    ]
+   }
+  ],
+  "usage_note_ja": "entry requirements（イギリス）とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "entry requirements",
+    "note_ja": "イギリスの「入学条件」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "admission procedure"
+  ]
+ },
+ {
+  "phrase": "ageing society",
+  "extra_examples": [
+   {
+    "en": "Japan is a rapidly ageing society.",
+    "ja": "日本は急速に進む高齢化社会だ。",
+    "ja_highlight": [
+     "高齢化社会"
+    ]
+   },
+   {
+    "en": "An ageing society needs more care workers.",
+    "ja": "高齢化社会ではもっと多くの介護職員が必要になる。",
+    "ja_highlight": [
+     "高齢化社会"
+    ]
+   }
+  ],
+  "usage_note_ja": "ageing population（高齢化する人口）もよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "ageing population",
+    "note_ja": "「高齢化人口」"
+   },
+   {
+    "phrase": "low birth rate",
+    "note_ja": "「少子化」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "demographic transition"
+  ]
+ },
+ {
+  "phrase": "antitrust law",
+  "extra_examples": [
+   {
+    "en": "The company was accused of breaking antitrust law.",
+    "ja": "その会社は独占禁止法違反で訴えられた。",
+    "ja_highlight": [
+     "独占禁止法"
+    ]
+   },
+   {
+    "en": "Antitrust laws protect competition.",
+    "ja": "独占禁止法は競争を守る。",
+    "ja_highlight": [
+     "独占禁止法"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの言い方。イギリスでは competition law。",
+  "similar_ja": [
+   {
+    "phrase": "competition law",
+    "note_ja": "イギリスの「競争法」"
+   }
+  ],
+  "origin_ja": "trust は19世紀アメリカの「企業連合」。それに反対する（anti）法律という意味。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "blue chip",
+  "extra_examples": [
+   {
+    "en": "She only invests in blue chip companies.",
+    "ja": "彼女は優良企業にしか投資しない。",
+    "ja_highlight": [
+     "優良企業"
+    ]
+   },
+   {
+    "en": "Blue chip stocks fell slightly today.",
+    "ja": "今日は優良株がわずかに下がった。",
+    "ja_highlight": [
+     "優良株"
+    ]
+   }
+  ],
+  "usage_note_ja": "形容詞的に blue-chip company のようにも使う。",
+  "similar_ja": [
+   {
+    "phrase": "large-cap stock",
+    "note_ja": "「大型株」"
+   }
+  ],
+  "origin_ja": "ポーカーで最も価値の高いチップが青色だったことから。",
+  "related_phrases": [
+   "stock market"
+  ]
+ },
+ {
+  "phrase": "boarding house",
+  "extra_examples": [
+   {
+    "en": "He stayed in a boarding house near the station.",
+    "ja": "彼は駅の近くの下宿に住んでいた。",
+    "ja_highlight": [
+     "下宿"
+    ]
+   },
+   {
+    "en": "The boarding house served breakfast and dinner.",
+    "ja": "その下宿は朝食と夕食を出してくれた。",
+    "ja_highlight": [
+     "下宿"
+    ]
+   }
+  ],
+  "usage_note_ja": "今は少し古い言い方。食事つきの下宿は board and lodging。",
+  "similar_ja": [
+   {
+    "phrase": "guest house",
+    "note_ja": "「民宿、ゲストハウス」"
+   },
+   {
+    "phrase": "B&B",
+    "note_ja": "「朝食つきの宿」"
+   }
+  ],
+  "origin_ja": "board は「食卓」。食事つきの家という意味。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "board of directors",
+  "extra_examples": [
+   {
+    "en": "The board of directors approved the plan.",
+    "ja": "役員会はその計画を承認した。",
+    "ja_highlight": [
+     "役員会"
+    ]
+   },
+   {
+    "en": "She was appointed to the board of directors.",
+    "ja": "彼女は理事会の一員に任命された。",
+    "ja_highlight": [
+     "理事会"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では the board だけでよい。",
+  "similar_ja": [
+   {
+    "phrase": "the board",
+    "note_ja": "「役員会」"
+   },
+   {
+    "phrase": "executive committee",
+    "note_ja": "「執行委員会」"
+   }
+  ],
+  "origin_ja": "board はもともと「テーブル」。役員がテーブルを囲んで話し合ったことから。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "break-even point",
+  "extra_examples": [
+   {
+    "en": "The shop reached its break-even point after two years.",
+    "ja": "その店は2年後に損益分岐点に達した。",
+    "ja_highlight": [
+     "損益分岐点"
+    ]
+   },
+   {
+    "en": "We need to sell 500 units to hit the break-even point.",
+    "ja": "損益分岐点に届くには500個売る必要がある。",
+    "ja_highlight": [
+     "損益分岐点"
+    ]
+   }
+  ],
+  "usage_note_ja": "動詞は break even（収支がとんとんになる）。",
+  "similar_ja": [
+   {
+    "phrase": "break even",
+    "note_ja": "「収支がとんとんになる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "cash flow"
+  ]
+ },
+ {
+  "phrase": "business transaction",
+  "extra_examples": [
+   {
+    "en": "All business transactions are recorded.",
+    "ja": "すべての商取引が記録されている。",
+    "ja_highlight": [
+     "商取引"
+    ]
+   },
+   {
+    "en": "The bank checks unusual business transactions.",
+    "ja": "銀行は不審な取引を確認する。",
+    "ja_highlight": [
+     "取引"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では transaction だけで「取引、決済」を表すことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "deal",
+    "note_ja": "「取引」"
+   },
+   {
+    "phrase": "trade",
+    "note_ja": "「売買」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "capital gains",
+  "extra_examples": [
+   {
+    "en": "You have to pay tax on capital gains.",
+    "ja": "キャピタルゲインには税金がかかる。",
+    "ja_highlight": [
+     "キャピタルゲイン"
+    ]
+   },
+   {
+    "en": "He made large capital gains when he sold his house.",
+    "ja": "彼は家を売って大きな資本利得を得た。",
+    "ja_highlight": [
+     "資本利得"
+    ]
+   }
+  ],
+  "usage_note_ja": "税金の話でよく出る。capital gains tax（譲渡所得税）。",
+  "similar_ja": [
+   {
+    "phrase": "profit",
+    "note_ja": "「利益」"
+   },
+   {
+    "phrase": "capital loss",
+    "note_ja": "「キャピタルロス」反対の意味"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "stock market"
+  ]
+ },
+ {
+  "phrase": "cash flow",
+  "extra_examples": [
+   {
+    "en": "Many small businesses fail because of cash flow problems.",
+    "ja": "多くの小さな会社はキャッシュフローの問題でつぶれる。",
+    "ja_highlight": [
+     "キャッシュフロー"
+    ]
+   },
+   {
+    "en": "Good cash flow lets you pay staff on time.",
+    "ja": "キャッシュフローが良ければ社員に期限どおり給料を払える。",
+    "ja_highlight": [
+     "キャッシュフロー"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では cash flow problems（資金繰りの問題）の形でよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "liquidity",
+    "note_ja": "「流動性」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "break-even point"
+  ]
+ },
+ {
+  "phrase": "checking account",
+  "extra_examples": [
+   {
+    "en": "I'd like to open a checking account.",
+    "ja": "当座預金口座を開きたい。",
+    "ja_highlight": [
+     "当座預金口座"
+    ]
+   },
+   {
+    "en": "My salary goes straight into my checking account.",
+    "ja": "給料は当座預金口座に直接振りこまれる。",
+    "ja_highlight": [
+     "当座預金口座"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの言い方。イギリスでは current account。",
+  "similar_ja": [
+   {
+    "phrase": "current account",
+    "note_ja": "イギリスの「当座預金口座」"
+   },
+   {
+    "phrase": "savings account",
+    "note_ja": "「普通預金口座」"
+   }
+  ],
+  "origin_ja": "小切手（check）を切るための口座という意味。",
+  "related_phrases": [
+   "savings account"
+  ]
+ },
+ {
+  "phrase": "college of liberal arts",
+  "extra_examples": [
+   {
+    "en": "She studied history at the college of liberal arts.",
+    "ja": "彼女は教養学部で歴史を学んだ。",
+    "ja_highlight": [
+     "教養学部"
+    ]
+   },
+   {
+    "en": "The college of liberal arts offers small classes.",
+    "ja": "その教養学部は少人数の授業を行っている。",
+    "ja_highlight": [
+     "教養学部"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカでは liberal arts college（教養大学）という小規模大学の形もある。",
+  "similar_ja": [
+   {
+    "phrase": "faculty of arts",
+    "note_ja": "イギリスの「人文学部」"
+   }
+  ],
+  "origin_ja": "liberal arts は古代ローマの「自由人（liberalis）が学ぶ技芸」から。",
+  "related_phrases": [
+   "dean of the faculty"
+  ]
+ },
+ {
+  "phrase": "consumer goods",
+  "extra_examples": [
+   {
+    "en": "Prices of consumer goods have gone up.",
+    "ja": "消費財の価格が上がった。",
+    "ja_highlight": [
+     "消費財"
+    ]
+   },
+   {
+    "en": "The company makes consumer goods such as shampoo.",
+    "ja": "その会社はシャンプーなどの消費財を作っている。",
+    "ja_highlight": [
+     "消費財"
+    ]
+   }
+  ],
+  "usage_note_ja": "常に複数形で使う。",
+  "similar_ja": [
+   {
+    "phrase": "capital goods",
+    "note_ja": "「資本財」反対の意味"
+   },
+   {
+    "phrase": "household goods",
+    "note_ja": "「家庭用品」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "consumer price index"
+  ]
+ },
+ {
+  "phrase": "consumer price index",
+  "extra_examples": [
+   {
+    "en": "The consumer price index rose by 3% last year.",
+    "ja": "昨年の消費者物価指数は3％上がった。",
+    "ja_highlight": [
+     "消費者物価指数"
+    ]
+   },
+   {
+    "en": "Economists watch the consumer price index closely.",
+    "ja": "経済学者は消費者物価指数を注意深く見ている。",
+    "ja_highlight": [
+     "消費者物価指数"
+    ]
+   }
+  ],
+  "usage_note_ja": "ニュースでは CPI と略す。",
+  "similar_ja": [
+   {
+    "phrase": "inflation",
+    "note_ja": "「インフレ」"
+   },
+   {
+    "phrase": "stock price index",
+    "note_ja": "「株価指数」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "consumer goods",
+   "stock price index"
+  ]
+ },
+ {
+  "phrase": "dean of the faculty",
+  "extra_examples": [
+   {
+    "en": "The dean of the faculty gave a speech at graduation.",
+    "ja": "学部長が卒業式でスピーチをした。",
+    "ja_highlight": [
+     "学部長"
+    ]
+   },
+   {
+    "en": "You need to ask the dean of the faculty for permission.",
+    "ja": "学部長に許可をもらう必要がある。",
+    "ja_highlight": [
+     "学部長"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では dean だけでよい。",
+  "similar_ja": [
+   {
+    "phrase": "dean",
+    "note_ja": "「学部長」"
+   },
+   {
+    "phrase": "vice-chancellor",
+    "note_ja": "イギリスの「学長」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "faculty meeting"
+  ]
+ },
+ {
+  "phrase": "developing country",
+  "extra_examples": [
+   {
+    "en": "Many developing countries need clean water.",
+    "ja": "多くの発展途上国はきれいな水を必要としている。",
+    "ja_highlight": [
+     "発展途上国"
+    ]
+   },
+   {
+    "en": "The charity builds schools in developing countries.",
+    "ja": "その慈善団体は発展途上国に学校を建てている。",
+    "ja_highlight": [
+     "発展途上国"
+    ]
+   }
+  ],
+  "usage_note_ja": "最近は low-income country と言うこともある。",
+  "similar_ja": [
+   {
+    "phrase": "developed country",
+    "note_ja": "「先進国」反対の意味"
+   },
+   {
+    "phrase": "advanced nation",
+    "note_ja": "「先進国」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "advanced nation",
+   "industrial country"
+  ]
+ },
+ {
+  "phrase": "doctor's degree",
+  "extra_examples": [
+   {
+    "en": "She has a doctor's degree in physics.",
+    "ja": "彼女は物理学の博士号を持っている。",
+    "ja_highlight": [
+     "博士号"
+    ]
+   },
+   {
+    "en": "It took him five years to get his doctor's degree.",
+    "ja": "彼が博士号を取るのに5年かかった。",
+    "ja_highlight": [
+     "博士号"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では PhD（ピーエイチディー）や doctorate のほうがよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "PhD",
+    "note_ja": "「博士号」"
+   },
+   {
+    "phrase": "master's degree",
+    "note_ja": "「修士号」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "master's degree"
+  ]
+ },
+ {
+  "phrase": "educational administration",
+  "extra_examples": [
+   {
+    "en": "He works in educational administration.",
+    "ja": "彼は教育行政の仕事をしている。",
+    "ja_highlight": [
+     "教育行政"
+    ]
+   },
+   {
+    "en": "The course covers educational administration and policy.",
+    "ja": "その講座は教育行政と政策を扱う。",
+    "ja_highlight": [
+     "教育行政"
+    ]
+   }
+  ],
+  "usage_note_ja": "少し硬い言い方。",
+  "similar_ja": [
+   {
+    "phrase": "education policy",
+    "note_ja": "「教育政策」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "elementary school",
+  "extra_examples": [
+   {
+    "en": "My son is in his second year of elementary school.",
+    "ja": "息子は小学校2年生だ。",
+    "ja_highlight": [
+     "小学校"
+    ]
+   },
+   {
+    "en": "I walked to elementary school every day.",
+    "ja": "毎日歩いて小学校に通っていた。",
+    "ja_highlight": [
+     "小学校"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの言い方。イギリスでは primary school。",
+  "similar_ja": [
+   {
+    "phrase": "primary school",
+    "note_ja": "イギリスの「小学校」"
+   },
+   {
+    "phrase": "grade school",
+    "note_ja": "アメリカの「小学校」くだけた言い方"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "entrance ceremony",
+  "extra_examples": [
+   {
+    "en": "My mother came to my entrance ceremony.",
+    "ja": "母が入学式に来てくれた。",
+    "ja_highlight": [
+     "入学式"
+    ]
+   },
+   {
+    "en": "Cherry blossoms were in bloom at the entrance ceremony.",
+    "ja": "入学式のときは桜が咲いていた。",
+    "ja_highlight": [
+     "入学式"
+    ]
+   }
+  ],
+  "usage_note_ja": "英語圏にはほぼない行事なので、外国人には説明が必要。",
+  "similar_ja": [
+   {
+    "phrase": "orientation",
+    "note_ja": "「オリエンテーション」"
+   },
+   {
+    "phrase": "graduation ceremony",
+    "note_ja": "「卒業式」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "equal opportunity",
+  "extra_examples": [
+   {
+    "en": "The company is an equal opportunity employer.",
+    "ja": "その会社は機会均等を守る雇用主だ。",
+    "ja_highlight": [
+     "機会均等"
+    ]
+   },
+   {
+    "en": "Everyone deserves equal opportunity in education.",
+    "ja": "誰もが教育で機会均等を受けるべきだ。",
+    "ja_highlight": [
+     "機会均等"
+    ]
+   }
+  ],
+  "usage_note_ja": "求人広告の an equal opportunity employer は「差別をしない雇用主」という決まり文句。",
+  "similar_ja": [
+   {
+    "phrase": "level playing field",
+    "note_ja": "「公平な条件」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "human rights"
+  ]
+ },
+ {
+  "phrase": "exchange rate",
+  "extra_examples": [
+   {
+    "en": "What's the exchange rate for yen today?",
+    "ja": "今日の円の為替レートはいくら？",
+    "ja_highlight": [
+     "為替レート"
+    ]
+   },
+   {
+    "en": "The weak exchange rate makes travel abroad expensive.",
+    "ja": "為替レートが不利で海外旅行が高くつく。",
+    "ja_highlight": [
+     "為替レート"
+    ]
+   }
+  ],
+  "usage_note_ja": "旅行の両替でよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "foreign exchange",
+    "note_ja": "「外国為替」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "foreign exchange market"
+  ]
+ },
+ {
+  "phrase": "extracurricular activity",
+  "extra_examples": [
+   {
+    "en": "She takes part in lots of extracurricular activities.",
+    "ja": "彼女はたくさんの課外活動に参加している。",
+    "ja_highlight": [
+     "課外活動"
+    ]
+   },
+   {
+    "en": "Universities look at your extracurricular activities.",
+    "ja": "大学は課外活動も見る。",
+    "ja_highlight": [
+     "課外活動"
+    ]
+   }
+  ],
+  "usage_note_ja": "複数形 extracurricular activities で使うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "club activity",
+    "note_ja": "「部活動」"
+   },
+   {
+    "phrase": "after-school club",
+    "note_ja": "イギリスの「放課後のクラブ」"
+   }
+  ],
+  "origin_ja": "extra（外の）＋ curriculum（教育課程）。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "faculty meeting",
+  "extra_examples": [
+   {
+    "en": "The decision was made at the faculty meeting.",
+    "ja": "その決定は教授会で下された。",
+    "ja_highlight": [
+     "教授会"
+    ]
+   },
+   {
+    "en": "There's a faculty meeting every Wednesday.",
+    "ja": "毎週水曜日に教授会がある。",
+    "ja_highlight": [
+     "教授会"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカでは faculty は「教員全体」の意味。",
+  "similar_ja": [
+   {
+    "phrase": "staff meeting",
+    "note_ja": "「職員会議」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "dean of the faculty"
+  ]
+ },
+ {
+  "phrase": "final oral defence",
+  "extra_examples": [
+   {
+    "en": "She passed her final oral defence last week.",
+    "ja": "彼女は先週最終口頭試問に合格した。",
+    "ja_highlight": [
+     "最終口頭試問"
+    ]
+   },
+   {
+    "en": "He was nervous before his final oral defence.",
+    "ja": "彼は最終口頭試問の前に緊張していた。",
+    "ja_highlight": [
+     "最終口頭試問"
+    ]
+   }
+  ],
+  "usage_note_ja": "defence はイギリスのつづり。イギリスでは viva（ヴァイヴァ）と呼ぶのが普通。",
+  "similar_ja": [
+   {
+    "phrase": "viva",
+    "note_ja": "イギリスの「口頭試問」"
+   },
+   {
+    "phrase": "thesis defense",
+    "note_ja": "アメリカの「論文審査」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "doctor's degree"
+  ]
+ },
+ {
+  "phrase": "financial market",
+  "extra_examples": [
+   {
+    "en": "Financial markets reacted badly to the news.",
+    "ja": "金融市場はその知らせに悪い反応を示した。",
+    "ja_highlight": [
+     "金融市場"
+    ]
+   },
+   {
+    "en": "The crisis shook the global financial market.",
+    "ja": "その危機は世界の金融市場を揺るがした。",
+    "ja_highlight": [
+     "金融市場"
+    ]
+   }
+  ],
+  "usage_note_ja": "the markets だけでも金融市場を指すことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "stock market",
+    "note_ja": "「株式市場」"
+   },
+   {
+    "phrase": "foreign exchange market",
+    "note_ja": "「外国為替市場」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "stock market",
+   "foreign exchange market"
+  ]
+ },
+ {
+  "phrase": "financial reform",
+  "extra_examples": [
+   {
+    "en": "The government promised financial reform.",
+    "ja": "政府は財政改革を約束した。",
+    "ja_highlight": [
+     "財政改革"
+    ]
+   },
+   {
+    "en": "Financial reform is needed to prevent another crisis.",
+    "ja": "次の危機を防ぐには財政改革が必要だ。",
+    "ja_highlight": [
+     "財政改革"
+    ]
+   }
+  ],
+  "usage_note_ja": "文脈によって「金融改革」とも訳す。",
+  "similar_ja": [
+   {
+    "phrase": "fiscal reform",
+    "note_ja": "「財政改革」"
+   },
+   {
+    "phrase": "regulation",
+    "note_ja": "「規制」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "fine arts",
+  "extra_examples": [
+   {
+    "en": "She has a degree in fine arts.",
+    "ja": "彼女は美術の学位を持っている。",
+    "ja_highlight": [
+     "美術"
+    ]
+   },
+   {
+    "en": "The museum has a large collection of fine arts.",
+    "ja": "その美術館は美術品を数多く所蔵している。",
+    "ja_highlight": [
+     "美術品"
+    ]
+   }
+  ],
+  "usage_note_ja": "大学の専攻名としてよく見る。",
+  "similar_ja": [
+   {
+    "phrase": "applied arts",
+    "note_ja": "「応用美術」"
+   },
+   {
+    "phrase": "visual arts",
+    "note_ja": "「視覚芸術」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "college of liberal arts"
+  ]
+ }
+]

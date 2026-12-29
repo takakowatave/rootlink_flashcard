@@ -1,0 +1,1608 @@
+[
+ {
+  "phrase": "foreign exchange market",
+  "extra_examples": [
+   {
+    "en": "The foreign exchange market is open 24 hours a day.",
+    "ja": "外国為替市場は24時間開いている。",
+    "ja_highlight": [
+     "外国為替市場"
+    ]
+   },
+   {
+    "en": "The yen fell on the foreign exchange market.",
+    "ja": "外国為替市場で円が下がった。",
+    "ja_highlight": [
+     "外国為替市場"
+    ]
+   }
+  ],
+  "usage_note_ja": "forex（フォレックス）や FX と略す。",
+  "similar_ja": [
+   {
+    "phrase": "forex",
+    "note_ja": "「外国為替」"
+   },
+   {
+    "phrase": "exchange rate",
+    "note_ja": "「為替レート」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "exchange rate",
+   "financial market"
+  ]
+ },
+ {
+  "phrase": "foreign exchange reserves",
+  "extra_examples": [
+   {
+    "en": "China has the largest foreign exchange reserves.",
+    "ja": "中国は最大の外貨準備高を持っている。",
+    "ja_highlight": [
+     "外貨準備高"
+    ]
+   },
+   {
+    "en": "The central bank used its foreign exchange reserves to support the currency.",
+    "ja": "中央銀行は自国通貨を支えるため外国為替準備を使った。",
+    "ja_highlight": [
+     "外国為替準備"
+    ]
+   }
+  ],
+  "usage_note_ja": "ニュースでは forex reserves とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "currency reserves",
+    "note_ja": "「通貨準備」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "foreign exchange market"
+  ]
+ },
+ {
+  "phrase": "graduate school",
+  "extra_examples": [
+   {
+    "en": "She's applying to graduate school.",
+    "ja": "彼女は大学院に出願している。",
+    "ja_highlight": [
+     "大学院"
+    ]
+   },
+   {
+    "en": "I met my husband in graduate school.",
+    "ja": "夫とは大学院で出会った。",
+    "ja_highlight": [
+     "大学院"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカでは grad school とよく略す。イギリスでは postgraduate study などと言う。",
+  "similar_ja": [
+   {
+    "phrase": "postgraduate",
+    "note_ja": "イギリスの「大学院の」"
+   },
+   {
+    "phrase": "grad school",
+    "note_ja": "「大学院」くだけた言い方"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "master's degree"
+  ]
+ },
+ {
+  "phrase": "graduation thesis",
+  "extra_examples": [
+   {
+    "en": "I'm writing my graduation thesis on Shakespeare.",
+    "ja": "シェイクスピアについて卒業論文を書いている。",
+    "ja_highlight": [
+     "卒業論文"
+    ]
+   },
+   {
+    "en": "The graduation thesis must be 20,000 words.",
+    "ja": "卒業論文は2万語書く必要がある。",
+    "ja_highlight": [
+     "卒業論文"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスでは dissertation、アメリカでは senior thesis と言うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "dissertation",
+    "note_ja": "イギリスの「卒業論文」"
+   },
+   {
+    "phrase": "senior thesis",
+    "note_ja": "アメリカの「卒業論文」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "final oral defence"
+  ]
+ },
+ {
+  "phrase": "high interest rate",
+  "extra_examples": [
+   {
+    "en": "High interest rates make mortgages expensive.",
+    "ja": "高金利で住宅ローンが高くつく。",
+    "ja_highlight": [
+     "高金利"
+    ]
+   },
+   {
+    "en": "Savers benefit from a high interest rate.",
+    "ja": "預金者は高金利で得をする。",
+    "ja_highlight": [
+     "高金利"
+    ]
+   }
+  ],
+  "usage_note_ja": "複数形 high interest rates で使うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "rate hike",
+    "note_ja": "「利上げ」"
+   },
+   {
+    "phrase": "interest rate",
+    "note_ja": "「金利」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "interest rate",
+   "rate hike"
+  ]
+ },
+ {
+  "phrase": "high yield",
+  "extra_examples": [
+   {
+    "en": "High yield bonds carry more risk.",
+    "ja": "高利回りの債券はリスクも大きい。",
+    "ja_highlight": [
+     "高利回り"
+    ]
+   },
+   {
+    "en": "The fund promises a high yield.",
+    "ja": "その投資信託は高利回りを約束している。",
+    "ja_highlight": [
+     "高利回り"
+    ]
+   }
+  ],
+  "usage_note_ja": "形容詞として high-yield bond のようにも使う。",
+  "similar_ja": [
+   {
+    "phrase": "return",
+    "note_ja": "「収益」"
+   },
+   {
+    "phrase": "junk bond",
+    "note_ja": "「ジャンク債」"
+   }
+  ],
+  "origin_ja": "yield は「産み出す」。作物の「収穫量」と同じ語。",
+  "related_phrases": [
+   "investment trust"
+  ]
+ },
+ {
+  "phrase": "honor student",
+  "extra_examples": [
+   {
+    "en": "She was an honor student all through high school.",
+    "ja": "彼女は高校の間ずっと優等生だった。",
+    "ja_highlight": [
+     "優等生"
+    ]
+   },
+   {
+    "en": "My son made the honor roll as an honor student.",
+    "ja": "息子は優等生として成績優秀者名簿に載った。",
+    "ja_highlight": [
+     "優等生"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの言い方。イギリスでは top student などと言う。",
+  "similar_ja": [
+   {
+    "phrase": "straight-A student",
+    "note_ja": "「オールAの学生」"
+   },
+   {
+    "phrase": "top student",
+    "note_ja": "「成績優秀な学生」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "human rights",
+  "extra_examples": [
+   {
+    "en": "The group campaigns for human rights.",
+    "ja": "その団体は人権のために活動している。",
+    "ja_highlight": [
+     "人権"
+    ]
+   },
+   {
+    "en": "Freedom of speech is a basic human right.",
+    "ja": "言論の自由は基本的人権だ。",
+    "ja_highlight": [
+     "人権"
+    ]
+   }
+  ],
+  "usage_note_ja": "一つの権利を指すときは a human right と単数になる。",
+  "similar_ja": [
+   {
+    "phrase": "civil rights",
+    "note_ja": "「公民権」"
+   },
+   {
+    "phrase": "equal opportunity",
+    "note_ja": "「機会均等」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "the civil rights movement",
+   "equal opportunity"
+  ]
+ },
+ {
+  "phrase": "indigenous people",
+  "extra_examples": [
+   {
+    "en": "The indigenous people of Australia have lived there for over 50,000 years.",
+    "ja": "オーストラリアの先住民は5万年以上そこで暮らしてきた。",
+    "ja_highlight": [
+     "先住民"
+    ]
+   },
+   {
+    "en": "The land belongs to the indigenous people.",
+    "ja": "その土地は先住民のものだ。",
+    "ja_highlight": [
+     "先住民"
+    ]
+   }
+  ],
+  "usage_note_ja": "natives よりも敬意のこもった言い方として使われる。",
+  "similar_ja": [
+   {
+    "phrase": "native people",
+    "note_ja": "「先住の人々」"
+   },
+   {
+    "phrase": "First Nations",
+    "note_ja": "カナダの「先住民」"
+   }
+  ],
+  "origin_ja": "indigenous はラテン語の「その土地で生まれた」。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "industrial country",
+  "extra_examples": [
+   {
+    "en": "Germany is a major industrial country.",
+    "ja": "ドイツは主要な工業国だ。",
+    "ja_highlight": [
+     "工業国"
+    ]
+   },
+   {
+    "en": "Industrial countries produce most of the world's emissions.",
+    "ja": "世界の排出量の大部分は工業国が出している。",
+    "ja_highlight": [
+     "工業国"
+    ]
+   }
+  ],
+  "usage_note_ja": "industrialised country とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "developed country",
+    "note_ja": "「先進国」"
+   },
+   {
+    "phrase": "advanced nation",
+    "note_ja": "「先進国」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "advanced nation",
+   "developing country"
+  ]
+ },
+ {
+  "phrase": "interest rate",
+  "extra_examples": [
+   {
+    "en": "The bank raised its interest rate.",
+    "ja": "銀行は金利を上げた。",
+    "ja_highlight": [
+     "金利"
+    ]
+   },
+   {
+    "en": "What's the interest rate on this loan?",
+    "ja": "このローンの利率はいくら？",
+    "ja_highlight": [
+     "利率"
+    ]
+   }
+  ],
+  "usage_note_ja": "ニュースでは interest rates と複数形が多い。",
+  "similar_ja": [
+   {
+    "phrase": "rate hike",
+    "note_ja": "「利上げ」"
+   },
+   {
+    "phrase": "APR",
+    "note_ja": "「年率」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "rate hike",
+   "high interest rate"
+  ]
+ },
+ {
+  "phrase": "investment trust",
+  "extra_examples": [
+   {
+    "en": "She puts money into an investment trust every month.",
+    "ja": "彼女は毎月投資信託にお金を入れている。",
+    "ja_highlight": [
+     "投資信託"
+    ]
+   },
+   {
+    "en": "Investment trusts spread the risk across many companies.",
+    "ja": "投資信託は多くの企業にリスクを分散する。",
+    "ja_highlight": [
+     "投資信託"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカでは mutual fund がより一般的。",
+  "similar_ja": [
+   {
+    "phrase": "mutual fund",
+    "note_ja": "アメリカの「投資信託」"
+   },
+   {
+    "phrase": "unit trust",
+    "note_ja": "イギリスの「ユニット型投資信託」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "stock market"
+  ]
+ },
+ {
+  "phrase": "labour union",
+  "extra_examples": [
+   {
+    "en": "The labour union called a strike.",
+    "ja": "労働組合はストライキを呼びかけた。",
+    "ja_highlight": [
+     "労働組合"
+    ]
+   },
+   {
+    "en": "She joined the labour union when she started work.",
+    "ja": "彼女は働き始めたときに労働組合に入った。",
+    "ja_highlight": [
+     "労働組合"
+    ]
+   }
+  ],
+  "usage_note_ja": "labour はイギリスのつづり。アメリカでは labor union、イギリスでは trade union が普通。",
+  "similar_ja": [
+   {
+    "phrase": "trade union",
+    "note_ja": "イギリスの「労働組合」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "lay off",
+  "extra_examples": [
+   {
+    "en": "The factory had to lay off 200 workers.",
+    "ja": "工場は200人を解雇しなければならなかった。",
+    "ja_highlight": [
+     "解雇し"
+    ]
+   },
+   {
+    "en": "Many staff were laid off during the recession.",
+    "ja": "不況の間に多くの社員が解雇された。",
+    "ja_highlight": [
+     "解雇された"
+    ]
+   }
+  ],
+  "usage_note_ja": "lay off smoking のように「〜をやめる」というくだけた意味もある。",
+  "similar_ja": [
+   {
+    "phrase": "make redundant",
+    "note_ja": "イギリスの「人員削減で解雇する」"
+   },
+   {
+    "phrase": "fire",
+    "note_ja": "「首にする」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "lay someone off"
+  ]
+ },
+ {
+  "phrase": "master's degree",
+  "extra_examples": [
+   {
+    "en": "She has a master's degree in economics.",
+    "ja": "彼女は経済学の修士号を持っている。",
+    "ja_highlight": [
+     "修士号"
+    ]
+   },
+   {
+    "en": "A master's degree usually takes one year in the UK.",
+    "ja": "イギリスでは修士号は普通1年で取れる。",
+    "ja_highlight": [
+     "修士号"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では master's だけでも通じる。MA や MSc などの略号もある。",
+  "similar_ja": [
+   {
+    "phrase": "doctor's degree",
+    "note_ja": "「博士号」"
+   },
+   {
+    "phrase": "bachelor's degree",
+    "note_ja": "「学士号」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "doctor's degree",
+   "graduate school"
+  ]
+ },
+ {
+  "phrase": "official discount rate",
+  "extra_examples": [
+   {
+    "en": "The Bank of Japan cut the official discount rate.",
+    "ja": "日本銀行は公定歩合を引き下げた。",
+    "ja_highlight": [
+     "公定歩合"
+    ]
+   },
+   {
+    "en": "The official discount rate affects all bank loans.",
+    "ja": "公定歩合はすべての銀行融資に影響する。",
+    "ja_highlight": [
+     "公定歩合"
+    ]
+   }
+  ],
+  "usage_note_ja": "古い用語。今は policy rate（政策金利）と言うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "policy rate",
+    "note_ja": "「政策金利」"
+   },
+   {
+    "phrase": "base rate",
+    "note_ja": "イギリスの「政策金利」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "interest rate"
+  ]
+ },
+ {
+  "phrase": "per capita",
+  "extra_examples": [
+   {
+    "en": "Japan's per capita income is high.",
+    "ja": "日本の1人当たりの所得は高い。",
+    "ja_highlight": [
+     "1人当たり"
+    ]
+   },
+   {
+    "en": "They eat more rice per capita than any other country.",
+    "ja": "彼らは1人当たりの米の消費量がどの国よりも多い。",
+    "ja_highlight": [
+     "1人当たり"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話なら per person のほうが自然。",
+  "similar_ja": [
+   {
+    "phrase": "per person",
+    "note_ja": "「1人につき」"
+   },
+   {
+    "phrase": "per head",
+    "note_ja": "「1人当たり」"
+   }
+  ],
+  "origin_ja": "ラテン語で「頭（caput）ごとに」。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "rate hike",
+  "extra_examples": [
+   {
+    "en": "The central bank announced a rate hike.",
+    "ja": "中央銀行は利上げを発表した。",
+    "ja_highlight": [
+     "利上げ"
+    ]
+   },
+   {
+    "en": "Another rate hike is expected next month.",
+    "ja": "来月もう一度利上げがあると予想されている。",
+    "ja_highlight": [
+     "利上げ"
+    ]
+   }
+  ],
+  "usage_note_ja": "hike は「急な値上げ」。報道でよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "rate cut",
+    "note_ja": "「利下げ」反対の意味"
+   },
+   {
+    "phrase": "interest rate",
+    "note_ja": "「金利」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "interest rate",
+   "high interest rate"
+  ]
+ },
+ {
+  "phrase": "retirement benefit",
+  "extra_examples": [
+   {
+    "en": "Retirement benefits are paid monthly.",
+    "ja": "退職給付金は毎月支払われる。",
+    "ja_highlight": [
+     "退職給付金"
+    ]
+   },
+   {
+    "en": "The company cut its retirement benefits.",
+    "ja": "その会社は退職給付金を削減した。",
+    "ja_highlight": [
+     "退職給付金"
+    ]
+   }
+  ],
+  "usage_note_ja": "retirement benefits と複数形で使うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "pension",
+    "note_ja": "「年金」"
+   },
+   {
+    "phrase": "severance pay",
+    "note_ja": "「退職金」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "savings account",
+  "extra_examples": [
+   {
+    "en": "I put some money in my savings account every month.",
+    "ja": "毎月少しずつ普通預金口座にお金を入れている。",
+    "ja_highlight": [
+     "普通預金口座"
+    ]
+   },
+   {
+    "en": "Savings accounts pay very little interest now.",
+    "ja": "今は普通預金口座の利息はとても少ない。",
+    "ja_highlight": [
+     "普通預金口座"
+    ]
+   }
+  ],
+  "usage_note_ja": "日常の支払い用の口座は current account（イギリス）や checking account（アメリカ）。",
+  "similar_ja": [
+   {
+    "phrase": "checking account",
+    "note_ja": "「当座預金口座」"
+   },
+   {
+    "phrase": "current account",
+    "note_ja": "イギリスの「当座預金口座」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "checking account"
+  ]
+ },
+ {
+  "phrase": "securities industry",
+  "extra_examples": [
+   {
+    "en": "He has worked in the securities industry for 20 years.",
+    "ja": "彼は20年間証券業界で働いている。",
+    "ja_highlight": [
+     "証券業界"
+    ]
+   },
+   {
+    "en": "The securities industry is strictly regulated.",
+    "ja": "証券業界は厳しく規制されている。",
+    "ja_highlight": [
+     "証券業界"
+    ]
+   }
+  ],
+  "usage_note_ja": "securities は「有価証券」。常に複数形。",
+  "similar_ja": [
+   {
+    "phrase": "financial services",
+    "note_ja": "「金融サービス業」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "stock market"
+  ]
+ },
+ {
+  "phrase": "seniority system",
+  "extra_examples": [
+   {
+    "en": "Many Japanese companies still use a seniority system.",
+    "ja": "多くの日本企業は今も年功序列制を採用している。",
+    "ja_highlight": [
+     "年功序列制"
+    ]
+   },
+   {
+    "en": "Young workers often complain about the seniority system.",
+    "ja": "若い社員はよく年功序列制に不満を言う。",
+    "ja_highlight": [
+     "年功序列制"
+    ]
+   }
+  ],
+  "usage_note_ja": "日本の雇用の話でよく出る言葉。",
+  "similar_ja": [
+   {
+    "phrase": "merit system",
+    "note_ja": "「成果主義」反対の意味"
+   }
+  ],
+  "origin_ja": "seniority は「年長であること」。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "statement of purpose",
+  "extra_examples": [
+   {
+    "en": "I spent weeks writing my statement of purpose.",
+    "ja": "志願理由書を書くのに何週間もかかった。",
+    "ja_highlight": [
+     "志願理由書"
+    ]
+   },
+   {
+    "en": "The statement of purpose should explain your research goals.",
+    "ja": "志願理由書には研究の目標を書くべきだ。",
+    "ja_highlight": [
+     "志願理由書"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの大学院出願で使う言葉。SOP と略す。イギリスでは personal statement。",
+  "similar_ja": [
+   {
+    "phrase": "personal statement",
+    "note_ja": "イギリスの「志望理由書」"
+   },
+   {
+    "phrase": "cover letter",
+    "note_ja": "「カバーレター」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "graduate school"
+  ]
+ },
+ {
+  "phrase": "stock market",
+  "extra_examples": [
+   {
+    "en": "The stock market crashed in 1929.",
+    "ja": "1929年に株式市場が暴落した。",
+    "ja_highlight": [
+     "株式市場"
+    ]
+   },
+   {
+    "en": "She lost a lot of money on the stock market.",
+    "ja": "彼女は株式市場で大金を失った。",
+    "ja_highlight": [
+     "株式市場"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスでは the stock exchange とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "stock exchange",
+    "note_ja": "「証券取引所」"
+   },
+   {
+    "phrase": "financial market",
+    "note_ja": "「金融市場」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "financial market",
+   "stock price index"
+  ]
+ },
+ {
+  "phrase": "stock price index",
+  "extra_examples": [
+   {
+    "en": "The stock price index hit a record high.",
+    "ja": "株価指数は過去最高に達した。",
+    "ja_highlight": [
+     "株価指数"
+    ]
+   },
+   {
+    "en": "The Nikkei is Japan's main stock price index.",
+    "ja": "日経平均は日本の代表的な株価指数だ。",
+    "ja_highlight": [
+     "株価指数"
+    ]
+   }
+  ],
+  "usage_note_ja": "ニュースでは stock index や単に the index と言う。",
+  "similar_ja": [
+   {
+    "phrase": "stock index",
+    "note_ja": "「株価指数」"
+   },
+   {
+    "phrase": "consumer price index",
+    "note_ja": "「消費者物価指数」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "stock market",
+   "consumer price index"
+  ]
+ },
+ {
+  "phrase": "take-home exam",
+  "extra_examples": [
+   {
+    "en": "We have a take-home exam due on Friday.",
+    "ja": "金曜締め切りの持ち帰り試験がある。",
+    "ja_highlight": [
+     "持ち帰り試験"
+    ]
+   },
+   {
+    "en": "Take-home exams are often harder than they look.",
+    "ja": "持ち帰り試験は見た目より難しいことが多い。",
+    "ja_highlight": [
+     "持ち帰り試験"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの大学でよく使う言い方。",
+  "similar_ja": [
+   {
+    "phrase": "open-book exam",
+    "note_ja": "「持ちこみ可の試験」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "tax evasion",
+  "extra_examples": [
+   {
+    "en": "He went to prison for tax evasion.",
+    "ja": "彼は脱税で刑務所に入った。",
+    "ja_highlight": [
+     "脱税"
+    ]
+   },
+   {
+    "en": "The company was accused of tax evasion.",
+    "ja": "その会社は脱税で告発された。",
+    "ja_highlight": [
+     "脱税"
+    ]
+   }
+  ],
+  "usage_note_ja": "合法的な節税は tax avoidance。違法かどうかで使い分ける。",
+  "similar_ja": [
+   {
+    "phrase": "tax avoidance",
+    "note_ja": "「節税、租税回避」合法"
+   }
+  ],
+  "origin_ja": "evade は「逃れる」。",
+  "related_phrases": [
+   "tax return",
+   "withholding tax"
+  ]
+ },
+ {
+  "phrase": "tax return",
+  "extra_examples": [
+   {
+    "en": "I need to file my tax return by March.",
+    "ja": "3月までに確定申告をしなければならない。",
+    "ja_highlight": [
+     "確定申告"
+    ]
+   },
+   {
+    "en": "She got help with her tax return.",
+    "ja": "彼女は確定申告を手伝ってもらった。",
+    "ja_highlight": [
+     "確定申告"
+    ]
+   }
+  ],
+  "usage_note_ja": "file / submit a tax return の形で使う。",
+  "similar_ja": [
+   {
+    "phrase": "self-assessment",
+    "note_ja": "イギリスの「確定申告」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "withholding tax"
+  ]
+ },
+ {
+  "phrase": "thermal pollution",
+  "extra_examples": [
+   {
+    "en": "Thermal pollution from the power station harmed the fish.",
+    "ja": "発電所からの熱汚染で魚が被害を受けた。",
+    "ja_highlight": [
+     "熱汚染"
+    ]
+   },
+   {
+    "en": "Cooling towers help reduce thermal pollution.",
+    "ja": "冷却塔は熱公害を減らすのに役立つ。",
+    "ja_highlight": [
+     "熱公害"
+    ]
+   }
+  ],
+  "usage_note_ja": "専門用語。",
+  "similar_ja": [
+   {
+    "phrase": "water pollution",
+    "note_ja": "「水質汚染」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "atmospheric pollution"
+  ]
+ },
+ {
+  "phrase": "the World Bank",
+  "extra_examples": [
+   {
+    "en": "The World Bank lent money for the new dam.",
+    "ja": "世界銀行が新しいダムのために資金を貸した。",
+    "ja_highlight": [
+     "世界銀行"
+    ]
+   },
+   {
+    "en": "She works as an economist at the World Bank.",
+    "ja": "彼女は世界銀行でエコノミストとして働いている。",
+    "ja_highlight": [
+     "世界銀行"
+    ]
+   }
+  ],
+  "usage_note_ja": "本部はワシントンD.C.。IMF（国際通貨基金）とよく一緒に出てくる。",
+  "similar_ja": [
+   {
+    "phrase": "the IMF",
+    "note_ja": "「国際通貨基金」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "developing country"
+  ]
+ },
+ {
+  "phrase": "unemployment benefit",
+  "extra_examples": [
+   {
+    "en": "He's been on unemployment benefit for six months.",
+    "ja": "彼は6か月間失業手当を受けている。",
+    "ja_highlight": [
+     "失業手当"
+    ]
+   },
+   {
+    "en": "You can claim unemployment benefit if you lose your job.",
+    "ja": "仕事を失ったら失業手当を申請できる。",
+    "ja_highlight": [
+     "失業手当"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスでは on benefit(s) で「手当を受けて暮らしている」。",
+  "similar_ja": [
+   {
+    "phrase": "the dole",
+    "note_ja": "イギリスの「失業手当」くだけた言い方"
+   },
+   {
+    "phrase": "jobseeker's allowance",
+    "note_ja": "イギリスの「求職者手当」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "university entrance examination",
+  "extra_examples": [
+   {
+    "en": "She's studying hard for her university entrance examination.",
+    "ja": "彼女は大学入試に向けて一生懸命勉強している。",
+    "ja_highlight": [
+     "大学入試"
+    ]
+   },
+   {
+    "en": "Japanese university entrance examinations are very competitive.",
+    "ja": "日本の大学入試は競争が激しい。",
+    "ja_highlight": [
+     "大学入試"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では entrance exam で十分。",
+  "similar_ja": [
+   {
+    "phrase": "entrance exam",
+    "note_ja": "「入試」"
+   },
+   {
+    "phrase": "A levels",
+    "note_ja": "イギリスの「大学入学資格試験」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "unsaturated zone",
+  "extra_examples": [
+   {
+    "en": "Rainwater passes through the unsaturated zone.",
+    "ja": "雨水は不飽和帯を通り抜ける。",
+    "ja_highlight": [
+     "不飽和帯"
+    ]
+   },
+   {
+    "en": "Plant roots grow mainly in the unsaturated zone.",
+    "ja": "植物の根は主に不飽和帯で伸びる。",
+    "ja_highlight": [
+     "不飽和帯"
+    ]
+   }
+  ],
+  "usage_note_ja": "vadose zone とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "water table",
+    "note_ja": "「地下水面」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "water table"
+  ]
+ },
+ {
+  "phrase": "vocational education",
+  "extra_examples": [
+   {
+    "en": "Germany is famous for its vocational education.",
+    "ja": "ドイツは職業教育で有名だ。",
+    "ja_highlight": [
+     "職業教育"
+    ]
+   },
+   {
+    "en": "More funding is needed for vocational education.",
+    "ja": "職業教育にはもっと予算が必要だ。",
+    "ja_highlight": [
+     "職業教育"
+    ]
+   }
+  ],
+  "usage_note_ja": "vocational training とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "vocational training",
+    "note_ja": "「職業訓練」"
+   },
+   {
+    "phrase": "apprenticeship",
+    "note_ja": "「見習い制度」"
+   }
+  ],
+  "origin_ja": "vocation はラテン語の「呼ぶ（vocare）」から。天から呼ばれた仕事、つまり天職のこと。",
+  "related_phrases": [
+   "vocational school"
+  ]
+ },
+ {
+  "phrase": "vocational school",
+  "extra_examples": [
+   {
+    "en": "He went to a vocational school to become a chef.",
+    "ja": "彼はシェフになるために専門学校に通った。",
+    "ja_highlight": [
+     "専門学校"
+    ]
+   },
+   {
+    "en": "Vocational schools teach practical skills.",
+    "ja": "職業訓練学校は実践的な技能を教える。",
+    "ja_highlight": [
+     "職業訓練学校"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスでは college や further education college と言うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "trade school",
+    "note_ja": "アメリカの「職業学校」"
+   },
+   {
+    "phrase": "college",
+    "note_ja": "イギリスの「専門学校」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "vocational education"
+  ]
+ },
+ {
+  "phrase": "water cycle",
+  "extra_examples": [
+   {
+    "en": "The sun drives the water cycle.",
+    "ja": "太陽が水循環を動かしている。",
+    "ja_highlight": [
+     "水循環"
+    ]
+   },
+   {
+    "en": "Children learn about the water cycle at school.",
+    "ja": "子どもたちは学校で水循環について学ぶ。",
+    "ja_highlight": [
+     "水循環"
+    ]
+   }
+  ],
+  "usage_note_ja": "hydrological cycle とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "hydrological cycle",
+    "note_ja": "「水文学的循環」"
+   },
+   {
+    "phrase": "evaporation",
+    "note_ja": "「蒸発」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "water table"
+  ]
+ },
+ {
+  "phrase": "water table",
+  "extra_examples": [
+   {
+    "en": "The water table drops in dry summers.",
+    "ja": "乾燥した夏には地下水面が下がる。",
+    "ja_highlight": [
+     "地下水面"
+    ]
+   },
+   {
+    "en": "The well must reach below the water table.",
+    "ja": "井戸は地下水面より下まで掘らなければならない。",
+    "ja_highlight": [
+     "地下水面"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では groundwater level とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "groundwater",
+    "note_ja": "「地下水」"
+   },
+   {
+    "phrase": "unsaturated zone",
+    "note_ja": "「不飽和帯」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "unsaturated zone",
+   "artesian well"
+  ]
+ },
+ {
+  "phrase": "withholding tax",
+  "extra_examples": [
+   {
+    "en": "Withholding tax is taken from your salary.",
+    "ja": "源泉徴収税は給料から差し引かれる。",
+    "ja_highlight": [
+     "源泉徴収税"
+    ]
+   },
+   {
+    "en": "Foreign investors pay withholding tax on dividends.",
+    "ja": "外国人投資家は配当に源泉徴収税を払う。",
+    "ja_highlight": [
+     "源泉徴収税"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスでは給料からの天引きを PAYE（Pay As You Earn）と呼ぶ。",
+  "similar_ja": [
+   {
+    "phrase": "PAYE",
+    "note_ja": "イギリスの「源泉徴収」"
+   }
+  ],
+  "origin_ja": "withhold は「差し控える、手元に留める」。",
+  "related_phrases": [
+   "tax return"
+  ]
+ },
+ {
+  "phrase": "absorption coefficient",
+  "extra_examples": [
+   {
+    "en": "Water has a high absorption coefficient for infrared light.",
+    "ja": "水は赤外線の吸収係数が高い。",
+    "ja_highlight": [
+     "吸収係数"
+    ]
+   },
+   {
+    "en": "We measured the absorption coefficient of the glass.",
+    "ja": "ガラスの吸収係数を測った。",
+    "ja_highlight": [
+     "吸収係数"
+    ]
+   }
+  ],
+  "usage_note_ja": "専門用語。",
+  "similar_ja": [
+   {
+    "phrase": "dielectric constant",
+    "note_ja": "「誘電率」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "advanced nation",
+  "extra_examples": [
+   {
+    "en": "Japan is one of the world's advanced nations.",
+    "ja": "日本は世界の先進国の一つだ。",
+    "ja_highlight": [
+     "先進国"
+    ]
+   },
+   {
+    "en": "Advanced nations should help poorer countries.",
+    "ja": "先進国は貧しい国を助けるべきだ。",
+    "ja_highlight": [
+     "先進国"
+    ]
+   }
+  ],
+  "usage_note_ja": "日常では developed country のほうがよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "developed country",
+    "note_ja": "「先進国」"
+   },
+   {
+    "phrase": "developing country",
+    "note_ja": "「発展途上国」反対の意味"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "developing country",
+   "industrial country"
+  ]
+ },
+ {
+  "phrase": "air mass",
+  "extra_examples": [
+   {
+    "en": "A cold air mass is moving in from the north.",
+    "ja": "寒気団が北から入ってきている。",
+    "ja_highlight": [
+     "気団"
+    ]
+   },
+   {
+    "en": "Weather changes when two air masses meet.",
+    "ja": "二つの気団がぶつかると天気が変わる。",
+    "ja_highlight": [
+     "気団"
+    ]
+   }
+  ],
+  "usage_note_ja": "天気予報で使う用語。",
+  "similar_ja": [
+   {
+    "phrase": "weather front",
+    "note_ja": "「前線」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "alternating current",
+  "extra_examples": [
+   {
+    "en": "Homes use alternating current.",
+    "ja": "家庭では交流が使われている。",
+    "ja_highlight": [
+     "交流"
+    ]
+   },
+   {
+    "en": "Tesla promoted alternating current.",
+    "ja": "テスラは交流を広めた。",
+    "ja_highlight": [
+     "交流"
+    ]
+   }
+  ],
+  "usage_note_ja": "AC と略す。直流は direct current（DC）。",
+  "similar_ja": [
+   {
+    "phrase": "direct current",
+    "note_ja": "「直流」反対の意味"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "magnetic field"
+  ]
+ },
+ {
+  "phrase": "anxiety disorder",
+  "extra_examples": [
+   {
+    "en": "She was diagnosed with an anxiety disorder.",
+    "ja": "彼女は不安障害と診断された。",
+    "ja_highlight": [
+     "不安障害"
+    ]
+   },
+   {
+    "en": "Anxiety disorders are very common.",
+    "ja": "不安障害はとてもよくある病気だ。",
+    "ja_highlight": [
+     "不安障害"
+    ]
+   }
+  ],
+  "usage_note_ja": "病名なので、日常の「不安」は単に anxiety を使う。",
+  "similar_ja": [
+   {
+    "phrase": "panic disorder",
+    "note_ja": "「パニック障害」"
+   },
+   {
+    "phrase": "depression",
+    "note_ja": "「うつ病」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "biological and chemical weapons",
+  "extra_examples": [
+   {
+    "en": "The treaty bans biological and chemical weapons.",
+    "ja": "その条約は生物化学兵器を禁止している。",
+    "ja_highlight": [
+     "生物化学兵器"
+    ]
+   },
+   {
+    "en": "Inspectors searched for biological and chemical weapons.",
+    "ja": "査察官は生物化学兵器を探した。",
+    "ja_highlight": [
+     "生物化学兵器"
+    ]
+   }
+  ],
+  "usage_note_ja": "ニュースでよく出る。weapons of mass destruction（大量破壊兵器）とセットで語られる。",
+  "similar_ja": [
+   {
+    "phrase": "weapons of mass destruction",
+    "note_ja": "「大量破壊兵器」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "circular argument",
+  "extra_examples": [
+   {
+    "en": "That's a circular argument.",
+    "ja": "それは堂々巡りの議論だ。",
+    "ja_highlight": [
+     "堂々巡りの議論"
+    ]
+   },
+   {
+    "en": "His circular argument didn't convince anyone.",
+    "ja": "彼の堂々巡りの議論は誰も納得させなかった。",
+    "ja_highlight": [
+     "堂々巡りの議論"
+    ]
+   }
+  ],
+  "usage_note_ja": "論理学では circular reasoning（循環論法）とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "circular reasoning",
+    "note_ja": "「循環論法」"
+   },
+   {
+    "phrase": "go round in circles",
+    "note_ja": "「堂々巡りをする」"
+   }
+  ],
+  "origin_ja": "議論が円（circle）を描いて出発点に戻ってくることから。",
+  "related_phrases": [
+   "deductive reasoning"
+  ]
+ },
+ {
+  "phrase": "communication disorder",
+  "extra_examples": [
+   {
+    "en": "Speech therapy can help children with communication disorders.",
+    "ja": "言語療法は言語障害のある子どもの助けになる。",
+    "ja_highlight": [
+     "言語障害"
+    ]
+   },
+   {
+    "en": "Autism can include a communication disorder.",
+    "ja": "自閉症には言語障害が含まれることがある。",
+    "ja_highlight": [
+     "言語障害"
+    ]
+   }
+  ],
+  "usage_note_ja": "直訳は「コミュニケーション障害」。",
+  "similar_ja": [
+   {
+    "phrase": "speech disorder",
+    "note_ja": "「発話障害」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "conduction band",
+  "extra_examples": [
+   {
+    "en": "Electrons move into the conduction band.",
+    "ja": "電子が伝導帯に移る。",
+    "ja_highlight": [
+     "伝導帯"
+    ]
+   },
+   {
+    "en": "In metals, the conduction band is partly filled.",
+    "ja": "金属では伝導帯の一部が満たされている。",
+    "ja_highlight": [
+     "伝導帯"
+    ]
+   }
+  ],
+  "usage_note_ja": "半導体の授業で出てくる用語。",
+  "similar_ja": [
+   {
+    "phrase": "valence band",
+    "note_ja": "「価電子帯」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "coup d'état",
+  "extra_examples": [
+   {
+    "en": "The government was overthrown in a coup d'état.",
+    "ja": "政府はクーデターで倒された。",
+    "ja_highlight": [
+     "クーデター"
+    ]
+   },
+   {
+    "en": "The army staged a coup d'état.",
+    "ja": "軍がクーデターを起こした。",
+    "ja_highlight": [
+     "クーデター"
+    ]
+   }
+  ],
+  "usage_note_ja": "ニュースでは coup だけで使うことが多い。p は発音しない（クー）。",
+  "similar_ja": [
+   {
+    "phrase": "coup",
+    "note_ja": "「クーデター」"
+   },
+   {
+    "phrase": "revolution",
+    "note_ja": "「革命」"
+   }
+  ],
+  "origin_ja": "フランス語で「国家（état）への一撃（coup）」。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "deductive reasoning",
+  "extra_examples": [
+   {
+    "en": "Sherlock Holmes is famous for deductive reasoning.",
+    "ja": "シャーロック・ホームズは演繹法で有名だ。",
+    "ja_highlight": [
+     "演繹法"
+    ]
+   },
+   {
+    "en": "Maths relies on deductive reasoning.",
+    "ja": "数学は演繹法に頼っている。",
+    "ja_highlight": [
+     "演繹法"
+    ]
+   }
+  ],
+  "usage_note_ja": "反対の inductive reasoning（帰納法）とセットで覚える。",
+  "similar_ja": [
+   {
+    "phrase": "inductive reasoning",
+    "note_ja": "「帰納法」反対の意味"
+   },
+   {
+    "phrase": "logic",
+    "note_ja": "「論理」"
+   }
+  ],
+  "origin_ja": "deduce はラテン語の「導き出す」。",
+  "related_phrases": [
+   "circular argument"
+  ]
+ },
+ {
+  "phrase": "descriptive approach",
+  "extra_examples": [
+   {
+    "en": "Linguists usually take a descriptive approach.",
+    "ja": "言語学者は普通記述的方法をとる。",
+    "ja_highlight": [
+     "記述的方法"
+    ]
+   },
+   {
+    "en": "The study uses a descriptive approach.",
+    "ja": "その研究は記述的方法を使っている。",
+    "ja_highlight": [
+     "記述的方法"
+    ]
+   }
+  ],
+  "usage_note_ja": "言語学で、規範を示す prescriptive approach と対比される。",
+  "similar_ja": [
+   {
+    "phrase": "prescriptive approach",
+    "note_ja": "「規範的方法」反対の意味"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ }
+]
