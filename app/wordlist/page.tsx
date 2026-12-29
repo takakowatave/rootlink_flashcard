@@ -250,6 +250,7 @@ export default function WordListPage() {
     phrase_meaning_en: p.meaning_en,
     phrase_example_en: p.example_en,
     phrase_example_ja: p.example_ja,
+    phrase_example_en_highlight: p.example_en_highlight,
     phrase_example_ja_highlight: p.example_ja_highlight,
     phrase_type: p.type,
   }))

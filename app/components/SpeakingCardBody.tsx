@@ -1,13 +1,19 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import { HiSpeakerWave } from 'react-icons/hi2'
+import Badge from '@/components/Badge'
 import Button from '@/components/Button'
-import PhraseCard, { type PhraseCardData } from '@/components/PhraseCard'
-import PhraseCardEmbed from '@/components/PhraseCardEmbed'
+import type { PhraseCardData } from '@/components/PhraseCard'
+import PhraseNotes from '@/components/PhraseNotes'
+import QuizAnswer, {
+  QuizAnswerSection, QuizAudioRow, QuizHighlightedParts, QuizSentence, QuizTranslationText,
+} from '@/components/QuizAnswer'
+import SignupRequiredModal from '@/components/SignupRequiredModal'
+import { displayPhrase, pickPhraseContent, splitExampleHighlight } from '@/lib/phraseDisplay'
 import { splitByHighlight, toInitialHint } from '@/lib/speaking'
 import { supabase } from '@/lib/supabaseClient'
 import { playAudioAtRate } from '@/lib/useTtsAudio'
+import { usePhraseSave } from '@/lib/usePhraseSave'
 import { useDisplayLocale } from '@/lib/useDisplayLocale'
 import { messages } from '@/lib/i18n/messages'
 import type { SpeakingInfo } from '@/types/Speaking'
@@ -16,13 +22,7 @@ import type { SpeakingInfo } from '@/types/Speaking'
 // 進み具合・答えを見る・まだ/覚えた は QuizSession のものを使う。
 
 export function HighlightedSentence({ text, highlight }: { text: string; highlight: string[] }) {
-  return (
-    <>
-      {splitByHighlight(text, highlight).map(([part, hit], i) => (
-        <span key={i} className={hit ? 'text-quiz-review' : undefined}>{part}</span>
-      ))}
-    </>
-  )
+  return <QuizHighlightedParts parts={splitByHighlight(text, highlight)} />
 }
 
 async function requestAudio(cardKey: string): Promise<string | null> {
@@ -42,7 +42,7 @@ async function requestAudio(cardKey: string): Promise<string | null> {
 }
 
 /**
- * 覚える表現のカード。RootLink に登録があればその表現カード、無ければ文に付いた意味と解説で同じ形のカードを作る。
+ * 覚える表現の中身。RootLink に登録があればその表現カード、無ければ文に付いた意味と解説を使う。
  * 読み込み中は null
  */
 function useSpeakingPhrase(speaking: SpeakingInfo, meaning: string): { phrase: PhraseCardData; registered: boolean } | null {
@@ -78,6 +78,7 @@ function useSpeakingPhrase(speaking: SpeakingInfo, meaning: string): { phrase: P
       explanation_en: null,
       example_en: note?.example_en ?? null,
       example_ja: note?.example_ja ?? null,
+      example_en_highlight: note?.example_en_highlight ?? null,
       example_ja_highlight: note?.example_ja_highlight ?? null,
       type: null,
       register: null,
@@ -85,6 +86,51 @@ function useSpeakingPhrase(speaking: SpeakingInfo, meaning: string): { phrase: P
       senses: null,
     },
   }
+}
+
+/** 保存できるように、RootLink に無い表現のカードを本人用に作る */
+async function createPhraseCard(cardKey: string): Promise<string | null> {
+  const { data, error } = await supabase.rpc('ensure_speaking_phrase_card', { p_key: cardKey })
+  if (error) console.error('表現カードを作れませんでした:', error)
+  return typeof data === 'string' ? data : null
+}
+
+function SpeakingAnswer({ cardKey, phrase: card, registered }: {
+  cardKey: string
+  phrase: PhraseCardData
+  registered: boolean
+}) {
+  const locale = useDisplayLocale()
+  const { isSaved, toggleSave, signupRequired, closeSignup } = usePhraseSave(
+    registered ? card.id : null,
+    () => createPhraseCard(cardKey),
+  )
+  // 文に付いた解説は日本語だけなので、表示言語によらず日本語で出す
+  const contentLocale = registered ? locale : 'ja'
+  const content = pickPhraseContent(card, contentLocale)
+
+  return (
+    <>
+      {signupRequired && <SignupRequiredModal onClose={closeSignup} />}
+      <QuizAnswer
+        badge={<Badge>{messages[locale].quizSession.speakingPhrase}</Badge>}
+        title={displayPhrase(card.phrase)}
+        isSaved={isSaved}
+        onSave={toggleSave}
+        meaning={content.meaning}
+        example={content.example && (
+          <QuizHighlightedParts parts={splitExampleHighlight(content.example, card.phrase, content.exampleHighlight)} />
+        )}
+        exampleJa={contentLocale === 'ja' && content.exampleJa && (
+          <QuizTranslationText text={content.exampleJa} meaning={content.meaning} highlight={content.exampleJaHighlight} />
+        )}
+      >
+        <div className="mt-2">
+          <PhraseNotes explanation={content.explanation} usEquivalent={content.usEquivalent} displayLocale={contentLocale} />
+        </div>
+      </QuizAnswer>
+    </>
+  )
 }
 
 export default function SpeakingCardBody({
@@ -124,9 +170,9 @@ export default function SpeakingCardBody({
   return (
     <div>
       <p className="text-sm text-dim mb-3">{t.speakingPrompt}</p>
-      <p className="text-2xl font-bold text-gray-800 leading-relaxed">
+      <QuizSentence>
         <HighlightedSentence text={ja} highlight={speaking.ja_highlight} />
-      </p>
+      </QuizSentence>
       {speaking.subject_hint && !revealed && (
         <p className="mt-2 text-sm text-dim">{t.speakingSubject} <span lang="en" className="font-bold text-gray-800">{speaking.subject_hint}</span></p>
       )}
@@ -144,33 +190,16 @@ export default function SpeakingCardBody({
       )}
 
       {revealed && (
-        <div className="mt-6 pt-6 border-t border-line">
-          <p lang="en" className="text-2xl font-bold text-gray-800 leading-relaxed">
-            <HighlightedSentence text={en} highlight={speaking.en_highlight} />
-          </p>
-          <button
-            onClick={listen}
-            disabled={audioState === 'loading'}
-            aria-label={t.listen}
-            className="mt-2 -ml-2 p-2 text-primary hover:text-primary-hover transition-colors disabled:opacity-40"
-          >
-            <HiSpeakerWave className={`size-6 ${audioState === 'loading' ? 'animate-pulse' : ''}`} />
-          </button>
-          {audioState === 'failed' && <p role="alert" className="text-sm text-dim">{t.audioFailed}</p>}
-          {phraseCard && (
-            <section className="mt-4">
-              <h2 className="text-xs text-dim -mb-4">{t.speakingPhrase}</h2>
-              {phraseCard.registered ? (
-                <PhraseCardEmbed phrase={phraseCard.phrase} linked={false} />
-              ) : (
-                // 文に付いた解説は日本語だけなので、表示言語によらず日本語で出す
-                <div className="my-6">
-                  <PhraseCard card={phraseCard.phrase} displayLocale="ja" onClick={null} bordered />
-                </div>
-              )}
-            </section>
-          )}
-        </div>
+        <>
+          <QuizAnswerSection>
+            <QuizSentence lang="en">
+              <HighlightedSentence text={en} highlight={speaking.en_highlight} />
+            </QuizSentence>
+            <QuizAudioRow onPlay={listen} loading={audioState === 'loading'} label={t.listen} />
+            {audioState === 'failed' && <p role="alert" className="mt-2 text-sm text-dim">{t.audioFailed}</p>}
+          </QuizAnswerSection>
+          {phraseCard && <SpeakingAnswer cardKey={cardKey} {...phraseCard} />}
+        </>
       )}
     </div>
   )
