@@ -12,7 +12,8 @@ import PhraseBadges from '@/components/PhraseBadges'
 import { isBritishSense } from '@/lib/britishSenses'
 import SenseExample from '@/components/SenseExample'
 import EtymologyBlock from '@/components/EtymologyBlock'
-import { useTtsAudio, playAudioAtRate, fetchTtsAudioUrl } from '@/lib/useTtsAudio'
+import { useTtsAudio } from '@/lib/useTtsAudio'
+import { wordExampleAudio } from '@/lib/exampleAudio'
 import { useWordDetail } from '@/lib/wordDetailStack'
 import { resolveWord } from '@/lib/resolveClient'
 import { emitQuotaExceeded } from '@/lib/quotaExceeded'
@@ -127,8 +128,6 @@ export default function EntryCard({
   const wordDetail = useWordDetail()
   const [navigatingDerivative, setNavigatingDerivative] = useState<string | null>(null)
 
-  const [exampleAudioUrls, setExampleAudioUrls] = useState<Record<string, string>>({})
-  const [exampleAudioLoading, setExampleAudioLoading] = useState<Record<string, boolean>>({})
 
   const handleDerivativeClick = async (d: string, e: React.MouseEvent) => {
     if (!wordDetail) return
@@ -161,23 +160,6 @@ export default function EntryCard({
 
   const playAudio = async () => {
     await headwordAudio.play()
-  }
-
-  const playExampleAudio = async (senseId: string) => {
-    const cached = exampleAudioUrls[senseId]
-    if (cached) { playAudioAtRate(cached, 1.2); return }
-    setExampleAudioLoading(prev => ({ ...prev, [senseId]: true }))
-    const result = await fetchTtsAudioUrl('/audio/word/example', {
-      word: headword,
-      sense_id: senseId,
-      ...(deckId ? { deck_id: deckId } : {}),
-    })
-    if (result.url) {
-      const audioUrl = result.url
-      setExampleAudioUrls(prev => ({ ...prev, [senseId]: audioUrl }))
-      playAudioAtRate(audioUrl, 1.2)
-    }
-    setExampleAudioLoading(prev => ({ ...prev, [senseId]: false }))
   }
 
   const labels = displayLocale === 'ja'
@@ -277,8 +259,7 @@ export default function EntryCard({
                     example={sense.example}
                     translation={sense.exampleTranslation}
                     displayLocale={displayLocale}
-                    onPlay={() => playExampleAudio(sense.senseId)}
-                    isLoading={!!exampleAudioLoading[sense.senseId]}
+                    audio={wordExampleAudio(headword, sense.senseId, deckId)}
                   />
                 </div>
               )]
@@ -304,8 +285,7 @@ export default function EntryCard({
                       translation={sense.exampleTranslation}
                       note={sense.note}
                       displayLocale={displayLocale}
-                      onPlayExample={() => playExampleAudio(sense.senseId)}
-                      exampleLoading={!!exampleAudioLoading[sense.senseId]}
+                      exampleAudio={wordExampleAudio(headword, sense.senseId, deckId)}
                       grammarTags={grammarTags[sense.senseId]}
                       region={isBritishSense(sense.senseId) ? 'en-GB' : null}
                       showPinButton

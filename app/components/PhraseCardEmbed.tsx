@@ -2,7 +2,7 @@
 
 import { useProgressRouter } from '@/lib/navigationProgress'
 import type { PhraseCardData } from '@/components/PhraseCard'
-import PhraseCardWithAudio from '@/components/PhraseCardWithAudio'
+import PhraseCard from '@/components/PhraseCard'
 import SignupRequiredModal from '@/components/SignupRequiredModal'
 import { usePhraseSave } from '@/lib/usePhraseSave'
 import { stripPhraseParens } from '@/lib/phraseDisplay'
@@ -21,7 +21,7 @@ export default function PhraseCardEmbed({ phrase }: { phrase: EmbeddedPhrase }) 
   return (
     <div className="not-prose my-6">
       {signupRequired && <SignupRequiredModal onClose={closeSignup} />}
-      <PhraseCardWithAudio
+      <PhraseCard
         card={phrase}
         isSaved={isSaved}
         onSave={toggleSave}

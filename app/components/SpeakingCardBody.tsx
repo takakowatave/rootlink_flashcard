@@ -12,6 +12,7 @@ import QuizAnswer, {
 import SignupRequiredModal from '@/components/SignupRequiredModal'
 import { displayPhrase, pickPhraseContent, splitExampleHighlight } from '@/lib/phraseDisplay'
 import { splitByHighlight, buildPhraseHint } from '@/lib/speaking'
+import { phraseExampleAudio } from '@/lib/exampleAudio'
 import { supabase } from '@/lib/supabaseClient'
 import { playAudioAtRate } from '@/lib/useTtsAudio'
 import { usePhraseSave } from '@/lib/usePhraseSave'
@@ -127,6 +128,8 @@ function SpeakingAnswer({ cardKey, phrase: card, registered }: {
         example={content.example && (
           <QuizHighlightedParts parts={splitExampleHighlight(content.example, card.phrase, content.exampleHighlight)} />
         )}
+        // RootLink に登録の無い表現は、例文の音声を作る先が無い
+        exampleAudio={registered ? phraseExampleAudio(card.id) : null}
         exampleJa={contentLocale === 'ja' && content.exampleJa && (
           <QuizTranslationText text={content.exampleJa} meaning={content.meaning} highlight={content.exampleJaHighlight} />
         )}

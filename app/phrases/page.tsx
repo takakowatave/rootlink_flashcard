@@ -9,7 +9,7 @@ import { DISPLAY_LOCALE_STORAGE_KEY, DISPLAY_LOCALE_EVENT_NAME } from '@/types/D
 import type { DisplayLocale } from '@/types/DisplayLocale'
 import { detectDisplayLocale } from '@/lib/displayLocale'
 import type { PhraseCardData } from '@/components/PhraseCard'
-import PhraseCardWithAudio from '@/components/PhraseCardWithAudio'
+import PhraseCard from '@/components/PhraseCard'
 import { savePhraseCards, unsavePhraseCard } from '@/lib/phraseSave'
 import { buildPhraseSpanRegex } from '@/lib/phraseDisplay'
 import { jaHighlightMatches } from '@/lib/jaHighlight'
@@ -208,7 +208,7 @@ function PhrasesPageInner() {
                     {keptCards.map((card) => (
                       <div key={card.id} ref={card.id === matchedId ? highlightRef : null}
                         className={card.id === matchedId ? 'ring-2 ring-primary rounded-lg' : ''}>
-                        <PhraseCardWithAudio
+                        <PhraseCard
                           card={card}
                           displayLocale={displayLocale}
                           isSaved={savedIds.has(card.id)}
@@ -236,7 +236,7 @@ function PhrasesPageInner() {
                           {enFail && <span className="rounded bg-quiz-review/10 text-quiz-review px-1.5 py-0.5">EN</span>}
                           {jaFail && <span className="rounded bg-quiz-review/10 text-quiz-review px-1.5 py-0.5">JA</span>}
                         </div>
-                        <PhraseCardWithAudio
+                        <PhraseCard
                           card={card}
                           displayLocale={displayLocale}
                           isSaved={savedIds.has(card.id)}
@@ -257,7 +257,7 @@ function PhrasesPageInner() {
                     {droppedCards.map((card) => (
                       <div key={card.id} ref={card.id === matchedId ? highlightRef : null}
                         className={card.id === matchedId ? 'ring-2 ring-primary rounded-lg' : ''}>
-                        <PhraseCardWithAudio
+                        <PhraseCard
                           card={card}
                           displayLocale={displayLocale}
                           isSaved={savedIds.has(card.id)}

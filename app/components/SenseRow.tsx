@@ -1,6 +1,7 @@
 'use client'
 
 import type { DisplayLocale } from '@/types/DisplayLocale'
+import type { ExampleAudio } from '@/lib/exampleAudio'
 import SenseExample from '@/components/SenseExample'
 import SensePinButton from '@/components/SensePinButton'
 import Badge from '@/components/Badge'
@@ -14,8 +15,8 @@ type Props = {
   example?: string | null
   translation?: string | null
   displayLocale: DisplayLocale
-  onPlayExample?: () => void
-  exampleLoading?: boolean
+  // 例文の音声。音声が無い例文のときだけ null を渡す
+  exampleAudio: ExampleAudio | null
   grammarTags?: string[]
   // その意味だけがイギリス英語などのとき（en-GB）
   region?: string | null
@@ -45,8 +46,7 @@ export default function SenseRow({
   example,
   translation,
   displayLocale,
-  onPlayExample,
-  exampleLoading,
+  exampleAudio,
   grammarTags,
   region,
   showPinButton,
@@ -112,8 +112,7 @@ export default function SenseRow({
         example={example}
         translation={translation}
         displayLocale={displayLocale}
-        onPlay={onPlayExample}
-        isLoading={exampleLoading}
+        audio={exampleAudio}
         highlights={highlights}
         phrase={phrase}
         exampleHighlight={exampleHighlight}

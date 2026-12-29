@@ -1,8 +1,8 @@
 'use client'
 
 import type { MouseEvent as ReactMouseEvent } from 'react'
-import { HiSpeakerWave } from 'react-icons/hi2'
 import { MdIosShare } from 'react-icons/md'
+import AudioButton from '@/components/AudioButton'
 import SaveButton from '@/components/SaveButton'
 import { useLocale } from '@/lib/LocaleProvider'
 import { messages } from '@/lib/i18n/messages'
@@ -62,13 +62,6 @@ export default function CardHeader({
   const L = { ...defaults, ...(ariaLabels ?? {}) }
   const Heading = headingLevel
 
-  const handleAudioClick = (e: ReactMouseEvent) => {
-    e.preventDefault()
-    e.stopPropagation()
-    if (audioUnavailable) return
-    onPlayAudio?.()
-  }
-
   return (
     <div className="flex items-center justify-between py-1">
       <div className="flex items-center gap-2.5 min-w-0">
@@ -76,23 +69,13 @@ export default function CardHeader({
           ? <a href={titleHref} onClick={onTitleClick} data-no-progress={onTitleClick ? true : undefined} className="text-2xl font-semibold leading-8 text-black hover:underline">{title}</a>
           : <Heading className="text-2xl font-semibold leading-8 text-black">{title}</Heading>}
         {onPlayAudio && (
-          <button
-            type="button"
-            onClick={handleAudioClick}
-            disabled={!!audioLoading || audioUnavailable}
-            aria-label={audioUnavailable ? L.audioUnavailable : L.audioPlay}
-            className="shrink-0 disabled:cursor-not-allowed"
-          >
-            <HiSpeakerWave
-              className={`size-6 ${
-                audioUnavailable
-                  ? 'text-muted opacity-30'
-                  : audioLoading
-                    ? 'text-muted animate-pulse'
-                    : 'text-muted'
-              }`}
-            />
-          </button>
+          <AudioButton
+            onPlay={onPlayAudio}
+            loading={audioLoading}
+            unavailable={audioUnavailable}
+            label={audioUnavailable ? L.audioUnavailable : L.audioPlay}
+            size="lg"
+          />
         )}
       </div>
       <div className="flex items-center shrink-0">

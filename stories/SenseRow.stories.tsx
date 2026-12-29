@@ -1,5 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react'
 import SenseRow from '../app/components/SenseRow'
+import { phraseExampleAudio } from '../app/lib/exampleAudio'
 
 const meta: Meta<typeof SenseRow> = {
   title: 'Design System/SenseRow',
@@ -7,10 +8,8 @@ const meta: Meta<typeof SenseRow> = {
   parameters: { layout: 'padded' },
   argTypes: {
     displayLocale: { control: 'radio', options: ['ja', 'en'] },
-    exampleLoading: { control: 'boolean' },
     isPinned: { control: 'boolean' },
     showPinButton: { control: 'boolean' },
-    onPlayExample: { action: 'play' },
     onTogglePin: { action: 'togglePin' },
   },
 }
@@ -35,6 +34,7 @@ export const Word_Single: Story = {
     meaning: '急速に普及する',
     example: 'Electric cars are really starting to take off in the UK.',
     translation: '電気自動車がイギリスで本当に普及し始めている。',
+    exampleAudio: phraseExampleAudio('sample-1'),
     displayLocale: 'ja',
     showPinButton: true,
     isPinned: false,
@@ -53,6 +53,7 @@ export const Phrase_MultiSense_1: Story = {
     ordinal: 1,
     example: 'Electric cars are really starting to take off in the UK.',
     translation: '電気自動車がイギリスで本当に普及し始めている。',
+    exampleAudio: phraseExampleAudio('sample-1'),
     displayLocale: 'ja',
     showPinButton: true,
     isPinned: true,
@@ -71,6 +72,7 @@ export const Phrase_MultiSense_2: Story = {
     ordinal: 2,
     example: 'The plane took off on time.',
     translation: '飛行機は定刻に離陸した。',
+    exampleAudio: phraseExampleAudio('sample-1'),
     displayLocale: 'ja',
     showPinButton: true,
     isPinned: false,
@@ -88,6 +90,7 @@ export const WithGrammarTags: Story = {
     meaning: '〜を成し遂げる',
     example: 'She accomplished the task ahead of schedule.',
     translation: '彼女は予定より早くその仕事を成し遂げた。',
+    exampleAudio: phraseExampleAudio('sample-1'),
     displayLocale: 'ja',
     grammarTags: ['with object'],
     showPinButton: true,
@@ -106,6 +109,7 @@ export const NoPinButton: Story = {
     meaning: '急速に普及する',
     example: 'Electric cars are really starting to take off in the UK.',
     translation: '電気自動車がイギリスで本当に普及し始めている。',
+    exampleAudio: phraseExampleAudio('sample-1'),
     displayLocale: 'ja',
     showPinButton: false,
   },

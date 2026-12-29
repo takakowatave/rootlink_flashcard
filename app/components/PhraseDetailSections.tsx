@@ -62,6 +62,7 @@ export default function PhraseDetailSections({
               example={ex.en}
               translation={ex.ja}
               displayLocale="ja"
+              audio={null}
               phrase={phrase}
               meaning={meaningJa ?? undefined}
             />

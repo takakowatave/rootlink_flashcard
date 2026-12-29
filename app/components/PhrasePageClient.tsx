@@ -10,6 +10,8 @@ import { detectDisplayLocale, detectPhrasePageLocale } from '@/lib/displayLocale
 import SignupRequiredModal from '@/components/SignupRequiredModal'
 import { ensureNativeGuestSession } from '@/lib/ensureNativeGuestSession'
 import Link from 'next/link'
+import { phraseExampleAudio } from '@/lib/exampleAudio'
+import { useTtsAudio } from '@/lib/useTtsAudio'
 import PhraseBadges from '@/components/PhraseBadges'
 import SenseRow from '@/components/SenseRow'
 import CardShell from '@/components/CardShell'
@@ -83,10 +85,7 @@ export default function PhrasePageClient({ card, containingDecks, linkableCompon
   const [isSaved, setIsSaved] = useState(false)
   const [userId, setUserId] = useState<string | null>(null)
   const [showSignupModal, setShowSignupModal] = useState(false)
-  const [headwordAudioUrl, setHeadwordAudioUrl] = useState<string | null>(null)
-  const [headwordAudioLoading, setHeadwordAudioLoading] = useState(false)
-  const [exampleAudioUrl, setExampleAudioUrl] = useState<Record<string, string>>({})
-  const [exampleAudioLoading, setExampleAudioLoading] = useState<Record<string, boolean>>({})
+  const headword = useTtsAudio({ endpoint: '/audio/phrase/headword', body: { phrase_card_id: card.id } })
   const [pinnedSenseId, setPinnedSenseId] = useState<string | null>(null)
   const [displayLocale, setDisplayLocale] = useState<DisplayLocale>(embedded ? detectDisplayLocale : detectPhrasePageLocale)
 
@@ -134,40 +133,6 @@ export default function PhrasePageClient({ card, containingDecks, linkableCompon
     window.addEventListener(DISPLAY_LOCALE_EVENT_NAME, handler)
     return () => window.removeEventListener(DISPLAY_LOCALE_EVENT_NAME, handler)
   }, [])
-
-  const playHeadwordAudio = async () => {
-    if (headwordAudioUrl) { new Audio(headwordAudioUrl).play(); return }
-    setHeadwordAudioLoading(true)
-    try {
-      const res = await fetch(`${process.env.NEXT_PUBLIC_CLOUDRUN_API_URL}/audio/phrase/headword`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ phrase_card_id: card.id }),
-      })
-      const data = await res.json()
-      if (data.ok && data.audioUrl) { setHeadwordAudioUrl(data.audioUrl); new Audio(data.audioUrl).play() }
-    } catch { /* silent */ } finally { setHeadwordAudioLoading(false) }
-  }
-
-  const playExampleAudio = async (senseId: string) => {
-    const cached = exampleAudioUrl[senseId]
-    if (cached) { new Audio(cached).play(); return }
-    setExampleAudioLoading(prev => ({ ...prev, [senseId]: true }))
-    try {
-      const res = await fetch(`${process.env.NEXT_PUBLIC_CLOUDRUN_API_URL}/audio/phrase`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ phrase_card_id: card.id, sense_id: senseId }),
-      })
-      const data = await res.json()
-      if (data.ok && data.audioUrl) {
-        setExampleAudioUrl(prev => ({ ...prev, [senseId]: data.audioUrl }))
-        new Audio(data.audioUrl).play()
-      }
-    } catch { /* silent */ } finally {
-      setExampleAudioLoading(prev => ({ ...prev, [senseId]: false }))
-    }
-  }
 
   const handleSave = async () => {
     const ok = await ensureNativeGuestSession()
@@ -222,8 +187,9 @@ export default function PhrasePageClient({ card, containingDecks, linkableCompon
         {/* タイトル + 再生 + ブックマーク */}
         <CardHeader
           title={displayPhrase(card.phrase)}
-          audioLoading={headwordAudioLoading}
-          onPlayAudio={playHeadwordAudio}
+          audioLoading={headword.loading}
+          onPlayAudio={headword.play}
+          audioUnavailable={headword.unavailable}
           isSaved={isSaved}
           onSave={handleSave}
           headingLevel="h1"
@@ -252,8 +218,8 @@ export default function PhrasePageClient({ card, containingDecks, linkableCompon
                 example={sense.example_en}
                 translation={sense.example_ja}
                 displayLocale={displayLocale}
-                onPlayExample={() => playExampleAudio(sense.sense_id)}
-                exampleLoading={!!exampleAudioLoading[sense.sense_id]}
+                // サーバーは1つ目の意味の例文しか持っていない。2つ目以降で呼ぶと違う文が流れる
+                exampleAudio={idx === 0 ? phraseExampleAudio(card.id) : null}
                 showPinButton={hasMultiple}
                 isPinned={pinnedSenseId === sense.sense_id}
                 onTogglePin={() => togglePin(sense.sense_id)}

@@ -11,6 +11,8 @@ import SenseExample from '@/components/SenseExample'
 import IllustratedText from '@/components/IllustratedText'
 import PhraseNotes from '@/components/PhraseNotes'
 import PhraseBadges from '@/components/PhraseBadges'
+import { phraseExampleAudio } from '@/lib/exampleAudio'
+import { useTtsAudio } from '@/lib/useTtsAudio'
 import { stripPhraseParens, displayPhrase, pickPhraseContent } from '@/lib/phraseDisplay'
 
 export type PhraseCardSense = {
@@ -54,10 +56,6 @@ type Props = {
   // 渡さないと保存ボタンを出さない（RootLink に登録の無い表現）
   onSave?: () => void
   displayLocale?: DisplayLocale
-  onPlayHeadword?: () => void
-  headwordAudioLoading?: boolean
-  onPlayExample?: () => void
-  exampleAudioLoading?: boolean
   // null ならカードを押しても移動しない。未指定なら熟語ページへ移動する
   onClick?: (() => void) | null
   bordered?: boolean
@@ -65,20 +63,18 @@ type Props = {
   illustrationSrc?: string
 }
 
+/** 表現カード。見出しと例文の音声もこの部品が受け持つので、使う側は音声をつながなくてよい */
 export default function PhraseCard({
   card,
   isSaved = false,
   onSave,
   displayLocale: displayLocaleProp,
-  onPlayHeadword,
-  headwordAudioLoading,
-  onPlayExample,
-  exampleAudioLoading,
   onClick: onClickProp,
   bordered = false,
   illustrationSrc,
 }: Props) {
   const router = useProgressRouter()
+  const headword = useTtsAudio({ endpoint: '/audio/phrase/headword', body: { phrase_card_id: card.id } })
   const [displayLocale, setDisplayLocale] = useState<DisplayLocale>(() => displayLocaleProp ?? detectDisplayLocale())
 
   useEffect(() => {
@@ -101,8 +97,9 @@ export default function PhraseCard({
       {/* HEADER */}
       <CardHeader
         title={displayPhrase(card.phrase)}
-        audioLoading={headwordAudioLoading}
-        onPlayAudio={onPlayHeadword}
+        audioLoading={headword.loading}
+        onPlayAudio={headword.play}
+        audioUnavailable={headword.unavailable}
         isSaved={isSaved}
         onSave={onSave}
         headingLevel="h2"
@@ -123,8 +120,7 @@ export default function PhraseCard({
               example={example}
               translation={exampleJa}
               displayLocale={displayLocale}
-              onPlay={onPlayExample}
-              isLoading={exampleAudioLoading}
+              audio={phraseExampleAudio(card.id)}
               phrase={card.phrase}
               exampleHighlight={exampleHighlight}
               meaning={meaning}
