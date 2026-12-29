@@ -37,6 +37,8 @@ type Props = {
   headword: string
   pronunciation: Pronunciation
   usSpelling?: string
+  // 語源の枠の中に小さく出すイラスト。無い単語では渡さない（compact では出さない）
+  illustrationSrc?: string
   etymology: string
   etymologyData?: EtymologyData | null
   localizedEtymologyJa?: LocalizedEtymologyJa | null
@@ -84,6 +86,7 @@ export default function EntryCard({
   headword,
   pronunciation,
   usSpelling,
+  illustrationSrc,
   etymology,
   etymologyData,
   localizedEtymologyJa,
@@ -240,6 +243,7 @@ export default function EntryCard({
             displayLocale={displayLocale}
             initialRelatedWords={initialEtymologyRelatedWords}
             linkableWords={etymologyLinkableWords}
+            illustrationSrc={illustrationSrc}
           />
         )}
 

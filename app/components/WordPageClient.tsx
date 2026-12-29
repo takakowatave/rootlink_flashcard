@@ -18,6 +18,7 @@ import SignupRequiredModal from '@/components/SignupRequiredModal'
 import { ensureNativeGuestSession } from '@/lib/ensureNativeGuestSession'
 import ShareMenu from '@/components/ShareMenu'
 import WordTopBar from '@/components/WordTopBar'
+import { wordIllustrationSrc } from '@/lib/wordIllustration'
 import { buildShareText } from '@/lib/shareText'
 import { shareViaClipboardAndX, prefetchShareImage } from '@/lib/shareToX'
 import { toggleSaveStatus, fetchSavedWord, updatePinnedSense } from '@/lib/supabaseApi'
@@ -1219,6 +1220,7 @@ const grammarTags = useMemo<GrammarTagsBySense>(() => {
     )}
     <EntryCard
       headword={word}
+      illustrationSrc={wordIllustrationSrc(word)}
       pronunciation={pronunciation}
       usSpelling={dictionary && typeof dictionary === 'object' && 'usSpelling' in dictionary ? (dictionary as { usSpelling?: string }).usSpelling : undefined}
       etymology={etymology}

@@ -14,6 +14,7 @@ import { TYPE_LABEL, REGISTER_LABEL, LOCALE_LABEL, pickLabel } from '@/lib/phras
 import SenseRow from '@/components/SenseRow'
 import CardShell from '@/components/CardShell'
 import CardHeader from '@/components/CardHeader'
+import CardIllustration from '@/components/CardIllustration'
 import ReportContentLink from '@/components/ReportContentLink'
 import DeckScrollStrip from '@/components/DeckScrollStrip'
 import { stripPhraseParens, displayPhrase, phraseHighlightTerms } from '@/lib/phraseDisplay'
@@ -226,13 +227,7 @@ export default function PhrasePageClient({ card, containingDecks, linkableCompon
       {!embedded && <WordTopBar query={displayPhrase(card.phrase)} displayLocale={displayLocale} />}
       <CardShell>
         {illustrationSrc && (
-          // イラストは正方形。Cuppa English アプリの詳細画面と同じく上下の余白を落として 4:3 で見せる
-          // eslint-disable-next-line @next/next/no-img-element
-          <img
-            src={illustrationSrc}
-            alt={`${displayPhrase(card.phrase)} のイラスト`}
-            className="w-full aspect-[4/3] object-cover rounded-lg bg-surface mb-3"
-          />
+          <CardIllustration src={illustrationSrc} alt={`${displayPhrase(card.phrase)} のイラスト`} className="mb-3" />
         )}
         {/* タイトル + 再生 + ブックマーク */}
         <CardHeader
