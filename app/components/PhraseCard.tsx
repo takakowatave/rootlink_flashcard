@@ -8,6 +8,7 @@ import { detectDisplayLocale } from '@/lib/displayLocale'
 import CardShell from '@/components/CardShell'
 import CardHeader from '@/components/CardHeader'
 import SenseExample from '@/components/SenseExample'
+import IllustratedText from '@/components/IllustratedText'
 import PhraseNotes from '@/components/PhraseNotes'
 import { TYPE_LABEL, REGISTER_LABEL, LOCALE_LABEL, pickLabel } from '@/lib/phraseLabels'
 import { stripPhraseParens, displayPhrase, pickPhraseContent } from '@/lib/phraseDisplay'
@@ -61,6 +62,8 @@ type Props = {
   // null ならカードを押しても移動しない。未指定なら熟語ページへ移動する
   onClick?: (() => void) | null
   bordered?: boolean
+  // 意味と例文の右に小さく出すイラスト
+  illustrationSrc?: string
 }
 
 export default function PhraseCard({
@@ -74,6 +77,7 @@ export default function PhraseCard({
   exampleAudioLoading,
   onClick: onClickProp,
   bordered = false,
+  illustrationSrc,
 }: Props) {
   const router = useProgressRouter()
   const [displayLocale, setDisplayLocale] = useState<DisplayLocale>(() => displayLocaleProp ?? detectDisplayLocale())
@@ -127,23 +131,25 @@ export default function PhraseCard({
             </div>
           )}
 
-          {/* 意味 */}
-          {meaning && (
-            <p className="mt-2 text-base font-medium text-black">{meaning}</p>
-          )}
+          <IllustratedText illustrationSrc={illustrationSrc} alt={`${displayPhrase(card.phrase)} のイラスト`}>
+            {/* 意味 */}
+            {meaning && (
+              <p className="mt-2 text-base font-medium text-black">{meaning}</p>
+            )}
 
-          {/* 例文 */}
-          <SenseExample
-            example={example}
-            translation={exampleJa}
-            displayLocale={displayLocale}
-            onPlay={onPlayExample}
-            isLoading={exampleAudioLoading}
-            phrase={card.phrase}
-            exampleHighlight={exampleHighlight}
-            meaning={meaning}
-            translationHighlight={displayLocale === 'ja' ? exampleJaHighlight : null}
-          />
+            {/* 例文 */}
+            <SenseExample
+              example={example}
+              translation={exampleJa}
+              displayLocale={displayLocale}
+              onPlay={onPlayExample}
+              isLoading={exampleAudioLoading}
+              phrase={card.phrase}
+              exampleHighlight={exampleHighlight}
+              meaning={meaning}
+              translationHighlight={displayLocale === 'ja' ? exampleJaHighlight : null}
+            />
+          </IllustratedText>
 
           {(explanation || usEquivalent) && (
             <div className="mt-2">

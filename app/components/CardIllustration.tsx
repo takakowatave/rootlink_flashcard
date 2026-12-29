@@ -13,6 +13,7 @@ export default function CardIllustration({ src, alt }: Props) {
     <img
       src={src}
       alt={alt}
+      loading="lazy"
       decoding="async"
       className="w-full aspect-[4/3] object-cover rounded-lg bg-surface"
     />

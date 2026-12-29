@@ -21,6 +21,16 @@ export const Word: Story = {
   },
 }
 
+export const WithIllustration: Story = {
+  name: '熟語クイズ (絵あり)',
+  args: {
+    meaning: 'おじけづく、土壇場で尻込みする',
+    example: 'He got cold feet the day before the job interview.',
+    exampleJa: '彼は面接の前日に怖じ気づいた。',
+    illustration: { src: '/phrase-images/3a1e7fd6-e919-47a7-9899-89c7ed47ea8f.jpg', alt: 'get cold feet のイラスト' },
+  },
+}
+
 export const Speaking: Story = {
   name: '瞬間英作文 (見出しと保存ボタンつき)',
   args: {

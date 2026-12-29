@@ -9,7 +9,7 @@ type Props = {
 }
 
 /**
- * 単語の語源の枠と、熟語の解説の枠の中身。文章の右上に小さな絵を置き、長い文は絵の下へ回り込む。
+ * 語源や解説の枠、熟語カード、クイズの答えの中身。文章の右上に小さな絵を置き、長い文は絵の下へ回り込む。
  * 絵の大きさはここだけで決める。絵が無ければ文章だけになる。
  */
 export default function IllustratedText({ illustrationSrc, alt, children }: Props) {

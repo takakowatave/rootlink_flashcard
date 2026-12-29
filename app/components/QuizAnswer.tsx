@@ -3,6 +3,7 @@
 import type { ReactNode } from 'react'
 import { HiSpeakerWave } from 'react-icons/hi2'
 import CardHeader from '@/components/CardHeader'
+import IllustratedText from '@/components/IllustratedText'
 import { splitJaHighlight } from '@/lib/jaHighlight'
 
 // クイズの文・音声・答えの見た目。単語・熟語・瞬間英作文のどれもここの部品だけで組み立てる。
@@ -74,17 +75,21 @@ type Props = {
   meaning: string
   example?: ReactNode
   exampleJa?: ReactNode
+  /** 意味の右に出すイラスト */
+  illustration?: { src: string; alt: string }
   /** 語源や解説の囲み */
   children?: ReactNode
 }
 
 /** 答えのカード。見出し・意味・例文・解説の順に並べる */
-export default function QuizAnswer({ badge, title, isSaved = false, onSave, meaning, example, exampleJa, children }: Props) {
+export default function QuizAnswer({ badge, title, isSaved = false, onSave, meaning, example, exampleJa, illustration, children }: Props) {
   return (
     <QuizAnswerSection>
       {badge}
       {title && <CardHeader title={title} isSaved={isSaved} onSave={onSave} headingLevel="h2" />}
-      <p className="text-xl font-semibold text-gray-800">{meaning}</p>
+      <IllustratedText illustrationSrc={illustration?.src} alt={illustration?.alt ?? ''}>
+        <p className="text-xl font-semibold text-gray-800">{meaning}</p>
+      </IllustratedText>
       {example && (
         <div className="mt-3 bg-gray-50 rounded-xl p-3 text-base">
           <p className="text-gray-700 leading-relaxed">{example}</p>

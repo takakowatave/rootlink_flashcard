@@ -219,3 +219,8 @@ export const WithoutSave: Story = {
   name: '保存なし・移動なし (瞬間英作文の答え)',
   args: { ...Default.args, onSave: undefined, onPlayHeadword: undefined, onPlayExample: undefined, onClick: null, bordered: true },
 }
+
+export const WithIllustration: Story = {
+  name: '絵あり (会話表現デッキの一覧)',
+  args: { ...Default.args, illustrationSrc: '/phrase-images/81ca5116-f053-42b2-8148-61ab50cbb349.jpg' },
+}

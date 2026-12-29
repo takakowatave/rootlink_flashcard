@@ -7,11 +7,13 @@ import Button from '@/components/Button'
 import EntryDetailModal, { BackModal } from '@/components/EntryDetailModal'
 import SpeakingCardBody from '@/components/SpeakingCardBody'
 import QuizAnswer, { QuizAudioRow, QuizHighlightedParts, QuizSentence, QuizTranslationText } from '@/components/QuizAnswer'
+import IllustratedText from '@/components/IllustratedText'
 import EtymologyBlock from '@/components/EtymologyBlock'
 import LearnedPartWords from '@/components/LearnedPartWords'
 import { colors } from '@/lib/colors'
 import { readLocalizedEtymologyJa } from '@/lib/etymologyDisplay'
 import { displayPhrase, splitByPattern, splitExampleHighlight } from '@/lib/phraseDisplay'
+import { phraseIllustrationSrc } from '@/lib/phraseIllustration'
 import { fetchTtsAudioUrl, useTtsAudio } from '@/lib/useTtsAudio'
 import { getPosLabel } from '@/lib/pos'
 import { WordDetailContext, type WordDetailEntry } from '@/lib/wordDetailStack'
@@ -222,6 +224,8 @@ function CardView({
 }) {
   const [revealed, setRevealed] = useState(false)
   const isPhrase = !!card.phrase_card_id
+  const illustrationSrc = card.phrase_card_id ? phraseIllustrationSrc(card.phrase_card_id) : undefined
+  const illustrationAlt = `${displayPhrase(card.word)} のイラスト`
   const speaking = card.speaking
   const locale = useDisplayLocale()
   const t = messages[locale].quizSession
@@ -310,9 +314,13 @@ function CardView({
         <QuizSentence><QuizHighlightedParts parts={parts} /></QuizSentence>
         <QuizAudioRow onPlay={example.play} loading={example.loading} />
         {revealed && card.exampleJa && (
-          <p className="text-gray-600 text-base mt-2 leading-relaxed">
-            <QuizTranslationText text={card.exampleJa} meaning={card.meaning} highlight={card.exampleJaHighlight} />
-          </p>
+          <div className="mt-2">
+            <IllustratedText illustrationSrc={illustrationSrc} alt={illustrationAlt}>
+              <p className="text-gray-600 text-base leading-relaxed">
+                <QuizTranslationText text={card.exampleJa} meaning={card.meaning} highlight={card.exampleJaHighlight} />
+              </p>
+            </IllustratedText>
+          </div>
         )}
         {revealed && etymologyNotes}
       </div>
@@ -371,7 +379,12 @@ function CardView({
                 </div>
               )}
               {revealed && mode === 'word' && (
-                <QuizAnswer meaning={card.meaning} example={card.example} exampleJa={card.exampleJa}>
+                <QuizAnswer
+                  meaning={card.meaning}
+                  example={card.example}
+                  exampleJa={card.exampleJa}
+                  illustration={illustrationSrc ? { src: illustrationSrc, alt: illustrationAlt } : undefined}
+                >
                   {etymologyNotes}
                 </QuizAnswer>
               )}
