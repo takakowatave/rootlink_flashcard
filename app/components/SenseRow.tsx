@@ -30,6 +30,8 @@ type Props = {
   translationHighlight?: string[] | null
   explanation?: string | null
   usEquivalent?: string | null
+  // 解説の枠の中に出すイラスト（熟語ページの最初の意味だけ）
+  illustration?: { src: string; alt: string }
   // 単語の意味ごとの補足（dictionary_cache の locales.ja.senses[].note）
   note?: string | null
 }
@@ -54,6 +56,7 @@ export default function SenseRow({
   explanation,
   note,
   usEquivalent,
+  illustration,
 }: Props) {
   // 口語・軽蔑的などの位相ラベルは品詞・文法タグとは別の情報なので、タグにせず
   // 意味のすぐ下の灰色の囲みに見出しとして出す（補足があれば同じ囲みに続ける）
@@ -104,9 +107,9 @@ export default function SenseRow({
           translationHighlight={phrase ? translationHighlight : undefined}
         />
 
-        {(explanation || usEquivalent) && (
+        {(explanation || usEquivalent || illustration) && (
           <div className="mt-2">
-            <PhraseNotes explanation={explanation} usEquivalent={usEquivalent} displayLocale={displayLocale} />
+            <PhraseNotes explanation={explanation} usEquivalent={usEquivalent} displayLocale={displayLocale} illustration={illustration} />
           </div>
         )}
       </div>

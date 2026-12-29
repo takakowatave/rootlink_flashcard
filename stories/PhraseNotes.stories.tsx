@@ -26,3 +26,11 @@ export const ExplanationOnly: Story = {
     displayLocale: 'ja',
   },
 }
+
+export const WithIllustration: Story = {
+  args: {
+    explanation: 'who や what などの疑問詞のあとに置いて、驚きやいら立ちを強める。',
+    displayLocale: 'ja',
+    illustration: { src: '/phrase-images/09c88785-772a-4f63-b4ff-b10b7879438f.jpg', alt: '表現のイラスト' },
+  },
+}
