@@ -1,15 +1,36 @@
 import type { DisplayLocale } from '@/types/DisplayLocale'
 import type { SpeakingInfo } from '@/types/Speaking'
-import type { WordDetailEntry } from '@/lib/wordDetailStack'
 
 // 瞬間英作文の行は deck_words.word / quiz_results.word に「speaking:0001」の形の番号を入れる。
 // 同じ表現の文が複数あっても記録が混ざらず、単語の復習からも外せる。
 export const SPEAKING_KEY_PATTERN = 'speaking:%'
 export const SPEAKING_KEY_REGEX = /^speaking:\d{4}$/
 
-/** 覚える表現の単語を頭文字だけにする（look after → l___ a____） */
-export function toInitialHint(text: string): string {
-  return text.replace(/[A-Za-z]+/g, w => w[0] + '_'.repeat(w.length - 1))
+// 見出しの空き。答えではないのでヒントでは伏せない
+const HINT_SLOT = /^(?:someone(?:'s)?|something|somewhere|one's|oneself|sb|sth|[A-C])$/
+// 見せても手がかりになりにくい語。ほかに伏せる語があるときは選ばない
+const HINT_WEAK_WORDS = new Set([
+  'a', 'an', 'the', 'to', 'of', 'in', 'on', 'at', 'for', 'with', 'by', 'from', 'as', 'and', 'or', 'not', 'that', 'than', 'if', 'it', "it's", "that's",
+  'i', "i'm", "i'd", "i've", 'you', 'me', 'my', 'your', 'is', 'are', 'was', 'be', 'been', 'being', 'have', 'get', 'make', 'take', 'give', 'go', 'do', 'put', 'come',
+  'what', "what's", 'how', "how's", 'why', 'when', 'where', 'who', 'would', 'could', 'should', 'can', 'will', 'just', 'so', 'such', 'more', 'most',
+])
+
+/**
+ * 見出しから作るヒント。1語だけつづりを全部見せ、残りは頭文字だけにする（turn out to be → turn o__ t_ b_）。
+ * 出題文では活用していて頭文字から形を当てられないので、文ではなく見出しの形で出す。
+ * 伏せる語が1つしかない見出しは、見せると答えになるので頭文字だけ
+ */
+export function buildPhraseHint(phrase: string): string {
+  const tokens = phrase.split(/([A-Za-z]+(?:['’][A-Za-z]+)*)/)
+  const lastWord = tokens.length - 2
+  const targets = tokens.flatMap((token, i) =>
+    i % 2 === 0 || token.length === 1 || HINT_SLOT.test(token) || (i === lastWord && i > 1 && /^do(?:ing)?$/.test(token)) ? [] : [i])
+  const shown = targets.length < 2
+    ? -1
+    : targets.find(i => !HINT_WEAK_WORDS.has(tokens[i].toLowerCase())) ?? targets[0]
+  return tokens
+    .map((token, i) => targets.includes(i) && i !== shown ? token.replace(/[A-Za-z]+/g, w => w[0] + '_'.repeat(w.length - 1)) : token)
+    .join('')
 }
 
 /** 文を [テキスト, 覚える表現か] に分ける */
@@ -24,16 +45,6 @@ export function splitByHighlight(text: string, highlight: string[]): Array<[stri
   }
   parts.push([text.slice(pos), false])
   return parts.filter(([t]) => t !== '')
-}
-
-/** 解説モーダルに渡す形。RootLink に解説が無い文は null */
-export function speakingDetailEntry(speaking: SpeakingInfo): WordDetailEntry | null {
-  if (!speaking.phrase_card_id && !speaking.word) return null
-  return {
-    word: speaking.word ?? speaking.phrase,
-    dictionary: null,
-    phrase_card_id: speaking.phrase_card_id,
-  }
 }
 
 /** 瞬間英作文のデッキで、章の代わりに出す月ごとのまとまり */

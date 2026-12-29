@@ -4,8 +4,8 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { HiX } from 'react-icons/hi'
 import Button from '@/components/Button'
-import EntryDetailModal from '@/components/EntryDetailModal'
-import SpeakingCardBody, { HighlightedSentence } from '@/components/SpeakingCardBody'
+import EntryDetailModal, { BackModal } from '@/components/EntryDetailModal'
+import SpeakingCardBody from '@/components/SpeakingCardBody'
 import QuizAnswer, { QuizAudioRow, QuizHighlightedParts, QuizSentence, QuizTranslationText } from '@/components/QuizAnswer'
 import EtymologyBlock from '@/components/EtymologyBlock'
 import LearnedPartWords from '@/components/LearnedPartWords'
@@ -14,7 +14,6 @@ import { readLocalizedEtymologyJa } from '@/lib/etymologyDisplay'
 import { displayPhrase, splitByPattern, splitExampleHighlight } from '@/lib/phraseDisplay'
 import { fetchTtsAudioUrl, useTtsAudio } from '@/lib/useTtsAudio'
 import { getPosLabel } from '@/lib/pos'
-import { speakingDetailEntry } from '@/lib/speaking'
 import { WordDetailContext, type WordDetailEntry } from '@/lib/wordDetailStack'
 import type { SavedWordDictionary, SavedWordSense, SavedWordSenseGroup } from '@/types/Dictionary'
 import type { EtymologyData, LocalizedEtymologyJa } from '@/types/Etymology'
@@ -340,16 +339,7 @@ function CardView({
               PC は下部に静的配置なので最低限の余白のみ。 */}
           <div className="flex-1 min-h-0 overflow-y-auto p-5 pb-[calc(8rem+env(safe-area-inset-bottom))] md:pb-5">
             {speaking ? (
-              <SpeakingCardBody
-                cardKey={card.word}
-                ja={card.exampleJa ?? ''}
-                en={card.example ?? ''}
-                meaning={card.meaning}
-                speaking={speaking}
-                audioUrl={card.speakingAudioUrl}
-                revealed={revealed}
-                autoPlay={autoPlayExampleAudio}
-              />
+              <SpeakingCard card={card} speaking={speaking} revealed={revealed} autoPlay={autoPlayExampleAudio} />
             ) : (
               <>
               <div className="inline-flex border border-divider rounded-[4px] overflow-hidden mb-4">
@@ -397,15 +387,12 @@ function CardView({
           {/* 解説を見る / 閉じる (Figma 2421:9702 準拠)
               bg-primary-subtle + text-primary + rounded-full + h-10、text-sm 中央寄せ。
               回答ボタンに「ベッタリ」付けるため mb-2 のみ。 */}
-          {/* 瞬間英作文は答えの下に表現カードを出すので、答えを見たあとは押すものが無い */}
-          {(!speaking || !revealed) && (
-            <button
-              onClick={() => setRevealed(r => !r)}
-              className="w-full h-10 rounded-full bg-primary-subtle text-primary text-sm font-medium px-6 mb-2 transition-colors active:scale-[0.98]"
-            >
-              {speaking ? t.showAnswer : (revealed ? t.hide : t.reveal)}
-            </button>
-          )}
+          <button
+            onClick={() => setRevealed(r => !r)}
+            className="w-full h-10 rounded-full bg-primary-subtle text-primary text-sm font-medium px-6 mb-2 transition-colors active:scale-[0.98]"
+          >
+            {speaking ? (revealed ? t.hideAnswer : t.showAnswer) : (revealed ? t.hide : t.reveal)}
+          </button>
           <div className="flex gap-3">
             <Button onClick={() => onAnswer(false)} variant="secondary" size="lg" className="flex-1">{t.notYet}</Button>
             <Button onClick={() => onAnswer(true)} variant="primary" size="lg" className="flex-1">{t.gotIt}</Button>
@@ -416,21 +403,35 @@ function CardView({
   )
 }
 
+// 瞬間英作文のカードの中身。出題中と、結果から開く解説で同じものを使う
+function SpeakingCard({ card, speaking, revealed, autoPlay }: {
+  card: QuizCard
+  speaking: SpeakingInfo
+  revealed: boolean
+  autoPlay?: boolean
+}) {
+  return (
+    <SpeakingCardBody
+      cardKey={card.word}
+      ja={card.exampleJa ?? ''}
+      en={card.example ?? ''}
+      meaning={card.meaning}
+      speaking={speaking}
+      audioUrl={card.speakingAudioUrl}
+      revealed={revealed}
+      autoPlay={autoPlay}
+    />
+  )
+}
+
 function ResultRowContent({ card }: { card: QuizCard }) {
   const { spelling } = useHeadwordVariant(card.word, undefined, card.usSpelling)
-  if (card.speaking) {
-    return (
-      <span className="flex-1 min-w-0">
-        <span className="block text-sm text-gray-500 leading-relaxed">{card.exampleJa}</span>
-        <span lang="en" className="block font-semibold text-gray-800 leading-relaxed">
-          <HighlightedSentence text={card.example ?? ''} highlight={card.speaking.en_highlight} />
-        </span>
-      </span>
-    )
-  }
+  const title = card.speaking
+    ? displayPhrase(card.speaking.phrase)
+    : card.phrase_card_id ? displayPhrase(card.word) : spelling
   return (
     <>
-      <span className="font-semibold text-gray-800 w-36 truncate">{card.phrase_card_id ? displayPhrase(card.word) : spelling}</span>
+      <span className="font-semibold text-gray-800 w-36 truncate">{title}</span>
       <span className="text-gray-400 text-sm truncate flex-1">{card.meaning}</span>
       <span className="text-gray-300 text-base leading-none">›</span>
     </>
@@ -535,6 +536,7 @@ export default function QuizSession({
   const [mode, setMode] = useState<QuizMode>(initialMode)
   const [tutorialVisible, setTutorialVisible] = useState(false)
   const [detailEntry, setDetailEntry] = useState<WordDetailEntry | null>(null)
+  const [speakingDetail, setSpeakingDetail] = useState<QuizCard | null>(null)
   const [prefetchedAudio, setPrefetchedAudio] = useState<Map<string, { headwordUrl?: string; exampleUrl?: string }>>(new Map())
   const prefetchStartedRef = useRef<Set<string>>(new Set())
 
@@ -595,8 +597,9 @@ export default function QuizSession({
   )
   const closeDetail = useCallback(() => setDetailEntry(null), [])
   const openEntry = useCallback((entry: QuizEntry) => {
-    if (entry.speaking) {
-      setDetailEntry(speakingDetailEntry(entry.speaking))
+    const card = entry.speaking && cards.find(c => c.word === entry.word)
+    if (card) {
+      setSpeakingDetail(card)
       return
     }
     setDetailEntry({
@@ -605,7 +608,7 @@ export default function QuizSession({
       pinned_sense_id: entry.pinned_sense_id ?? null,
       phrase_card_id: entry.phrase_card_id ?? null,
     })
-  }, [])
+  }, [cards])
 
   useEffect(() => {
     if (!localStorage.getItem(QUIZ_CARD_TUTORIAL_KEY)) {
@@ -660,6 +663,13 @@ export default function QuizSession({
           onOpenEntry={openEntry}
         />
         {detailModal}
+        {speakingDetail?.speaking && (
+          <BackModal onBack={() => setSpeakingDetail(null)}>
+            <div className="p-5">
+              <SpeakingCard card={speakingDetail} speaking={speakingDetail.speaking} revealed />
+            </div>
+          </BackModal>
+        )}
       </WordDetailContext.Provider>
     )
   }

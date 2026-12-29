@@ -1,9 +1,9 @@
 'use client'
 
-import { HiBookmark, HiOutlineBookmark } from 'react-icons/hi2'
 import { getPosLabel } from '@/lib/pos'
 import { useDisplayLocale } from '@/lib/useDisplayLocale'
 import Badge from '@/components/Badge'
+import SaveButton from '@/components/SaveButton'
 
 type Props = {
   word: string
@@ -26,16 +26,7 @@ export default function SavedWordRow({ word, pos, meaningJa, isSaved, onToggleSa
       <span className="flex-1 min-w-0 text-sm text-muted leading-5 truncate">
         {meaningJa ?? ''}
       </span>
-      <button
-        type="button"
-        aria-label={isSaved ? (locale === 'en' ? 'Saved' : '保存済み') : (locale === 'en' ? 'Save' : '保存')}
-        onClick={() => onToggleSave?.(word)}
-        className="shrink-0 p-2 -mr-1"
-      >
-        {isSaved
-          ? <HiBookmark className="size-6 text-muted" />
-          : <HiOutlineBookmark className="size-6 text-primary" />}
-      </button>
+      <SaveButton isSaved={isSaved} onSave={() => onToggleSave?.(word)} className="shrink-0 -mr-1" />
     </div>
   )
 }

@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react'
 import { supabase } from '@/lib/supabaseClient'
 import { ensureNativeGuestSession } from '@/lib/ensureNativeGuestSession'
+import { savePhraseCards, unsavePhraseCard } from '@/lib/phraseSave'
 
 /**
  * 表現カードの保存（saved_phrase_cards）。保存した表現は My単語帳に出る。
@@ -46,14 +47,8 @@ export function usePhraseSave(phraseCardId: string | null, createCard?: () => Pr
       if (!id) return
       if (!cardId) setCreatedId(id)
 
-      const { error } = isSaved
-        ? await supabase.from('saved_phrase_cards').delete().eq('user_id', user.id).eq('phrase_card_id', id)
-        : await supabase.from('saved_phrase_cards').upsert(
-            { user_id: user.id, phrase_card_id: id },
-            { onConflict: 'user_id,phrase_card_id', ignoreDuplicates: true },
-          )
-      if (error) console.error('表現を保存できませんでした:', error)
-      else setIsSaved(!isSaved)
+      const ok = isSaved ? await unsavePhraseCard(user.id, id) : await savePhraseCards(user.id, [id])
+      if (ok) setIsSaved(!isSaved)
     } catch (e) {
       console.error('表現を保存できませんでした:', e)
     } finally {

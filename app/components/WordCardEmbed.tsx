@@ -1,8 +1,8 @@
 'use client'
 
 import { useEffect, useMemo, useState } from 'react'
-import { HiBookmark, HiOutlineBookmark, HiSpeakerWave } from 'react-icons/hi2'
 import toast from 'react-hot-toast'
+import CardHeader from '@/components/CardHeader'
 import CardShell from '@/components/CardShell'
 import EtymologyBlock from '@/components/EtymologyBlock'
 import SenseExample from '@/components/SenseExample'
@@ -90,8 +90,8 @@ function posLabel(pos: string, locale: 'ja' | 'en' = 'ja'): string {
 export default function WordCardEmbed({ word, dictionary, senseIndex }: Props) {
   const locale = useDisplayLocale()
   const L = locale === 'en'
-    ? { saveLimit: 'Save limit reached', saved: 'Word saved!', open: 'Open this word page', playAudio: 'Play audio', savedAria: 'Saved', saveAria: 'Save' }
-    : { saveLimit: '保存上限に達しました', saved: '単語を保存しました！', open: 'この単語の詳細ページを開く', playAudio: '発音を再生', savedAria: '保存済み', saveAria: '保存' }
+    ? { saveLimit: 'Save limit reached', saved: 'Word saved!', open: 'Open this word page' }
+    : { saveLimit: '保存上限に達しました', saved: '単語を保存しました！', open: 'この単語の詳細ページを開く' }
   const [userId, setUserId] = useState<string | null>(null)
   const [isSaved, setIsSaved] = useState(false)
   const [showSignupModal, setShowSignupModal] = useState(false)
@@ -235,36 +235,16 @@ export default function WordCardEmbed({ word, dictionary, senseIndex }: Props) {
       )}
       <CardShell>
         {/* ── HEADER: 見出し語（リンク）＋ 音声 ＋ ブックマーク ── */}
-        <div className="flex items-center justify-between py-1">
-          <div className="flex items-center gap-2.5 min-w-0">
-            <a
-              href={headwordHref}
-              onClick={handleHeadwordClick}
-              className="text-2xl font-semibold leading-8 text-black hover:underline"
-            >
-              {shown.spelling}
-            </a>
-            <button
-              type="button"
-              onClick={(e) => { e.preventDefault(); e.stopPropagation(); playHeadwordAudio() }}
-              disabled={headwordAudio.loading || headwordAudio.unavailable}
-              className="shrink-0 disabled:cursor-not-allowed"
-              aria-label={L.playAudio}
-            >
-              <HiSpeakerWave className={`size-6 text-muted ${headwordAudio.loading ? 'animate-pulse' : headwordAudio.unavailable ? 'opacity-30' : ''}`} />
-            </button>
-          </div>
-          <button
-            type="button"
-            onClick={handleBookmark}
-            aria-label={isSaved ? L.savedAria : L.saveAria}
-            className="p-2 -mr-2 -mt-1 shrink-0"
-          >
-            {isSaved
-              ? <HiBookmark className="size-6 text-muted" />
-              : <HiOutlineBookmark className="size-6 text-primary" />}
-          </button>
-        </div>
+        <CardHeader
+          title={shown.spelling}
+          titleHref={headwordHref}
+          onTitleClick={handleHeadwordClick}
+          onPlayAudio={playHeadwordAudio}
+          audioLoading={headwordAudio.loading}
+          audioUnavailable={headwordAudio.unavailable}
+          isSaved={isSaved}
+          onSave={handleBookmark}
+        />
 
         {/* IPA */}
         {shown.ipa && (

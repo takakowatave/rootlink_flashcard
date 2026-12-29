@@ -7,8 +7,9 @@ import { supabase } from '@/lib/supabaseClient'
 import { DISPLAY_LOCALE_STORAGE_KEY, DISPLAY_LOCALE_EVENT_NAME } from '@/types/DisplayLocale'
 import type { DisplayLocale } from '@/types/DisplayLocale'
 import { detectDisplayLocale } from '@/lib/displayLocale'
-import PhraseCard, { type PhraseCardData } from '@/components/PhraseCard'
-import { useTtsAudio } from '@/lib/useTtsAudio'
+import type { PhraseCardData } from '@/components/PhraseCard'
+import PhraseCardWithAudio from '@/components/PhraseCardWithAudio'
+import { savePhraseCards, unsavePhraseCard } from '@/lib/phraseSave'
 import { buildPhraseSpanRegex } from '@/lib/phraseDisplay'
 import { jaHighlightMatches } from '@/lib/jaHighlight'
 
@@ -23,38 +24,6 @@ function isToday(dateStr: string): boolean {
   const today = new Date().toLocaleDateString('sv')
   const localDate = new Date(dateStr).toLocaleDateString('sv')
   return localDate === today
-}
-
-function PhraseCardWithAudio({
-  card, displayLocale, isSaved, onSave,
-}: {
-  card: PhraseCardRow
-  displayLocale: DisplayLocale
-  isSaved: boolean
-  onSave: () => void
-}) {
-  const example = useTtsAudio({
-    endpoint: '/audio/phrase',
-    body: { phrase_card_id: card.id },
-    playbackRate: 1.2,
-  })
-  const headword = useTtsAudio({
-    endpoint: '/audio/phrase/headword',
-    body: { phrase_card_id: card.id },
-  })
-
-  return (
-    <PhraseCard
-      card={card}
-      isSaved={isSaved}
-      onSave={onSave}
-      displayLocale={displayLocale}
-      onPlayHeadword={headword.play}
-      headwordAudioLoading={headword.loading}
-      onPlayExample={example.play}
-      exampleAudioLoading={example.loading}
-    />
-  )
 }
 
 function PhrasesPageInner() {
@@ -125,10 +94,10 @@ function PhrasesPageInner() {
   const handleSave = async (cardId: string) => {
     if (!userId) return
     if (savedIds.has(cardId)) {
-      await supabase.from('saved_phrase_cards').delete().eq('user_id', userId).eq('phrase_card_id', cardId)
+      if (!await unsavePhraseCard(userId, cardId)) { toast.error(L.saveFailed); return }
       setSavedIds(prev => { const s = new Set(prev); s.delete(cardId); return s })
     } else {
-      await supabase.from('saved_phrase_cards').insert({ user_id: userId, phrase_card_id: cardId })
+      if (!await savePhraseCards(userId, [cardId])) { toast.error(L.saveFailed); return }
       setSavedIds(prev => new Set(prev).add(cardId))
     }
   }
@@ -137,10 +106,7 @@ function PhrasesPageInner() {
   const handleBulkSave = async (targetIds: string[]) => {
     if (!userId || targetIds.length === 0 || bulkSaving) return
     setBulkSaving(true)
-    const { error } = await supabase
-      .from('saved_phrase_cards')
-      .insert(targetIds.map(phrase_card_id => ({ user_id: userId, phrase_card_id })))
-    if (error) {
+    if (!await savePhraseCards(userId, targetIds)) {
       toast.error(L.saveFailed)
     } else {
       setSavedIds(prev => {

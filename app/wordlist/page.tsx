@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react"
 import EntryCard from "@/components/EntryCard"
-import PhraseCard from "@/components/PhraseCard"
+import PhraseCardWithAudio from "@/components/PhraseCardWithAudio"
 import Button from "@/components/Button"
 import QuizSession, { buildQuizCards } from "@/components/QuizSession"
 import type { QuizEntry } from "@/components/QuizSession"
@@ -12,7 +12,7 @@ import { fetchQuizHistory } from "@/lib/quizHistory"
 import QuizProgressPanel from "@/components/QuizProgressPanel"
 import { fetchSavedWordsMeta, fetchWordDictionaries, fetchSavedPhrases, toggleSaveStatus, saveQuizResult, type SavedPhraseRow, type SavedWordMetaRow } from "@/lib/supabaseApi"
 import { fetchQuizSettings, saveQuizSettings, QUIZ_SETTINGS_DEFAULTS } from "@/lib/quizSettings"
-import { useTtsAudio } from "@/lib/useTtsAudio"
+import { unsavePhraseCard } from "@/lib/phraseSave"
 import toast from "react-hot-toast"
 import { supabase } from "@/lib/supabaseClient"
 import type { SavedWordDictionary } from "@/types/Dictionary"
@@ -45,15 +45,6 @@ function PhraseListCard({
   onSave: () => void
   displayLocale: DisplayLocale
 }) {
-  const example = useTtsAudio({
-    endpoint: '/audio/phrase',
-    body: { phrase_card_id: row.phrase_card_id },
-    playbackRate: 1.2,
-  })
-  const headword = useTtsAudio({
-    endpoint: '/audio/phrase/headword',
-    body: { phrase_card_id: row.phrase_card_id },
-  })
   const card = {
     id: row.phrase_card_id,
     phrase: row.phrase,
@@ -67,15 +58,11 @@ function PhraseListCard({
     senses: (row.senses ?? null) as never,
   }
   return (
-    <PhraseCard
+    <PhraseCardWithAudio
       card={card}
       isSaved={isSaved}
       onSave={onSave}
       displayLocale={displayLocale}
-      onPlayHeadword={headword.play}
-      headwordAudioLoading={headword.loading}
-      onPlayExample={example.play}
-      exampleAudioLoading={example.loading}
     />
   )
 }
@@ -314,7 +301,7 @@ export default function WordListPage() {
   const handleTogglePhraseSave = async (phraseCardId: string) => {
     if (!userId) return
     if (savedPhraseIds.has(phraseCardId)) {
-      await supabase.from('saved_phrase_cards').delete().eq('user_id', userId).eq('phrase_card_id', phraseCardId)
+      if (!await unsavePhraseCard(userId, phraseCardId)) { toast.error(t.common.actionFailed); return }
       setSavedPhraseIds((prev) => { const s = new Set(prev); s.delete(phraseCardId); return s })
       setPhraseList((prev) => prev.filter((p) => p.phrase_card_id !== phraseCardId))
     }

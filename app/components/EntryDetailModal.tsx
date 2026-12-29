@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import { useEffect, useState, type ReactNode } from 'react'
 import { MdArrowBackIosNew } from 'react-icons/md'
 import ModalShell from '@/components/ModalShell'
 import PhrasePageClient from '@/components/PhrasePageClient'
@@ -37,7 +37,29 @@ type PhraseCardRow = {
   us_equivalent: string | null
 }
 
-// クイズと瞬間英作文から呼ばれる、解説の半モーダル。
+/** 左上に「戻る」だけが付くモーダル。クイズの結果から解説を開くときに使う */
+export function BackModal({ onBack, children }: { onBack: () => void; children: ReactNode }) {
+  const t = messages[useDisplayLocale()].quizSession
+  return (
+    <ModalShell
+      open
+      onClose={onBack}
+      headerLeft={
+        <button
+          onClick={onBack}
+          className="flex items-center gap-1 pl-1 pr-3 py-2 rounded-full hover:bg-primary-subtle transition-colors text-gray-500"
+        >
+          <MdArrowBackIosNew size={18} />
+          <span className="text-sm">{t.back}</span>
+        </button>
+      }
+    >
+      {children}
+    </ModalShell>
+  )
+}
+
+// クイズから呼ばれる、解説の半モーダル。
 // モーダルは単一 slot。関連語チップから遷移するときは stack せず内容を replace する
 // (無限 stack は破綻するため)。戻るは常にクイズに 1手で復帰する。
 export default function EntryDetailModal({
@@ -100,19 +122,7 @@ export default function EntryDetailModal({
   const wordLoading = wordToLoad !== null && loadedWord?.word !== wordToLoad
 
   return (
-    <ModalShell
-      open
-      onClose={onBack}
-      headerLeft={
-        <button
-          onClick={onBack}
-          className="flex items-center gap-1 pl-1 pr-3 py-2 rounded-full hover:bg-primary-subtle transition-colors text-gray-500"
-        >
-          <MdArrowBackIosNew size={18} />
-          <span className="text-sm">{t.back}</span>
-        </button>
-      }
-    >
+    <BackModal onBack={onBack}>
       <div key={phraseCardId ?? entry.word}>
         {phraseCardId ? (
           phraseLoading || !phraseCard ? (
@@ -132,6 +142,6 @@ export default function EntryDetailModal({
           />
         )}
       </div>
-    </ModalShell>
+    </BackModal>
   )
 }
