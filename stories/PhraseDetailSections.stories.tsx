@@ -20,6 +20,7 @@ type Story = StoryObj<typeof PhraseDetailSections>
 export const British_Full: Story = {
   name: 'イギリス英語・全部の欄あり',
   args: {
+    phraseCardId: 'sample-1',
     phrase: 'wind someone up',
     meaningJa: '（人を）からかう、かつぐ',
     extraExamples: [
@@ -49,6 +50,7 @@ export const British_Full: Story = {
 export const General_SceneOnly: Story = {
   name: '英米共通・書き足し前（使う場面だけ。似た意味の表現は手で選ぶまで出さない）',
   args: {
+    phraseCardId: 'sample-1',
     phrase: 'office romance',
     meaningJa: '社内恋愛',
     sceneJa: '職場の人間関係の話。',
