@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useProgressRouter } from '@/lib/navigationProgress'
 import { MdRemoveCircle, MdAddCircle } from 'react-icons/md'
+import CardIllustration from '@/components/CardIllustration'
 import { fetchWordGlosses } from '@/lib/wordGloss'
 import { supabase } from '@/lib/supabaseClient'
 import { readLocalizedEtymologyJa, isRedundantEtymologyDescription } from '@/lib/etymologyDisplay'
@@ -59,6 +60,8 @@ type Props = {
    * クローラーが単語ページ同士を辿れるようにするため。ここに無い語は従来どおり button。
    */
   linkableWords?: string[]
+  /** 枠の右下に小さく出す単語のイラスト。クイズなど、渡さない画面では出ない */
+  illustrationSrc?: string
 }
 
 export default function EtymologyBlock({
@@ -70,6 +73,7 @@ export default function EtymologyBlock({
   withTutorialAttr = true,
   initialRelatedWords,
   linkableWords,
+  illustrationSrc,
 }: Props) {
   const ownParts = useMemo(
     () => etymologyData?.structure.type === 'parts'
@@ -276,7 +280,7 @@ export default function EtymologyBlock({
     !isRedundantEtymologyDescription(displayedEtymologyDescription),
   )
 
-  if (!hasParts && !hasEtymologyText) return null
+  if (!hasParts && !hasEtymologyText && !illustrationSrc) return null
 
   return (
     <div
@@ -479,9 +483,18 @@ export default function EtymologyBlock({
         })}
       </div>
 
-      {/* Etymology description */}
-      {hasEtymologyText && (
-        <p className="text-[14px] text-primary-hover leading-[20px]">{displayedEtymologyDescription}</p>
+      {/* 由来の説明とイラスト。説明が長いときは絵の下へ回り込む */}
+      {(hasEtymologyText || illustrationSrc) && (
+        <div className="flow-root">
+          {illustrationSrc && (
+            <div className="float-right ml-3 w-36">
+              <CardIllustration src={illustrationSrc} alt={`${headword} のイラスト`} />
+            </div>
+          )}
+          {hasEtymologyText && (
+            <p className="text-[14px] text-primary-hover leading-[20px]">{displayedEtymologyDescription}</p>
+          )}
+        </div>
       )}
     </div>
   )

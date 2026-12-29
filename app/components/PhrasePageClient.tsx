@@ -227,7 +227,7 @@ export default function PhrasePageClient({ card, containingDecks, linkableCompon
       {!embedded && <WordTopBar query={displayPhrase(card.phrase)} displayLocale={displayLocale} />}
       <CardShell>
         {illustrationSrc && (
-          <CardIllustration src={illustrationSrc} alt={`${displayPhrase(card.phrase)} のイラスト`} />
+          <CardIllustration src={illustrationSrc} alt={`${displayPhrase(card.phrase)} のイラスト`} className="mb-3" />
         )}
         {/* タイトル + 再生 + ブックマーク */}
         <CardHeader
