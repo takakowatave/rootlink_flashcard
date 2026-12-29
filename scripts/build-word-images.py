@@ -1,0 +1,50 @@
+"""単語イラストの元絵 (正方形 PNG) を、単語ページ用の 800x600 WebP にそろえる。
+
+使い方: python3 scripts/build-word-images.py <出力先> <元絵のフォルダ>...
+同じ単語が複数のフォルダにあれば、先に書いたフォルダの絵を使う。root_ で始まる語根の絵は除く。
+余白を落として 4:3 の真ん中に置くので、画面で絵の端が切れない。
+画像は公開リポジトリに入れない。出力先はリポジトリの外にすること。
+"""
+import glob
+import json
+import os
+import sys
+
+from PIL import Image, ImageChops
+
+W, H, PAD = 800, 600, 24
+
+
+def fit(path: str) -> Image.Image:
+    im = Image.open(path).convert("RGB")
+    white = Image.new("RGB", im.size, (255, 255, 255))
+    mask = ImageChops.difference(im, white).convert("L").point(lambda v: 255 if v > 18 else 0)
+    im = im.crop(mask.getbbox() or (0, 0) + im.size)
+    scale = min((W - PAD * 2) / im.width, (H - PAD * 2) / im.height)
+    im = im.resize((round(im.width * scale), round(im.height * scale)), Image.LANCZOS)
+    # ほぼ白の地を白にそろえ、カードの白との境目が見えないようにする
+    im = im.point(lambda v: 255 if v >= 250 else v)
+    out = Image.new("RGB", (W, H), (255, 255, 255))
+    out.paste(im, ((W - im.width) // 2, (H - im.height) // 2))
+    return out
+
+
+def main() -> None:
+    dest, sources = sys.argv[1], sys.argv[2:]
+    os.makedirs(dest, exist_ok=True)
+    seen: dict[str, str] = {}
+    for folder in sources:
+        for path in sorted(glob.glob(os.path.join(folder, "*.png"))):
+            word = os.path.basename(path)[:-4]
+            if not word.startswith("root_"):
+                seen.setdefault(word, path)
+    for word, path in seen.items():
+        fit(path).save(os.path.join(dest, f"{word}.webp"), quality=80, method=6)
+    with open(os.path.join(dest, "wordImages.json"), "w") as f:
+        json.dump(sorted(seen), f, indent=0)
+        f.write("\n")
+    print(len(seen), "words")
+
+
+if __name__ == "__main__":
+    main()

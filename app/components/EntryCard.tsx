@@ -7,6 +7,7 @@ import type { EtymologyData, LocalizedEtymologyJa } from '@/types/Etymology'
 import type { DisplayLocale } from '@/types/DisplayLocale'
 import CardShell from '@/components/CardShell'
 import CardHeader from '@/components/CardHeader'
+import CardIllustration from '@/components/CardIllustration'
 import SenseRow from '@/components/SenseRow'
 import SenseExample from '@/components/SenseExample'
 import EtymologyBlock from '@/components/EtymologyBlock'
@@ -37,6 +38,8 @@ type Props = {
   headword: string
   pronunciation: Pronunciation
   usSpelling?: string
+  // カードのいちばん上に出すイラスト。無い単語では渡さない（compact では出さない）
+  illustrationSrc?: string
   etymology: string
   etymologyData?: EtymologyData | null
   localizedEtymologyJa?: LocalizedEtymologyJa | null
@@ -84,6 +87,7 @@ export default function EntryCard({
   headword,
   pronunciation,
   usSpelling,
+  illustrationSrc,
   etymology,
   etymologyData,
   localizedEtymologyJa,
@@ -194,6 +198,10 @@ export default function EntryCard({
 
   return (
     <CardShell noCard={noCard} onClick={onCardClick}>
+
+        {!compact && illustrationSrc && (
+          <CardIllustration src={illustrationSrc} alt={`${headword} のイラスト`} />
+        )}
 
         {/* ── HEADER ── */}
         <CardHeader
