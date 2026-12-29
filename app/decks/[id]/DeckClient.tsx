@@ -31,6 +31,7 @@ import NativePaywall from '@/components/NativePaywall'
 import { isNativePlatform } from '@/lib/isNativePlatform'
 import { decidePaywallVariant, type PaywallVariant } from '@/lib/paywall'
 import { chapterSizeOf, chapterOfPosition, chapterCount, isChapterLocked, freeChapterCount } from '@/lib/chapters'
+import { phraseIllustrationSrc } from '@/lib/phraseIllustration'
 import { deckHeaderTitle } from '@/lib/deckDisplay'
 import { buildSpeakingSections, RECENT_SPEAKING_COUNT } from '@/lib/speaking'
 import toast from 'react-hot-toast'
@@ -689,6 +690,7 @@ export default function DeckClient({
                     isSaved={false}
                     onSave={() => {}}
                     displayLocale={displayLocale}
+                    illustrationSrc={phraseIllustrationSrc(entry.phrase_card_id)}
                   />
                 )
               }

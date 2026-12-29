@@ -101,3 +101,11 @@ export const Speaking: Story = {
     onQuit: () => {},
   },
 }
+
+export const PhraseWithIllustration: Story = {
+  name: 'フレーズ (答えに絵あり)',
+  args: {
+    initialCards: [{ word: 'get cold feet', meaning: 'おじけづく、土壇場で尻込みする', meaningEn: '', example: 'He got cold feet the day before the job interview.', exampleJa: '彼は面接の前日になっておじけづいた。', phrase_card_id: '3a1e7fd6-e919-47a7-9899-89c7ed47ea8f' }],
+    entries: [{ word: 'get cold feet', dictionary: null, phrase_card_id: '3a1e7fd6-e919-47a7-9899-89c7ed47ea8f' }],
+  },
+}

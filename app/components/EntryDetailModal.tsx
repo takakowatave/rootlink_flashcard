@@ -5,6 +5,7 @@ import { MdArrowBackIosNew } from 'react-icons/md'
 import ModalShell from '@/components/ModalShell'
 import PhrasePageClient from '@/components/PhrasePageClient'
 import WordPageClient from '@/components/WordPageClient'
+import { phraseIllustrationSrc } from '@/lib/phraseIllustration'
 import { supabase } from '@/lib/supabaseClient'
 import type { WordDetailEntry } from '@/lib/wordDetailStack'
 import type { SavedWordDictionary } from '@/types/Dictionary'
@@ -128,7 +129,7 @@ export default function EntryDetailModal({
           phraseLoading || !phraseCard ? (
             <div className="p-6 text-sm text-muted">{t.loading}</div>
           ) : (
-            <PhrasePageClient card={phraseCard} embedded />
+            <PhrasePageClient card={phraseCard} illustrationSrc={phraseIllustrationSrc(phraseCard.id)} embedded />
           )
         ) : wordLoading ? (
           <div className="p-6 text-sm text-muted">{t.loading}</div>
