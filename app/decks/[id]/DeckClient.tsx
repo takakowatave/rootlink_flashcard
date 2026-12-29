@@ -684,7 +684,7 @@ export default function DeckClient({
                       example_ja_highlight: entry.phrase_example_ja_highlight ?? null,
                       type: entry.phrase_type ?? null,
                       register: null,
-                      locale: null,
+                      locale: entry.phrase_locale ?? null,
                       senses: null,
                     }}
                     isSaved={false}

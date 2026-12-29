@@ -1,3 +1,5 @@
+const defaultTheme = require('tailwindcss/defaultTheme')
+
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   content: [
@@ -6,6 +8,10 @@ module.exports = {
   ],
   theme: {
     extend: {
+      // --font-noto-sans-jp は app/layout.tsx で定義。Storybook では端末の Noto Sans JP を使う
+      fontFamily: {
+        sans: ['var(--font-noto-sans-jp, "Noto Sans JP")', ...defaultTheme.fontFamily.sans],
+      },
       // 画面切り替え中の表示 (NavigationProgressBar)
       keyframes: {
         'nav-progress': {

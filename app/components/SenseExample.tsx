@@ -57,7 +57,7 @@ export default function SenseExample({ example, translation, displayLocale, onPl
               type="button"
               onClick={(e) => { e.stopPropagation(); onPlay() }}
               disabled={!!isLoading}
-              className="shrink-0 flex size-10 items-center justify-center -mr-1 -my-2"
+              className="shrink-0 flex size-10 items-center justify-center -mr-1 -my-2.5"
             >
               <HiSpeakerWave className={`size-5 ${isLoading ? 'text-muted animate-pulse' : 'text-muted'}`} />
             </button>

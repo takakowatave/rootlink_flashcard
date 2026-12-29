@@ -6,8 +6,18 @@ import DevBadge from "@/components/DevBadge";
 import { Analytics } from "@vercel/analytics/next";
 import { GoogleAnalytics } from "@next/third-parties/google";
 import type { Metadata, Viewport } from "next";
+import { Noto_Sans_JP } from "next/font/google";
 import { LocaleProvider } from "@/lib/LocaleProvider";
 import { EnglishVariantProvider } from "@/lib/EnglishVariantProvider";
+
+// 端末ごとの既定フォント任せにすると、環境によって中華フォントで漢字が出る。サイト全体で Noto Sans JP に固定する。
+// ファイルは文字の範囲ごとに分かれていて、画面に出る文字の分だけ読み込まれる。
+// 日本語のファイルは数が多く先読みすると重くなるので preload しない
+const notoSansJP = Noto_Sans_JP({
+  preload: false,
+  display: "swap",
+  variable: "--font-noto-sans-jp",
+});
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -51,7 +61,7 @@ export default function RootLayout({
     // マウント後にブラウザ locale (localStorage / navigator.language) で swap する。
     const locale = 'ja' as const
     return (
-        <html lang={locale}>
+        <html lang={locale} className={notoSansJP.variable}>
         <body>
             <Toaster
                 position="top-center"

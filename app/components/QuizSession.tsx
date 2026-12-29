@@ -24,6 +24,7 @@ import { useDisplayLocale } from '@/lib/useDisplayLocale'
 import { messages } from '@/lib/i18n/messages'
 import { pickHeadwordAudio, useHeadwordVariant } from '@/lib/useHeadwordVariant'
 import Badge from '@/components/Badge'
+import PhraseBadges from '@/components/PhraseBadges'
 import VariantTag from '@/components/VariantTag'
 
 const QUIZ_CARD_TUTORIAL_KEY = 'rootlink_quiz_card_tutorial_v1_seen'
@@ -46,6 +47,8 @@ export type QuizCard = {
   senseId?: string
   pos?: string
   phrase_card_id?: string
+  /** 熟語の地域（en-GB など）。答えを見たあとにラベルで出す */
+  phraseLocale?: string | null
   etymology?: string
   etymologyData?: EtymologyData | null
   localizedEtymologyJa?: LocalizedEtymologyJa | null
@@ -66,6 +69,7 @@ export type QuizEntry = {
   phrase_example_en_highlight?: string[] | null
   phrase_example_ja_highlight?: string[] | null
   phrase_type?: string | null
+  phrase_locale?: string | null
   // 瞬間英作文（deck_words の行がそのまま 1 文）
   speaking?: SpeakingInfo | null
   meaning?: string | null
@@ -111,6 +115,7 @@ export function buildQuizCards(entries: QuizEntry[]): QuizCard[] {
         exampleEnHighlight: item.phrase_example_en_highlight ?? null,
         exampleJaHighlight: item.phrase_example_ja_highlight ?? null,
         phrase_card_id: item.phrase_card_id,
+        phraseLocale: item.phrase_locale ?? null,
       })
       continue
     }
@@ -293,6 +298,8 @@ function CardView({
     </>
   )
 
+  const localeBadge = card.phraseLocale ? <PhraseBadges locale={card.phraseLocale} displayLocale={locale} /> : null
+
   const renderExample = () => {
     const text = card.example
     if (!text) return null
@@ -314,7 +321,8 @@ function CardView({
         <QuizSentence><QuizHighlightedParts parts={parts} /></QuizSentence>
         <QuizAudioRow onPlay={example.play} loading={example.loading} />
         {revealed && card.exampleJa && (
-          <div className="mt-2">
+          <div className="mt-4 flex flex-col gap-2">
+            {localeBadge}
             <IllustratedText illustrationSrc={illustrationSrc} alt={illustrationAlt}>
               <p className="text-gray-600 text-base leading-relaxed">
                 <QuizTranslationText text={card.exampleJa} meaning={card.meaning} highlight={card.exampleJaHighlight} />
@@ -380,6 +388,7 @@ function CardView({
               )}
               {revealed && mode === 'word' && (
                 <QuizAnswer
+                  badge={localeBadge && <div className="mb-2">{localeBadge}</div>}
                   meaning={card.meaning}
                   example={card.example}
                   exampleJa={card.exampleJa}

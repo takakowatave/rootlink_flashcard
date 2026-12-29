@@ -188,6 +188,7 @@ export default function QuizClient({ initialPeriodProp = null }: QuizClientProps
         phrase_example_en_highlight: p.example_en_highlight,
         phrase_example_ja_highlight: p.example_ja_highlight,
         phrase_type: p.type,
+        phrase_locale: p.locale,
       })),
     ]
 
@@ -260,6 +261,7 @@ export default function QuizClient({ initialPeriodProp = null }: QuizClientProps
           phrase_example_en_highlight: c.phrase.exampleEnHighlight,
           phrase_example_ja_highlight: c.phrase.exampleJaHighlight,
           phrase_type: c.phrase.type,
+          phrase_locale: c.phrase.locale,
         })
       } else {
         const e = wordEntryMap.get(c.word)
