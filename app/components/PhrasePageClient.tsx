@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useMemo, useState } from 'react'
+import { getCurrentUser } from '@/lib/currentUser'
 import { supabase } from '@/lib/supabaseClient'
 import { DISPLAY_LOCALE_STORAGE_KEY, DISPLAY_LOCALE_EVENT_NAME } from '@/types/DisplayLocale'
 import type { DisplayLocale } from '@/types/DisplayLocale'
@@ -171,8 +172,8 @@ export default function PhrasePageClient({ card, containingDecks, linkableCompon
   const handleSave = async () => {
     const ok = await ensureNativeGuestSession()
     if (!ok) { setShowSignupModal(true); return }
-    const { data } = await supabase.auth.getUser()
-    const uid = data.user?.id ?? userId
+    const user = await getCurrentUser()
+    const uid = user?.id ?? userId
     if (!uid) { setShowSignupModal(true); return }
     if (isSaved) {
       await supabase.from('saved_phrase_cards').delete().eq('user_id', uid).eq('phrase_card_id', card.id)
@@ -186,8 +187,8 @@ export default function PhrasePageClient({ card, containingDecks, linkableCompon
   const togglePin = async (senseId: string) => {
     const ok = await ensureNativeGuestSession()
     if (!ok) { setShowSignupModal(true); return }
-    const { data } = await supabase.auth.getUser()
-    const uid = data.user?.id ?? userId
+    const user = await getCurrentUser()
+    const uid = user?.id ?? userId
     if (!uid) { setShowSignupModal(true); return }
     const next = pinnedSenseId === senseId ? null : senseId
     setPinnedSenseId(next)

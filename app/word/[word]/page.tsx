@@ -36,9 +36,8 @@ export async function generateStaticParams(): Promise<Array<{ word: string }>> {
  * 新規語は、ユーザーが検索窓から引いた時点でクライアントの POST /resolve が
  * dictionary_cache に入れるため、その後はここで拾える。
  *
- * 埋め込み結合ではなく素の等価フィルタ2回にしているのは、
- * 挙動が確実で、失敗したときに全単語ページが 404 になる事故を避けるため。
- * どちらのクエリも Data Cache に載るので実コストはほぼゼロ。
+ * words と dictionary_cache は埋め込み結合で 1 回にまとめて読む。サーバーと DB が
+ * 離れていて 1 往復ごとに約 0.25 秒かかるため、クエリを直列に増やさないこと。
  *
  * 2026-09 に AhrefsBot が /word/[存在しない語] を列挙し、SSR 経由で
  * Oxford の従量課金が積まれた。詳細は Notion「インシデント 2026-08 Oxford API」参照。
@@ -62,36 +61,20 @@ const DAY = 60 * 60 * 24
 const resolveWord = cache(
   async (raw: string): Promise<{ resolved: string; dictionary: RewrittenPayload } | null> => {
     try {
-      const wordRes = await fetch(
-        `${SUPABASE_URL}/rest/v1/words?select=id,word&word=eq.${encodeURIComponent(raw)}&limit=1`,
+      const res = await fetch(
+        `${SUPABASE_URL}/rest/v1/words?select=word,dictionary_cache(payload)&word=eq.${encodeURIComponent(raw)}&limit=1`,
         { headers: SUPABASE_HEADERS, next: { revalidate: DAY } }
       )
-      if (!wordRes.ok) return null
+      if (!res.ok) return null
 
-      const wordRows: unknown = await wordRes.json()
-      const wordRow = Array.isArray(wordRows) ? wordRows[0] : null
-      const wordId = (wordRow as { id?: unknown } | null)?.id
-      if (wordId === undefined || wordId === null) return null
+      type Cached = { payload?: unknown }
+      const rows = (await res.json()) as Array<{ word: string; dictionary_cache: Cached | Cached[] | null }>
+      const row = rows[0]
+      if (!row) return null
+      const cached = Array.isArray(row.dictionary_cache) ? row.dictionary_cache[0] : row.dictionary_cache
+      if (!cached?.payload) return null
 
-      const resolved =
-        typeof (wordRow as { word?: unknown }).word === "string"
-          ? (wordRow as { word: string }).word
-          : raw
-
-      const cacheRes = await fetch(
-        `${SUPABASE_URL}/rest/v1/dictionary_cache?select=payload&word_id=eq.${encodeURIComponent(
-          String(wordId)
-        )}&limit=1`,
-        { headers: SUPABASE_HEADERS, next: { revalidate: DAY } }
-      )
-      if (!cacheRes.ok) return null
-
-      const cacheRows: unknown = await cacheRes.json()
-      const cacheRow = Array.isArray(cacheRows) ? cacheRows[0] : null
-      const payload = (cacheRow as { payload?: unknown } | null)?.payload
-      if (!payload) return null
-
-      return { resolved, dictionary: payload as RewrittenPayload }
+      return { resolved: row.word ?? raw, dictionary: cached.payload as RewrittenPayload }
     } catch {
       return null
     }
@@ -106,6 +89,10 @@ async function resolveWordAnyCase(
   original: string,
 ): Promise<{ resolved: string; dictionary: RewrittenPayload } | null> {
   const lower = original.toLowerCase()
+  // 語だけで引けるものは辞書を待たずに始めておく (結果は cache() で Page が使い回す)。
+  // 待ち時間が減るうえ、DB への接続もここで開くので、続く語源の読み込みが接続待ちにならない。
+  void getDecksContainingWord(lower)
+  void getPhrasesUsingWord(lower)
   const hit = await resolveWord(lower)
   if (hit) return hit
   return original !== lower ? resolveWord(original) : null
@@ -257,23 +244,7 @@ const getEtymologyTreeWords = cache(
       const all = [...new Set(Object.values(relatedWords).flat().map((w) => w.toLowerCase()))]
       if (all.length === 0) return { relatedWords, linkable: [] }
 
-      const inList = all.map((w) => `"${w.replace(/"/g, '')}"`).join(',')
-      const wordsRes = await fetch(
-        `${SUPABASE_URL}/rest/v1/words?select=id,word&word=in.(${encodeURIComponent(inList)})&limit=500`,
-        { headers: SUPABASE_HEADERS, next: { revalidate: DAY } }
-      )
-      if (!wordsRes.ok) return { relatedWords, linkable: [] }
-      const wordRows = (await wordsRes.json()) as Array<{ id: string | number; word: string }>
-      if (wordRows.length === 0) return { relatedWords, linkable: [] }
-      const idList = wordRows.map((r) => encodeURIComponent(String(r.id))).join(',')
-      const cacheRes = await fetch(
-        `${SUPABASE_URL}/rest/v1/dictionary_cache?select=word_id&word_id=in.(${idList})&limit=500`,
-        { headers: SUPABASE_HEADERS, next: { revalidate: DAY } }
-      )
-      if (!cacheRes.ok) return { relatedWords, linkable: [] }
-      const cached = new Set(((await cacheRes.json()) as Array<{ word_id: string | number }>).map((r) => String(r.word_id)))
-      const linkable = wordRows.filter((r) => cached.has(String(r.id))).map((r) => r.word.toLowerCase())
-      return { relatedWords, linkable }
+      return { relatedWords, linkable: await filterExistingWords(all) }
     } catch {
       return empty
     }
@@ -301,27 +272,7 @@ const getLinkableComponentWords = cache(async (phrase: string): Promise<string[]
       .filter(w => /^[a-zA-Z]+$/.test(w) && !PHRASE_STOP_WORDS.has(w.toLowerCase()))
       .map(w => w.toLowerCase())
   )]
-  if (candidates.length === 0) return []
-  try {
-    const inList = candidates.map(w => `"${w.replace(/"/g, '')}"`).join(',')
-    const wordsRes = await fetch(
-      `${SUPABASE_URL}/rest/v1/words?select=id,word&word=in.(${encodeURIComponent(inList)})&limit=50`,
-      { headers: SUPABASE_HEADERS, next: { revalidate: DAY } }
-    )
-    if (!wordsRes.ok) return []
-    const wordRows = (await wordsRes.json()) as Array<{ id: string | number; word: string }>
-    if (wordRows.length === 0) return []
-    const idList = wordRows.map(r => encodeURIComponent(String(r.id))).join(',')
-    const cacheRes = await fetch(
-      `${SUPABASE_URL}/rest/v1/dictionary_cache?select=word_id&word_id=in.(${idList})&limit=50`,
-      { headers: SUPABASE_HEADERS, next: { revalidate: DAY } }
-    )
-    if (!cacheRes.ok) return []
-    const cached = new Set(((await cacheRes.json()) as Array<{ word_id: string | number }>).map(r => String(r.word_id)))
-    return wordRows.filter(r => cached.has(String(r.id))).map(r => r.word.toLowerCase())
-  } catch {
-    return []
-  }
+  return filterExistingWords(candidates)
 })
 
 /**

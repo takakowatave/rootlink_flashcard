@@ -10,7 +10,7 @@ import SignupRequiredModal from '@/components/SignupRequiredModal'
 import WordDetailModal from '@/components/WordDetailModal'
 import { supabase } from '@/lib/supabaseClient'
 import { ensureNativeGuestSession } from '@/lib/ensureNativeGuestSession'
-import { toggleSaveStatus } from '@/lib/supabaseApi'
+import { fetchSavedWord, toggleSaveStatus } from '@/lib/supabaseApi'
 import { useAuthReload } from '@/lib/useAuthReload'
 import { useTtsAudio, playAudioAtRate, fetchTtsAudioUrl } from '@/lib/useTtsAudio'
 import { sendEvent } from '@/lib/ga'
@@ -129,19 +129,7 @@ export default function WordCardEmbed({ word, dictionary, senseIndex }: Props) {
       return
     }
     setUserId(uid)
-    const { data: existingWord } = await supabase
-      .from('words')
-      .select('id')
-      .eq('word', word)
-      .maybeSingle()
-    if (!existingWord) return
-    const { data: saved } = await supabase
-      .from('saved_words')
-      .select('id')
-      .eq('user_id', uid)
-      .eq('word_id', existingWord.id)
-      .maybeSingle()
-    setIsSaved(!!saved)
+    setIsSaved(!!(await fetchSavedWord(uid, word)))
   })
 
   const handleBookmark = async () => {
@@ -211,6 +199,7 @@ export default function WordCardEmbed({ word, dictionary, senseIndex }: Props) {
           <div className="py-2">
             <a
               href={headwordHref}
+              data-no-progress
               onClick={handleHeadwordClick}
               className="text-2xl font-semibold text-primary hover:underline"
             >
@@ -239,6 +228,7 @@ export default function WordCardEmbed({ word, dictionary, senseIndex }: Props) {
           <div className="flex items-center gap-2.5 min-w-0">
             <a
               href={headwordHref}
+              data-no-progress
               onClick={handleHeadwordClick}
               className="text-2xl font-semibold leading-8 text-black hover:underline"
             >

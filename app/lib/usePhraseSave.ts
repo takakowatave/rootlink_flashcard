@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
+import { getCurrentUser } from '@/lib/currentUser'
 import { supabase } from '@/lib/supabaseClient'
 import { ensureNativeGuestSession } from '@/lib/ensureNativeGuestSession'
 
@@ -19,7 +20,7 @@ export function usePhraseSave(phraseCardId: string | null, createCard?: () => Pr
     if (!phraseCardId) return
     let alive = true
     ;(async () => {
-      const { data: { user } } = await supabase.auth.getUser()
+      const user = await getCurrentUser()
       if (!user) return
       const { data } = await supabase
         .from('saved_phrase_cards')
@@ -37,9 +38,7 @@ export function usePhraseSave(phraseCardId: string | null, createCard?: () => Pr
     if (saving) return
     setSaving(true)
     try {
-      const { data: { user } } = await ensureNativeGuestSession()
-        ? await supabase.auth.getUser()
-        : { data: { user: null } }
+      const user = await ensureNativeGuestSession() ? await getCurrentUser() : null
       if (!user) { setSignupRequired(true); return }
 
       const id = cardId ?? await createCard?.()
