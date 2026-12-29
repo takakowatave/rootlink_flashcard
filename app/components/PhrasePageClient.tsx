@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { getCurrentUser } from '@/lib/currentUser'
 import { supabase } from '@/lib/supabaseClient'
+import { savePhraseCards, unsavePhraseCard } from '@/lib/phraseSave'
 import { DISPLAY_LOCALE_STORAGE_KEY, DISPLAY_LOCALE_EVENT_NAME } from '@/types/DisplayLocale'
 import type { DisplayLocale } from '@/types/DisplayLocale'
 import { detectDisplayLocale, detectPhrasePageLocale } from '@/lib/displayLocale'
@@ -176,11 +177,9 @@ export default function PhrasePageClient({ card, containingDecks, linkableCompon
     const uid = user?.id ?? userId
     if (!uid) { setShowSignupModal(true); return }
     if (isSaved) {
-      await supabase.from('saved_phrase_cards').delete().eq('user_id', uid).eq('phrase_card_id', card.id)
-      setIsSaved(false)
+      if (await unsavePhraseCard(uid, card.id)) setIsSaved(false)
     } else {
-      await supabase.from('saved_phrase_cards').insert({ user_id: uid, phrase_card_id: card.id })
-      setIsSaved(true)
+      if (await savePhraseCards(uid, [card.id])) setIsSaved(true)
     }
   }
 

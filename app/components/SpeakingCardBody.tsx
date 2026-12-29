@@ -10,7 +10,7 @@ import QuizAnswer, {
 } from '@/components/QuizAnswer'
 import SignupRequiredModal from '@/components/SignupRequiredModal'
 import { displayPhrase, pickPhraseContent, splitExampleHighlight } from '@/lib/phraseDisplay'
-import { splitByHighlight, toInitialHint } from '@/lib/speaking'
+import { splitByHighlight, buildPhraseHint } from '@/lib/speaking'
 import { supabase } from '@/lib/supabaseClient'
 import { playAudioAtRate } from '@/lib/useTtsAudio'
 import { usePhraseSave } from '@/lib/usePhraseSave'
@@ -21,7 +21,7 @@ import type { SpeakingInfo } from '@/types/Speaking'
 // 瞬間英作文のカードの中身。和訳を見て英文を声に出し、答えと音声で確かめる。
 // 進み具合・答えを見る・まだ/覚えた は QuizSession のものを使う。
 
-export function HighlightedSentence({ text, highlight }: { text: string; highlight: string[] }) {
+function HighlightedSentence({ text, highlight }: { text: string; highlight: string[] }) {
   return <QuizHighlightedParts parts={splitByHighlight(text, highlight)} />
 }
 
@@ -169,19 +169,18 @@ export default function SpeakingCardBody({
 
   return (
     <div>
-      <p className="text-sm text-dim mb-3">{t.speakingPrompt}</p>
+      <div className="mb-2 flex gap-2">
+        <Badge>{t.speakingPrompt}</Badge>
+        {speaking.subject_hint && !revealed && <Badge>{t.speakingSubject} {speaking.subject_hint}</Badge>}
+      </div>
       <QuizSentence>
         <HighlightedSentence text={ja} highlight={speaking.ja_highlight} />
       </QuizSentence>
-      {speaking.subject_hint && !revealed && (
-        <p className="mt-2 text-sm text-dim">{t.speakingSubject} <span lang="en" className="font-bold text-gray-800">{speaking.subject_hint}</span></p>
-      )}
-
       {!revealed && (
         <div className="mt-6 min-h-10 flex items-center">
           {hintShown ? (
-            <p className="text-lg text-quiz-review tracking-widest">
-              {toInitialHint(speaking.en_highlight.join(' … '))}
+            <p lang="en" className="text-lg text-quiz-review tracking-widest">
+              {buildPhraseHint(displayPhrase(speaking.phrase))}
             </p>
           ) : (
             <Button onClick={() => setHintShown(true)} variant="secondary" size="sm">{t.showHint}</Button>

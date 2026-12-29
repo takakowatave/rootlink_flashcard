@@ -1,13 +1,18 @@
 'use client'
 
 import type { MouseEvent as ReactMouseEvent } from 'react'
-import { HiBookmark, HiOutlineBookmark, HiSpeakerWave } from 'react-icons/hi2'
+import { HiSpeakerWave } from 'react-icons/hi2'
 import { MdIosShare } from 'react-icons/md'
+import SaveButton from '@/components/SaveButton'
 import { useLocale } from '@/lib/LocaleProvider'
 import { messages } from '@/lib/i18n/messages'
 
 type Props = {
   title: string
+  // 渡すと見出しをリンクにする（見出しタグは付けない。記事の中に置くカード用）
+  titleHref?: string
+  // 画面を移らずモーダルを開くときに渡す。読み込みバーは出さない
+  onTitleClick?: (e: ReactMouseEvent) => void
   audioLoading?: boolean
   onPlayAudio?: () => void
   // /audio が NO_AUDIO を返した後は true。音声ボタンを薄く disabled にして
@@ -33,6 +38,8 @@ type Props = {
 
 export default function CardHeader({
   title,
+  titleHref,
+  onTitleClick,
   audioLoading,
   onPlayAudio,
   audioUnavailable = false,
@@ -51,8 +58,6 @@ export default function CardHeader({
     audioPlay: c.audioPlay,
     audioUnavailable: c.audioUnavailable,
     share: c.shareLabel,
-    saved: c.savedLabel,
-    save: c.saveLabel,
   }
   const L = { ...defaults, ...(ariaLabels ?? {}) }
   const Heading = headingLevel
@@ -64,15 +69,12 @@ export default function CardHeader({
     onPlayAudio?.()
   }
 
-  const handleSaveClick = (e: ReactMouseEvent) => {
-    e.stopPropagation()
-    onSave?.(e)
-  }
-
   return (
     <div className="flex items-center justify-between py-1">
       <div className="flex items-center gap-2.5 min-w-0">
-        <Heading className="text-2xl font-semibold leading-8 text-black">{title}</Heading>
+        {titleHref
+          ? <a href={titleHref} onClick={onTitleClick} data-no-progress={onTitleClick ? true : undefined} className="text-2xl font-semibold leading-8 text-black hover:underline">{title}</a>
+          : <Heading className="text-2xl font-semibold leading-8 text-black">{title}</Heading>}
         {onPlayAudio && (
           <button
             type="button"
@@ -106,19 +108,13 @@ export default function CardHeader({
           </button>
         )}
         {onSave && <div className="group/save relative">
-          <button
-            type="button"
-            onClick={handleSaveClick}
-            {...(tutorialAttr ? { 'data-tutorial': 'save-button' } : {})}
-            aria-label={isSaved ? L.saved : L.save}
-            // touch-manipulation: iOS WebView の 300ms タップ遅延を排除
-            className="p-2 -mr-2 -mt-1 touch-manipulation"
-          >
-            {isSaved
-              ? <HiBookmark className="size-6 text-muted" />
-              : <HiOutlineBookmark className="size-6 text-primary" />
-            }
-          </button>
+          <SaveButton
+            isSaved={isSaved}
+            onSave={onSave}
+            ariaLabels={ariaLabels}
+            tutorialAttr={tutorialAttr}
+            className="-mr-2 -mt-1"
+          />
           {saveTooltip && (
             // hover tooltip は desktop 用。SP は tap で hover が sticky になり出っぱなしになるので出さない。
             <span className="hidden md:block pointer-events-none absolute top-full right-0 z-20 mt-2 whitespace-nowrap rounded-lg bg-gray-700 px-3 py-2 text-xs text-white opacity-0 shadow-md transition-opacity group-hover/save:opacity-100">

@@ -186,6 +186,7 @@ export type Messages = {
     speakingPhrase: string
     speakingSubject: string
     showAnswer: string
+    hideAnswer: string
     showHint: string
     listen: string
     audioFailed: string
@@ -458,6 +459,7 @@ const ja: Messages = {
     speakingPhrase: '覚えるべき表現',
     speakingSubject: '主語',
     showAnswer: '答えを見る',
+    hideAnswer: '答えを閉じる',
     showHint: 'ヒントを見る',
     listen: '英文を聞く',
     audioFailed: '音声を用意できませんでした。もう一度押してください。',
@@ -742,6 +744,7 @@ const en: Messages = {
     speakingPhrase: 'Phrase to learn',
     speakingSubject: 'Subject:',
     showAnswer: 'Show answer',
+    hideAnswer: 'Hide answer',
     showHint: 'Show hint',
     listen: 'Listen to the sentence',
     audioFailed: 'Could not get the audio. Please try again.',
