@@ -1,0 +1,1576 @@
+[
+ {
+  "phrase": "trade friction",
+  "extra_examples": [
+   {
+    "en": "Trade friction between the two countries is growing.",
+    "ja": "両国間の貿易摩擦が強まっている。",
+    "ja_highlight": [
+     "貿易摩擦"
+    ]
+   },
+   {
+    "en": "The tariffs caused trade friction with Europe.",
+    "ja": "関税がヨーロッパとの貿易摩擦を引き起こした。",
+    "ja_highlight": [
+     "貿易摩擦"
+    ]
+   }
+  ],
+  "usage_note_ja": "英語では trade tension(s) や trade dispute のほうがよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "trade dispute",
+    "note_ja": "「貿易紛争」"
+   },
+   {
+    "phrase": "trade war",
+    "note_ja": "「貿易戦争」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "trade deficit",
+   "trade barrier"
+  ]
+ },
+ {
+  "phrase": "trade wind",
+  "extra_examples": [
+   {
+    "en": "Sailors used the trade winds to cross the Atlantic.",
+    "ja": "船乗りは大西洋を渡るのに貿易風を使った。",
+    "ja_highlight": [
+     "貿易風"
+    ]
+   },
+   {
+    "en": "The trade winds blow from the east.",
+    "ja": "貿易風は東から吹く。",
+    "ja_highlight": [
+     "貿易風"
+    ]
+   }
+  ],
+  "usage_note_ja": "普通は複数形 trade winds で使う。",
+  "similar_ja": [
+   {
+    "phrase": "monsoon",
+    "note_ja": "「季節風」"
+   }
+  ],
+  "origin_ja": "trade は古い英語で「決まった道筋」。いつも同じ向きに吹く風という意味だった。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "transmission line",
+  "extra_examples": [
+   {
+    "en": "A storm knocked down a transmission line.",
+    "ja": "嵐で送電線が倒れた。",
+    "ja_highlight": [
+     "送電線"
+    ]
+   },
+   {
+    "en": "New transmission lines will carry wind power to the cities.",
+    "ja": "新しい送電線が風力の電気を都市へ運ぶ。",
+    "ja_highlight": [
+     "送電線"
+    ]
+   }
+  ],
+  "usage_note_ja": "日常では power line と言う。",
+  "similar_ja": [
+   {
+    "phrase": "power line",
+    "note_ja": "「電線」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "ultraviolet radiation",
+  "extra_examples": [
+   {
+    "en": "Sunscreen blocks ultraviolet radiation.",
+    "ja": "日焼け止めは紫外線放射を防ぐ。",
+    "ja_highlight": [
+     "紫外線放射"
+    ]
+   },
+   {
+    "en": "The ozone layer absorbs ultraviolet radiation.",
+    "ja": "オゾン層は紫外線放射を吸収する。",
+    "ja_highlight": [
+     "紫外線放射"
+    ]
+   }
+  ],
+  "usage_note_ja": "日常では UV（ユーブイ）と言う。",
+  "similar_ja": [
+   {
+    "phrase": "ultraviolet ray",
+    "note_ja": "「紫外線」"
+   },
+   {
+    "phrase": "infrared ray",
+    "note_ja": "「赤外線」"
+   }
+  ],
+  "origin_ja": "ultra はラテン語の「向こう側」。紫より先にあることから。",
+  "related_phrases": [
+   "ultraviolet ray",
+   "ozone layer"
+  ]
+ },
+ {
+  "phrase": "ultraviolet ray",
+  "extra_examples": [
+   {
+    "en": "Ultraviolet rays can damage your skin.",
+    "ja": "紫外線は肌を傷めることがある。",
+    "ja_highlight": [
+     "紫外線"
+    ]
+   },
+   {
+    "en": "Wear sunglasses to protect your eyes from ultraviolet rays.",
+    "ja": "紫外線から目を守るためにサングラスをかけて。",
+    "ja_highlight": [
+     "紫外線"
+    ]
+   }
+  ],
+  "usage_note_ja": "普通は複数形 ultraviolet rays か UV rays で使う。",
+  "similar_ja": [
+   {
+    "phrase": "ultraviolet radiation",
+    "note_ja": "「紫外線放射」"
+   },
+   {
+    "phrase": "infrared ray",
+    "note_ja": "「赤外線」"
+   }
+  ],
+  "origin_ja": "ultra はラテン語の「向こう側」。紫（violet）より先にあることから。",
+  "related_phrases": [
+   "ultraviolet radiation",
+   "infrared ray"
+  ]
+ },
+ {
+  "phrase": "visual disturbance",
+  "extra_examples": [
+   {
+    "en": "Migraines can cause visual disturbances.",
+    "ja": "片頭痛は視覚異常を引き起こすことがある。",
+    "ja_highlight": [
+     "視覚異常"
+    ]
+   },
+   {
+    "en": "Tell your doctor if you have any visual disturbance.",
+    "ja": "視覚異常があれば医師に伝えてください。",
+    "ja_highlight": [
+     "視覚異常"
+    ]
+   }
+  ],
+  "usage_note_ja": "医学用語。複数形で使うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "blurred vision",
+    "note_ja": "「かすみ目」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "arrest warrant",
+  "extra_examples": [
+   {
+    "en": "Police issued an arrest warrant for the suspect.",
+    "ja": "警察は容疑者の逮捕令状を出した。",
+    "ja_highlight": [
+     "逮捕令状"
+    ]
+   },
+   {
+    "en": "The court issued an arrest warrant.",
+    "ja": "裁判所が逮捕令状を出した。",
+    "ja_highlight": [
+     "逮捕令状"
+    ]
+   }
+  ],
+  "usage_note_ja": "issue an arrest warrant の形で使う。",
+  "similar_ja": [
+   {
+    "phrase": "search warrant",
+    "note_ja": "「捜索令状」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "atopic dermatitis",
+  "extra_examples": [
+   {
+    "en": "My son has atopic dermatitis.",
+    "ja": "息子はアトピー性皮膚炎だ。",
+    "ja_highlight": [
+     "アトピー性皮膚炎"
+    ]
+   },
+   {
+    "en": "Atopic dermatitis often starts in childhood.",
+    "ja": "アトピー性皮膚炎は子どものころに始まることが多い。",
+    "ja_highlight": [
+     "アトピー性皮膚炎"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では eczema（エクゼマ）と言うのが普通。",
+  "similar_ja": [
+   {
+    "phrase": "eczema",
+    "note_ja": "「湿疹」"
+   },
+   {
+    "phrase": "hay fever",
+    "note_ja": "「花粉症」"
+   }
+  ],
+  "origin_ja": "atopic はギリシャ語の「場所がない、奇妙な」。",
+  "related_phrases": [
+   "hay fever"
+  ]
+ },
+ {
+  "phrase": "blank verse",
+  "extra_examples": [
+   {
+    "en": "Shakespeare wrote much of his work in blank verse.",
+    "ja": "シェイクスピアは作品の多くを無韻詩で書いた。",
+    "ja_highlight": [
+     "無韻詩"
+    ]
+   },
+   {
+    "en": "Blank verse sounds close to natural speech.",
+    "ja": "無韻詩は自然な話し言葉に近く聞こえる。",
+    "ja_highlight": [
+     "無韻詩"
+    ]
+   }
+  ],
+  "usage_note_ja": "韻を踏まないが、リズムのない free verse（自由詩）とは違う。",
+  "similar_ja": [
+   {
+    "phrase": "free verse",
+    "note_ja": "「自由詩」"
+   }
+  ],
+  "origin_ja": "blank は「何も書いていない」。韻（rhyme）がないことから。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "brain death",
+  "extra_examples": [
+   {
+    "en": "Doctors confirmed brain death.",
+    "ja": "医師が脳死を確認した。",
+    "ja_highlight": [
+     "脳死"
+    ]
+   },
+   {
+    "en": "Organ donation after brain death is legal in Japan.",
+    "ja": "日本では脳死後の臓器提供が法律で認められている。",
+    "ja_highlight": [
+     "脳死"
+    ]
+   }
+  ],
+  "usage_note_ja": "臓器移植の議論でよく出る。",
+  "similar_ja": [
+   {
+    "phrase": "organ donation",
+    "note_ja": "「臓器提供」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "burden of proof",
+  "extra_examples": [
+   {
+    "en": "The burden of proof lies with the prosecution.",
+    "ja": "立証責任は検察側にある。",
+    "ja_highlight": [
+     "立証責任"
+    ]
+   },
+   {
+    "en": "You made the claim, so the burden of proof is on you.",
+    "ja": "言い出したのはあなたなんだから、立証責任はあなたにある。",
+    "ja_highlight": [
+     "立証責任"
+    ]
+   }
+  ],
+  "usage_note_ja": "議論で「言い出した人が証明すべき」という意味でも使う。",
+  "similar_ja": [
+   {
+    "phrase": "onus",
+    "note_ja": "「責任」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "circumstantial evidence"
+  ]
+ },
+ {
+  "phrase": "capital punishment",
+  "extra_examples": [
+   {
+    "en": "Capital punishment was abolished in the UK in 1965.",
+    "ja": "イギリスでは1965年に死刑が廃止された。",
+    "ja_highlight": [
+     "死刑"
+    ]
+   },
+   {
+    "en": "The debate on capital punishment continues.",
+    "ja": "死刑をめぐる議論は続いている。",
+    "ja_highlight": [
+     "死刑"
+    ]
+   }
+  ],
+  "usage_note_ja": "death penalty より硬い言い方。",
+  "similar_ja": [
+   {
+    "phrase": "death penalty",
+    "note_ja": "「死刑」"
+   },
+   {
+    "phrase": "life imprisonment",
+    "note_ja": "「終身刑」"
+   }
+  ],
+  "origin_ja": "capital はラテン語の「頭（caput）」から。もとは首をはねる刑のこと。",
+  "related_phrases": [
+   "death penalty",
+   "life imprisonment"
+  ]
+ },
+ {
+  "phrase": "cardinal number",
+  "extra_examples": [
+   {
+    "en": "One, two and three are cardinal numbers.",
+    "ja": "1、2、3は基数だ。",
+    "ja_highlight": [
+     "基数"
+    ]
+   },
+   {
+    "en": "Use cardinal numbers for counting.",
+    "ja": "数を数えるときは基数を使う。",
+    "ja_highlight": [
+     "基数"
+    ]
+   }
+  ],
+  "usage_note_ja": "文法の授業で出てくる。first、second は ordinal number（序数）。",
+  "similar_ja": [
+   {
+    "phrase": "ordinal number",
+    "note_ja": "「序数」"
+   }
+  ],
+  "origin_ja": "cardinal はラテン語の「蝶番、要」。数の基本になるものという意味。",
+  "related_phrases": [
+   "even number"
+  ]
+ },
+ {
+  "phrase": "carpe diem",
+  "extra_examples": [
+   {
+    "en": "Carpe diem! You only live once.",
+    "ja": "この日をつかめ！人生は一度きりだ。",
+    "ja_highlight": [
+     "この日をつかめ"
+    ]
+   },
+   {
+    "en": "Her motto is carpe diem.",
+    "ja": "彼女の座右の銘は「今日を楽しめ」だ。",
+    "ja_highlight": [
+     "今日を楽しめ"
+    ]
+   }
+  ],
+  "usage_note_ja": "映画『いまを生きる』の台詞で広く知られるようになった。",
+  "similar_ja": [
+   {
+    "phrase": "seize the day",
+    "note_ja": "「その日をつかめ」英語での言い方"
+   },
+   {
+    "phrase": "YOLO",
+    "note_ja": "「人生は一度きり」若者言葉"
+   }
+  ],
+  "origin_ja": "古代ローマの詩人ホラティウスの詩の一節から。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "circumstantial evidence",
+  "extra_examples": [
+   {
+    "en": "The case was based on circumstantial evidence.",
+    "ja": "その事件は状況証拠に基づいていた。",
+    "ja_highlight": [
+     "状況証拠"
+    ]
+   },
+   {
+    "en": "There was only circumstantial evidence against him.",
+    "ja": "彼に不利な証拠は状況証拠しかなかった。",
+    "ja_highlight": [
+     "状況証拠"
+    ]
+   }
+  ],
+  "usage_note_ja": "ミステリーや裁判の話でよく出る。",
+  "similar_ja": [
+   {
+    "phrase": "direct evidence",
+    "note_ja": "「直接証拠」"
+   },
+   {
+    "phrase": "burden of proof",
+    "note_ja": "「立証責任」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "burden of proof",
+   "expert witness"
+  ]
+ },
+ {
+  "phrase": "civil lawsuit",
+  "extra_examples": [
+   {
+    "en": "She filed a civil lawsuit against the company.",
+    "ja": "彼女はその会社を相手に民事訴訟を起こした。",
+    "ja_highlight": [
+     "民事訴訟"
+    ]
+   },
+   {
+    "en": "The civil lawsuit was settled out of court.",
+    "ja": "その民事訴訟は示談で解決した。",
+    "ja_highlight": [
+     "民事訴訟"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では lawsuit だけでよい。",
+  "similar_ja": [
+   {
+    "phrase": "lawsuit",
+    "note_ja": "「訴訟」"
+   },
+   {
+    "phrase": "criminal case",
+    "note_ja": "「刑事事件」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "file a suit"
+  ]
+ },
+ {
+  "phrase": "clinical trial",
+  "extra_examples": [
+   {
+    "en": "The new drug is in clinical trials.",
+    "ja": "新薬は臨床試験の段階にある。",
+    "ja_highlight": [
+     "臨床試験"
+    ]
+   },
+   {
+    "en": "Volunteers took part in the clinical trial.",
+    "ja": "ボランティアが臨床試験に参加した。",
+    "ja_highlight": [
+     "臨床試験"
+    ]
+   }
+  ],
+  "usage_note_ja": "複数形 clinical trials で使うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "experiment",
+    "note_ja": "「実験」"
+   }
+  ],
+  "origin_ja": "clinical はギリシャ語の「寝台」。患者のベッドのそばで行うことから。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "comic strip",
+  "extra_examples": [
+   {
+    "en": "I read the comic strip in the newspaper every day.",
+    "ja": "毎日新聞の漫画を読んでいる。",
+    "ja_highlight": [
+     "漫画"
+    ]
+   },
+   {
+    "en": "Snoopy first appeared in a comic strip.",
+    "ja": "スヌーピーは連載漫画で初めて登場した。",
+    "ja_highlight": [
+     "連載漫画"
+    ]
+   }
+  ],
+  "usage_note_ja": "日本の漫画本は manga や comic book と言う。",
+  "similar_ja": [
+   {
+    "phrase": "cartoon",
+    "note_ja": "「漫画、アニメ」"
+   },
+   {
+    "phrase": "comic book",
+    "note_ja": "「漫画本」"
+   }
+  ],
+  "origin_ja": "strip は「細長い帯」。新聞に帯状に並ぶ数コマの漫画から。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "cubic equation",
+  "extra_examples": [
+   {
+    "en": "Solve the cubic equation.",
+    "ja": "その三次方程式を解きなさい。",
+    "ja_highlight": [
+     "三次方程式"
+    ]
+   },
+   {
+    "en": "A cubic equation can have three solutions.",
+    "ja": "三次方程式は解を三つ持つことがある。",
+    "ja_highlight": [
+     "三次方程式"
+    ]
+   }
+  ],
+  "usage_note_ja": "数学の用語。二次方程式は quadratic equation。",
+  "similar_ja": [
+   {
+    "phrase": "quadratic equation",
+    "note_ja": "「二次方程式」"
+   }
+  ],
+  "origin_ja": "cubic は「立方の」。3乗のこと。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "cued speech",
+  "extra_examples": [
+   {
+    "en": "Cued speech helps deaf children learn to read.",
+    "ja": "キュードスピーチは耳の聞こえない子どもが読みを学ぶのを助ける。",
+    "ja_highlight": [
+     "キュードスピーチ"
+    ]
+   },
+   {
+    "en": "She communicates using cued speech.",
+    "ja": "彼女はキュードスピーチを使って意思疎通をする。",
+    "ja_highlight": [
+     "キュードスピーチ"
+    ]
+   }
+  ],
+  "usage_note_ja": "手話（sign language）とは別の方法。",
+  "similar_ja": [
+   {
+    "phrase": "sign language",
+    "note_ja": "「手話」"
+   },
+   {
+    "phrase": "lip-reading",
+    "note_ja": "「読唇」"
+   }
+  ],
+  "origin_ja": "cue は「合図」。手の形で音の合図を出すことから。",
+  "related_phrases": [
+   "communication disorder"
+  ]
+ },
+ {
+  "phrase": "death penalty",
+  "extra_examples": [
+   {
+    "en": "He was sentenced to the death penalty.",
+    "ja": "彼は死刑を宣告された。",
+    "ja_highlight": [
+     "死刑"
+    ]
+   },
+   {
+    "en": "Many countries have abolished the death penalty.",
+    "ja": "多くの国が死刑を廃止した。",
+    "ja_highlight": [
+     "死刑"
+    ]
+   }
+  ],
+  "usage_note_ja": "capital punishment より日常的な言い方。",
+  "similar_ja": [
+   {
+    "phrase": "capital punishment",
+    "note_ja": "「死刑」硬い"
+   },
+   {
+    "phrase": "life imprisonment",
+    "note_ja": "「終身刑」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "capital punishment",
+   "life imprisonment"
+  ]
+ },
+ {
+  "phrase": "defense attorney",
+  "extra_examples": [
+   {
+    "en": "The defense attorney asked for more time.",
+    "ja": "被告側弁護人はもっと時間を求めた。",
+    "ja_highlight": [
+     "被告側弁護人"
+    ]
+   },
+   {
+    "en": "She works as a defense attorney in Chicago.",
+    "ja": "彼女はシカゴで被告側弁護人として働いている。",
+    "ja_highlight": [
+     "被告側弁護人"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの言い方。イギリスでは defence lawyer や barrister。",
+  "similar_ja": [
+   {
+    "phrase": "defence lawyer",
+    "note_ja": "イギリスの「被告側弁護士」"
+   },
+   {
+    "phrase": "prosecutor",
+    "note_ja": "「検察官」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "expert witness"
+  ]
+ },
+ {
+  "phrase": "dietary therapy",
+  "extra_examples": [
+   {
+    "en": "Dietary therapy is important for people with diabetes.",
+    "ja": "糖尿病の人には食餌療法が大切だ。",
+    "ja_highlight": [
+     "食餌療法"
+    ]
+   },
+   {
+    "en": "The doctor recommended dietary therapy.",
+    "ja": "医師は食餌療法をすすめた。",
+    "ja_highlight": [
+     "食餌療法"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では a special diet と言うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "diet",
+    "note_ja": "「食事制限」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "lifestyle-related disease"
+  ]
+ },
+ {
+  "phrase": "differential calculus",
+  "extra_examples": [
+   {
+    "en": "Newton and Leibniz developed differential calculus.",
+    "ja": "ニュートンとライプニッツが微分を発展させた。",
+    "ja_highlight": [
+     "微分"
+    ]
+   },
+   {
+    "en": "Differential calculus is used to find rates of change.",
+    "ja": "微分は変化の割合を求めるのに使う。",
+    "ja_highlight": [
+     "微分"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では calculus だけで「微積分」を指す。",
+  "similar_ja": [
+   {
+    "phrase": "integral calculus",
+    "note_ja": "「積分」"
+   },
+   {
+    "phrase": "calculus",
+    "note_ja": "「微積分」"
+   }
+  ],
+  "origin_ja": "calculus はラテン語の「小石」。昔、小石で計算したことから。",
+  "related_phrases": [
+   "integral calculus"
+  ]
+ },
+ {
+  "phrase": "direct proportion",
+  "extra_examples": [
+   {
+    "en": "The cost is in direct proportion to the weight.",
+    "ja": "費用は重さに正比例する。",
+    "ja_highlight": [
+     "正比例"
+    ]
+   },
+   {
+    "en": "Distance and time are in direct proportion at a constant speed.",
+    "ja": "一定の速さでは距離と時間は正比例する。",
+    "ja_highlight": [
+     "正比例"
+    ]
+   }
+  ],
+  "usage_note_ja": "in direct proportion to の形で使う。",
+  "similar_ja": [
+   {
+    "phrase": "inverse proportion",
+    "note_ja": "「反比例」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "dislocated finger",
+  "extra_examples": [
+   {
+    "en": "He got a dislocated finger playing volleyball.",
+    "ja": "彼はバレーボールで指を脱臼した。",
+    "ja_highlight": [
+     "指を脱臼した"
+    ]
+   },
+   {
+    "en": "A dislocated finger should be treated quickly.",
+    "ja": "指の脱臼はすぐに治療すべきだ。",
+    "ja_highlight": [
+     "指を脱臼した"
+    ]
+   }
+  ],
+  "usage_note_ja": "動詞は dislocate one's finger。",
+  "similar_ja": [
+   {
+    "phrase": "sprain",
+    "note_ja": "「ねんざ」"
+   },
+   {
+    "phrase": "fracture",
+    "note_ja": "「骨折」"
+   }
+  ],
+  "origin_ja": "dis（離れて）＋ locate（置く）。骨が本来の場所から離れることから。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "equilateral triangle",
+  "extra_examples": [
+   {
+    "en": "All the angles of an equilateral triangle are 60 degrees.",
+    "ja": "正三角形の角はすべて60度だ。",
+    "ja_highlight": [
+     "正三角形"
+    ]
+   },
+   {
+    "en": "Draw an equilateral triangle.",
+    "ja": "正三角形を描きなさい。",
+    "ja_highlight": [
+     "正三角形"
+    ]
+   }
+  ],
+  "usage_note_ja": "数学の用語。",
+  "similar_ja": [
+   {
+    "phrase": "isosceles triangle",
+    "note_ja": "「二等辺三角形」"
+   }
+  ],
+  "origin_ja": "equi（等しい）＋ lateral（辺の）。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "even number",
+  "extra_examples": [
+   {
+    "en": "Four is an even number.",
+    "ja": "4は偶数だ。",
+    "ja_highlight": [
+     "偶数"
+    ]
+   },
+   {
+    "en": "Houses on this side have even numbers.",
+    "ja": "こちら側の家は偶数の番地だ。",
+    "ja_highlight": [
+     "偶数"
+    ]
+   }
+  ],
+  "usage_note_ja": "奇数は odd number。",
+  "similar_ja": [
+   {
+    "phrase": "odd number",
+    "note_ja": "「奇数」反対の意味"
+   }
+  ],
+  "origin_ja": "even は「平らな、等しい」。二つに等しく分けられることから。",
+  "related_phrases": [
+   "cardinal number"
+  ]
+ },
+ {
+  "phrase": "expert witness",
+  "extra_examples": [
+   {
+    "en": "A doctor appeared as an expert witness.",
+    "ja": "医師が専門家証人として出廷した。",
+    "ja_highlight": [
+     "専門家証人"
+    ]
+   },
+   {
+    "en": "The expert witness explained the DNA evidence.",
+    "ja": "専門家証人がDNAの証拠を説明した。",
+    "ja_highlight": [
+     "専門家証人"
+    ]
+   }
+  ],
+  "usage_note_ja": "裁判ドラマでよく出てくる。",
+  "similar_ja": [
+   {
+    "phrase": "witness",
+    "note_ja": "「証人」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "circumstantial evidence"
+  ]
+ },
+ {
+  "phrase": "fertility drug",
+  "extra_examples": [
+   {
+    "en": "She took fertility drugs to help her get pregnant.",
+    "ja": "彼女は妊娠するために排卵誘発剤を飲んだ。",
+    "ja_highlight": [
+     "排卵誘発剤"
+    ]
+   },
+   {
+    "en": "Fertility drugs can increase the chance of twins.",
+    "ja": "排卵誘発剤は双子の可能性を高めることがある。",
+    "ja_highlight": [
+     "排卵誘発剤"
+    ]
+   }
+  ],
+  "usage_note_ja": "fertility treatment（不妊治療）の話で使う。",
+  "similar_ja": [
+   {
+    "phrase": "fertility treatment",
+    "note_ja": "「不妊治療」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "file a suit",
+  "extra_examples": [
+   {
+    "en": "They filed a suit against the hospital.",
+    "ja": "彼らは病院を相手に訴訟を起こした。",
+    "ja_highlight": [
+     "訴訟を起こ"
+    ]
+   },
+   {
+    "en": "She threatened to file a suit.",
+    "ja": "彼女は訴訟を起こすと言っておどした。",
+    "ja_highlight": [
+     "訴訟を起こ"
+    ]
+   }
+  ],
+  "usage_note_ja": "file a lawsuit とも言う。sue だけでもよい。",
+  "similar_ja": [
+   {
+    "phrase": "sue",
+    "note_ja": "「訴える」"
+   },
+   {
+    "phrase": "take someone to court",
+    "note_ja": "「〜を裁判に訴える」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "civil lawsuit"
+  ]
+ },
+ {
+  "phrase": "folk medicine",
+  "extra_examples": [
+   {
+    "en": "Ginger is used in folk medicine to treat colds.",
+    "ja": "ショウガは民間療法で風邪の治療に使われる。",
+    "ja_highlight": [
+     "民間療法"
+    ]
+   },
+   {
+    "en": "Folk medicine is still popular in rural areas.",
+    "ja": "地方では民間療法がまだよく使われている。",
+    "ja_highlight": [
+     "民間療法"
+    ]
+   }
+  ],
+  "usage_note_ja": "home remedy（家庭でできる療法）も近い意味。",
+  "similar_ja": [
+   {
+    "phrase": "home remedy",
+    "note_ja": "「家庭療法」"
+   },
+   {
+    "phrase": "herbal medicine",
+    "note_ja": "「漢方、薬草療法」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "genetic code",
+  "extra_examples": [
+   {
+    "en": "Every living thing has its own genetic code.",
+    "ja": "すべての生き物には独自の遺伝情報がある。",
+    "ja_highlight": [
+     "遺伝情報"
+    ]
+   },
+   {
+    "en": "Scientists cracked the genetic code in the 1960s.",
+    "ja": "科学者は1960年代に遺伝暗号を解読した。",
+    "ja_highlight": [
+     "遺伝暗号"
+    ]
+   }
+  ],
+  "usage_note_ja": "「遺伝暗号」とも訳す。",
+  "similar_ja": [
+   {
+    "phrase": "DNA",
+    "note_ja": "「DNA」"
+   },
+   {
+    "phrase": "genetic engineering",
+    "note_ja": "「遺伝子工学」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "genetic engineering"
+  ]
+ },
+ {
+  "phrase": "greatest common divisor",
+  "extra_examples": [
+   {
+    "en": "The greatest common divisor of 12 and 18 is 6.",
+    "ja": "12と18の最大公約数は6だ。",
+    "ja_highlight": [
+     "最大公約数"
+    ]
+   },
+   {
+    "en": "Find the greatest common divisor.",
+    "ja": "最大公約数を求めなさい。",
+    "ja_highlight": [
+     "最大公約数"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスでは highest common factor（HCF）と言うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "highest common factor",
+    "note_ja": "イギリスの「最大公約数」"
+   },
+   {
+    "phrase": "lowest common multiple",
+    "note_ja": "「最小公倍数」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "lowest common multiple"
+  ]
+ },
+ {
+  "phrase": "hay fever",
+  "extra_examples": [
+   {
+    "en": "My hay fever is terrible this spring.",
+    "ja": "今年の春は花粉症がひどい。",
+    "ja_highlight": [
+     "花粉症"
+    ]
+   },
+   {
+    "en": "She takes medicine for hay fever.",
+    "ja": "彼女は花粉症の薬を飲んでいる。",
+    "ja_highlight": [
+     "花粉症"
+    ]
+   }
+  ],
+  "usage_note_ja": "熱は出ないのに fever と呼ぶ。イギリスでよく使う言い方。",
+  "similar_ja": [
+   {
+    "phrase": "pollen allergy",
+    "note_ja": "「花粉アレルギー」"
+   }
+  ],
+  "origin_ja": "干し草（hay）を刈る季節に症状が出たことから名づけられた。",
+  "related_phrases": [
+   "atopic dermatitis"
+  ]
+ },
+ {
+  "phrase": "heart attack",
+  "extra_examples": [
+   {
+    "en": "He had a heart attack at 60.",
+    "ja": "彼は60歳で心臓発作を起こした。",
+    "ja_highlight": [
+     "心臓発作"
+    ]
+   },
+   {
+    "en": "You nearly gave me a heart attack!",
+    "ja": "心臓発作を起こすかと思ったよ！",
+    "ja_highlight": [
+     "心臓発作"
+    ]
+   }
+  ],
+  "usage_note_ja": "You nearly gave me a heart attack! は「びっくりさせないで」という決まり文句。",
+  "similar_ja": [
+   {
+    "phrase": "cardiac arrest",
+    "note_ja": "「心停止」"
+   },
+   {
+    "phrase": "heart disease",
+    "note_ja": "「心臓病」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "heart disease"
+  ]
+ },
+ {
+  "phrase": "heart disease",
+  "extra_examples": [
+   {
+    "en": "Heart disease is a leading cause of death.",
+    "ja": "心臓病は主な死因の一つだ。",
+    "ja_highlight": [
+     "心臓病"
+    ]
+   },
+   {
+    "en": "Exercise lowers the risk of heart disease.",
+    "ja": "運動は心臓病のリスクを下げる。",
+    "ja_highlight": [
+     "心臓病"
+    ]
+   }
+  ],
+  "usage_note_ja": "不可算名詞として使うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "heart attack",
+    "note_ja": "「心臓発作」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "heart attack",
+   "lifestyle-related disease"
+  ]
+ },
+ {
+  "phrase": "imaginary number",
+  "extra_examples": [
+   {
+    "en": "The square root of minus one is an imaginary number.",
+    "ja": "マイナス1の平方根は虚数だ。",
+    "ja_highlight": [
+     "虚数"
+    ]
+   },
+   {
+    "en": "Imaginary numbers are used in engineering.",
+    "ja": "虚数は工学で使われる。",
+    "ja_highlight": [
+     "虚数"
+    ]
+   }
+  ],
+  "usage_note_ja": "数学の用語。",
+  "similar_ja": [
+   {
+    "phrase": "real number",
+    "note_ja": "「実数」"
+   }
+  ],
+  "origin_ja": "デカルトが「想像上の（imaginary）数」と呼んだことから。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "immune system",
+  "extra_examples": [
+   {
+    "en": "Sleep helps your immune system.",
+    "ja": "睡眠は免疫系を助ける。",
+    "ja_highlight": [
+     "免疫系"
+    ]
+   },
+   {
+    "en": "Vitamin C may boost the immune system.",
+    "ja": "ビタミンCは免疫システムを高めるかもしれない。",
+    "ja_highlight": [
+     "免疫システム"
+    ]
+   }
+  ],
+  "usage_note_ja": "boost one's immune system（免疫力を高める）の形でよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "immunity",
+    "note_ja": "「免疫」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "insurance claim",
+  "extra_examples": [
+   {
+    "en": "I made an insurance claim after the accident.",
+    "ja": "事故のあと保険金の支払請求をした。",
+    "ja_highlight": [
+     "保険金の支払請求"
+    ]
+   },
+   {
+    "en": "The insurance claim was rejected.",
+    "ja": "保険金の支払請求は却下された。",
+    "ja_highlight": [
+     "保険金の支払請求"
+    ]
+   }
+  ],
+  "usage_note_ja": "make / file an insurance claim の形で使う。",
+  "similar_ja": [
+   {
+    "phrase": "claim",
+    "note_ja": "「請求」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "integral calculus",
+  "extra_examples": [
+   {
+    "en": "Integral calculus is used to find areas.",
+    "ja": "積分は面積を求めるのに使われる。",
+    "ja_highlight": [
+     "積分"
+    ]
+   },
+   {
+    "en": "We start integral calculus next term.",
+    "ja": "来学期から積分を始める。",
+    "ja_highlight": [
+     "積分"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では calculus だけで「微積分」を指す。",
+  "similar_ja": [
+   {
+    "phrase": "differential calculus",
+    "note_ja": "「微分」"
+   }
+  ],
+  "origin_ja": "calculus はラテン語の「小石」。昔、小石で計算したことから。",
+  "related_phrases": [
+   "differential calculus"
+  ]
+ },
+ {
+  "phrase": "intellectual property right",
+  "extra_examples": [
+   {
+    "en": "The company protects its intellectual property rights.",
+    "ja": "その会社は知的財産権を守っている。",
+    "ja_highlight": [
+     "知的財産権"
+    ]
+   },
+   {
+    "en": "Copying the design violates intellectual property rights.",
+    "ja": "そのデザインをまねるのは知的財産権の侵害だ。",
+    "ja_highlight": [
+     "知的財産権"
+    ]
+   }
+  ],
+  "usage_note_ja": "普通は複数形 rights で使う。IP と略す。",
+  "similar_ja": [
+   {
+    "phrase": "copyright",
+    "note_ja": "「著作権」"
+   },
+   {
+    "phrase": "patent",
+    "note_ja": "「特許」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "jury verdict",
+  "extra_examples": [
+   {
+    "en": "The jury verdict was guilty.",
+    "ja": "陪審評決は有罪だった。",
+    "ja_highlight": [
+     "陪審評決"
+    ]
+   },
+   {
+    "en": "Everyone waited for the jury verdict.",
+    "ja": "みんなが陪審評決を待った。",
+    "ja_highlight": [
+     "陪審評決"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では verdict だけでよい。",
+  "similar_ja": [
+   {
+    "phrase": "verdict",
+    "note_ja": "「評決」"
+   },
+   {
+    "phrase": "sentence",
+    "note_ja": "「判決、刑」"
+   }
+  ],
+  "origin_ja": "verdict はラテン語の「真実を言う」。",
+  "related_phrases": [
+   "expert witness"
+  ]
+ },
+ {
+  "phrase": "life imprisonment",
+  "extra_examples": [
+   {
+    "en": "He was sentenced to life imprisonment.",
+    "ja": "彼は終身刑を言い渡された。",
+    "ja_highlight": [
+     "終身刑"
+    ]
+   },
+   {
+    "en": "Life imprisonment replaced the death penalty.",
+    "ja": "終身刑が死刑に取って代わった。",
+    "ja_highlight": [
+     "終身刑"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では life sentence や get life と言う。",
+  "similar_ja": [
+   {
+    "phrase": "life sentence",
+    "note_ja": "「終身刑」"
+   },
+   {
+    "phrase": "death penalty",
+    "note_ja": "「死刑」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "death penalty",
+   "capital punishment"
+  ]
+ },
+ {
+  "phrase": "lifestyle-related disease",
+  "extra_examples": [
+   {
+    "en": "Diabetes is a lifestyle-related disease.",
+    "ja": "糖尿病は生活習慣病だ。",
+    "ja_highlight": [
+     "生活習慣病"
+    ]
+   },
+   {
+    "en": "Lifestyle-related diseases are increasing.",
+    "ja": "生活習慣病が増えている。",
+    "ja_highlight": [
+     "生活習慣病"
+    ]
+   }
+  ],
+  "usage_note_ja": "日本語の「生活習慣病」の訳で、英語圏では lifestyle disease と言うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "lifestyle disease",
+    "note_ja": "「生活習慣病」"
+   },
+   {
+    "phrase": "heart disease",
+    "note_ja": "「心臓病」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "heart disease"
+  ]
+ },
+ {
+  "phrase": "lowest common multiple",
+  "extra_examples": [
+   {
+    "en": "The lowest common multiple of 4 and 6 is 12.",
+    "ja": "4と6の最小公倍数は12だ。",
+    "ja_highlight": [
+     "最小公倍数"
+    ]
+   },
+   {
+    "en": "Find the lowest common multiple first.",
+    "ja": "まず最小公倍数を求めて。",
+    "ja_highlight": [
+     "最小公倍数"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカでは least common multiple と言う。",
+  "similar_ja": [
+   {
+    "phrase": "greatest common divisor",
+    "note_ja": "「最大公約数」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "greatest common divisor"
+  ]
+ },
+ {
+  "phrase": "mandatory arbitration",
+  "extra_examples": [
+   {
+    "en": "The contract includes a mandatory arbitration clause.",
+    "ja": "その契約には強制仲裁の条項がある。",
+    "ja_highlight": [
+     "強制仲裁"
+    ]
+   },
+   {
+    "en": "Workers criticised mandatory arbitration.",
+    "ja": "労働者は強制仲裁を批判した。",
+    "ja_highlight": [
+     "強制仲裁"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの雇用契約でよく問題になる。",
+  "similar_ja": [
+   {
+    "phrase": "mediation",
+    "note_ja": "「調停」"
+   },
+   {
+    "phrase": "lawsuit",
+    "note_ja": "「訴訟」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "civil lawsuit"
+  ]
+ },
+ {
+  "phrase": "martial law",
+  "extra_examples": [
+   {
+    "en": "The president declared martial law.",
+    "ja": "大統領は戒厳令を出した。",
+    "ja_highlight": [
+     "戒厳令"
+    ]
+   },
+   {
+    "en": "The city was under martial law.",
+    "ja": "その街は戒厳令下にあった。",
+    "ja_highlight": [
+     "戒厳令"
+    ]
+   }
+  ],
+  "usage_note_ja": "declare martial law（戒厳令を出す）、under martial law の形で使う。",
+  "similar_ja": [
+   {
+    "phrase": "state of emergency",
+    "note_ja": "「非常事態」"
+   },
+   {
+    "phrase": "curfew",
+    "note_ja": "「夜間外出禁止令」"
+   }
+  ],
+  "origin_ja": "martial は軍神マルス（Mars）から。「軍の」という意味。",
+  "related_phrases": [
+   "national security"
+  ]
+ },
+ {
+  "phrase": "medical examination",
+  "extra_examples": [
+   {
+    "en": "You need a medical examination before starting the job.",
+    "ja": "仕事を始める前に健康診断を受ける必要がある。",
+    "ja_highlight": [
+     "健康診断"
+    ]
+   },
+   {
+    "en": "The medical examination took an hour.",
+    "ja": "健康診断は1時間かかった。",
+    "ja_highlight": [
+     "健康診断"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では medical（イギリス）や check-up と言う。",
+  "similar_ja": [
+   {
+    "phrase": "medical check-up",
+    "note_ja": "「健康診断」"
+   },
+   {
+    "phrase": "medical",
+    "note_ja": "イギリスの「健康診断」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "medical check-up"
+  ]
+ },
+ {
+  "phrase": "nervous system",
+  "extra_examples": [
+   {
+    "en": "The brain is part of the nervous system.",
+    "ja": "脳は神経系の一部だ。",
+    "ja_highlight": [
+     "神経系"
+    ]
+   },
+   {
+    "en": "Stress affects the nervous system.",
+    "ja": "ストレスは神経系に影響する。",
+    "ja_highlight": [
+     "神経系"
+    ]
+   }
+  ],
+  "usage_note_ja": "理科・医学の用語。",
+  "similar_ja": [
+   {
+    "phrase": "immune system",
+    "note_ja": "「免疫系」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "immune system"
+  ]
+ }
+]

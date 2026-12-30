@@ -1,0 +1,1585 @@
+[
+ {
+  "phrase": "direct current",
+  "extra_examples": [
+   {
+    "en": "Batteries produce direct current.",
+    "ja": "電池は直流を生み出す。",
+    "ja_highlight": [
+     "直流"
+    ]
+   },
+   {
+    "en": "Solar panels generate direct current.",
+    "ja": "太陽光パネルは直流を作る。",
+    "ja_highlight": [
+     "直流"
+    ]
+   }
+  ],
+  "usage_note_ja": "DC と略す。家庭の電気は交流（AC）。",
+  "similar_ja": [
+   {
+    "phrase": "alternating current",
+    "note_ja": "「交流」反対の意味"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "alternating current"
+  ]
+ },
+ {
+  "phrase": "economic sanction",
+  "extra_examples": [
+   {
+    "en": "The UN imposed economic sanctions on the country.",
+    "ja": "国連はその国に経済制裁を科した。",
+    "ja_highlight": [
+     "経済制裁"
+    ]
+   },
+   {
+    "en": "Economic sanctions have hurt ordinary people most.",
+    "ja": "経済制裁で最も苦しんでいるのは一般の人々だ。",
+    "ja_highlight": [
+     "経済制裁"
+    ]
+   }
+  ],
+  "usage_note_ja": "impose sanctions（制裁を科す）、lift sanctions（制裁を解く）の形でよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "embargo",
+    "note_ja": "「禁輸」"
+   },
+   {
+    "phrase": "trade barrier",
+    "note_ja": "「貿易障壁」"
+   }
+  ],
+  "origin_ja": "sanction はラテン語の「定める、承認する」。そこから違反への「罰則」の意味が生まれた。",
+  "related_phrases": [
+   "trade barrier"
+  ]
+ },
+ {
+  "phrase": "economic superpower",
+  "extra_examples": [
+   {
+    "en": "China has become an economic superpower.",
+    "ja": "中国は経済超大国になった。",
+    "ja_highlight": [
+     "経済超大国"
+    ]
+   },
+   {
+    "en": "Japan was seen as an economic superpower in the 1980s.",
+    "ja": "1980年代、日本は経済超大国と見られていた。",
+    "ja_highlight": [
+     "経済超大国"
+    ]
+   }
+  ],
+  "usage_note_ja": "superpower だけだと軍事も含めた「超大国」。",
+  "similar_ja": [
+   {
+    "phrase": "superpower",
+    "note_ja": "「超大国」"
+   },
+   {
+    "phrase": "major economy",
+    "note_ja": "「主要経済国」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "advanced nation"
+  ]
+ },
+ {
+  "phrase": "electric charge",
+  "extra_examples": [
+   {
+    "en": "Electrons carry a negative electric charge.",
+    "ja": "電子は負の電荷を持つ。",
+    "ja_highlight": [
+     "電荷"
+    ]
+   },
+   {
+    "en": "Rubbing a balloon gives it an electric charge.",
+    "ja": "風船をこすると電荷を帯びる。",
+    "ja_highlight": [
+     "電荷"
+    ]
+   }
+  ],
+  "usage_note_ja": "理科の用語。日常で「充電」は charge だけ。",
+  "similar_ja": [
+   {
+    "phrase": "static electricity",
+    "note_ja": "「静電気」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "electric current"
+  ]
+ },
+ {
+  "phrase": "electric circuit",
+  "extra_examples": [
+   {
+    "en": "The bulb lights up when the electric circuit is complete.",
+    "ja": "電気回路がつながると電球がつく。",
+    "ja_highlight": [
+     "電気回路"
+    ]
+   },
+   {
+    "en": "Children built a simple electric circuit in class.",
+    "ja": "子どもたちは授業で簡単な電気回路を作った。",
+    "ja_highlight": [
+     "電気回路"
+    ]
+   }
+  ],
+  "usage_note_ja": "circuit だけでも通じる。発音は「サーキット」。",
+  "similar_ja": [
+   {
+    "phrase": "parallel connection",
+    "note_ja": "「並列接続」"
+   }
+  ],
+  "origin_ja": "circuit はラテン語の「ぐるりと回ること」。電気が一周して戻ることから。",
+  "related_phrases": [
+   "electric current",
+   "parallel connection"
+  ]
+ },
+ {
+  "phrase": "electric current",
+  "extra_examples": [
+   {
+    "en": "Electric current is measured in amperes.",
+    "ja": "電流はアンペアで測る。",
+    "ja_highlight": [
+     "電流"
+    ]
+   },
+   {
+    "en": "Water conducts electric current.",
+    "ja": "水は電流を通す。",
+    "ja_highlight": [
+     "電流"
+    ]
+   }
+  ],
+  "usage_note_ja": "current だけでも文脈で通じる。",
+  "similar_ja": [
+   {
+    "phrase": "voltage",
+    "note_ja": "「電圧」"
+   },
+   {
+    "phrase": "direct current",
+    "note_ja": "「直流」"
+   }
+  ],
+  "origin_ja": "current は「流れ」。川の流れと同じ語。",
+  "related_phrases": [
+   "direct current",
+   "alternating current"
+  ]
+ },
+ {
+  "phrase": "emotional disorder",
+  "extra_examples": [
+   {
+    "en": "The school offers support for children with emotional disorders.",
+    "ja": "その学校は情緒障害のある子どもを支援している。",
+    "ja_highlight": [
+     "情緒障害"
+    ]
+   },
+   {
+    "en": "He was treated for an emotional disorder.",
+    "ja": "彼は情緒障害の治療を受けた。",
+    "ja_highlight": [
+     "情緒障害"
+    ]
+   }
+  ],
+  "usage_note_ja": "専門用語。今は mental health condition という言い方も増えている。",
+  "similar_ja": [
+   {
+    "phrase": "anxiety disorder",
+    "note_ja": "「不安障害」"
+   },
+   {
+    "phrase": "behavioural problem",
+    "note_ja": "「行動上の問題」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "anxiety disorder"
+  ]
+ },
+ {
+  "phrase": "explanatory approach",
+  "extra_examples": [
+   {
+    "en": "The paper takes an explanatory approach.",
+    "ja": "その論文は説明的方法をとっている。",
+    "ja_highlight": [
+     "説明的方法"
+    ]
+   },
+   {
+    "en": "An explanatory approach asks why things happen.",
+    "ja": "説明的方法は物事が起こる理由を問う。",
+    "ja_highlight": [
+     "説明的方法"
+    ]
+   }
+  ],
+  "usage_note_ja": "研究方法の話で使う。記述的方法と対比される。",
+  "similar_ja": [
+   {
+    "phrase": "descriptive approach",
+    "note_ja": "「記述的方法」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "descriptive approach"
+  ]
+ },
+ {
+  "phrase": "fire drill",
+  "extra_examples": [
+   {
+    "en": "We have a fire drill every term.",
+    "ja": "毎学期避難訓練がある。",
+    "ja_highlight": [
+     "避難訓練"
+    ]
+   },
+   {
+    "en": "Everyone left the building during the fire drill.",
+    "ja": "避難訓練の間、全員が建物の外に出た。",
+    "ja_highlight": [
+     "避難訓練"
+    ]
+   }
+  ],
+  "usage_note_ja": "地震の訓練は earthquake drill。",
+  "similar_ja": [
+   {
+    "phrase": "evacuation drill",
+    "note_ja": "「避難訓練」"
+   },
+   {
+    "phrase": "fire alarm",
+    "note_ja": "「火災報知器」"
+   }
+  ],
+  "origin_ja": "drill は「繰り返しの練習」。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "focal point",
+  "extra_examples": [
+   {
+    "en": "The fireplace is the focal point of the room.",
+    "ja": "暖炉が部屋の中心になっている。",
+    "ja_highlight": [
+     "中心"
+    ]
+   },
+   {
+    "en": "The square became the focal point of the protests.",
+    "ja": "その広場は抗議活動の中心地となった。",
+    "ja_highlight": [
+     "中心地"
+    ]
+   }
+  ],
+  "usage_note_ja": "インテリアや写真で「目を引く場所」の意味でよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "centre of attention",
+    "note_ja": "「注目の的」"
+   },
+   {
+    "phrase": "hub",
+    "note_ja": "「中心地」"
+   }
+  ],
+  "origin_ja": "もとはレンズの「焦点」。光が集まる点から。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "fuel cell",
+  "extra_examples": [
+   {
+    "en": "The car runs on a hydrogen fuel cell.",
+    "ja": "その車は水素燃料電池で走る。",
+    "ja_highlight": [
+     "燃料電池"
+    ]
+   },
+   {
+    "en": "Fuel cells produce only water as waste.",
+    "ja": "燃料電池が出すのは水だけだ。",
+    "ja_highlight": [
+     "燃料電池"
+    ]
+   }
+  ],
+  "usage_note_ja": "fuel cell vehicle（燃料電池車）とよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "battery",
+    "note_ja": "「電池」"
+   },
+   {
+    "phrase": "solar cell",
+    "note_ja": "「太陽電池」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "solar cell"
+  ]
+ },
+ {
+  "phrase": "global standard",
+  "extra_examples": [
+   {
+    "en": "The company follows global standards for safety.",
+    "ja": "その会社は安全面で世界基準に従っている。",
+    "ja_highlight": [
+     "世界基準"
+    ]
+   },
+   {
+    "en": "English has become a global standard in business.",
+    "ja": "ビジネスでは英語が国際基準になっている。",
+    "ja_highlight": [
+     "国際基準"
+    ]
+   }
+  ],
+  "usage_note_ja": "international standard とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "international standard",
+    "note_ja": "「国際規格」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "higher education",
+  "extra_examples": [
+   {
+    "en": "The government is spending more on higher education.",
+    "ja": "政府は高等教育への支出を増やしている。",
+    "ja_highlight": [
+     "高等教育"
+    ]
+   },
+   {
+    "en": "Fewer young people are going into higher education.",
+    "ja": "高等教育に進む若者が減っている。",
+    "ja_highlight": [
+     "高等教育"
+    ]
+   }
+  ],
+  "usage_note_ja": "大学以上の教育を指す。イギリスでは HE と略すことがある。",
+  "similar_ja": [
+   {
+    "phrase": "further education",
+    "note_ja": "イギリスの「継続教育」大学以外の専門教育"
+   },
+   {
+    "phrase": "tertiary education",
+    "note_ja": "「第三段階教育」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "vocational education"
+  ]
+ },
+ {
+  "phrase": "hot spot",
+  "extra_examples": [
+   {
+    "en": "Hawaii was formed by a volcanic hot spot.",
+    "ja": "ハワイは火山のホットスポットによってできた。",
+    "ja_highlight": [
+     "ホットスポット"
+    ]
+   },
+   {
+    "en": "The café is a Wi-Fi hot spot.",
+    "ja": "そのカフェはWi-Fiのホットスポットだ。",
+    "ja_highlight": [
+     "ホットスポット"
+    ]
+   }
+  ],
+  "usage_note_ja": "Wi-Fi が使える場所や、人気の場所、紛争地帯にも使う。",
+  "similar_ja": [
+   {
+    "phrase": "hub",
+    "note_ja": "「中心地」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "shield volcano"
+  ]
+ },
+ {
+  "phrase": "ice cap",
+  "extra_examples": [
+   {
+    "en": "The polar ice caps are melting.",
+    "ja": "極地の氷原が溶けている。",
+    "ja_highlight": [
+     "氷原"
+    ]
+   },
+   {
+    "en": "An ice cap covers the top of the mountain.",
+    "ja": "山の頂上は氷原に覆われている。",
+    "ja_highlight": [
+     "氷原"
+    ]
+   }
+  ],
+  "usage_note_ja": "ニュースでは polar ice caps（極地の氷）の形でよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "ice sheet",
+    "note_ja": "「氷床」より大きい"
+   },
+   {
+    "phrase": "glacier",
+    "note_ja": "「氷河」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "global warming"
+  ]
+ },
+ {
+  "phrase": "index card",
+  "extra_examples": [
+   {
+    "en": "I wrote my speech notes on index cards.",
+    "ja": "スピーチのメモを情報カードに書いた。",
+    "ja_highlight": [
+     "情報カード"
+    ]
+   },
+   {
+    "en": "She used index cards to learn new words.",
+    "ja": "彼女は情報カードを使って新しい単語を覚えた。",
+    "ja_highlight": [
+     "情報カード"
+    ]
+   }
+  ],
+  "usage_note_ja": "単語カードやスピーチのメモに使う小さなカード。",
+  "similar_ja": [
+   {
+    "phrase": "flashcard",
+    "note_ja": "「単語カード」"
+   }
+  ],
+  "origin_ja": "もとは図書館の索引（index）用のカードから。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "inductive reasoning",
+  "extra_examples": [
+   {
+    "en": "Inductive reasoning moves from examples to a general rule.",
+    "ja": "帰納法は具体例から一般的な規則を導く。",
+    "ja_highlight": [
+     "帰納法"
+    ]
+   },
+   {
+    "en": "Science often uses inductive reasoning.",
+    "ja": "科学はよく帰納法を使う。",
+    "ja_highlight": [
+     "帰納法"
+    ]
+   }
+  ],
+  "usage_note_ja": "deductive reasoning（演繹法）とセットで覚える。",
+  "similar_ja": [
+   {
+    "phrase": "deductive reasoning",
+    "note_ja": "「演繹法」反対の意味"
+   }
+  ],
+  "origin_ja": "induce はラテン語の「導き入れる」。",
+  "related_phrases": [
+   "deductive reasoning"
+  ]
+ },
+ {
+  "phrase": "intelligence test",
+  "extra_examples": [
+   {
+    "en": "He scored highly on the intelligence test.",
+    "ja": "彼は知能検査で高い点を取った。",
+    "ja_highlight": [
+     "知能検査"
+    ]
+   },
+   {
+    "en": "Intelligence tests do not measure creativity.",
+    "ja": "知能検査では創造性は測れない。",
+    "ja_highlight": [
+     "知能検査"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では IQ test のほうがよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "IQ test",
+    "note_ja": "「IQテスト」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "intrinsic semiconductor",
+  "extra_examples": [
+   {
+    "en": "Pure silicon is an intrinsic semiconductor.",
+    "ja": "純粋なシリコンは真性半導体だ。",
+    "ja_highlight": [
+     "真性半導体"
+    ]
+   },
+   {
+    "en": "An intrinsic semiconductor conducts poorly at low temperatures.",
+    "ja": "真性半導体は低温ではほとんど電気を通さない。",
+    "ja_highlight": [
+     "真性半導体"
+    ]
+   }
+  ],
+  "usage_note_ja": "専門用語。",
+  "similar_ja": [
+   {
+    "phrase": "extrinsic semiconductor",
+    "note_ja": "「外因性半導体」"
+   },
+   {
+    "phrase": "conduction band",
+    "note_ja": "「伝導帯」"
+   }
+  ],
+  "origin_ja": "intrinsic は「本来備わっている」。",
+  "related_phrases": [
+   "conduction band"
+  ]
+ },
+ {
+  "phrase": "junior college",
+  "extra_examples": [
+   {
+    "en": "She studied nursing at a junior college.",
+    "ja": "彼女は短期大学で看護を学んだ。",
+    "ja_highlight": [
+     "短期大学"
+    ]
+   },
+   {
+    "en": "Many students transfer from junior college to university.",
+    "ja": "短期大学から大学へ編入する学生は多い。",
+    "ja_highlight": [
+     "短期大学"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカでは今は community college と言うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "community college",
+    "note_ja": "アメリカの「コミュニティカレッジ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "higher education"
+  ]
+ },
+ {
+  "phrase": "life expectancy",
+  "extra_examples": [
+   {
+    "en": "Life expectancy in Japan is among the highest in the world.",
+    "ja": "日本の平均余命は世界でも最も高い部類だ。",
+    "ja_highlight": [
+     "平均余命"
+    ]
+   },
+   {
+    "en": "Smoking reduces life expectancy.",
+    "ja": "喫煙は平均余命を縮める。",
+    "ja_highlight": [
+     "平均余命"
+    ]
+   }
+  ],
+  "usage_note_ja": "ニュースでは「平均寿命」の意味で使うことがほとんど。",
+  "similar_ja": [
+   {
+    "phrase": "lifespan",
+    "note_ja": "「寿命」"
+   },
+   {
+    "phrase": "ageing society",
+    "note_ja": "「高齢化社会」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "ageing society"
+  ]
+ },
+ {
+  "phrase": "logical fallacy",
+  "extra_examples": [
+   {
+    "en": "That argument contains a logical fallacy.",
+    "ja": "その議論には論理的誤りがある。",
+    "ja_highlight": [
+     "論理的誤り"
+    ]
+   },
+   {
+    "en": "Attacking the person instead of the idea is a logical fallacy.",
+    "ja": "考えではなく人を攻撃するのは論理的誤りだ。",
+    "ja_highlight": [
+     "論理的誤り"
+    ]
+   }
+  ],
+  "usage_note_ja": "ディベートや評論の文脈で使う。",
+  "similar_ja": [
+   {
+    "phrase": "circular argument",
+    "note_ja": "「堂々巡りの議論」"
+   }
+  ],
+  "origin_ja": "fallacy はラテン語の「だます（fallere）」から。",
+  "related_phrases": [
+   "circular argument"
+  ]
+ },
+ {
+  "phrase": "medical check-up",
+  "extra_examples": [
+   {
+    "en": "I have a medical check-up once a year.",
+    "ja": "年に1回健康診断を受けている。",
+    "ja_highlight": [
+     "健康診断"
+    ]
+   },
+   {
+    "en": "The doctor found nothing wrong at my medical check-up.",
+    "ja": "健康診断では医師は何も問題を見つけなかった。",
+    "ja_highlight": [
+     "健康診断"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では check-up だけでよい。",
+  "similar_ja": [
+   {
+    "phrase": "medical examination",
+    "note_ja": "「健康診断」硬い"
+   },
+   {
+    "phrase": "physical",
+    "note_ja": "アメリカの「健康診断」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "medical examination"
+  ]
+ },
+ {
+  "phrase": "military build-up",
+  "extra_examples": [
+   {
+    "en": "The military build-up near the border worried its neighbours.",
+    "ja": "国境付近での軍備増強は近隣国を不安にさせた。",
+    "ja_highlight": [
+     "軍備増強"
+    ]
+   },
+   {
+    "en": "The country denied any military build-up.",
+    "ja": "その国は軍備増強を否定した。",
+    "ja_highlight": [
+     "軍備増強"
+    ]
+   }
+  ],
+  "usage_note_ja": "ニュースでよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "arms race",
+    "note_ja": "「軍拡競争」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "national security"
+  ]
+ },
+ {
+  "phrase": "mountain range",
+  "extra_examples": [
+   {
+    "en": "The Alps are a famous mountain range.",
+    "ja": "アルプスは有名な山脈だ。",
+    "ja_highlight": [
+     "山脈"
+    ]
+   },
+   {
+    "en": "We could see the mountain range from the plane.",
+    "ja": "飛行機から山脈が見えた。",
+    "ja_highlight": [
+     "山脈"
+    ]
+   }
+  ],
+  "usage_note_ja": "range だけでも通じる。",
+  "similar_ja": [
+   {
+    "phrase": "mountain chain",
+    "note_ja": "「山脈」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "national interest",
+  "extra_examples": [
+   {
+    "en": "The government says the deal is in the national interest.",
+    "ja": "政府はその協定が国益にかなうと言っている。",
+    "ja_highlight": [
+     "国益"
+    ]
+   },
+   {
+    "en": "Politicians must put the national interest first.",
+    "ja": "政治家は国益を第一に考えなければならない。",
+    "ja_highlight": [
+     "国益"
+    ]
+   }
+  ],
+  "usage_note_ja": "in the national interest の形でよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "national security",
+    "note_ja": "「国家安全保障」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "national security"
+  ]
+ },
+ {
+  "phrase": "national security",
+  "extra_examples": [
+   {
+    "en": "The information was kept secret for reasons of national security.",
+    "ja": "その情報は国家安全保障上の理由で秘密にされた。",
+    "ja_highlight": [
+     "国家安全保障"
+    ]
+   },
+   {
+    "en": "Cyber attacks are a threat to national security.",
+    "ja": "サイバー攻撃は国家安全保障への脅威だ。",
+    "ja_highlight": [
+     "国家安全保障"
+    ]
+   }
+  ],
+  "usage_note_ja": "ニュースや政治でよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "national interest",
+    "note_ja": "「国益」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "national interest"
+  ]
+ },
+ {
+  "phrase": "nuclear energy",
+  "extra_examples": [
+   {
+    "en": "France gets most of its electricity from nuclear energy.",
+    "ja": "フランスは電力の大部分を原子力でまかなっている。",
+    "ja_highlight": [
+     "原子力"
+    ]
+   },
+   {
+    "en": "The debate over nuclear energy continues.",
+    "ja": "核エネルギーをめぐる議論は続いている。",
+    "ja_highlight": [
+     "核エネルギー"
+    ]
+   }
+  ],
+  "usage_note_ja": "発電の話では nuclear power も同じ意味で使う。",
+  "similar_ja": [
+   {
+    "phrase": "nuclear power",
+    "note_ja": "「原子力」"
+   },
+   {
+    "phrase": "renewable energy",
+    "note_ja": "「再生可能エネルギー」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "nuclear fusion",
+   "radioactive waste"
+  ]
+ },
+ {
+  "phrase": "nursery school",
+  "extra_examples": [
+   {
+    "en": "My daughter goes to nursery school.",
+    "ja": "娘は保育園に通っている。",
+    "ja_highlight": [
+     "保育園"
+    ]
+   },
+   {
+    "en": "The nursery school is open from 8 till 6.",
+    "ja": "その託児所は8時から6時まで開いている。",
+    "ja_highlight": [
+     "託児所"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスでは nursery だけで言うことが多い。アメリカでは preschool。",
+  "similar_ja": [
+   {
+    "phrase": "preschool",
+    "note_ja": "アメリカの「保育園」"
+   },
+   {
+    "phrase": "kindergarten",
+    "note_ja": "「幼稚園」"
+   }
+  ],
+  "origin_ja": "nurse は「世話をする」。",
+  "related_phrases": [
+   "elementary school"
+  ]
+ },
+ {
+  "phrase": "parallel connection",
+  "extra_examples": [
+   {
+    "en": "The lights are wired in parallel connection.",
+    "ja": "照明は並列接続でつながれている。",
+    "ja_highlight": [
+     "並列接続"
+    ]
+   },
+   {
+    "en": "In a parallel connection, one broken bulb doesn't affect the others.",
+    "ja": "並列接続では、電球が一つ切れてもほかに影響しない。",
+    "ja_highlight": [
+     "並列接続"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では wired in parallel の形でよく言う。",
+  "similar_ja": [
+   {
+    "phrase": "series connection",
+    "note_ja": "「直列接続」反対の意味"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "electric circuit"
+  ]
+ },
+ {
+  "phrase": "peace treaty",
+  "extra_examples": [
+   {
+    "en": "The two countries signed a peace treaty.",
+    "ja": "両国は平和条約に署名した。",
+    "ja_highlight": [
+     "平和条約"
+    ]
+   },
+   {
+    "en": "Japan and Russia have never signed a peace treaty.",
+    "ja": "日本とロシアは平和条約を結んでいない。",
+    "ja_highlight": [
+     "平和条約"
+    ]
+   }
+  ],
+  "usage_note_ja": "sign a peace treaty の形で使う。",
+  "similar_ja": [
+   {
+    "phrase": "ceasefire",
+    "note_ja": "「停戦」"
+   },
+   {
+    "phrase": "armistice",
+    "note_ja": "「休戦協定」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "peer group",
+  "extra_examples": [
+   {
+    "en": "Teenagers are strongly influenced by their peer group.",
+    "ja": "十代の若者は仲間集団から強い影響を受ける。",
+    "ja_highlight": [
+     "仲間集団"
+    ]
+   },
+   {
+    "en": "She felt left out of her peer group.",
+    "ja": "彼女は仲間集団から取り残されたように感じた。",
+    "ja_highlight": [
+     "仲間集団"
+    ]
+   }
+  ],
+  "usage_note_ja": "peer pressure（仲間からの圧力）もよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "peer pressure",
+    "note_ja": "「同調圧力」"
+   }
+  ],
+  "origin_ja": "peer は「同等の者」。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "photovoltaic cell",
+  "extra_examples": [
+   {
+    "en": "Photovoltaic cells turn sunlight into electricity.",
+    "ja": "光電池は太陽の光を電気に変える。",
+    "ja_highlight": [
+     "光電池"
+    ]
+   },
+   {
+    "en": "Each panel contains dozens of photovoltaic cells.",
+    "ja": "各パネルには何十個もの光電池が入っている。",
+    "ja_highlight": [
+     "光電池"
+    ]
+   }
+  ],
+  "usage_note_ja": "日常では solar cell のほうがよく使う。PV と略す。",
+  "similar_ja": [
+   {
+    "phrase": "solar cell",
+    "note_ja": "「太陽電池」"
+   }
+  ],
+  "origin_ja": "photo（光）＋ voltaic（電気の）。電池を発明したボルタの名前から。",
+  "related_phrases": [
+   "solar cell",
+   "photoelectric effect"
+  ]
+ },
+ {
+  "phrase": "physical education",
+  "extra_examples": [
+   {
+    "en": "Physical education is my favourite subject.",
+    "ja": "体育はいちばん好きな教科だ。",
+    "ja_highlight": [
+     "体育"
+    ]
+   },
+   {
+    "en": "We have physical education twice a week.",
+    "ja": "週に2回体育がある。",
+    "ja_highlight": [
+     "体育"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では PE（ピーイー）と言う。",
+  "similar_ja": [
+   {
+    "phrase": "PE",
+    "note_ja": "「体育」"
+   },
+   {
+    "phrase": "gym class",
+    "note_ja": "アメリカの「体育の授業」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "physical fitness test"
+  ]
+ },
+ {
+  "phrase": "physical fitness test",
+  "extra_examples": [
+   {
+    "en": "We did a physical fitness test at school.",
+    "ja": "学校で体力テストをした。",
+    "ja_highlight": [
+     "体力テスト"
+    ]
+   },
+   {
+    "en": "The army requires a physical fitness test.",
+    "ja": "軍は体力運動調査を求める。",
+    "ja_highlight": [
+     "体力運動調査"
+    ]
+   }
+  ],
+  "usage_note_ja": "fitness test だけでも通じる。",
+  "similar_ja": [
+   {
+    "phrase": "fitness test",
+    "note_ja": "「体力テスト」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "physical education"
+  ]
+ },
+ {
+  "phrase": "public school",
+  "extra_examples": [
+   {
+    "en": "He went to a public school in New York.",
+    "ja": "彼はニューヨークの公立学校に通った。",
+    "ja_highlight": [
+     "公立学校"
+    ]
+   },
+   {
+    "en": "Public schools in the US are free.",
+    "ja": "アメリカの公立学校は無料だ。",
+    "ja_highlight": [
+     "公立学校"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスでは逆に名門の私立校（イートンなど）を指すので注意。イギリスの公立校は state school。",
+  "similar_ja": [
+   {
+    "phrase": "state school",
+    "note_ja": "イギリスの「公立学校」"
+   },
+   {
+    "phrase": "private school",
+    "note_ja": "「私立学校」"
+   }
+  ],
+  "origin_ja": "イギリスでは昔、身分を問わず「一般の人（public）」に開かれた学校という意味でこう呼ばれた。",
+  "related_phrases": [
+   "elementary school"
+  ]
+ },
+ {
+  "phrase": "radioactive waste",
+  "extra_examples": [
+   {
+    "en": "Radioactive waste must be stored for thousands of years.",
+    "ja": "放射性廃棄物は何千年も保管しなければならない。",
+    "ja_highlight": [
+     "放射性廃棄物"
+    ]
+   },
+   {
+    "en": "Where to put radioactive waste is a big problem.",
+    "ja": "放射性廃棄物をどこに置くかは大きな問題だ。",
+    "ja_highlight": [
+     "放射性廃棄物"
+    ]
+   }
+  ],
+  "usage_note_ja": "nuclear waste とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "nuclear waste",
+    "note_ja": "「核廃棄物」"
+   },
+   {
+    "phrase": "radioactive substance",
+    "note_ja": "「放射性物質」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "radioactive substance",
+   "nuclear energy"
+  ]
+ },
+ {
+  "phrase": "school excursion",
+  "extra_examples": [
+   {
+    "en": "We went to Kyoto on our school excursion.",
+    "ja": "修学旅行で京都に行った。",
+    "ja_highlight": [
+     "修学旅行"
+    ]
+   },
+   {
+    "en": "The school excursion was the highlight of the year.",
+    "ja": "修学旅行はその年いちばんの思い出だった。",
+    "ja_highlight": [
+     "修学旅行"
+    ]
+   }
+  ],
+  "usage_note_ja": "日帰りの遠足にも使う。school trip のほうが日常的。",
+  "similar_ja": [
+   {
+    "phrase": "school trip",
+    "note_ja": "「修学旅行、遠足」"
+   },
+   {
+    "phrase": "field trip",
+    "note_ja": "「校外学習」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "entrance ceremony"
+  ]
+ },
+ {
+  "phrase": "semester system",
+  "extra_examples": [
+   {
+    "en": "Most American universities use a semester system.",
+    "ja": "アメリカの大学の多くは2学期制だ。",
+    "ja_highlight": [
+     "2学期制"
+    ]
+   },
+   {
+    "en": "The school switched to a semester system.",
+    "ja": "その学校は2学期制に切り替えた。",
+    "ja_highlight": [
+     "2学期制"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスの大学は3学期制（term）が多い。",
+  "similar_ja": [
+   {
+    "phrase": "term",
+    "note_ja": "イギリスの「学期」"
+   },
+   {
+    "phrase": "trimester",
+    "note_ja": "「3学期制の学期」"
+   }
+  ],
+  "origin_ja": "semester はラテン語の「6か月」から。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "social stratification",
+  "extra_examples": [
+   {
+    "en": "Social stratification exists in every society.",
+    "ja": "社会階層はどの社会にもある。",
+    "ja_highlight": [
+     "社会階層"
+    ]
+   },
+   {
+    "en": "Education can reduce social stratification.",
+    "ja": "教育は社会階層化を和らげることがある。",
+    "ja_highlight": [
+     "社会階層化"
+    ]
+   }
+  ],
+  "usage_note_ja": "社会学の用語。日常では class system（階級制度）と言う。",
+  "similar_ja": [
+   {
+    "phrase": "class system",
+    "note_ja": "「階級制度」"
+   }
+  ],
+  "origin_ja": "stratification は地層（stratum）が積み重なるように分かれること。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "soil erosion",
+  "extra_examples": [
+   {
+    "en": "Trees help prevent soil erosion.",
+    "ja": "木は土壌浸食を防ぐのに役立つ。",
+    "ja_highlight": [
+     "土壌浸食"
+    ]
+   },
+   {
+    "en": "Heavy rain caused serious soil erosion.",
+    "ja": "大雨でひどい土壌浸食が起きた。",
+    "ja_highlight": [
+     "土壌浸食"
+    ]
+   }
+  ],
+  "usage_note_ja": "erosion は「浸食」。発音はイロウジョン。",
+  "similar_ja": [
+   {
+    "phrase": "soil conservation",
+    "note_ja": "「土壌保護」防ぐ取り組み"
+   }
+  ],
+  "origin_ja": "erode はラテン語の「かじり取る」。",
+  "related_phrases": [
+   "soil conservation",
+   "soil exhaustion"
+  ]
+ },
+ {
+  "phrase": "soil exhaustion",
+  "extra_examples": [
+   {
+    "en": "Growing the same crop every year leads to soil exhaustion.",
+    "ja": "毎年同じ作物を育てると土地の消耗につながる。",
+    "ja_highlight": [
+     "土地の消耗"
+    ]
+   },
+   {
+    "en": "Farmers rotate crops to avoid soil exhaustion.",
+    "ja": "農家は土地の消耗を避けるために作物を輪作する。",
+    "ja_highlight": [
+     "土地の消耗"
+    ]
+   }
+  ],
+  "usage_note_ja": "soil depletion とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "soil fertility",
+    "note_ja": "「土壌肥沃度」反対の状態"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "soil fertility",
+   "soil erosion"
+  ]
+ },
+ {
+  "phrase": "solar cell",
+  "extra_examples": [
+   {
+    "en": "The calculator runs on a solar cell.",
+    "ja": "その電卓は太陽電池で動く。",
+    "ja_highlight": [
+     "太陽電池"
+    ]
+   },
+   {
+    "en": "Solar cells are becoming cheaper.",
+    "ja": "太陽電池は安くなってきている。",
+    "ja_highlight": [
+     "太陽電池"
+    ]
+   }
+  ],
+  "usage_note_ja": "パネル全体は solar panel。",
+  "similar_ja": [
+   {
+    "phrase": "photovoltaic cell",
+    "note_ja": "「光電池」"
+   },
+   {
+    "phrase": "solar panel",
+    "note_ja": "「太陽光パネル」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "photovoltaic cell",
+   "solar energy"
+  ]
+ },
+ {
+  "phrase": "solar constant",
+  "extra_examples": [
+   {
+    "en": "The solar constant is about 1,361 watts per square metre.",
+    "ja": "太陽定数は1平方メートルあたり約1361ワットだ。",
+    "ja_highlight": [
+     "太陽定数"
+    ]
+   },
+   {
+    "en": "Scientists measure the solar constant from satellites.",
+    "ja": "科学者は人工衛星から太陽定数を測る。",
+    "ja_highlight": [
+     "太陽定数"
+    ]
+   }
+  ],
+  "usage_note_ja": "専門用語。実際にはわずかに変動するので total solar irradiance とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "solar energy",
+    "note_ja": "「太陽エネルギー」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "solar energy"
+  ]
+ },
+ {
+  "phrase": "solar energy",
+  "extra_examples": [
+   {
+    "en": "Solar energy is a clean source of power.",
+    "ja": "太陽エネルギーはクリーンな電力源だ。",
+    "ja_highlight": [
+     "太陽エネルギー"
+    ]
+   },
+   {
+    "en": "More homes are using solar energy.",
+    "ja": "太陽エネルギーを使う家が増えている。",
+    "ja_highlight": [
+     "太陽エネルギー"
+    ]
+   }
+  ],
+  "usage_note_ja": "発電の話では solar power も同じ意味で使う。",
+  "similar_ja": [
+   {
+    "phrase": "solar power",
+    "note_ja": "「太陽光発電」"
+   },
+   {
+    "phrase": "renewable energy",
+    "note_ja": "「再生可能エネルギー」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "solar cell",
+   "hydroelectric power"
+  ]
+ },
+ {
+  "phrase": "table of contents",
+  "extra_examples": [
+   {
+    "en": "Check the table of contents to find the chapter.",
+    "ja": "目次を見てその章を探して。",
+    "ja_highlight": [
+     "目次"
+    ]
+   },
+   {
+    "en": "The table of contents is on page 3.",
+    "ja": "目次は3ページにある。",
+    "ja_highlight": [
+     "目次"
+    ]
+   }
+  ],
+  "usage_note_ja": "contents だけでもよい。",
+  "similar_ja": [
+   {
+    "phrase": "index",
+    "note_ja": "「索引」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "the Industrial Revolution",
+  "extra_examples": [
+   {
+    "en": "The Industrial Revolution began in Britain.",
+    "ja": "産業革命はイギリスで始まった。",
+    "ja_highlight": [
+     "産業革命"
+    ]
+   },
+   {
+    "en": "Cities grew quickly during the Industrial Revolution.",
+    "ja": "産業革命の間に都市が急速に大きくなった。",
+    "ja_highlight": [
+     "産業革命"
+    ]
+   }
+  ],
+  "usage_note_ja": "歴史の授業でよく出る。大文字で書く。",
+  "similar_ja": [
+   {
+    "phrase": "industrialisation",
+    "note_ja": "「工業化」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "industrial country"
+  ]
+ },
+ {
+  "phrase": "the Middle Ages",
+  "extra_examples": [
+   {
+    "en": "Castles were built all over Europe in the Middle Ages.",
+    "ja": "中世にはヨーロッパ中に城が建てられた。",
+    "ja_highlight": [
+     "中世"
+    ]
+   },
+   {
+    "en": "Life in the Middle Ages was hard.",
+    "ja": "中世の暮らしは厳しかった。",
+    "ja_highlight": [
+     "中世"
+    ]
+   }
+  ],
+  "usage_note_ja": "複数形 Ages で、大文字で書く。形容詞は medieval。",
+  "similar_ja": [
+   {
+    "phrase": "medieval",
+    "note_ja": "「中世の」"
+   },
+   {
+    "phrase": "the Renaissance",
+    "note_ja": "「ルネサンス」"
+   }
+  ],
+  "origin_ja": "古代と近代の「真ん中の時代」という意味。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "trade barrier",
+  "extra_examples": [
+   {
+    "en": "The deal will remove trade barriers.",
+    "ja": "その協定で貿易障壁がなくなる。",
+    "ja_highlight": [
+     "貿易障壁"
+    ]
+   },
+   {
+    "en": "High tariffs are a trade barrier.",
+    "ja": "高い関税は貿易障壁だ。",
+    "ja_highlight": [
+     "貿易障壁"
+    ]
+   }
+  ],
+  "usage_note_ja": "複数形 trade barriers で使うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "tariff",
+    "note_ja": "「関税」"
+   },
+   {
+    "phrase": "trade friction",
+    "note_ja": "「貿易摩擦」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "trade friction",
+   "trade deficit"
+  ]
+ },
+ {
+  "phrase": "trade deficit",
+  "extra_examples": [
+   {
+    "en": "The US has a large trade deficit with China.",
+    "ja": "アメリカは中国に対して大きな貿易赤字を抱えている。",
+    "ja_highlight": [
+     "貿易赤字"
+    ]
+   },
+   {
+    "en": "The trade deficit widened last month.",
+    "ja": "先月、貿易赤字が拡大した。",
+    "ja_highlight": [
+     "貿易赤字"
+    ]
+   }
+  ],
+  "usage_note_ja": "反対は trade surplus（貿易黒字）。",
+  "similar_ja": [
+   {
+    "phrase": "trade surplus",
+    "note_ja": "「貿易黒字」反対の意味"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "trade friction",
+   "trade barrier"
+  ]
+ }
+]
