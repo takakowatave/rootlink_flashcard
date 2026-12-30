@@ -184,5 +184,5 @@ export const WithoutSave: Story = {
 
 export const WithIllustration: Story = {
   name: '絵あり (会話表現デッキの一覧)',
-  args: { ...Default.args, illustrationSrc: '/phrase-images/81ca5116-f053-42b2-8148-61ab50cbb349.jpg' },
+  args: { ...Default.args, illustrationSrc: '/phrase-images/81ca5116.webp' },
 }

@@ -10,7 +10,7 @@ export default meta
 
 export const Default: StoryObj<typeof CardIllustration> = {
   args: {
-    src: '/phrase-images/09c88785-772a-4f63-b4ff-b10b7879438f.jpg',
+    src: '/phrase-images/09c88785.webp',
     alt: '表現のイラスト',
   },
 }
