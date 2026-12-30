@@ -33,6 +33,7 @@ for (const section of post.content.split(/\n(?=## )/)) {
   // 表現の見出しは「① 表現｜意味」の形
   if (!heading.startsWith('## ') || !/[｜|]/.test(heading)) continue
   const ids = [...section.matchAll(/<phrase-(?:card|illustration)\s+id=["']([^"']+)/g)].map((m) => m[1])
-  const state = ids.some((id) => images.has(same.get(id) ?? id)) ? '絵あり' : ids.length ? `絵なし ${ids.join(' ')}` : 'カードも絵もなし'
+  const named = [...section.matchAll(/<phrase-illustration\s[^>]*image="([a-z0-9-]+)"/g)].some((m) => existsSync(`public/phrase-images/${m[1]}.jpg`))
+  const state = named || ids.some((id) => images.has(same.get(id) ?? id)) ? '絵あり' : ids.length ? `絵なし ${ids.join(' ')}` : 'カードも絵もなし'
   console.log(`${heading.slice(3)}\t${state}`)
 }
