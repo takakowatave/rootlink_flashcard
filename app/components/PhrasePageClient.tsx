@@ -10,7 +10,7 @@ import { detectDisplayLocale, detectPhrasePageLocale } from '@/lib/displayLocale
 import SignupRequiredModal from '@/components/SignupRequiredModal'
 import { ensureNativeGuestSession } from '@/lib/ensureNativeGuestSession'
 import Link from 'next/link'
-import { phraseSenseExampleAudio } from '@/lib/exampleAudio'
+import { phraseExampleAudio } from '@/lib/exampleAudio'
 import { useTtsAudio } from '@/lib/useTtsAudio'
 import PhraseBadges from '@/components/PhraseBadges'
 import SenseRow from '@/components/SenseRow'
@@ -218,7 +218,8 @@ export default function PhrasePageClient({ card, containingDecks, linkableCompon
                 example={sense.example_en}
                 translation={sense.example_ja}
                 displayLocale={displayLocale}
-                exampleAudio={phraseSenseExampleAudio(card.id, sense.sense_id)}
+                // サーバーは1つ目の意味の例文しか持っていない。2つ目以降で呼ぶと違う文が流れる
+                exampleAudio={idx === 0 ? phraseExampleAudio(card.id) : null}
                 showPinButton={hasMultiple}
                 isPinned={pinnedSenseId === sense.sense_id}
                 onTogglePin={() => togglePin(sense.sense_id)}
@@ -236,7 +237,6 @@ export default function PhrasePageClient({ card, containingDecks, linkableCompon
 
         {showDetailSections && (
           <PhraseDetailSections
-            phraseCardId={card.id}
             phrase={card.phrase}
             meaningJa={senses[0]?.meaning_ja ?? card.meaning_ja}
             extraExamples={card.extra_examples}

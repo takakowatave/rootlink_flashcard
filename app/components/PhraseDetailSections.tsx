@@ -1,7 +1,6 @@
 import Link from 'next/link'
 import SenseExample from '@/components/SenseExample'
 import DetailSection from '@/components/DetailSection'
-import { phraseExtraExampleAudio } from '@/lib/exampleAudio'
 
 // 熟語ページの「詳しい解説」部分。データがある欄だけ出す（無い欄は見出しごと出さない）。
 // 順番: 追加の例文 → 使う場面 → 失礼にならない？ → 似た表現との違い → 起源 → アメリカでは → 似た意味の表現
@@ -12,7 +11,6 @@ export type PhraseSimilar = { phrase: string; note_ja: string }
 export type RelatedPhraseLink = { phrase: string; href: string }
 
 type Props = {
-  phraseCardId: string
   phrase: string
   // 和訳ハイライトの推定に使う（ja_highlight が無い例文用）
   meaningJa?: string | null
@@ -34,7 +32,6 @@ type Props = {
 
 
 export default function PhraseDetailSections({
-  phraseCardId,
   phrase,
   meaningJa,
   extraExamples,
@@ -50,8 +47,7 @@ export default function PhraseDetailSections({
   related,
   relatedTitle,
 }: Props) {
-  // index は DB の並びのまま持つ（サーバーがその番目の文を読み上げる）
-  const examples = (extraExamples ?? []).map((ex, index) => ({ ex, index })).filter(({ ex }) => ex?.en)
+  const examples = (extraExamples ?? []).filter((e) => e && e.en)
   const similars = (similar ?? []).filter((s) => s && s.phrase)
   const hasUs = !!(usEquivalent || usExampleEn || usNoteJa)
   const links = related ?? []
@@ -60,13 +56,13 @@ export default function PhraseDetailSections({
     <div>
       {examples.length > 0 && (
         <div className="flex flex-col gap-1">
-          {examples.map(({ ex, index }) => (
+          {examples.map((ex, i) => (
             <SenseExample
-              key={index}
+              key={i}
               example={ex.en}
               translation={ex.ja}
               displayLocale="ja"
-              audio={phraseExtraExampleAudio(phraseCardId, index)}
+              audio={null}
               phrase={phrase}
               meaning={meaningJa ?? undefined}
             />
