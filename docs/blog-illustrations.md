@@ -15,6 +15,7 @@
    ```
    `.env.local` に Supabase の URL と公開用キーが必要。`絵なし` と `カードも絵もなし` の見出しが対応の要るところ。
 2. 絵を探す。同じ表現の絵だけを使い、合わない絵で代用しない。プロジェクトの共有フォルダ `/mnt/project-files/cuppa/` の中:
+   - `illustration/conversation/assign.tsv`: 全表現の対応表（`phrase_card_id` 列と、`cuppa/` からの相対パスの file 列）。まずここを探す
    - `illustration/index.tsv`: アプリ用90枚。サイトに取り込み済み
    - `kindle/v3/illust/index.tsv`: Kindle本用38枚。`phrase_card_id` 列あり
    - `illustration/conversation/`: 会話表現用。表現と `phrase_card_id` の対応は `targets.tsv`、できた絵は `png/`
@@ -27,6 +28,8 @@
 4. 本文に入れる
    - `<phrase-card id="..."></phrase-card>` がある表現は、取り込むだけで絵が出る
    - カードを置いていない表現は、例文のすぐ下に `<phrase-illustration id="phrase_card_id"></phrase-illustration>` と書く。絵だけが出る
+   - 記事の見出しとカードの形が違うときは `phrase="..." meaning="..."` を id の後ろに足す
+   - `phrase_cards` に無い語は、名前（`revise` など）で取り込み、`<phrase-illustration image="revise" phrase="revise" meaning="試験勉強する"></phrase-illustration>` と書く
    - 見出しの形だけが違う同じ表現（look after と look after someone など）は、`app/lib/phraseIllustration.ts` の `SAME_PHRASE` に足す
 5. 表紙を作る。中央はタイトルの表現にする
    ```bash

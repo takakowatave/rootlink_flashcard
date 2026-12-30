@@ -23,14 +23,16 @@ type Props = {
 // 本文中の <phrase-card id="..." />、<phrase-illustration id="..." /> (絵だけ)、<word-card word="..." sense="..." /> を
 // 統一マーカーに置換 → split で分割 → 順番に埋め込みコンポーネントに差し替える。
 const PHRASE_CARD_RE = /<phrase-card\s+id=["']([^"']+)["']\s*(?:\/>|><\/phrase-card>)/gi
-const PHRASE_ILLUSTRATION_RE = /<phrase-illustration\s+id=["']([^"']+)["']\s*(?:\/>|><\/phrase-illustration>)/gi
+// phrase_cards に無い語は id の代わりに image="revise"（public/phrase-images/revise.jpg）と書く。
+// phrase / meaning を書くと、カードの見出しと意味の代わりに使う。
+const PHRASE_ILLUSTRATION_RE = /<phrase-illustration\s+([^>]*?)\s*(?:\/>|><\/phrase-illustration>)/gi
 const WORD_CARD_RE = /<word-card\s+([^/>]+?)\s*(?:\/>|><\/word-card>)/gi
 const WORD_LIST_RE = /<word-list\s+words=["']([^"']+)["']\s*(?:\/>|><\/word-list>)/gi
 
 type Token =
   | { kind: 'md'; text: string }
   | { kind: 'phrase'; id: string }
-  | { kind: 'illustration'; id: string }
+  | { kind: 'illustration'; id?: string; image?: string; phrase?: string; meaning?: string }
   | { kind: 'word'; word: string; senseIndex?: number }
   | { kind: 'wordlist'; words: string[] }
 
@@ -38,7 +40,7 @@ function tokenize(source: string): Token[] {
   const tokens: Token[] = []
   type Match =
     | { start: number; end: number; kind: 'phrase'; id: string }
-    | { start: number; end: number; kind: 'illustration'; id: string }
+    | { start: number; end: number; kind: 'illustration'; id?: string; image?: string; phrase?: string; meaning?: string }
     | { start: number; end: number; kind: 'word'; word: string; senseIndex?: number }
     | { start: number; end: number; kind: 'wordlist'; words: string[] }
   const matches: Match[] = []
@@ -50,7 +52,18 @@ function tokenize(source: string): Token[] {
   }
   PHRASE_ILLUSTRATION_RE.lastIndex = 0
   while ((m = PHRASE_ILLUSTRATION_RE.exec(source)) !== null) {
-    matches.push({ start: m.index, end: m.index + m[0].length, kind: 'illustration', id: m[1] })
+    const attrs = m[1]
+    const attr = (name: string) => new RegExp(`\\b${name}="([^"]*)"`, 'i').exec(attrs)?.[1]
+    const image = attr('image')
+    matches.push({
+      start: m.index,
+      end: m.index + m[0].length,
+      kind: 'illustration',
+      id: attr('id'),
+      image: image && /^[a-z0-9-]+$/.test(image) ? image : undefined,
+      phrase: attr('phrase'),
+      meaning: attr('meaning'),
+    })
   }
   WORD_CARD_RE.lastIndex = 0
   while ((m = WORD_CARD_RE.exec(source)) !== null) {
@@ -78,8 +91,11 @@ function tokenize(source: string): Token[] {
     if (match.start > cursor) {
       tokens.push({ kind: 'md', text: source.slice(cursor, match.start) })
     }
-    if (match.kind === 'phrase' || match.kind === 'illustration') {
-      tokens.push({ kind: match.kind, id: match.id })
+    if (match.kind === 'phrase') {
+      tokens.push({ kind: 'phrase', id: match.id })
+    } else if (match.kind === 'illustration') {
+      const { id, image, phrase, meaning } = match
+      tokens.push({ kind: 'illustration', id, image, phrase, meaning })
     } else if (match.kind === 'wordlist') {
       tokens.push({ kind: 'wordlist', words: match.words })
     } else {
@@ -160,9 +176,15 @@ function MarkdownChunk({ text, terms }: { text: string; terms: string[] }) {
 export default function BlogContent({ content, phraseMap, wordCardMap = {}, highlightTerms = [] }: Props) {
   const tokens = tokenize(content)
   // イラストのある表現だけを数え、チェキの傾きを左右交互にする
-  const illustrated = tokens.filter(
-    (t) => (t.kind === 'phrase' || t.kind === 'illustration') && phraseMap[t.id]?.illustrationSrc
-  )
+  const illustrationOf = (t: Token) => {
+    if (t.kind !== 'phrase' && t.kind !== 'illustration') return null
+    const card = t.id ? phraseMap[t.id] : undefined
+    const src = t.kind === 'illustration' && t.image ? `/phrase-images/${t.image}.jpg` : card?.illustrationSrc
+    const phrase = (t.kind === 'illustration' && t.phrase) || card?.phrase
+    if (!src || !phrase) return null
+    return { src, phrase, meaningJa: (t.kind === 'illustration' && t.meaning) || card?.meaning_ja }
+  }
+  const illustrated = tokens.filter(illustrationOf)
 
   return (
     <>
@@ -171,19 +193,12 @@ export default function BlogContent({ content, phraseMap, wordCardMap = {}, high
           return <MarkdownChunk key={`md-${i}`} text={t.text} terms={highlightTerms} />
         }
         if (t.kind === 'phrase' || t.kind === 'illustration') {
-          const phrase = phraseMap[t.id]
-          if (!phrase) return null
+          const illustration = illustrationOf(t)
+          const phrase = t.kind === 'phrase' ? phraseMap[t.id] : undefined
           return (
-            <Fragment key={`${t.kind}-${i}-${t.id}`}>
-              {phrase.illustrationSrc && (
-                <PhraseCheki
-                  src={phrase.illustrationSrc}
-                  phrase={phrase.phrase}
-                  meaningJa={phrase.meaning_ja}
-                  index={illustrated.indexOf(t)}
-                />
-              )}
-              {t.kind === 'phrase' && <PhraseCardEmbed phrase={phrase} />}
+            <Fragment key={`${t.kind}-${i}`}>
+              {illustration && <PhraseCheki {...illustration} index={illustrated.indexOf(t)} />}
+              {phrase && <PhraseCardEmbed phrase={phrase} />}
             </Fragment>
           )
         }
