@@ -19,3 +19,24 @@ export async function unsavePhraseCard(userId: string, phraseCardId: string): Pr
   if (error) console.error('表現の保存を外せませんでした:', error)
   return !error
 }
+
+/** 保存済みの表現カードの id。一覧の画面が親でまとめて読み、各カードに渡す */
+export async function fetchSavedPhraseCardIds(userId: string): Promise<string[]> {
+  // 1回で返るのは1000行までなので、分けて読む
+  const PAGE_SIZE = 1000
+  const ids: string[] = []
+  for (let from = 0; ; from += PAGE_SIZE) {
+    const { data, error } = await supabase
+      .from('saved_phrase_cards')
+      .select('phrase_card_id')
+      .eq('user_id', userId)
+      .order('id')
+      .range(from, from + PAGE_SIZE - 1)
+    if (error) {
+      console.error('保存した表現を読めませんでした:', error)
+      return ids
+    }
+    ids.push(...(data ?? []).map((r) => r.phrase_card_id as string))
+    if (!data || data.length < PAGE_SIZE) return ids
+  }
+}
