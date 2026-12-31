@@ -12,9 +12,11 @@ if (!slug || !center ) {
   process.exit(1)
 }
 
+const { reuse } = JSON.parse(await readFile('app/data/phraseImages.json', 'utf8'))
 const card = async (id, css) => {
-  const b64 = (await readFile(`public/phrase-images/${id}.jpg`)).toString('base64')
-  return `<div class="c" style="${css}"><img src="data:image/jpeg;base64,${b64}"></div>`
+  const key = /^[0-9a-f]{8}-/.test(id) ? id.slice(0, 8) : id
+  const b64 = (await readFile(`public/phrase-images/${reuse[key] ?? key}.webp`)).toString('base64')
+  return `<div class="c" style="${css}"><img src="data:image/webp;base64,${b64}"></div>`
 }
 const cards = right
   ? [
