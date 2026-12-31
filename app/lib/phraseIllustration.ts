@@ -1,39 +1,59 @@
 import phraseImages from '@/data/phraseImages.json'
 
-// Cuppa English アプリの表現イラスト。public/phrase-images/<phrase_cards.id>.jpg (720×720)。
+// Cuppa English の表現イラスト。public/phrase-images/<名前>.webp (600×600)。
+// 名前とキーは phrase_cards.id の先頭8文字。複数の表現が同じ絵を使うものは reuse に絵の名前がある。
 // /phrases は管理画面のパスで robots.txt が拒否しているため、画像は別フォルダに置く。
-// 画像を足すときは cuppaenglish の scripts/sync-phrase-images.py の出力 (画像と phraseImages.json) をコピーする。
-const WITH_IMAGE = new Set<string>(phraseImages)
+// 絵を足す・差し替えるときは scripts/build-phrase-images.py で画像と phraseImages.json を作り直す。
+const OWN = new Set<string>(phraseImages.own)
+const REUSE: Record<string, string> = phraseImages.reuse
 
 // 見出しの形だけが違う同じ表現。左のカードには右のカードの絵を使う
 const SAME_PHRASE: Record<string, string> = {
-  '8f1422fe-2c3b-4c35-9b0f-59cd49ad1706': '924a3aab-b928-414e-a42c-4be95198397d', // look after → look after someone
-  '2c9e0e72-b97c-4fc0-93ff-e35274d2b26b': 'c7fc8154-8c02-4fa5-a820-76e0e86d6d23', // not have something → i'm not having something
-  '8428d37e-f38c-4ae4-b58f-7439ed626716': '1d91f1d3-e11b-4754-bd24-ad447b5e53ef', // be keen to → be keen to do something
+  '8f1422fe': '924a3aab', // look after → look after someone
+  '2c9e0e72': 'c7fc8154', // not have something → i'm not having something
+  '8428d37e': '1d91f1d3', // be keen to → be keen to do something
 }
 
 // 会話表現の1語の見出しのうち、/word/<語> で辞書の単語ページが開くもの。そちらにも同じ絵を出す。
-// brilliant・cheers・kip は辞書の先頭の意味と絵が合わないので入れない
+// 辞書の先頭の意味と絵が合わない語は入れない (brilliant・cheers・lift・term・row・boot など)
 const WORD_TO_PHRASE_CARD: Record<string, string> = {
-  bin: '34402089-2799-4029-be08-e6e3b69e0178',
-  blimey: 'b44cf50c-6f8a-4c28-aa5b-a75438ae41eb',
-  brew: '2e68a255-c46d-442c-af33-50c8bb98564a',
-  cupboard: '62791335-7e84-4856-9af3-84c9da8ef254',
-  cuppa: '1e525a7f-a6e1-4a7f-8e95-641da4e77c2c',
-  dodgy: '7ab22715-762c-419b-a334-b84c35df944f',
-  draughty: '8a75e3c3-941e-4a0c-a2cf-a05cf732921e',
-  jumper: '95c10fca-8b4d-40d3-b740-25231a15f0d1',
-  knackered: '87208d49-593d-4457-9c98-21d45815f745',
-  pint: 'feff0000-03d6-4f5a-9f82-cccd898bf78d',
-  queue: '6653937e-f28e-4ba6-9a23-1f1b5c70d447',
+  appraisal: 'df0b354f',
+  banter: '5f1cd3e9',
+  bin: '34402089',
+  blimey: 'b44cf50c',
+  brew: '2e68a255',
+  codswallop: '4f067456',
+  cupboard: '62791335',
+  cuppa: '1e525a7f',
+  dispensable: '6db035b6',
+  dodgy: '7ab22715',
+  draughty: '8a75e3c3',
+  git: '30830062',
+  gormless: '18201ace',
+  jumper: '95c10fca',
+  kip: '78d09c63',
+  knackered: '87208d49',
+  mate: 'd2ea84f9',
+  pint: 'feff0000',
+  queue: '6653937e',
+  quieten: '5d8e678e',
+  scapegoat: '3da025b8',
+  scarper: '7159cd28',
+  shirty: '4d032c58',
+  turnover: '5752d7cd',
+}
+
+function srcForKey(phraseKey: string): string | undefined {
+  const key = SAME_PHRASE[phraseKey] ?? phraseKey
+  const name = OWN.has(key) ? key : REUSE[key]
+  return name ? `/phrase-images/${name}.webp` : undefined
 }
 
 export function phraseIllustrationSrcForWord(word: string): string | undefined {
-  const id = WORD_TO_PHRASE_CARD[word]
-  return id ? phraseIllustrationSrc(id) : undefined
+  const key = WORD_TO_PHRASE_CARD[word]
+  return key ? srcForKey(key) : undefined
 }
 
 export function phraseIllustrationSrc(phraseCardId: string): string | undefined {
-  const id = SAME_PHRASE[phraseCardId] ?? phraseCardId
-  return WITH_IMAGE.has(id) ? `/phrase-images/${id}.jpg` : undefined
+  return srcForKey(phraseCardId.slice(0, 8))
 }

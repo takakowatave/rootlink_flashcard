@@ -30,7 +30,7 @@ export const WithIllustration: Story = {
     example: 'He got cold feet the day before the job interview.',
     exampleJa: '彼は面接の前日に怖じ気づいた。',
     exampleAudio: phraseExampleAudio('sample-1'),
-    illustration: { src: '/phrase-images/3a1e7fd6-e919-47a7-9899-89c7ed47ea8f.jpg', alt: 'get cold feet のイラスト' },
+    illustration: { src: '/phrase-images/3a1e7fd6.webp', alt: 'get cold feet のイラスト' },
   },
 }
 

@@ -23,7 +23,7 @@ type Props = {
 // 本文中の <phrase-card id="..." />、<phrase-illustration id="..." /> (絵だけ)、<word-card word="..." sense="..." /> を
 // 統一マーカーに置換 → split で分割 → 順番に埋め込みコンポーネントに差し替える。
 const PHRASE_CARD_RE = /<phrase-card\s+id=["']([^"']+)["']\s*(?:\/>|><\/phrase-card>)/gi
-// phrase_cards に無い語は id の代わりに image="revise"（public/phrase-images/revise.jpg）と書く。
+// phrase_cards に無い語は id の代わりに image="revise"（public/phrase-images/revise.webp）と書く。
 // phrase / meaning を書くと、カードの見出しと意味の代わりに使う。
 const PHRASE_ILLUSTRATION_RE = /<phrase-illustration\s+([^>]*?)\s*(?:\/>|><\/phrase-illustration>)/gi
 const WORD_CARD_RE = /<word-card\s+([^/>]+?)\s*(?:\/>|><\/word-card>)/gi
@@ -179,7 +179,7 @@ export default function BlogContent({ content, phraseMap, wordCardMap = {}, high
   const illustrationOf = (t: Token) => {
     if (t.kind !== 'phrase' && t.kind !== 'illustration') return null
     const card = t.id ? phraseMap[t.id] : undefined
-    const src = t.kind === 'illustration' && t.image ? `/phrase-images/${t.image}.jpg` : card?.illustrationSrc
+    const src = t.kind === 'illustration' && t.image ? `/phrase-images/${t.image}.webp` : card?.illustrationSrc
     const phrase = (t.kind === 'illustration' && t.phrase) || card?.phrase
     if (!src || !phrase) return null
     return { src, phrase, meaningJa: (t.kind === 'illustration' && t.meaning) || card?.meaning_ja }

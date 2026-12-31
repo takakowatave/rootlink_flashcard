@@ -12,7 +12,7 @@ type Story = StoryObj<typeof PhraseCheki>
 
 export const Default: Story = {
   args: {
-    src: '/phrase-images/e1c8ef01-2220-4c72-8bea-6b183c97c916.jpg',
+    src: '/phrase-images/e1c8ef01.webp',
     phrase: 'get a move on',
     meaningJa: '急いで',
   },

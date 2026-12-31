@@ -10,7 +10,7 @@ export default meta
 
 export const Default: StoryObj<typeof IllustratedText> = {
   args: {
-    illustrationSrc: '/phrase-images/09c88785-772a-4f63-b4ff-b10b7879438f.jpg',
+    illustrationSrc: '/phrase-images/09c88785.webp',
     alt: '表現のイラスト',
     children: '座っている人に「詰めて」と頼むくだけた言い方。ベンチやソファ、電車の座席などで使う。',
   },
