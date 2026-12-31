@@ -1,0 +1,1544 @@
+[
+ {
+  "phrase": "hydrostatic pressure",
+  "extra_examples": [
+   {
+    "en": "Hydrostatic pressure increases with depth.",
+    "ja": "静水圧は深くなるほど大きくなる。",
+    "ja_highlight": [
+     "静水圧"
+    ]
+   },
+   {
+    "en": "Dams must resist hydrostatic pressure.",
+    "ja": "ダムは静水圧に耐えなければならない。",
+    "ja_highlight": [
+     "静水圧"
+    ]
+   }
+  ],
+  "usage_note_ja": "理科の用語。",
+  "similar_ja": [
+   {
+    "phrase": "water pressure",
+    "note_ja": "「水圧」"
+   }
+  ],
+  "origin_ja": "hydro（水）＋ static（静止した）。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "introduce a motion",
+  "extra_examples": [
+   {
+    "en": "She introduced a motion to end the meeting.",
+    "ja": "彼女は会議を終える動議を出した。",
+    "ja_highlight": [
+     "動議を出し"
+    ]
+   },
+   {
+    "en": "The party introduced a motion of no confidence.",
+    "ja": "その党は不信任動議を出した。",
+    "ja_highlight": [
+     "動議を出し"
+    ]
+   }
+  ],
+  "usage_note_ja": "put forward a motion や propose a motion とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "table a motion",
+    "note_ja": "イギリスの「動議を出す」"
+   },
+   {
+    "phrase": "urgent motion",
+    "note_ja": "「緊急動議」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "urgent motion"
+  ]
+ },
+ {
+  "phrase": "ionised particle",
+  "extra_examples": [
+   {
+    "en": "The solar wind is full of ionised particles.",
+    "ja": "太陽風にはイオン化粒子がたくさん含まれている。",
+    "ja_highlight": [
+     "イオン化粒子"
+    ]
+   },
+   {
+    "en": "Ionised particles cause the northern lights.",
+    "ja": "イオン化粒子がオーロラを起こす。",
+    "ja_highlight": [
+     "イオン化粒子"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカでは ionized と書く。",
+  "similar_ja": [
+   {
+    "phrase": "ion",
+    "note_ja": "「イオン」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "kinetic energy",
+  "extra_examples": [
+   {
+    "en": "A moving car has kinetic energy.",
+    "ja": "走っている車には運動エネルギーがある。",
+    "ja_highlight": [
+     "運動エネルギー"
+    ]
+   },
+   {
+    "en": "Kinetic energy depends on speed and mass.",
+    "ja": "運動エネルギーは速さと質量で決まる。",
+    "ja_highlight": [
+     "運動エネルギー"
+    ]
+   }
+  ],
+  "usage_note_ja": "位置エネルギー potential energy とセットで覚える。",
+  "similar_ja": [
+   {
+    "phrase": "potential energy",
+    "note_ja": "「位置エネルギー」"
+   }
+  ],
+  "origin_ja": "kinetic はギリシャ語の「動く」。cinema と同じ仲間。",
+  "related_phrases": [
+   "potential energy"
+  ]
+ },
+ {
+  "phrase": "laminar flow",
+  "extra_examples": [
+   {
+    "en": "Honey pours in a laminar flow.",
+    "ja": "はちみつは層流で流れる。",
+    "ja_highlight": [
+     "層流"
+    ]
+   },
+   {
+    "en": "Planes are designed to keep laminar flow over the wings.",
+    "ja": "飛行機は翼の上で層流を保つように作られている。",
+    "ja_highlight": [
+     "層流"
+    ]
+   }
+  ],
+  "usage_note_ja": "乱流 turbulent flow と対比される。",
+  "similar_ja": [
+   {
+    "phrase": "turbulent flow",
+    "note_ja": "「乱流」反対の意味"
+   }
+  ],
+  "origin_ja": "lamina はラテン語の「薄い板」。",
+  "related_phrases": [
+   "turbulent flow"
+  ]
+ },
+ {
+  "phrase": "large intestine",
+  "extra_examples": [
+   {
+    "en": "Water is absorbed in the large intestine.",
+    "ja": "水分は大腸で吸収される。",
+    "ja_highlight": [
+     "大腸"
+    ]
+   },
+   {
+    "en": "The large intestine is about 1.5 metres long.",
+    "ja": "大腸は長さ約1.5メートルだ。",
+    "ja_highlight": [
+     "大腸"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では bowel や colon と言うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "small intestine",
+    "note_ja": "「小腸」"
+   },
+   {
+    "phrase": "colon",
+    "note_ja": "「結腸」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "small intestine"
+  ]
+ },
+ {
+  "phrase": "local assembly",
+  "extra_examples": [
+   {
+    "en": "She was elected to the local assembly.",
+    "ja": "彼女は地方議会の議員に選ばれた。",
+    "ja_highlight": [
+     "地方議会"
+    ]
+   },
+   {
+    "en": "The local assembly voted on the budget.",
+    "ja": "地方議会が予算を採決した。",
+    "ja_highlight": [
+     "地方議会"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスでは council、アメリカでは state legislature や city council と言うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "council",
+    "note_ja": "「議会」"
+   },
+   {
+    "phrase": "local authority",
+    "note_ja": "「地方自治体」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "local authority"
+  ]
+ },
+ {
+  "phrase": "local authority",
+  "extra_examples": [
+   {
+    "en": "The local authority runs the schools.",
+    "ja": "地方自治体が学校を運営している。",
+    "ja_highlight": [
+     "地方自治体"
+    ]
+   },
+   {
+    "en": "Contact your local authority about rubbish collection.",
+    "ja": "ごみ収集については地方自治体に問い合わせて。",
+    "ja_highlight": [
+     "地方自治体"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスの言い方。会話では the council と言うことが多い。アメリカでは local government。",
+  "similar_ja": [
+   {
+    "phrase": "the council",
+    "note_ja": "イギリスの「役所」"
+   },
+   {
+    "phrase": "local government",
+    "note_ja": "アメリカの「地方自治体」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "local assembly"
+  ]
+ },
+ {
+  "phrase": "nasal cavity",
+  "extra_examples": [
+   {
+    "en": "Air passes through the nasal cavity.",
+    "ja": "空気は鼻腔を通る。",
+    "ja_highlight": [
+     "鼻腔"
+    ]
+   },
+   {
+    "en": "The doctor examined my nasal cavity.",
+    "ja": "医師は私の鼻腔を調べた。",
+    "ja_highlight": [
+     "鼻腔"
+    ]
+   }
+  ],
+  "usage_note_ja": "医学の用語。",
+  "similar_ja": [
+   {
+    "phrase": "oral cavity",
+    "note_ja": "「口腔」"
+   }
+  ],
+  "origin_ja": "nasal はラテン語の「鼻（nasus）」から。",
+  "related_phrases": [
+   "oral cavity"
+  ]
+ },
+ {
+  "phrase": "northern hemisphere",
+  "extra_examples": [
+   {
+    "en": "Japan is in the northern hemisphere.",
+    "ja": "日本は北半球にある。",
+    "ja_highlight": [
+     "北半球"
+    ]
+   },
+   {
+    "en": "It's winter in the northern hemisphere.",
+    "ja": "北半球は冬だ。",
+    "ja_highlight": [
+     "北半球"
+    ]
+   }
+  ],
+  "usage_note_ja": "the Northern Hemisphere と大文字でも書く。",
+  "similar_ja": [
+   {
+    "phrase": "southern hemisphere",
+    "note_ja": "「南半球」反対の意味"
+   }
+  ],
+  "origin_ja": "hemi（半分）＋ sphere（球）。",
+  "related_phrases": [
+   "southern hemisphere"
+  ]
+ },
+ {
+  "phrase": "opposition party",
+  "extra_examples": [
+   {
+    "en": "The opposition party criticised the plan.",
+    "ja": "野党はその計画を批判した。",
+    "ja_highlight": [
+     "野党"
+    ]
+   },
+   {
+    "en": "He is the leader of the main opposition party.",
+    "ja": "彼は最大野党の党首だ。",
+    "ja_highlight": [
+     "野党"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスでは the Opposition だけで最大野党を指す。",
+  "similar_ja": [
+   {
+    "phrase": "ruling party",
+    "note_ja": "「与党」反対の意味"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "parliamentary politics"
+  ]
+ },
+ {
+  "phrase": "oral cavity",
+  "extra_examples": [
+   {
+    "en": "Brush every part of your oral cavity.",
+    "ja": "口腔のすみずみまで磨いて。",
+    "ja_highlight": [
+     "口腔"
+    ]
+   },
+   {
+    "en": "The dentist checked my oral cavity.",
+    "ja": "歯医者が口腔を調べた。",
+    "ja_highlight": [
+     "口腔"
+    ]
+   }
+  ],
+  "usage_note_ja": "医学の用語。日常では mouth でよい。",
+  "similar_ja": [
+   {
+    "phrase": "nasal cavity",
+    "note_ja": "「鼻腔」"
+   }
+  ],
+  "origin_ja": "oral はラテン語の「口（os）」から。",
+  "related_phrases": [
+   "nasal cavity"
+  ]
+ },
+ {
+  "phrase": "parliamentary politics",
+  "extra_examples": [
+   {
+    "en": "Britain has a long history of parliamentary politics.",
+    "ja": "イギリスには議会政治の長い歴史がある。",
+    "ja_highlight": [
+     "議会政治"
+    ]
+   },
+   {
+    "en": "He left parliamentary politics in 2010.",
+    "ja": "彼は2010年に議会政治から身を引いた。",
+    "ja_highlight": [
+     "議会政治"
+    ]
+   }
+  ],
+  "usage_note_ja": "政治の用語。",
+  "similar_ja": [
+   {
+    "phrase": "democracy",
+    "note_ja": "「民主主義」"
+   }
+  ],
+  "origin_ja": "parliament は古フランス語の「話し合い（parler）」から。",
+  "related_phrases": [
+   "opposition party"
+  ]
+ },
+ {
+  "phrase": "phase velocity",
+  "extra_examples": [
+   {
+    "en": "Phase velocity can be faster than light.",
+    "ja": "位相速度は光より速くなることがある。",
+    "ja_highlight": [
+     "位相速度"
+    ]
+   },
+   {
+    "en": "Calculate the phase velocity of the wave.",
+    "ja": "その波の位相速度を計算しなさい。",
+    "ja_highlight": [
+     "位相速度"
+    ]
+   }
+  ],
+  "usage_note_ja": "物理の用語。群速度は group velocity。",
+  "similar_ja": [
+   {
+    "phrase": "group velocity",
+    "note_ja": "「群速度」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "political corruption",
+  "extra_examples": [
+   {
+    "en": "Voters are angry about political corruption.",
+    "ja": "有権者は政治腐敗に怒っている。",
+    "ja_highlight": [
+     "政治腐敗"
+    ]
+   },
+   {
+    "en": "The newspaper exposed political corruption.",
+    "ja": "その新聞は政治腐敗を暴いた。",
+    "ja_highlight": [
+     "政治腐敗"
+    ]
+   }
+  ],
+  "usage_note_ja": "ニュースの用語。",
+  "similar_ja": [
+   {
+    "phrase": "bribery",
+    "note_ja": "「贈収賄」"
+   },
+   {
+    "phrase": "scandal",
+    "note_ja": "「スキャンダル」"
+   }
+  ],
+  "origin_ja": "corrupt はラテン語の「すっかり壊す」。",
+  "related_phrases": [
+   "political turmoil"
+  ]
+ },
+ {
+  "phrase": "political turmoil",
+  "extra_examples": [
+   {
+    "en": "The country is in political turmoil.",
+    "ja": "その国は政治的混乱の中にある。",
+    "ja_highlight": [
+     "政治的混乱"
+    ]
+   },
+   {
+    "en": "Political turmoil hit the economy.",
+    "ja": "政治的混乱が経済を直撃した。",
+    "ja_highlight": [
+     "政治的混乱"
+    ]
+   }
+  ],
+  "usage_note_ja": "in political turmoil の形でよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "political crisis",
+    "note_ja": "「政治危機」"
+   },
+   {
+    "phrase": "unrest",
+    "note_ja": "「不安」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "political corruption"
+  ]
+ },
+ {
+  "phrase": "potential energy",
+  "extra_examples": [
+   {
+    "en": "A ball on a shelf has potential energy.",
+    "ja": "棚の上のボールには位置エネルギーがある。",
+    "ja_highlight": [
+     "位置エネルギー"
+    ]
+   },
+   {
+    "en": "Potential energy turns into kinetic energy as it falls.",
+    "ja": "落ちるにつれて位置エネルギーは運動エネルギーに変わる。",
+    "ja_highlight": [
+     "位置エネルギー"
+    ]
+   }
+  ],
+  "usage_note_ja": "運動エネルギー kinetic energy とセットで覚える。",
+  "similar_ja": [
+   {
+    "phrase": "kinetic energy",
+    "note_ja": "「運動エネルギー」"
+   }
+  ],
+  "origin_ja": "potential は「潜在的な」。まだ使われずに蓄えられている力のこと。",
+  "related_phrases": [
+   "kinetic energy"
+  ]
+ },
+ {
+  "phrase": "prostate gland",
+  "extra_examples": [
+   {
+    "en": "He had surgery on his prostate gland.",
+    "ja": "彼は前立腺の手術を受けた。",
+    "ja_highlight": [
+     "前立腺"
+    ]
+   },
+   {
+    "en": "The prostate gland grows larger with age.",
+    "ja": "前立腺は年をとると大きくなる。",
+    "ja_highlight": [
+     "前立腺"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では prostate だけで言う。",
+  "similar_ja": [
+   {
+    "phrase": "prostate",
+    "note_ja": "「前立腺」"
+   }
+  ],
+  "origin_ja": "ギリシャ語の「前に立つもの」。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "public interest",
+  "extra_examples": [
+   {
+    "en": "The story was published in the public interest.",
+    "ja": "その記事は公益のために掲載された。",
+    "ja_highlight": [
+     "公益"
+    ]
+   },
+   {
+    "en": "The project is not in the public interest.",
+    "ja": "その計画は公益にかなっていない。",
+    "ja_highlight": [
+     "公益"
+    ]
+   }
+  ],
+  "usage_note_ja": "in the public interest の形でよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "national interest",
+    "note_ja": "「国益」"
+   },
+   {
+    "phrase": "common good",
+    "note_ja": "「公共の利益」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "national interest"
+  ]
+ },
+ {
+  "phrase": "pulmonary artery",
+  "extra_examples": [
+   {
+    "en": "The pulmonary artery carries blood to the lungs.",
+    "ja": "肺動脈は肺へ血液を運ぶ。",
+    "ja_highlight": [
+     "肺動脈"
+    ]
+   },
+   {
+    "en": "A clot blocked his pulmonary artery.",
+    "ja": "血栓が彼の肺動脈をふさいだ。",
+    "ja_highlight": [
+     "肺動脈"
+    ]
+   }
+  ],
+  "usage_note_ja": "医学の用語。",
+  "similar_ja": [
+   {
+    "phrase": "blood vessel",
+    "note_ja": "「血管」"
+   }
+  ],
+  "origin_ja": "pulmonary はラテン語の「肺（pulmo）」から。",
+  "related_phrases": [
+   "blood vessel"
+  ]
+ },
+ {
+  "phrase": "quantum mechanics",
+  "extra_examples": [
+   {
+    "en": "Quantum mechanics is hard to understand.",
+    "ja": "量子力学は理解するのが難しい。",
+    "ja_highlight": [
+     "量子力学"
+    ]
+   },
+   {
+    "en": "Computers rely on quantum mechanics.",
+    "ja": "コンピューターは量子力学に頼っている。",
+    "ja_highlight": [
+     "量子力学"
+    ]
+   }
+  ],
+  "usage_note_ja": "quantum physics とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "quantum physics",
+    "note_ja": "「量子物理学」"
+   },
+   {
+    "phrase": "relativity",
+    "note_ja": "「相対性理論」"
+   }
+  ],
+  "origin_ja": "quantum はラテン語の「どれだけの量」。エネルギーが決まった量ずつ動くことから。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "radio signal",
+  "extra_examples": [
+   {
+    "en": "The ship sent a radio signal.",
+    "ja": "その船は無線信号を送った。",
+    "ja_highlight": [
+     "無線信号"
+    ]
+   },
+   {
+    "en": "We lost the radio signal in the tunnel.",
+    "ja": "トンネルで無線信号が途切れた。",
+    "ja_highlight": [
+     "無線信号"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では signal だけでよい。",
+  "similar_ja": [
+   {
+    "phrase": "signal",
+    "note_ja": "「信号」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "small intestine",
+  "extra_examples": [
+   {
+    "en": "Most food is absorbed in the small intestine.",
+    "ja": "食べ物のほとんどは小腸で吸収される。",
+    "ja_highlight": [
+     "小腸"
+    ]
+   },
+   {
+    "en": "The small intestine is about six metres long.",
+    "ja": "小腸は長さ約6メートルだ。",
+    "ja_highlight": [
+     "小腸"
+    ]
+   }
+  ],
+  "usage_note_ja": "大腸は large intestine。",
+  "similar_ja": [
+   {
+    "phrase": "large intestine",
+    "note_ja": "「大腸」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "large intestine"
+  ]
+ },
+ {
+  "phrase": "soft money",
+  "extra_examples": [
+   {
+    "en": "Soft money went to the parties, not the candidates.",
+    "ja": "規制対象外の献金は候補者ではなく政党に渡った。",
+    "ja_highlight": [
+     "規制対象外の献金"
+    ]
+   },
+   {
+    "en": "The law banned soft money in 2002.",
+    "ja": "2002年の法律で規制対象外の献金が禁止された。",
+    "ja_highlight": [
+     "規制対象外の献金"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの選挙の用語。",
+  "similar_ja": [
+   {
+    "phrase": "hard money",
+    "note_ja": "「直接献金」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "hard money"
+  ]
+ },
+ {
+  "phrase": "southern hemisphere",
+  "extra_examples": [
+   {
+    "en": "Australia is in the southern hemisphere.",
+    "ja": "オーストラリアは南半球にある。",
+    "ja_highlight": [
+     "南半球"
+    ]
+   },
+   {
+    "en": "Christmas is in summer in the southern hemisphere.",
+    "ja": "南半球ではクリスマスは夏だ。",
+    "ja_highlight": [
+     "南半球"
+    ]
+   }
+  ],
+  "usage_note_ja": "the Southern Hemisphere と大文字でも書く。",
+  "similar_ja": [
+   {
+    "phrase": "northern hemisphere",
+    "note_ja": "「北半球」反対の意味"
+   }
+  ],
+  "origin_ja": "hemi（半分）＋ sphere（球）。",
+  "related_phrases": [
+   "northern hemisphere"
+  ]
+ },
+ {
+  "phrase": "spinal cord",
+  "extra_examples": [
+   {
+    "en": "The spinal cord carries messages from the brain.",
+    "ja": "脊髄は脳からの信号を伝える。",
+    "ja_highlight": [
+     "脊髄"
+    ]
+   },
+   {
+    "en": "He damaged his spinal cord in a fall.",
+    "ja": "彼は転落して脊髄を傷つけた。",
+    "ja_highlight": [
+     "脊髄"
+    ]
+   }
+  ],
+  "usage_note_ja": "医学の用語。",
+  "similar_ja": [
+   {
+    "phrase": "vertebral column",
+    "note_ja": "「脊柱」"
+   },
+   {
+    "phrase": "nervous system",
+    "note_ja": "「神経系」"
+   }
+  ],
+  "origin_ja": "cord は「ひも」。",
+  "related_phrases": [
+   "vertebral column",
+   "spinal injury"
+  ]
+ },
+ {
+  "phrase": "spinal injury",
+  "extra_examples": [
+   {
+    "en": "He suffered a spinal injury in the crash.",
+    "ja": "彼は事故で脊椎損傷を負った。",
+    "ja_highlight": [
+     "脊椎損傷"
+    ]
+   },
+   {
+    "en": "Spinal injuries can cause paralysis.",
+    "ja": "脊椎損傷は麻痺を起こすことがある。",
+    "ja_highlight": [
+     "脊椎損傷"
+    ]
+   }
+  ],
+  "usage_note_ja": "spinal cord injury（脊髄損傷）とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "spinal cord injury",
+    "note_ja": "「脊髄損傷」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "spinal cord"
+  ]
+ },
+ {
+  "phrase": "stationary front",
+  "extra_examples": [
+   {
+    "en": "A stationary front brought days of rain.",
+    "ja": "停滞前線で何日も雨が続いた。",
+    "ja_highlight": [
+     "停滞前線"
+    ]
+   },
+   {
+    "en": "The rainy season is caused by a stationary front.",
+    "ja": "梅雨は停滞前線によって起こる。",
+    "ja_highlight": [
+     "停滞前線"
+    ]
+   }
+  ],
+  "usage_note_ja": "天気予報の用語。",
+  "similar_ja": [
+   {
+    "phrase": "cold front",
+    "note_ja": "「寒冷前線」"
+   },
+   {
+    "phrase": "warm front",
+    "note_ja": "「温暖前線」"
+   }
+  ],
+  "origin_ja": "stationary は「止まっている」。",
+  "related_phrases": [
+   "cold front",
+   "warm front"
+  ]
+ },
+ {
+  "phrase": "tax revenue",
+  "extra_examples": [
+   {
+    "en": "Tax revenue rose last year.",
+    "ja": "昨年は税収が増えた。",
+    "ja_highlight": [
+     "税収"
+    ]
+   },
+   {
+    "en": "The government relies on tax revenue.",
+    "ja": "政府は税収に頼っている。",
+    "ja_highlight": [
+     "税収"
+    ]
+   }
+  ],
+  "usage_note_ja": "複数形 tax revenues でも使う。",
+  "similar_ja": [
+   {
+    "phrase": "tax income",
+    "note_ja": "「税収入」"
+   }
+  ],
+  "origin_ja": "revenue は古フランス語の「戻ってくるもの」。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "the Diet",
+  "extra_examples": [
+   {
+    "en": "The bill passed the Diet.",
+    "ja": "その法案は国会を通過した。",
+    "ja_highlight": [
+     "国会"
+    ]
+   },
+   {
+    "en": "The Diet has two houses.",
+    "ja": "国会は二院でできている。",
+    "ja_highlight": [
+     "国会"
+    ]
+   }
+  ],
+  "usage_note_ja": "日本の国会を指す。イギリスは Parliament、アメリカは Congress。",
+  "similar_ja": [
+   {
+    "phrase": "Parliament",
+    "note_ja": "イギリスの「議会」"
+   },
+   {
+    "phrase": "Congress",
+    "note_ja": "アメリカの「議会」"
+   }
+  ],
+  "origin_ja": "ラテン語の「会議の日（dies）」から。食事の diet とは別の語。",
+  "related_phrases": [
+   "parliamentary politics"
+  ]
+ },
+ {
+  "phrase": "thyroid calcification",
+  "extra_examples": [
+   {
+    "en": "The scan showed thyroid calcification.",
+    "ja": "検査で甲状腺石灰化が見つかった。",
+    "ja_highlight": [
+     "甲状腺石灰化"
+    ]
+   },
+   {
+    "en": "Thyroid calcification is usually harmless.",
+    "ja": "甲状腺石灰化はたいてい害がない。",
+    "ja_highlight": [
+     "甲状腺石灰化"
+    ]
+   }
+  ],
+  "usage_note_ja": "医学の用語。",
+  "similar_ja": [
+   {
+    "phrase": "thyroid nodule",
+    "note_ja": "「甲状腺結節」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "thyroid carcinoma"
+  ]
+ },
+ {
+  "phrase": "thyroid carcinoma",
+  "extra_examples": [
+   {
+    "en": "She was treated for thyroid carcinoma.",
+    "ja": "彼女は甲状腺がんの治療を受けた。",
+    "ja_highlight": [
+     "甲状腺がん"
+    ]
+   },
+   {
+    "en": "Thyroid carcinoma often has a good outlook.",
+    "ja": "甲状腺がんは経過がよいことが多い。",
+    "ja_highlight": [
+     "甲状腺がん"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では thyroid cancer と言う。",
+  "similar_ja": [
+   {
+    "phrase": "thyroid cancer",
+    "note_ja": "「甲状腺がん」"
+   }
+  ],
+  "origin_ja": "thyroid はギリシャ語の「盾の形の」。",
+  "related_phrases": [
+   "thyroid calcification"
+  ]
+ },
+ {
+  "phrase": "tuberculin skin test",
+  "extra_examples": [
+   {
+    "en": "All students had a tuberculin skin test.",
+    "ja": "生徒は全員ツベルクリン検査を受けた。",
+    "ja_highlight": [
+     "ツベルクリン検査"
+    ]
+   },
+   {
+    "en": "The tuberculin skin test was positive.",
+    "ja": "ツベルクリン検査は陽性だった。",
+    "ja_highlight": [
+     "ツベルクリン検査"
+    ]
+   }
+  ],
+  "usage_note_ja": "TB test とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "TB test",
+    "note_ja": "「結核検査」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "turbulent flow",
+  "extra_examples": [
+   {
+    "en": "Fast rivers have turbulent flow.",
+    "ja": "流れの速い川は乱流になる。",
+    "ja_highlight": [
+     "乱流"
+    ]
+   },
+   {
+    "en": "Turbulent flow causes a bumpy flight.",
+    "ja": "乱流で飛行機が揺れる。",
+    "ja_highlight": [
+     "乱流"
+    ]
+   }
+  ],
+  "usage_note_ja": "層流 laminar flow と対比される。",
+  "similar_ja": [
+   {
+    "phrase": "laminar flow",
+    "note_ja": "「層流」反対の意味"
+   },
+   {
+    "phrase": "turbulence",
+    "note_ja": "「乱気流」"
+   }
+  ],
+  "origin_ja": "turbulent はラテン語の「かき乱す」。",
+  "related_phrases": [
+   "laminar flow"
+  ]
+ },
+ {
+  "phrase": "umbilical cord",
+  "extra_examples": [
+   {
+    "en": "The doctor cut the umbilical cord.",
+    "ja": "医師がへその緒を切った。",
+    "ja_highlight": [
+     "へその緒"
+    ]
+   },
+   {
+    "en": "The umbilical cord carries food to the baby.",
+    "ja": "へその緒は赤ちゃんに栄養を運ぶ。",
+    "ja_highlight": [
+     "へその緒"
+    ]
+   }
+  ],
+  "usage_note_ja": "cut the umbilical cord は「親離れする」のたとえにも使う。",
+  "similar_ja": [
+   {
+    "phrase": "amniotic fluid",
+    "note_ja": "「羊水」"
+   }
+  ],
+  "origin_ja": "umbilicus はラテン語の「へそ」。",
+  "related_phrases": [
+   "amniotic fluid"
+  ]
+ },
+ {
+  "phrase": "urgent motion",
+  "extra_examples": [
+   {
+    "en": "The opposition put forward an urgent motion.",
+    "ja": "野党は緊急動議を出した。",
+    "ja_highlight": [
+     "緊急動議"
+    ]
+   },
+   {
+    "en": "The urgent motion was debated first.",
+    "ja": "緊急動議が最初に議論された。",
+    "ja_highlight": [
+     "緊急動議"
+    ]
+   }
+  ],
+  "usage_note_ja": "議会や会議の用語。",
+  "similar_ja": [
+   {
+    "phrase": "emergency motion",
+    "note_ja": "「緊急動議」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "introduce a motion"
+  ]
+ },
+ {
+  "phrase": "vermiform appendix",
+  "extra_examples": [
+   {
+    "en": "The vermiform appendix has no clear function.",
+    "ja": "虫垂にははっきりした働きがない。",
+    "ja_highlight": [
+     "虫垂"
+    ]
+   },
+   {
+    "en": "Surgeons removed his vermiform appendix.",
+    "ja": "外科医は彼の虫垂を取った。",
+    "ja_highlight": [
+     "虫垂"
+    ]
+   }
+  ],
+  "usage_note_ja": "日常では appendix だけでよい。",
+  "similar_ja": [
+   {
+    "phrase": "appendix",
+    "note_ja": "「虫垂」"
+   },
+   {
+    "phrase": "appendicitis",
+    "note_ja": "「虫垂炎」"
+   }
+  ],
+  "origin_ja": "vermiform はラテン語の「虫の形の」。",
+  "related_phrases": [
+   "large intestine"
+  ]
+ },
+ {
+  "phrase": "viral infection",
+  "extra_examples": [
+   {
+    "en": "Antibiotics don't work on a viral infection.",
+    "ja": "抗生物質はウイルス感染には効かない。",
+    "ja_highlight": [
+     "ウイルス感染"
+    ]
+   },
+   {
+    "en": "A cold is a viral infection.",
+    "ja": "風邪はウイルス感染だ。",
+    "ja_highlight": [
+     "ウイルス感染"
+    ]
+   }
+  ],
+  "usage_note_ja": "細菌感染は bacterial infection。",
+  "similar_ja": [
+   {
+    "phrase": "bacterial infection",
+    "note_ja": "「細菌感染」"
+   }
+  ],
+  "origin_ja": "virus はラテン語の「毒」。",
+  "related_phrases": [
+   "immune system"
+  ]
+ },
+ {
+  "phrase": "vocal cord",
+  "extra_examples": [
+   {
+    "en": "Singers must look after their vocal cords.",
+    "ja": "歌手は声帯を大事にしなければならない。",
+    "ja_highlight": [
+     "声帯"
+    ]
+   },
+   {
+    "en": "He strained his vocal cords.",
+    "ja": "彼は声帯を痛めた。",
+    "ja_highlight": [
+     "声帯"
+    ]
+   }
+  ],
+  "usage_note_ja": "普通は複数形 vocal cords で使う。",
+  "similar_ja": [
+   {
+    "phrase": "voice box",
+    "note_ja": "「喉頭」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "warm front",
+  "extra_examples": [
+   {
+    "en": "A warm front will bring light rain.",
+    "ja": "温暖前線が弱い雨をもたらす。",
+    "ja_highlight": [
+     "温暖前線"
+    ]
+   },
+   {
+    "en": "Temperatures rise after a warm front passes.",
+    "ja": "温暖前線が通ると気温が上がる。",
+    "ja_highlight": [
+     "温暖前線"
+    ]
+   }
+  ],
+  "usage_note_ja": "天気予報の用語。",
+  "similar_ja": [
+   {
+    "phrase": "cold front",
+    "note_ja": "「寒冷前線」反対の意味"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "cold front",
+   "stationary front"
+  ]
+ },
+ {
+  "phrase": "weather map",
+  "extra_examples": [
+   {
+    "en": "The weather map shows a typhoon.",
+    "ja": "天気図に台風が出ている。",
+    "ja_highlight": [
+     "天気図"
+    ]
+   },
+   {
+    "en": "Can you read a weather map?",
+    "ja": "天気図が読める？",
+    "ja_highlight": [
+     "天気図"
+    ]
+   }
+  ],
+  "usage_note_ja": "weather chart とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "weather forecast",
+    "note_ja": "「天気予報」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "barometric pressure"
+  ]
+ },
+ {
+  "phrase": "white blood cell",
+  "extra_examples": [
+   {
+    "en": "White blood cells fight infection.",
+    "ja": "白血球は感染と戦う。",
+    "ja_highlight": [
+     "白血球"
+    ]
+   },
+   {
+    "en": "His white blood cell count was high.",
+    "ja": "彼の白血球の数は多かった。",
+    "ja_highlight": [
+     "白血球"
+    ]
+   }
+  ],
+  "usage_note_ja": "赤血球は red blood cell。",
+  "similar_ja": [
+   {
+    "phrase": "red blood cell",
+    "note_ja": "「赤血球」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "immune system"
+  ]
+ },
+ {
+  "phrase": "academic adviser",
+  "extra_examples": [
+   {
+    "en": "Talk to your academic adviser about your courses.",
+    "ja": "履修について指導教員に相談して。",
+    "ja_highlight": [
+     "指導教員"
+    ]
+   },
+   {
+    "en": "My academic adviser helped me choose a major.",
+    "ja": "指導教員が専攻選びを手伝ってくれた。",
+    "ja_highlight": [
+     "指導教員"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの大学でよく使う。イギリスでは personal tutor。",
+  "similar_ja": [
+   {
+    "phrase": "personal tutor",
+    "note_ja": "イギリスの「指導教員」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "academic year"
+  ]
+ },
+ {
+  "phrase": "academic calendar",
+  "extra_examples": [
+   {
+    "en": "Check the academic calendar for exam dates.",
+    "ja": "試験の日程は学年暦で確認して。",
+    "ja_highlight": [
+     "学年暦"
+    ]
+   },
+   {
+    "en": "The academic calendar starts in April in Japan.",
+    "ja": "日本の学年暦は4月に始まる。",
+    "ja_highlight": [
+     "学年暦"
+    ]
+   }
+  ],
+  "usage_note_ja": "school calendar とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "academic year",
+    "note_ja": "「学年度」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "academic year"
+  ]
+ },
+ {
+  "phrase": "academic year",
+  "extra_examples": [
+   {
+    "en": "The academic year starts in September in the UK.",
+    "ja": "イギリスでは学年度は9月に始まる。",
+    "ja_highlight": [
+     "学年度"
+    ]
+   },
+   {
+    "en": "I studied abroad for one academic year.",
+    "ja": "1学年度のあいだ留学した。",
+    "ja_highlight": [
+     "学年度"
+    ]
+   }
+  ],
+  "usage_note_ja": "school year とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "school year",
+    "note_ja": "「学年度」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "academic calendar"
+  ]
+ },
+ {
+  "phrase": "admissions committee",
+  "extra_examples": [
+   {
+    "en": "The admissions committee reviews every application.",
+    "ja": "入学審査委員会がすべての出願を審査する。",
+    "ja_highlight": [
+     "入学審査委員会"
+    ]
+   },
+   {
+    "en": "My essay impressed the admissions committee.",
+    "ja": "私の作文は入学審査委員会によい印象を与えた。",
+    "ja_highlight": [
+     "入学審査委員会"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの大学でよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "admissions office",
+    "note_ja": "「入学事務局」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "admissions office"
+  ]
+ },
+ {
+  "phrase": "admissions office",
+  "extra_examples": [
+   {
+    "en": "Call the admissions office for details.",
+    "ja": "詳しくは入学事務局に電話して。",
+    "ja_highlight": [
+     "入学事務局"
+    ]
+   },
+   {
+    "en": "The admissions office sent me a letter.",
+    "ja": "入学事務局から手紙が来た。",
+    "ja_highlight": [
+     "入学事務局"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの大学でよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "admissions committee",
+    "note_ja": "「入学審査委員会」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "admissions committee"
+  ]
+ },
+ {
+  "phrase": "adult education",
+  "extra_examples": [
+   {
+    "en": "She teaches adult education classes.",
+    "ja": "彼女は成人教育の講座を教えている。",
+    "ja_highlight": [
+     "成人教育"
+    ]
+   },
+   {
+    "en": "Adult education helps people learn new skills.",
+    "ja": "成人教育は新しい技術を学ぶ助けになる。",
+    "ja_highlight": [
+     "成人教育"
+    ]
+   }
+  ],
+  "usage_note_ja": "lifelong learning（生涯学習）と近い。",
+  "similar_ja": [
+   {
+    "phrase": "lifelong learning",
+    "note_ja": "「生涯学習」"
+   },
+   {
+    "phrase": "further education",
+    "note_ja": "イギリスの「継続教育」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "adult school",
+   "higher education"
+  ]
+ },
+ {
+  "phrase": "adult school",
+  "extra_examples": [
+   {
+    "en": "He takes English at an adult school.",
+    "ja": "彼は成人学校で英語を習っている。",
+    "ja_highlight": [
+     "成人学校"
+    ]
+   },
+   {
+    "en": "The adult school offers evening classes.",
+    "ja": "その成人学校は夜間講座を開いている。",
+    "ja_highlight": [
+     "成人学校"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカでよく使う言い方。",
+  "similar_ja": [
+   {
+    "phrase": "night school",
+    "note_ja": "「夜間学校」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "adult education"
+  ]
+ },
+ {
+  "phrase": "advance deposit",
+  "extra_examples": [
+   {
+    "en": "Pay the advance deposit to hold your place.",
+    "ja": "入学枠を確保するために入学前払金を払って。",
+    "ja_highlight": [
+     "入学前払金"
+    ]
+   },
+   {
+    "en": "The advance deposit is not refundable.",
+    "ja": "入学前払金は返金されない。",
+    "ja_highlight": [
+     "入学前払金"
+    ]
+   }
+  ],
+  "usage_note_ja": "ホテルの「前払い金」にも使う。",
+  "similar_ja": [
+   {
+    "phrase": "deposit",
+    "note_ja": "「手付金」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "admissions office"
+  ]
+ }
+]

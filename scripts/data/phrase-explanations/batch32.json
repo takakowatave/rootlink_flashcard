@@ -1,0 +1,1536 @@
+[
+ {
+  "phrase": "odd number",
+  "extra_examples": [
+   {
+    "en": "Seven is an odd number.",
+    "ja": "7は奇数だ。",
+    "ja_highlight": [
+     "奇数"
+    ]
+   },
+   {
+    "en": "Pick an odd number between one and ten.",
+    "ja": "1から10までの奇数を一つ選んで。",
+    "ja_highlight": [
+     "奇数"
+    ]
+   }
+  ],
+  "usage_note_ja": "偶数は even number。odd には「変な」の意味もある。",
+  "similar_ja": [
+   {
+    "phrase": "even number",
+    "note_ja": "「偶数」反対の意味"
+   }
+  ],
+  "origin_ja": "odd は古ノルド語の「三角の先」。ペアにならず一つ余るものを指すようになった。",
+  "related_phrases": [
+   "even number"
+  ]
+ },
+ {
+  "phrase": "ordinal number",
+  "extra_examples": [
+   {
+    "en": "First, second and third are ordinal numbers.",
+    "ja": "first、second、third は序数だ。",
+    "ja_highlight": [
+     "序数"
+    ]
+   },
+   {
+    "en": "Dates are said with ordinal numbers in English.",
+    "ja": "英語では日付を序数で言う。",
+    "ja_highlight": [
+     "序数"
+    ]
+   }
+  ],
+  "usage_note_ja": "英語の日付は the fifth of May のように序数で言う。",
+  "similar_ja": [
+   {
+    "phrase": "cardinal number",
+    "note_ja": "「基数」"
+   }
+  ],
+  "origin_ja": "ordinal は「順番（order）の」。",
+  "related_phrases": [
+   "cardinal number"
+  ]
+ },
+ {
+  "phrase": "parallel line",
+  "extra_examples": [
+   {
+    "en": "Draw two parallel lines.",
+    "ja": "平行線を2本引きなさい。",
+    "ja_highlight": [
+     "平行線"
+    ]
+   },
+   {
+    "en": "Railway tracks look like parallel lines.",
+    "ja": "線路は平行線のように見える。",
+    "ja_highlight": [
+     "平行線"
+    ]
+   }
+  ],
+  "usage_note_ja": "数学の用語。普通は複数形 parallel lines で使う。",
+  "similar_ja": [
+   {
+    "phrase": "perpendicular line",
+    "note_ja": "「垂直線」"
+   }
+  ],
+  "origin_ja": "ギリシャ語の「互いに並んで」から。",
+  "related_phrases": [
+   "perpendicular line"
+  ]
+ },
+ {
+  "phrase": "penal code",
+  "extra_examples": [
+   {
+    "en": "Theft is covered by the penal code.",
+    "ja": "窃盗は刑法で定められている。",
+    "ja_highlight": [
+     "刑法"
+    ]
+   },
+   {
+    "en": "The country revised its penal code.",
+    "ja": "その国は刑法を改正した。",
+    "ja_highlight": [
+     "刑法"
+    ]
+   }
+  ],
+  "usage_note_ja": "法律の用語。criminal law とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "criminal law",
+    "note_ja": "「刑法」"
+   },
+   {
+    "phrase": "civil law",
+    "note_ja": "「民法」"
+   }
+  ],
+  "origin_ja": "penal はラテン語の「罰（poena）」から。penalty と同じ仲間。",
+  "related_phrases": [
+   "previous conviction"
+  ]
+ },
+ {
+  "phrase": "perpendicular line",
+  "extra_examples": [
+   {
+    "en": "Draw a perpendicular line from the point.",
+    "ja": "その点から垂直線を引きなさい。",
+    "ja_highlight": [
+     "垂直線"
+    ]
+   },
+   {
+    "en": "The two roads meet like perpendicular lines.",
+    "ja": "2本の道は垂直線のように交わっている。",
+    "ja_highlight": [
+     "垂直線"
+    ]
+   }
+  ],
+  "usage_note_ja": "数学の用語。直角に交わることを at right angles とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "parallel line",
+    "note_ja": "「平行線」"
+   },
+   {
+    "phrase": "right angle",
+    "note_ja": "「直角」"
+   }
+  ],
+  "origin_ja": "ラテン語の「下げ振り（おもりのついた糸）」から。まっすぐ下に垂れることから。",
+  "related_phrases": [
+   "parallel line",
+   "right angle"
+  ]
+ },
+ {
+  "phrase": "press conference",
+  "extra_examples": [
+   {
+    "en": "The minister held a press conference.",
+    "ja": "大臣は記者会見を開いた。",
+    "ja_highlight": [
+     "記者会見"
+    ]
+   },
+   {
+    "en": "The coach answered questions at the press conference.",
+    "ja": "監督は記者会見で質問に答えた。",
+    "ja_highlight": [
+     "記者会見"
+    ]
+   }
+  ],
+  "usage_note_ja": "hold a press conference の形で使う。イギリスでは press briefing とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "news conference",
+    "note_ja": "「記者会見」"
+   },
+   {
+    "phrase": "press release",
+    "note_ja": "「報道発表」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "preventive medicine",
+  "extra_examples": [
+   {
+    "en": "Vaccines are an important part of preventive medicine.",
+    "ja": "ワクチンは予防医学の大切な一部だ。",
+    "ja_highlight": [
+     "予防医学"
+    ]
+   },
+   {
+    "en": "She is a specialist in preventive medicine.",
+    "ja": "彼女は予防医学の専門家だ。",
+    "ja_highlight": [
+     "予防医学"
+    ]
+   }
+  ],
+  "usage_note_ja": "preventative medicine とも書く。",
+  "similar_ja": [
+   {
+    "phrase": "public health",
+    "note_ja": "「公衆衛生」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "medical check-up"
+  ]
+ },
+ {
+  "phrase": "previous conviction",
+  "extra_examples": [
+   {
+    "en": "He had no previous convictions.",
+    "ja": "彼には前科がなかった。",
+    "ja_highlight": [
+     "前科"
+    ]
+   },
+   {
+    "en": "The judge took his previous convictions into account.",
+    "ja": "裁判官は彼の前科を考慮した。",
+    "ja_highlight": [
+     "前科"
+    ]
+   }
+  ],
+  "usage_note_ja": "普通は複数形 previous convictions で使う。会話では criminal record も言う。",
+  "similar_ja": [
+   {
+    "phrase": "criminal record",
+    "note_ja": "「犯罪歴」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "penal code"
+  ]
+ },
+ {
+  "phrase": "production of documents",
+  "extra_examples": [
+   {
+    "en": "The court ordered the production of documents.",
+    "ja": "裁判所は文書の提出を命じた。",
+    "ja_highlight": [
+     "文書の提出"
+    ]
+   },
+   {
+    "en": "The lawyer asked for the production of documents.",
+    "ja": "弁護士は文書の提出を求めた。",
+    "ja_highlight": [
+     "文書の提出"
+    ]
+   }
+  ],
+  "usage_note_ja": "法律の用語。アメリカでは discovery の一部として使う。",
+  "similar_ja": [
+   {
+    "phrase": "disclosure",
+    "note_ja": "イギリスの「証拠開示」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "civil lawsuit"
+  ]
+ },
+ {
+  "phrase": "quadratic equation",
+  "extra_examples": [
+   {
+    "en": "Solve the quadratic equation.",
+    "ja": "その二次方程式を解きなさい。",
+    "ja_highlight": [
+     "二次方程式"
+    ]
+   },
+   {
+    "en": "A quadratic equation can have two solutions.",
+    "ja": "二次方程式は解を二つ持つことがある。",
+    "ja_highlight": [
+     "二次方程式"
+    ]
+   }
+  ],
+  "usage_note_ja": "数学の用語。解の公式は the quadratic formula。",
+  "similar_ja": [
+   {
+    "phrase": "cubic equation",
+    "note_ja": "「三次方程式」"
+   }
+  ],
+  "origin_ja": "quadratic はラテン語の「四角」。2乗を正方形にたとえたことから。",
+  "related_phrases": [
+   "cubic equation"
+  ]
+ },
+ {
+  "phrase": "respiratory system",
+  "extra_examples": [
+   {
+    "en": "Smoking damages the respiratory system.",
+    "ja": "喫煙は呼吸器系を傷つける。",
+    "ja_highlight": [
+     "呼吸器系"
+    ]
+   },
+   {
+    "en": "The lungs are part of the respiratory system.",
+    "ja": "肺は呼吸器系の一部だ。",
+    "ja_highlight": [
+     "呼吸器系"
+    ]
+   }
+  ],
+  "usage_note_ja": "理科・医学の用語。",
+  "similar_ja": [
+   {
+    "phrase": "nervous system",
+    "note_ja": "「神経系」"
+   },
+   {
+    "phrase": "immune system",
+    "note_ja": "「免疫系」"
+   }
+  ],
+  "origin_ja": "respire はラテン語の「再び息をする」。",
+  "related_phrases": [
+   "nervous system"
+  ]
+ },
+ {
+  "phrase": "right angle",
+  "extra_examples": [
+   {
+    "en": "A square has four right angles.",
+    "ja": "正方形には直角が四つある。",
+    "ja_highlight": [
+     "直角"
+    ]
+   },
+   {
+    "en": "The two lines meet at a right angle.",
+    "ja": "2本の線は直角に交わる。",
+    "ja_highlight": [
+     "直角"
+    ]
+   }
+  ],
+  "usage_note_ja": "at right angles to（〜と直角に）の形でもよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "perpendicular line",
+    "note_ja": "「垂直線」"
+   }
+  ],
+  "origin_ja": "right はもとは「まっすぐな、正しい」の意味。",
+  "related_phrases": [
+   "perpendicular line"
+  ]
+ },
+ {
+  "phrase": "round off",
+  "extra_examples": [
+   {
+    "en": "Round off the answer to two decimal places.",
+    "ja": "答えを小数第2位まで四捨五入して。",
+    "ja_highlight": [
+     "四捨五入"
+    ]
+   },
+   {
+    "en": "The price was rounded off to 100 yen.",
+    "ja": "値段は100円に四捨五入された。",
+    "ja_highlight": [
+     "四捨五入"
+    ]
+   }
+  ],
+  "usage_note_ja": "「〜をうまく締めくくる」の意味もある（round off the evening with a drink）。",
+  "similar_ja": [
+   {
+    "phrase": "round up",
+    "note_ja": "「切り上げる」"
+   },
+   {
+    "phrase": "round down",
+    "note_ja": "「切り捨てる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "round up"
+  ]
+ },
+ {
+  "phrase": "round up",
+  "extra_examples": [
+   {
+    "en": "Round up the total to the nearest pound.",
+    "ja": "合計を1ポンド単位に切り上げて。",
+    "ja_highlight": [
+     "切り上げ"
+    ]
+   },
+   {
+    "en": "We rounded up the bill and left a tip.",
+    "ja": "会計を切り上げてチップを置いた。",
+    "ja_highlight": [
+     "切り上げ"
+    ]
+   }
+  ],
+  "usage_note_ja": "「（人や動物を）集める」の意味もある。",
+  "similar_ja": [
+   {
+    "phrase": "round off",
+    "note_ja": "「四捨五入する」"
+   },
+   {
+    "phrase": "round down",
+    "note_ja": "「切り捨てる」反対の意味"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "round off"
+  ]
+ },
+ {
+  "phrase": "search warrant",
+  "extra_examples": [
+   {
+    "en": "The police had a search warrant.",
+    "ja": "警察は捜索令状を持っていた。",
+    "ja_highlight": [
+     "捜索令状"
+    ]
+   },
+   {
+    "en": "They got a search warrant for his flat.",
+    "ja": "彼らは彼の部屋の捜索令状を取った。",
+    "ja_highlight": [
+     "捜索令状"
+    ]
+   }
+  ],
+  "usage_note_ja": "逮捕令状は arrest warrant。",
+  "similar_ja": [
+   {
+    "phrase": "arrest warrant",
+    "note_ja": "「逮捕令状」"
+   }
+  ],
+  "origin_ja": "warrant は古フランス語の「保証、守り」。",
+  "related_phrases": [
+   "arrest warrant"
+  ]
+ },
+ {
+  "phrase": "slipped disc",
+  "extra_examples": [
+   {
+    "en": "He's off work with a slipped disc.",
+    "ja": "彼は椎間板ヘルニアで仕事を休んでいる。",
+    "ja_highlight": [
+     "椎間板ヘルニア"
+    ]
+   },
+   {
+    "en": "Lifting heavy boxes gave her a slipped disc.",
+    "ja": "重い箱を持ち上げて彼女は椎間板ヘルニアになった。",
+    "ja_highlight": [
+     "椎間板ヘルニア"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスでよく使う言い方。医学では herniated disc。アメリカでは slipped disk とも書く。",
+  "similar_ja": [
+   {
+    "phrase": "herniated disc",
+    "note_ja": "「椎間板ヘルニア」医学用語"
+   },
+   {
+    "phrase": "bad back",
+    "note_ja": "「腰痛持ち」"
+   }
+  ],
+  "origin_ja": "椎間板（disc）が「ずれる（slip）」ように見えることから。実際にずれるわけではない。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "speech balloon",
+  "extra_examples": [
+   {
+    "en": "Write the words in the speech balloon.",
+    "ja": "せりふを漫画の吹き出しに書いて。",
+    "ja_highlight": [
+     "漫画の吹き出し"
+    ]
+   },
+   {
+    "en": "The speech balloon was too small for the text.",
+    "ja": "吹き出しが小さすぎて文字が入らなかった。",
+    "ja_highlight": [
+     "吹き出し"
+    ]
+   }
+  ],
+  "usage_note_ja": "speech bubble のほうがよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "speech bubble",
+    "note_ja": "「吹き出し」"
+   },
+   {
+    "phrase": "comic strip",
+    "note_ja": "「連載漫画」"
+   }
+  ],
+  "origin_ja": "風船（balloon）のような形から。",
+  "related_phrases": [
+   "comic strip"
+  ]
+ },
+ {
+  "phrase": "subliminal perception",
+  "extra_examples": [
+   {
+    "en": "Advertisers once tried to use subliminal perception.",
+    "ja": "広告主はかつて閾下知覚を利用しようとした。",
+    "ja_highlight": [
+     "閾下知覚"
+    ]
+   },
+   {
+    "en": "Subliminal perception is a topic in psychology.",
+    "ja": "閾下知覚は心理学のテーマだ。",
+    "ja_highlight": [
+     "閾下知覚"
+    ]
+   }
+  ],
+  "usage_note_ja": "subliminal message（サブリミナルメッセージ）もよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "subliminal advertising",
+    "note_ja": "「サブリミナル広告」"
+   }
+  ],
+  "origin_ja": "sub（下）＋ limen（しきい）。意識のしきいより下という意味。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "supreme court",
+  "extra_examples": [
+   {
+    "en": "The case went to the Supreme Court.",
+    "ja": "その事件は最高裁判所まで行った。",
+    "ja_highlight": [
+     "最高裁判所"
+    ]
+   },
+   {
+    "en": "The Supreme Court ruled against the government.",
+    "ja": "最高裁判所は政府に不利な判決を出した。",
+    "ja_highlight": [
+     "最高裁判所"
+    ]
+   }
+  ],
+  "usage_note_ja": "特定の国の最高裁は大文字で the Supreme Court と書く。",
+  "similar_ja": [
+   {
+    "phrase": "high court",
+    "note_ja": "「高等法院」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "surface area",
+  "extra_examples": [
+   {
+    "en": "Find the surface area of the cube.",
+    "ja": "その立方体の表面積を求めなさい。",
+    "ja_highlight": [
+     "表面積"
+    ]
+   },
+   {
+    "en": "Leaves have a large surface area.",
+    "ja": "葉は表面積が大きい。",
+    "ja_highlight": [
+     "表面積"
+    ]
+   }
+  ],
+  "usage_note_ja": "数学・理科の用語。",
+  "similar_ja": [
+   {
+    "phrase": "volume",
+    "note_ja": "「体積」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "theatre of the absurd",
+  "extra_examples": [
+   {
+    "en": "Beckett is a key writer of the theatre of the absurd.",
+    "ja": "ベケットは不条理劇の代表的な作家だ。",
+    "ja_highlight": [
+     "不条理劇"
+    ]
+   },
+   {
+    "en": "Waiting for Godot is a classic of the theatre of the absurd.",
+    "ja": "『ゴドーを待ちながら』は不条理劇の古典だ。",
+    "ja_highlight": [
+     "不条理劇"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカでは theater と書く。",
+  "similar_ja": [
+   {
+    "phrase": "black comedy",
+    "note_ja": "「ブラックコメディ」"
+   }
+  ],
+  "origin_ja": "批評家マーティン・エスリンが1961年の本で名づけた。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "the penny press",
+  "extra_examples": [
+   {
+    "en": "The penny press made news cheap for everyone.",
+    "ja": "安価な大衆新聞のおかげでニュースが誰でも手に入るようになった。",
+    "ja_highlight": [
+     "大衆新聞"
+    ]
+   },
+   {
+    "en": "The penny press began in New York in the 1830s.",
+    "ja": "大衆新聞は1830年代のニューヨークで始まった。",
+    "ja_highlight": [
+     "大衆新聞"
+    ]
+   }
+  ],
+  "usage_note_ja": "歴史の用語。今の大衆紙は tabloid と言う。",
+  "similar_ja": [
+   {
+    "phrase": "tabloid",
+    "note_ja": "「タブロイド紙」"
+   },
+   {
+    "phrase": "yellow journalism",
+    "note_ja": "「扇情的な報道」"
+   }
+  ],
+  "origin_ja": "1部1セント（penny）で売られたことから。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "urinary organ",
+  "extra_examples": [
+   {
+    "en": "The kidneys are urinary organs.",
+    "ja": "腎臓は泌尿器だ。",
+    "ja_highlight": [
+     "泌尿器"
+    ]
+   },
+   {
+    "en": "He was treated for a problem with his urinary organs.",
+    "ja": "彼は泌尿器の病気の治療を受けた。",
+    "ja_highlight": [
+     "泌尿器"
+    ]
+   }
+  ],
+  "usage_note_ja": "医学の用語。普通は複数形 urinary organs で使う。",
+  "similar_ja": [
+   {
+    "phrase": "urinary tract",
+    "note_ja": "「尿路」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "vertebral column",
+  "extra_examples": [
+   {
+    "en": "The vertebral column protects the spinal cord.",
+    "ja": "脊柱は脊髄を守っている。",
+    "ja_highlight": [
+     "脊柱"
+    ]
+   },
+   {
+    "en": "The vertebral column is made of 33 bones.",
+    "ja": "脊柱は33個の骨でできている。",
+    "ja_highlight": [
+     "脊柱"
+    ]
+   }
+  ],
+  "usage_note_ja": "医学の用語。日常では spine や backbone と言う。",
+  "similar_ja": [
+   {
+    "phrase": "spine",
+    "note_ja": "「背骨」"
+   },
+   {
+    "phrase": "backbone",
+    "note_ja": "「背骨」"
+   }
+  ],
+  "origin_ja": "vertebra はラテン語の「回すもの、関節」。",
+  "related_phrases": [
+   "spinal cord"
+  ]
+ },
+ {
+  "phrase": "abdominal muscle",
+  "extra_examples": [
+   {
+    "en": "These exercises strengthen your abdominal muscles.",
+    "ja": "この運動で腹筋が鍛えられる。",
+    "ja_highlight": [
+     "腹筋"
+    ]
+   },
+   {
+    "en": "I pulled an abdominal muscle.",
+    "ja": "腹筋を痛めた。",
+    "ja_highlight": [
+     "腹筋"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では abs（アブズ）と言う。",
+  "similar_ja": [
+   {
+    "phrase": "abs",
+    "note_ja": "「腹筋」くだけた言い方"
+   },
+   {
+    "phrase": "six-pack",
+    "note_ja": "「割れた腹筋」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "Achilles tendon",
+  "extra_examples": [
+   {
+    "en": "He tore his Achilles tendon playing football.",
+    "ja": "彼はサッカーでアキレス腱を切った。",
+    "ja_highlight": [
+     "アキレス腱"
+    ]
+   },
+   {
+    "en": "Stretch your Achilles tendon before running.",
+    "ja": "走る前にアキレス腱を伸ばして。",
+    "ja_highlight": [
+     "アキレス腱"
+    ]
+   }
+  ],
+  "usage_note_ja": "「弱点」の意味では Achilles' heel を使う。",
+  "similar_ja": [
+   {
+    "phrase": "Achilles' heel",
+    "note_ja": "「弱点」"
+   }
+  ],
+  "origin_ja": "ギリシャ神話の英雄アキレウスが、唯一の弱点のかかとを射られて死んだ話から。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "administrative reform",
+  "extra_examples": [
+   {
+    "en": "The government promised administrative reform.",
+    "ja": "政府は行政改革を約束した。",
+    "ja_highlight": [
+     "行政改革"
+    ]
+   },
+   {
+    "en": "Administrative reform cut the number of ministries.",
+    "ja": "行政改革で省庁の数が減った。",
+    "ja_highlight": [
+     "行政改革"
+    ]
+   }
+  ],
+  "usage_note_ja": "ニュースの用語。",
+  "similar_ja": [
+   {
+    "phrase": "civil service reform",
+    "note_ja": "「公務員制度改革」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "airborne irritant",
+  "extra_examples": [
+   {
+    "en": "Pollen is a common airborne irritant.",
+    "ja": "花粉はよくある空気中の刺激物だ。",
+    "ja_highlight": [
+     "空気中の刺激物"
+    ]
+   },
+   {
+    "en": "Masks can block airborne irritants.",
+    "ja": "マスクは空気中の刺激物を防げる。",
+    "ja_highlight": [
+     "空気中の刺激物"
+    ]
+   }
+  ],
+  "usage_note_ja": "普通は複数形 airborne irritants で使う。",
+  "similar_ja": [
+   {
+    "phrase": "allergen",
+    "note_ja": "「アレルゲン」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "hay fever"
+  ]
+ },
+ {
+  "phrase": "amniotic fluid",
+  "extra_examples": [
+   {
+    "en": "The baby floats in amniotic fluid.",
+    "ja": "赤ちゃんは羊水の中に浮いている。",
+    "ja_highlight": [
+     "羊水"
+    ]
+   },
+   {
+    "en": "Doctors checked the level of amniotic fluid.",
+    "ja": "医師は羊水の量を調べた。",
+    "ja_highlight": [
+     "羊水"
+    ]
+   }
+  ],
+  "usage_note_ja": "医学の用語。",
+  "similar_ja": [
+   {
+    "phrase": "umbilical cord",
+    "note_ja": "「へその緒」"
+   }
+  ],
+  "origin_ja": "amnion はギリシャ語で胎児を包む膜。",
+  "related_phrases": [
+   "umbilical cord"
+  ]
+ },
+ {
+  "phrase": "barometric pressure",
+  "extra_examples": [
+   {
+    "en": "Barometric pressure is falling, so rain is coming.",
+    "ja": "気圧が下がっているので雨が来る。",
+    "ja_highlight": [
+     "気圧"
+    ]
+   },
+   {
+    "en": "My headaches get worse when barometric pressure drops.",
+    "ja": "気圧が下がると頭痛がひどくなる。",
+    "ja_highlight": [
+     "気圧"
+    ]
+   }
+  ],
+  "usage_note_ja": "air pressure や atmospheric pressure とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "atmospheric pressure",
+    "note_ja": "「大気圧」"
+   },
+   {
+    "phrase": "weather map",
+    "note_ja": "「天気図」"
+   }
+  ],
+  "origin_ja": "baro はギリシャ語の「重さ」。",
+  "related_phrases": [
+   "weather map"
+  ]
+ },
+ {
+  "phrase": "blood clotting",
+  "extra_examples": [
+   {
+    "en": "Vitamin K helps blood clotting.",
+    "ja": "ビタミンKは血液凝固を助ける。",
+    "ja_highlight": [
+     "血液凝固"
+    ]
+   },
+   {
+    "en": "The drug prevents blood clotting.",
+    "ja": "その薬は血液凝固を防ぐ。",
+    "ja_highlight": [
+     "血液凝固"
+    ]
+   }
+  ],
+  "usage_note_ja": "blood clot は「血の塊」。",
+  "similar_ja": [
+   {
+    "phrase": "blood clot",
+    "note_ja": "「血栓」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "blood pressure",
+  "extra_examples": [
+   {
+    "en": "The nurse took my blood pressure.",
+    "ja": "看護師が私の血圧を測った。",
+    "ja_highlight": [
+     "血圧"
+    ]
+   },
+   {
+    "en": "He has high blood pressure.",
+    "ja": "彼は血圧が高い。",
+    "ja_highlight": [
+     "血圧"
+    ]
+   }
+  ],
+  "usage_note_ja": "take one's blood pressure（血圧を測る）、high / low blood pressure の形で使う。",
+  "similar_ja": [
+   {
+    "phrase": "hypertension",
+    "note_ja": "「高血圧」医学用語"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "blood vessel"
+  ]
+ },
+ {
+  "phrase": "blood vessel",
+  "extra_examples": [
+   {
+    "en": "Blood vessels carry blood around the body.",
+    "ja": "血管は体中に血液を運ぶ。",
+    "ja_highlight": [
+     "血管"
+    ]
+   },
+   {
+    "en": "He burst a blood vessel in his eye.",
+    "ja": "彼は目の血管が切れた。",
+    "ja_highlight": [
+     "血管"
+    ]
+   }
+  ],
+  "usage_note_ja": "burst a blood vessel は「カンカンに怒る」のたとえにも使う。",
+  "similar_ja": [
+   {
+    "phrase": "artery",
+    "note_ja": "「動脈」"
+   },
+   {
+    "phrase": "vein",
+    "note_ja": "「静脈」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "blood pressure",
+   "pulmonary artery"
+  ]
+ },
+ {
+  "phrase": "Caesarean birth",
+  "extra_examples": [
+   {
+    "en": "She had a Caesarean birth.",
+    "ja": "彼女は帝王切開で出産した。",
+    "ja_highlight": [
+     "帝王切開"
+    ]
+   },
+   {
+    "en": "The baby was delivered by Caesarean birth.",
+    "ja": "赤ちゃんは帝王切開で生まれた。",
+    "ja_highlight": [
+     "帝王切開"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では C-section や a Caesarean と言う。アメリカでは Cesarean とも書く。",
+  "similar_ja": [
+   {
+    "phrase": "Caesarean section",
+    "note_ja": "「帝王切開」"
+   },
+   {
+    "phrase": "natural birth",
+    "note_ja": "「自然分娩」"
+   }
+  ],
+  "origin_ja": "ユリウス・カエサル（Caesar）がこの方法で生まれたという俗説から。ただし確かな根拠はない。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "cholesterol level",
+  "extra_examples": [
+   {
+    "en": "My cholesterol level is too high.",
+    "ja": "コレステロール値が高すぎる。",
+    "ja_highlight": [
+     "コレステロール値"
+    ]
+   },
+   {
+    "en": "Exercise can lower your cholesterol level.",
+    "ja": "運動でコレステロール値を下げられる。",
+    "ja_highlight": [
+     "コレステロール値"
+    ]
+   }
+  ],
+  "usage_note_ja": "複数形 cholesterol levels でもよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "blood pressure",
+    "note_ja": "「血圧」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "blood pressure",
+   "heart disease"
+  ]
+ },
+ {
+  "phrase": "chronic illness",
+  "extra_examples": [
+   {
+    "en": "Diabetes is a chronic illness.",
+    "ja": "糖尿病は慢性病だ。",
+    "ja_highlight": [
+     "慢性病"
+    ]
+   },
+   {
+    "en": "She has lived with a chronic illness for years.",
+    "ja": "彼女は何年も持病と付き合ってきた。",
+    "ja_highlight": [
+     "持病"
+    ]
+   }
+  ],
+  "usage_note_ja": "chronic disease とも言う。急性は acute。",
+  "similar_ja": [
+   {
+    "phrase": "chronic disease",
+    "note_ja": "「慢性疾患」"
+   },
+   {
+    "phrase": "acute illness",
+    "note_ja": "「急性疾患」反対の意味"
+   }
+  ],
+  "origin_ja": "chronic はギリシャ語の「時間（chronos）」から。",
+  "related_phrases": [
+   "lifestyle-related disease"
+  ]
+ },
+ {
+  "phrase": "cirrus cloud",
+  "extra_examples": [
+   {
+    "en": "Cirrus clouds are thin and wispy.",
+    "ja": "巻雲は薄くて筋状だ。",
+    "ja_highlight": [
+     "巻雲"
+    ]
+   },
+   {
+    "en": "Cirrus clouds often mean the weather will change.",
+    "ja": "巻雲は天気が変わる前ぶれのことが多い。",
+    "ja_highlight": [
+     "巻雲"
+    ]
+   }
+  ],
+  "usage_note_ja": "cirrus だけでも通じる。",
+  "similar_ja": [
+   {
+    "phrase": "cumulonimbus",
+    "note_ja": "「積乱雲」"
+   }
+  ],
+  "origin_ja": "cirrus はラテン語の「巻き毛」。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "cold front",
+  "extra_examples": [
+   {
+    "en": "A cold front will bring heavy rain.",
+    "ja": "寒冷前線が激しい雨をもたらす。",
+    "ja_highlight": [
+     "寒冷前線"
+    ]
+   },
+   {
+    "en": "The temperature dropped after the cold front passed.",
+    "ja": "寒冷前線が通ったあと気温が下がった。",
+    "ja_highlight": [
+     "寒冷前線"
+    ]
+   }
+  ],
+  "usage_note_ja": "天気予報の用語。",
+  "similar_ja": [
+   {
+    "phrase": "warm front",
+    "note_ja": "「温暖前線」反対の意味"
+   },
+   {
+    "phrase": "stationary front",
+    "note_ja": "「停滞前線」"
+   }
+  ],
+  "origin_ja": "front は第一次世界大戦の「前線」から。気団どうしのぶつかり合いを戦いにたとえた。",
+  "related_phrases": [
+   "warm front",
+   "stationary front"
+  ]
+ },
+ {
+  "phrase": "concave lens",
+  "extra_examples": [
+   {
+    "en": "Glasses for short sight use concave lenses.",
+    "ja": "近視用の眼鏡には凹レンズを使う。",
+    "ja_highlight": [
+     "凹レンズ"
+    ]
+   },
+   {
+    "en": "A concave lens spreads light out.",
+    "ja": "凹レンズは光を広げる。",
+    "ja_highlight": [
+     "凹レンズ"
+    ]
+   }
+  ],
+  "usage_note_ja": "理科の用語。",
+  "similar_ja": [
+   {
+    "phrase": "convex lens",
+    "note_ja": "「凸レンズ」反対の意味"
+   }
+  ],
+  "origin_ja": "con（すっかり）＋ cave（くぼみ）。",
+  "related_phrases": [
+   "convex lens"
+  ]
+ },
+ {
+  "phrase": "convex lens",
+  "extra_examples": [
+   {
+    "en": "A magnifying glass is a convex lens.",
+    "ja": "虫眼鏡は凸レンズだ。",
+    "ja_highlight": [
+     "凸レンズ"
+    ]
+   },
+   {
+    "en": "A convex lens focuses light to a point.",
+    "ja": "凸レンズは光を一点に集める。",
+    "ja_highlight": [
+     "凸レンズ"
+    ]
+   }
+  ],
+  "usage_note_ja": "理科の用語。",
+  "similar_ja": [
+   {
+    "phrase": "concave lens",
+    "note_ja": "「凹レンズ」反対の意味"
+   }
+  ],
+  "origin_ja": "ラテン語の「丸く盛り上がった」から。",
+  "related_phrases": [
+   "concave lens"
+  ]
+ },
+ {
+  "phrase": "cough suppressant",
+  "extra_examples": [
+   {
+    "en": "The doctor gave me a cough suppressant.",
+    "ja": "医師は咳止めを出してくれた。",
+    "ja_highlight": [
+     "咳止め"
+    ]
+   },
+   {
+    "en": "This cough suppressant makes you sleepy.",
+    "ja": "この咳止めは眠くなる。",
+    "ja_highlight": [
+     "咳止め"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では cough medicine や cough syrup と言う。",
+  "similar_ja": [
+   {
+    "phrase": "cough medicine",
+    "note_ja": "「咳止め薬」"
+   },
+   {
+    "phrase": "cough sweet",
+    "note_ja": "イギリスの「のど飴」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "Down's syndrome",
+  "extra_examples": [
+   {
+    "en": "Their son has Down's syndrome.",
+    "ja": "彼らの息子はダウン症だ。",
+    "ja_highlight": [
+     "ダウン症"
+    ]
+   },
+   {
+    "en": "She works with children with Down's syndrome.",
+    "ja": "彼女はダウン症の子どもたちと働いている。",
+    "ja_highlight": [
+     "ダウン症"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスでは Down's syndrome、アメリカでは Down syndrome。人を主語にして a person with Down's syndrome と言う。",
+  "similar_ja": [
+   {
+    "phrase": "Down syndrome",
+    "note_ja": "アメリカの言い方"
+   }
+  ],
+  "origin_ja": "1866年に報告したイギリスの医師ジョン・ラングドン・ダウンの名前から。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "election campaign",
+  "extra_examples": [
+   {
+    "en": "The election campaign starts next week.",
+    "ja": "選挙運動は来週始まる。",
+    "ja_highlight": [
+     "選挙運動"
+    ]
+   },
+   {
+    "en": "She ran a successful election campaign.",
+    "ja": "彼女は選挙運動を成功させた。",
+    "ja_highlight": [
+     "選挙運動"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では campaign だけで通じる。",
+  "similar_ja": [
+   {
+    "phrase": "exit poll",
+    "note_ja": "「出口調査」"
+   }
+  ],
+  "origin_ja": "campaign は「野原」。昔、軍が野に出て戦った期間を指した。",
+  "related_phrases": [
+   "exit poll"
+  ]
+ },
+ {
+  "phrase": "El Niño",
+  "extra_examples": [
+   {
+    "en": "El Niño brought a warm winter.",
+    "ja": "エルニーニョ現象で暖冬になった。",
+    "ja_highlight": [
+     "エルニーニョ現象"
+    ]
+   },
+   {
+    "en": "Scientists are watching for signs of El Niño.",
+    "ja": "科学者はエルニーニョ現象の兆しを見守っている。",
+    "ja_highlight": [
+     "エルニーニョ現象"
+    ]
+   }
+  ],
+  "usage_note_ja": "逆の現象は La Niña（ラニーニャ）。",
+  "similar_ja": [
+   {
+    "phrase": "La Niña",
+    "note_ja": "「ラニーニャ現象」"
+   }
+  ],
+  "origin_ja": "スペイン語で「男の子」。クリスマスのころに起きるので幼子イエスにちなんで名づけられた。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "exit poll",
+  "extra_examples": [
+   {
+    "en": "The exit poll predicted a big win.",
+    "ja": "出口調査は大勝を予測した。",
+    "ja_highlight": [
+     "出口調査"
+    ]
+   },
+   {
+    "en": "Exit polls are released when voting closes.",
+    "ja": "出口調査は投票が締め切られると発表される。",
+    "ja_highlight": [
+     "出口調査"
+    ]
+   }
+  ],
+  "usage_note_ja": "選挙の報道でよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "opinion poll",
+    "note_ja": "「世論調査」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "election campaign"
+  ]
+ },
+ {
+  "phrase": "gall bladder",
+  "extra_examples": [
+   {
+    "en": "She had her gall bladder removed.",
+    "ja": "彼女は胆嚢を取った。",
+    "ja_highlight": [
+     "胆嚢"
+    ]
+   },
+   {
+    "en": "Gallstones form in the gall bladder.",
+    "ja": "胆石は胆嚢にできる。",
+    "ja_highlight": [
+     "胆嚢"
+    ]
+   }
+  ],
+  "usage_note_ja": "gallbladder と1語でも書く。",
+  "similar_ja": [
+   {
+    "phrase": "liver",
+    "note_ja": "「肝臓」"
+   }
+  ],
+  "origin_ja": "gall は古い英語で「胆汁」。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "gas composition",
+  "extra_examples": [
+   {
+    "en": "Scientists measured the gas composition of the air.",
+    "ja": "科学者は空気の気体組成を測った。",
+    "ja_highlight": [
+     "気体組成"
+    ]
+   },
+   {
+    "en": "The gas composition of Mars is mostly carbon dioxide.",
+    "ja": "火星の気体組成はほとんどが二酸化炭素だ。",
+    "ja_highlight": [
+     "気体組成"
+    ]
+   }
+  ],
+  "usage_note_ja": "理科の用語。",
+  "similar_ja": [
+   {
+    "phrase": "air pressure",
+    "note_ja": "「気圧」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "hard money",
+  "extra_examples": [
+   {
+    "en": "Hard money donations have legal limits.",
+    "ja": "直接献金には法律上の上限がある。",
+    "ja_highlight": [
+     "直接献金"
+    ]
+   },
+   {
+    "en": "The candidate raised a lot of hard money.",
+    "ja": "その候補者は多額の直接献金を集めた。",
+    "ja_highlight": [
+     "直接献金"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの選挙の用語。「硬貨」の意味もある。",
+  "similar_ja": [
+   {
+    "phrase": "soft money",
+    "note_ja": "「規制対象外の献金」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "soft money"
+  ]
+ },
+ {
+  "phrase": "hepatitis B",
+  "extra_examples": [
+   {
+    "en": "Hepatitis B affects the liver.",
+    "ja": "B型肝炎は肝臓をおかす。",
+    "ja_highlight": [
+     "B型肝炎"
+    ]
+   },
+   {
+    "en": "He was tested for hepatitis B.",
+    "ja": "彼はB型肝炎の検査を受けた。",
+    "ja_highlight": [
+     "B型肝炎"
+    ]
+   }
+  ],
+  "usage_note_ja": "発音はヘパタイティス。",
+  "similar_ja": [
+   {
+    "phrase": "hepatitis B vaccine",
+    "note_ja": "「B型肝炎ワクチン」"
+   }
+  ],
+  "origin_ja": "hepar はギリシャ語の「肝臓」、-itis は「炎症」。",
+  "related_phrases": [
+   "hepatitis B vaccine"
+  ]
+ },
+ {
+  "phrase": "hepatitis B vaccine",
+  "extra_examples": [
+   {
+    "en": "Babies get the hepatitis B vaccine.",
+    "ja": "赤ちゃんはB型肝炎ワクチンを打つ。",
+    "ja_highlight": [
+     "B型肝炎ワクチン"
+    ]
+   },
+   {
+    "en": "Nurses must have the hepatitis B vaccine.",
+    "ja": "看護師はB型肝炎ワクチンを打たなければならない。",
+    "ja_highlight": [
+     "B型肝炎ワクチン"
+    ]
+   }
+  ],
+  "usage_note_ja": "have / get the vaccine の形で使う。",
+  "similar_ja": [
+   {
+    "phrase": "vaccination",
+    "note_ja": "「予防接種」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "hepatitis B"
+  ]
+ }
+]
