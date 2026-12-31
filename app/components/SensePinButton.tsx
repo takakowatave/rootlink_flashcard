@@ -25,7 +25,7 @@ export default function SensePinButton({ isPinned, onToggle, displayLocale, tuto
       >
         {isPinned
           ? <BsPinFill className="size-6 text-primary" />
-          : <BsPin className="size-6 text-muted opacity-40 transition-opacity md:opacity-0 md:group-hover:opacity-100 md:group-hover/pin:opacity-100" />
+          : <BsPin className="size-6 text-muted opacity-40 transition-opacity md:[@media(hover:hover)_and_(pointer:fine)]:opacity-0 md:group-hover:opacity-100 md:group-hover/pin:opacity-100" />
         }
       </button>
       {/* hover tooltip は desktop 用。SP は tap で sticky になり出っぱなしになるので非表示。 */}

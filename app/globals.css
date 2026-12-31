@@ -11,6 +11,11 @@
   }
 }
 
+html {
+  /* スマホでタップしたときに要素を囲む四角 (ブラウザ標準) を出さない */
+  -webkit-tap-highlight-color: transparent;
+}
+
 body {
   overflow-x: hidden;
   max-width: 100vw;
