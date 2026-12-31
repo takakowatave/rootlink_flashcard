@@ -10,6 +10,7 @@ import Button from '@/components/Button'
 import PageHeader from '@/components/PageHeader'
 import EntryCard from '@/components/EntryCard'
 import PhraseCard from '@/components/PhraseCard'
+import { fetchSavedPhraseCardIds, savePhraseCards, unsavePhraseCard } from '@/lib/phraseSave'
 import WordDetailModal from '@/components/WordDetailModal'
 import { buildPronunciation, buildSenses } from '@/lib/dictionaryRender'
 import type { DisplayLocale } from '@/types/DisplayLocale'
@@ -87,6 +88,7 @@ export default function DeckClient({
   const [paywallVariant, setPaywallVariant] = useState<Exclude<PaywallVariant, 'none'> | null>(null)
   const [plan, setPlan] = useState<'premium' | 'free' | null>(null)
   const [savedWords, setSavedWords] = useState<Set<string>>(new Set())
+  const [savedPhraseIds, setSavedPhraseIds] = useState<Set<string>>(new Set())
   const [selectedEntry, setSelectedEntry] = useState<DeckWordEntry | null>(null)
   const [visibleCount, setVisibleCount] = useState(INITIAL_VISIBLE)
   const [lastPlayedChapter, setLastPlayedChapter] = useState<number | null>(null)
@@ -193,11 +195,14 @@ export default function DeckClient({
           ? loadStatus(data, uid).catch(e => console.error('学習の記録を読めませんでした:', e))
           : Promise.resolve(),
         loadSavedWords(uid, isSpeaking ? [] : data.map(e => e.word)),
+        data.some(e => e.phrase_card_id)
+          ? fetchSavedPhraseCardIds(uid).then(ids => setSavedPhraseIds(new Set(ids)))
+          : Promise.resolve(),
         chapter == null ? loadLastPlayedChapter(uid, data) : Promise.resolve(),
         getUserPlan(),
         fetchQuizSettings(uid),
       ] as const)
-      const [, , , userPlan, settings] = results
+      const [, , , , userPlan, settings] = results
       setPlan(userPlan)
       setQuizDefaultMode(settings.defaultMode)
       setQuizCount(settings.questionCount)
@@ -220,6 +225,20 @@ export default function DeckClient({
       if (!ok) { setShowSignupModal(true); return }
       // ensureNativeGuestSession 後は useAuthReload の SIGNED_IN で isAuthed が追従する。
       // 直後のタップで通常経路に乗る。
+      return
+    }
+    if (entry.phrase_card_id) {
+      const id = entry.phrase_card_id
+      const uid = userId ?? (await getCurrentUser())?.id
+      if (!uid) { setShowSignupModal(true); return }
+      const wasSaved = savedPhraseIds.has(id)
+      const ok = wasSaved ? await unsavePhraseCard(uid, id) : await savePhraseCards(uid, [id])
+      if (!ok) { toast.error(ct.actionFailed); return }
+      setSavedPhraseIds(prev => {
+        const s = new Set(prev)
+        if (wasSaved) s.delete(id); else s.add(id)
+        return s
+      })
       return
     }
     const result = await toggleSaveStatus({ word: entry.word, dictionary: entry.dictionary ?? undefined })
@@ -687,8 +706,8 @@ export default function DeckClient({
                       locale: entry.phrase_locale ?? null,
                       senses: null,
                     }}
-                    isSaved={false}
-                    onSave={() => {}}
+                    isSaved={savedPhraseIds.has(entry.phrase_card_id)}
+                    onSave={() => handleToggleSave(entry)}
                     displayLocale={displayLocale}
                     illustrationSrc={phraseIllustrationSrc(entry.phrase_card_id)}
                   />
