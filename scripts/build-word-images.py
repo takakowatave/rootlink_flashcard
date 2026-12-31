@@ -17,13 +17,19 @@ W, H, PAD = 800, 600, 24
 # 単語ページには本の例文が無いので、絵だけでは意味を取り違える単語は出さない。描き直したら外す
 SKIP = {
     # 意味と逆の場面 (例文が否定文など)、表情が合わない
-    "complicity", "futile", "replicate", "sufficient", "sustain", "transmission",
-    # 絵の乱れ (手が1本多い)
-    "malice",
+    "replicate", "sufficient", "sustain", "transmission",
+    "discernible", "feasible", "legitimacy", "legitimate",
+    # 単語ページのいちばん上の意味と、絵が描いている意味が違う
+    "assimilate", "auspice", "avert", "conviction", "denomination", "elevation", "invalid", "possessed", "torture",
+    # 絵の描き直し待ち、または別のものに見える
+    "allude", "condescending", "dissension", "distend", "ignominious", "insolvent", "manipulate",
     # 絵だけでは意味が伝わらない
     "abduction", "compel", "concur", "confluence", "contravene", "conversely", "dictate", "engender",
     "expedient", "fluid", "impose", "inject", "malady", "malevolent", "pathological", "provision",
     "resurrection", "retribution",
+    "abruptly", "connotation", "dissemble", "inherent", "inhibit", "levy", "manifest", "nominal", "notable",
+    "ostensible", "persecution", "precedence", "pretence", "retain", "sanctity", "semblance", "static", "subversive",
+    "viable",
 }
 
 
