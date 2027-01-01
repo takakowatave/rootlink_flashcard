@@ -1,0 +1,1534 @@
+[
+ {
+  "phrase": "advanced standing",
+  "extra_examples": [
+   {
+    "en": "I was given advanced standing for my first-year courses.",
+    "ja": "1年次の科目について単位認定を受けた。",
+    "ja_highlight": [
+     "単位認定"
+    ]
+   },
+   {
+    "en": "Transfer students may get advanced standing.",
+    "ja": "編入生は編入資格を得られることがある。",
+    "ja_highlight": [
+     "編入資格"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの大学の用語。",
+  "similar_ja": [
+   {
+    "phrase": "transfer credit",
+    "note_ja": "「編入単位」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "associate degree"
+  ]
+ },
+ {
+  "phrase": "Alien Registration Card",
+  "extra_examples": [
+   {
+    "en": "Please show your Alien Registration Card.",
+    "ja": "外国人登録証を見せてください。",
+    "ja_highlight": [
+     "外国人登録証"
+    ]
+   },
+   {
+    "en": "He lost his Alien Registration Card.",
+    "ja": "彼は外国人登録証をなくした。",
+    "ja_highlight": [
+     "外国人登録証"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカでは普通 green card と呼ぶ。日本の昔の外国人登録証の英訳にも使われた。",
+  "similar_ja": [
+   {
+    "phrase": "green card",
+    "note_ja": "アメリカの「永住権カード」"
+   },
+   {
+    "phrase": "residence card",
+    "note_ja": "日本の「在留カード」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "associate degree",
+  "extra_examples": [
+   {
+    "en": "She earned an associate degree in nursing.",
+    "ja": "彼女は看護の準学士号を取った。",
+    "ja_highlight": [
+     "準学士号"
+    ]
+   },
+   {
+    "en": "An associate degree takes two years.",
+    "ja": "準学士号は2年で取れる。",
+    "ja_highlight": [
+     "準学士号"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの2年制大学で取る学位。",
+  "similar_ja": [
+   {
+    "phrase": "bachelor's degree",
+    "note_ja": "「学士号」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "community college"
+  ]
+ },
+ {
+  "phrase": "birth control",
+  "extra_examples": [
+   {
+    "en": "The government promoted birth control.",
+    "ja": "政府は産児制限を進めた。",
+    "ja_highlight": [
+     "産児制限"
+    ]
+   },
+   {
+    "en": "She uses birth control pills.",
+    "ja": "彼女は避妊薬を使っている。",
+    "ja_highlight": [
+     "避妊"
+    ]
+   }
+  ],
+  "usage_note_ja": "日常では「避妊」の意味で使うことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "contraception",
+    "note_ja": "「避妊」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "fertility rate"
+  ]
+ },
+ {
+  "phrase": "blue book",
+  "extra_examples": [
+   {
+    "en": "Bring a blue book to the exam.",
+    "ja": "試験には答案用冊子を持ってきて。",
+    "ja_highlight": [
+     "答案用冊子"
+    ]
+   },
+   {
+    "en": "I filled two blue books during the final.",
+    "ja": "期末試験で答案用冊子を2冊埋めた。",
+    "ja_highlight": [
+     "答案用冊子"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの大学の言い方。",
+  "similar_ja": [
+   {
+    "phrase": "exam booklet",
+    "note_ja": "「答案冊子」"
+   }
+  ],
+  "origin_ja": "表紙が青いことから。",
+  "related_phrases": [
+   "final exam"
+  ]
+ },
+ {
+  "phrase": "cabinet meeting",
+  "extra_examples": [
+   {
+    "en": "The cabinet meeting was held this morning.",
+    "ja": "今朝閣議が開かれた。",
+    "ja_highlight": [
+     "閣議"
+    ]
+   },
+   {
+    "en": "The plan was approved at the cabinet meeting.",
+    "ja": "その計画は閣議で承認された。",
+    "ja_highlight": [
+     "閣議"
+    ]
+   }
+  ],
+  "usage_note_ja": "ニュースの用語。",
+  "similar_ja": [
+   {
+    "phrase": "cabinet",
+    "note_ja": "「内閣」"
+   }
+  ],
+  "origin_ja": "cabinet はもとは「小部屋」。王が相談役と会った小部屋から。",
+  "related_phrases": [
+   "ruling party"
+  ]
+ },
+ {
+  "phrase": "case study",
+  "extra_examples": [
+   {
+    "en": "We did a case study of a small company.",
+    "ja": "ある小さな会社の事例研究をした。",
+    "ja_highlight": [
+     "事例研究"
+    ]
+   },
+   {
+    "en": "The book includes several case studies.",
+    "ja": "その本にはいくつかの事例研究が載っている。",
+    "ja_highlight": [
+     "事例研究"
+    ]
+   }
+  ],
+  "usage_note_ja": "ビジネススクールや論文でよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "research paper",
+    "note_ja": "「研究論文」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "research paper"
+  ]
+ },
+ {
+  "phrase": "cashier's office",
+  "extra_examples": [
+   {
+    "en": "Pay your fees at the cashier's office.",
+    "ja": "学費は会計課で払って。",
+    "ja_highlight": [
+     "会計課"
+    ]
+   },
+   {
+    "en": "The cashier's office closes at four.",
+    "ja": "会計課は4時に閉まる。",
+    "ja_highlight": [
+     "会計課"
+    ]
+   }
+  ],
+  "usage_note_ja": "bursar's office とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "bursar's office",
+    "note_ja": "「会計課」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "financial aid"
+  ]
+ },
+ {
+  "phrase": "certificate programme",
+  "extra_examples": [
+   {
+    "en": "She completed a certificate programme in marketing.",
+    "ja": "彼女はマーケティングの修了証プログラムを終えた。",
+    "ja_highlight": [
+     "修了証プログラム"
+    ]
+   },
+   {
+    "en": "The certificate programme takes six months.",
+    "ja": "その修了証プログラムは6か月かかる。",
+    "ja_highlight": [
+     "修了証プログラム"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカでは program と書く。",
+  "similar_ja": [
+   {
+    "phrase": "diploma course",
+    "note_ja": "「ディプロマ課程」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "extension course"
+  ]
+ },
+ {
+  "phrase": "Christian fundamentalism",
+  "extra_examples": [
+   {
+    "en": "Christian fundamentalism is strong in some parts of the US.",
+    "ja": "アメリカの一部ではキリスト教原理主義が強い。",
+    "ja_highlight": [
+     "キリスト教原理主義"
+    ]
+   },
+   {
+    "en": "The book studies the rise of Christian fundamentalism.",
+    "ja": "その本はキリスト教原理主義の台頭を論じている。",
+    "ja_highlight": [
+     "キリスト教原理主義"
+    ]
+   }
+  ],
+  "usage_note_ja": "宗教・社会学の用語。",
+  "similar_ja": [
+   {
+    "phrase": "evangelicalism",
+    "note_ja": "「福音主義」"
+   }
+  ],
+  "origin_ja": "1910年代の冊子『The Fundamentals（根本原理）』から名づけられた。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "civil war",
+  "extra_examples": [
+   {
+    "en": "The country was torn apart by civil war.",
+    "ja": "その国は内戦で引き裂かれた。",
+    "ja_highlight": [
+     "内戦"
+    ]
+   },
+   {
+    "en": "Millions fled during the civil war.",
+    "ja": "内戦の間に何百万人も逃げた。",
+    "ja_highlight": [
+     "内戦"
+    ]
+   }
+  ],
+  "usage_note_ja": "大文字の the Civil War はアメリカの南北戦争やイギリスの清教徒革命期の内戦を指す。",
+  "similar_ja": [
+   {
+    "phrase": "revolution",
+    "note_ja": "「革命」"
+   }
+  ],
+  "origin_ja": "civil は「市民の」。同じ国の市民どうしの戦いから。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "class participation",
+  "extra_examples": [
+   {
+    "en": "Class participation counts for 20% of the grade.",
+    "ja": "授業参加が成績の20%を占める。",
+    "ja_highlight": [
+     "授業参加"
+    ]
+   },
+   {
+    "en": "The teacher encourages class participation.",
+    "ja": "その先生は授業参加をうながす。",
+    "ja_highlight": [
+     "授業参加"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの大学の成績評価でよく出る。",
+  "similar_ja": [
+   {
+    "phrase": "attendance",
+    "note_ja": "「出席」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "grading system"
+  ]
+ },
+ {
+  "phrase": "cognitive development",
+  "extra_examples": [
+   {
+    "en": "Play is important for cognitive development.",
+    "ja": "遊びは認知発達に大切だ。",
+    "ja_highlight": [
+     "認知発達"
+    ]
+   },
+   {
+    "en": "Piaget studied cognitive development in children.",
+    "ja": "ピアジェは子どもの認知発達を研究した。",
+    "ja_highlight": [
+     "認知発達"
+    ]
+   }
+  ],
+  "usage_note_ja": "心理学・教育学の用語。",
+  "similar_ja": [
+   {
+    "phrase": "child development",
+    "note_ja": "「子どもの発達」"
+   }
+  ],
+  "origin_ja": "cognitive はラテン語の「知る（cognoscere）」から。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "community college",
+  "extra_examples": [
+   {
+    "en": "He went to a community college before university.",
+    "ja": "彼は大学の前にコミュニティカレッジに通った。",
+    "ja_highlight": [
+     "コミュニティカレッジ"
+    ]
+   },
+   {
+    "en": "Community colleges are cheaper than universities.",
+    "ja": "公立2年制大学は4年制大学より安い。",
+    "ja_highlight": [
+     "公立2年制大学"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの言い方。",
+  "similar_ja": [
+   {
+    "phrase": "junior college",
+    "note_ja": "「短期大学」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "associate degree",
+   "junior college"
+  ]
+ },
+ {
+  "phrase": "comprehensive exam",
+  "extra_examples": [
+   {
+    "en": "She passed her comprehensive exams last spring.",
+    "ja": "彼女は昨春に総合試験に受かった。",
+    "ja_highlight": [
+     "総合試験"
+    ]
+   },
+   {
+    "en": "Comprehensive exams cover the whole field.",
+    "ja": "総合試験は分野全体から出る。",
+    "ja_highlight": [
+     "総合試験"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの大学院の用語。会話では comps と言う。",
+  "similar_ja": [
+   {
+    "phrase": "qualifying exam",
+    "note_ja": "「資格試験」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "qualifying exam"
+  ]
+ },
+ {
+  "phrase": "conditional acceptance",
+  "extra_examples": [
+   {
+    "en": "I got conditional acceptance to the university.",
+    "ja": "その大学に条件付き入学が決まった。",
+    "ja_highlight": [
+     "条件付き入学"
+    ]
+   },
+   {
+    "en": "Conditional acceptance depends on my IELTS score.",
+    "ja": "条件付き入学はIELTSの点数しだいだ。",
+    "ja_highlight": [
+     "条件付き入学"
+    ]
+   }
+  ],
+  "usage_note_ja": "留学の出願でよく出る。イギリスでは conditional offer と言う。",
+  "similar_ja": [
+   {
+    "phrase": "conditional offer",
+    "note_ja": "イギリスの「条件付き合格」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "English proficiency test"
+  ]
+ },
+ {
+  "phrase": "conditioned response",
+  "extra_examples": [
+   {
+    "en": "Salivating at the sound of a bell is a conditioned response.",
+    "ja": "ベルの音でよだれが出るのは条件反射だ。",
+    "ja_highlight": [
+     "条件反射"
+    ]
+   },
+   {
+    "en": "Fear can be a conditioned response.",
+    "ja": "恐怖は条件反射のこともある。",
+    "ja_highlight": [
+     "条件反射"
+    ]
+   }
+  ],
+  "usage_note_ja": "心理学の用語。conditioned reflex とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "reflex",
+    "note_ja": "「反射」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "continuing education",
+  "extra_examples": [
+   {
+    "en": "She takes continuing education classes at night.",
+    "ja": "彼女は夜に生涯教育の講座を受けている。",
+    "ja_highlight": [
+     "生涯教育"
+    ]
+   },
+   {
+    "en": "Teachers need continuing education to renew their licence.",
+    "ja": "教員は免許の更新に社会人教育が必要だ。",
+    "ja_highlight": [
+     "社会人教育"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカでよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "adult education",
+    "note_ja": "「成人教育」"
+   },
+   {
+    "phrase": "lifelong learning",
+    "note_ja": "「生涯学習」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "adult education",
+   "extension course"
+  ]
+ },
+ {
+  "phrase": "core curriculum",
+  "extra_examples": [
+   {
+    "en": "All students must complete the core curriculum.",
+    "ja": "学生は全員必修科目群を修了しなければならない。",
+    "ja_highlight": [
+     "必修科目群"
+    ]
+   },
+   {
+    "en": "The core curriculum includes writing and maths.",
+    "ja": "コアカリキュラムには作文と数学が入っている。",
+    "ja_highlight": [
+     "コアカリキュラム"
+    ]
+   }
+  ],
+  "usage_note_ja": "学校教育では国の「基本教育課程」の意味でも使う。",
+  "similar_ja": [
+   {
+    "phrase": "general education",
+    "note_ja": "「一般教養」"
+   },
+   {
+    "phrase": "required course",
+    "note_ja": "「必修科目」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "general education",
+   "required course"
+  ]
+ },
+ {
+  "phrase": "correspondence course",
+  "extra_examples": [
+   {
+    "en": "He took a correspondence course in accounting.",
+    "ja": "彼は会計の通信講座を受けた。",
+    "ja_highlight": [
+     "通信講座"
+    ]
+   },
+   {
+    "en": "She got her degree through a correspondence course.",
+    "ja": "彼女は通信教育で学位を取った。",
+    "ja_highlight": [
+     "通信教育"
+    ]
+   }
+  ],
+  "usage_note_ja": "今は online course と言うことも多い。",
+  "similar_ja": [
+   {
+    "phrase": "distance learning",
+    "note_ja": "「遠隔教育」"
+   }
+  ],
+  "origin_ja": "correspondence は「文通、手紙のやりとり」。昔は郵便で教材と課題をやりとりしたことから。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "course description",
+  "extra_examples": [
+   {
+    "en": "Read the course description before you register.",
+    "ja": "登録する前に授業概要を読んで。",
+    "ja_highlight": [
+     "授業概要"
+    ]
+   },
+   {
+    "en": "The course description lists the required books.",
+    "ja": "授業概要に必要な本が載っている。",
+    "ja_highlight": [
+     "授業概要"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの大学の用語。",
+  "similar_ja": [
+   {
+    "phrase": "syllabus",
+    "note_ja": "「シラバス」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "course number"
+  ]
+ },
+ {
+  "phrase": "course load",
+  "extra_examples": [
+   {
+    "en": "My course load is heavy this term.",
+    "ja": "今学期は履修単位数が多い。",
+    "ja_highlight": [
+     "履修単位数"
+    ]
+   },
+   {
+    "en": "International students must carry a full course load.",
+    "ja": "留学生は規定の履修単位数を取らなければならない。",
+    "ja_highlight": [
+     "履修単位数"
+    ]
+   }
+  ],
+  "usage_note_ja": "heavy / light course load の形でよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "credit hours",
+    "note_ja": "「単位時間」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "full-time student"
+  ]
+ },
+ {
+  "phrase": "course number",
+  "extra_examples": [
+   {
+    "en": "What's the course number for Biology 101?",
+    "ja": "生物学入門の科目番号は何？",
+    "ja_highlight": [
+     "科目番号"
+    ]
+   },
+   {
+    "en": "Enter the course number to register.",
+    "ja": "登録するには科目番号を入力して。",
+    "ja_highlight": [
+     "科目番号"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの大学では100番台が入門、400番台が上級のことが多い。",
+  "similar_ja": [
+   {
+    "phrase": "course code",
+    "note_ja": "「科目コード」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "course description"
+  ]
+ },
+ {
+  "phrase": "curriculum vitae",
+  "extra_examples": [
+   {
+    "en": "Please send your curriculum vitae.",
+    "ja": "履歴書を送ってください。",
+    "ja_highlight": [
+     "履歴書"
+    ]
+   },
+   {
+    "en": "Her curriculum vitae lists many publications.",
+    "ja": "彼女の職務経歴書には多くの論文が並んでいる。",
+    "ja_highlight": [
+     "職務経歴書"
+    ]
+   }
+  ],
+  "usage_note_ja": "普通は CV と言う。イギリスでは一般の就職でも CV、アメリカでは普通 résumé で研究職だけ CV。",
+  "similar_ja": [
+   {
+    "phrase": "CV",
+    "note_ja": "「履歴書」"
+   },
+   {
+    "phrase": "résumé",
+    "note_ja": "アメリカの「履歴書」"
+   }
+  ],
+  "origin_ja": "ラテン語で「人生の歩み」。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "discriminate against",
+  "extra_examples": [
+   {
+    "en": "It's illegal to discriminate against people because of their age.",
+    "ja": "年齢を理由に人を差別するのは違法だ。",
+    "ja_highlight": [
+     "差別する"
+    ]
+   },
+   {
+    "en": "The company was accused of discriminating against women.",
+    "ja": "その会社は女性を差別したと非難された。",
+    "ja_highlight": [
+     "差別した"
+    ]
+   }
+  ],
+  "usage_note_ja": "discriminate between A and B は「AとBを見分ける」で意味が違う。",
+  "similar_ja": [
+   {
+    "phrase": "be biased against",
+    "note_ja": "「〜に偏見を持つ」"
+   }
+  ],
+  "origin_ja": "discriminate はラテン語の「区別する」。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "double major",
+  "extra_examples": [
+   {
+    "en": "She's doing a double major in history and economics.",
+    "ja": "彼女は歴史と経済のダブルメジャーをしている。",
+    "ja_highlight": [
+     "ダブルメジャー"
+    ]
+   },
+   {
+    "en": "A double major takes a lot of work.",
+    "ja": "二重専攻は大変だ。",
+    "ja_highlight": [
+     "二重専攻"
+    ]
+   }
+  ],
+  "usage_note_ja": "動詞として double major in A and B とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "joint degree",
+    "note_ja": "「共同学位」"
+   },
+   {
+    "phrase": "minor",
+    "note_ja": "「副専攻」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "interdisciplinary major"
+  ]
+ },
+ {
+  "phrase": "English proficiency test",
+  "extra_examples": [
+   {
+    "en": "All new students take an English proficiency test.",
+    "ja": "新入生は全員英語力判定テストを受ける。",
+    "ja_highlight": [
+     "英語力判定テスト"
+    ]
+   },
+   {
+    "en": "TOEFL is an English proficiency test.",
+    "ja": "TOEFLは英語力判定テストだ。",
+    "ja_highlight": [
+     "英語力判定テスト"
+    ]
+   }
+  ],
+  "usage_note_ja": "留学の出願でよく出る。",
+  "similar_ja": [
+   {
+    "phrase": "placement test",
+    "note_ja": "「クラス分けテスト」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "placement test",
+   "conditional acceptance"
+  ]
+ },
+ {
+  "phrase": "extended family",
+  "extra_examples": [
+   {
+    "en": "We have a big extended family.",
+    "ja": "うちは大家族だ。",
+    "ja_highlight": [
+     "大家族"
+    ]
+   },
+   {
+    "en": "In the past, extended families often lived together.",
+    "ja": "昔は拡大家族が一緒に暮らすことが多かった。",
+    "ja_highlight": [
+     "拡大家族"
+    ]
+   }
+  ],
+  "usage_note_ja": "社会学の用語だが日常でも「親戚全体」の意味で使う。",
+  "similar_ja": [
+   {
+    "phrase": "nuclear family",
+    "note_ja": "「核家族」反対の意味"
+   },
+   {
+    "phrase": "relatives",
+    "note_ja": "「親戚」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "nuclear family"
+  ]
+ },
+ {
+  "phrase": "extension course",
+  "extra_examples": [
+   {
+    "en": "I took an extension course in photography.",
+    "ja": "写真の公開講座を受けた。",
+    "ja_highlight": [
+     "公開講座"
+    ]
+   },
+   {
+    "en": "The university offers extension courses at night.",
+    "ja": "その大学は夜に公開講座を開いている。",
+    "ja_highlight": [
+     "公開講座"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの大学の用語。",
+  "similar_ja": [
+   {
+    "phrase": "continuing education",
+    "note_ja": "「社会人教育」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "continuing education"
+  ]
+ },
+ {
+  "phrase": "extension of stay",
+  "extra_examples": [
+   {
+    "en": "I applied for an extension of stay.",
+    "ja": "滞在延長を申請した。",
+    "ja_highlight": [
+     "滞在延長"
+    ]
+   },
+   {
+    "en": "An extension of stay takes a few weeks to process.",
+    "ja": "滞在延長許可の手続きには数週間かかる。",
+    "ja_highlight": [
+     "滞在延長許可"
+    ]
+   }
+  ],
+  "usage_note_ja": "ビザの手続きでよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "visa extension",
+    "note_ja": "「ビザの延長」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "fertility rate",
+  "extra_examples": [
+   {
+    "en": "Japan's fertility rate is very low.",
+    "ja": "日本の出生率はとても低い。",
+    "ja_highlight": [
+     "出生率"
+    ]
+   },
+   {
+    "en": "The fertility rate fell again last year.",
+    "ja": "出生率は昨年また下がった。",
+    "ja_highlight": [
+     "出生率"
+    ]
+   }
+  ],
+  "usage_note_ja": "birth rate は人口1,000人あたりの出生数で、厳密には別の指標。",
+  "similar_ja": [
+   {
+    "phrase": "birth rate",
+    "note_ja": "「出生率」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "mortality rate",
+   "population explosion"
+  ]
+ },
+ {
+  "phrase": "field of study",
+  "extra_examples": [
+   {
+    "en": "What's your field of study?",
+    "ja": "あなたの研究分野は何？",
+    "ja_highlight": [
+     "研究分野"
+    ]
+   },
+   {
+    "en": "Her field of study is marine biology.",
+    "ja": "彼女の専攻分野は海洋生物学だ。",
+    "ja_highlight": [
+     "専攻分野"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では field だけでもよい。",
+  "similar_ja": [
+   {
+    "phrase": "major",
+    "note_ja": "「専攻」"
+   },
+   {
+    "phrase": "discipline",
+    "note_ja": "「学問分野」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "final exam",
+  "extra_examples": [
+   {
+    "en": "I have three final exams next week.",
+    "ja": "来週期末試験が三つある。",
+    "ja_highlight": [
+     "期末試験"
+    ]
+   },
+   {
+    "en": "How did your final exam go?",
+    "ja": "期末試験はどうだった？",
+    "ja_highlight": [
+     "期末試験"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では finals と言う。",
+  "similar_ja": [
+   {
+    "phrase": "midterm exam",
+    "note_ja": "「中間試験」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "midterm exam"
+  ]
+ },
+ {
+  "phrase": "financial aid",
+  "extra_examples": [
+   {
+    "en": "Most students here receive financial aid.",
+    "ja": "ここの学生のほとんどは学資援助を受けている。",
+    "ja_highlight": [
+     "学資援助"
+    ]
+   },
+   {
+    "en": "Apply for financial aid early.",
+    "ja": "経済的援助は早めに申し込んで。",
+    "ja_highlight": [
+     "経済的援助"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの大学の用語。",
+  "similar_ja": [
+   {
+    "phrase": "scholarship",
+    "note_ja": "「奨学金」"
+   },
+   {
+    "phrase": "student loan",
+    "note_ja": "「学生ローン」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "cashier's office"
+  ]
+ },
+ {
+  "phrase": "financial statement",
+  "extra_examples": [
+   {
+    "en": "Submit a financial statement with your visa application.",
+    "ja": "ビザの申請に財政能力証明書を出して。",
+    "ja_highlight": [
+     "財政能力証明書"
+    ]
+   },
+   {
+    "en": "The company publishes its financial statements every year.",
+    "ja": "その会社は毎年財務諸表を公開している。",
+    "ja_highlight": [
+     "財務諸表"
+    ]
+   }
+  ],
+  "usage_note_ja": "ビジネスでは「財務諸表」の意味で使う。",
+  "similar_ja": [
+   {
+    "phrase": "bank statement",
+    "note_ja": "「残高証明書」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "full-time student",
+  "extra_examples": [
+   {
+    "en": "You must be a full-time student to get a visa.",
+    "ja": "ビザを取るには正規学生でなければならない。",
+    "ja_highlight": [
+     "正規学生"
+    ]
+   },
+   {
+    "en": "She works while being a full-time student.",
+    "ja": "彼女はフルタイムの学生でありながら働いている。",
+    "ja_highlight": [
+     "フルタイムの学生"
+    ]
+   }
+  ],
+  "usage_note_ja": "part-time student と対比される。",
+  "similar_ja": [
+   {
+    "phrase": "part-time student",
+    "note_ja": "「パートタイムの学生」反対の意味"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "part-time student",
+   "course load"
+  ]
+ },
+ {
+  "phrase": "ganglion cell",
+  "extra_examples": [
+   {
+    "en": "Ganglion cells send signals from the eye to the brain.",
+    "ja": "神経節細胞は目から脳へ信号を送る。",
+    "ja_highlight": [
+     "神経節細胞"
+    ]
+   },
+   {
+    "en": "Glaucoma damages ganglion cells.",
+    "ja": "緑内障は神経節細胞を傷つける。",
+    "ja_highlight": [
+     "神経節細胞"
+    ]
+   }
+  ],
+  "usage_note_ja": "医学・生物学の用語。",
+  "similar_ja": [
+   {
+    "phrase": "neuron",
+    "note_ja": "「神経細胞」"
+   }
+  ],
+  "origin_ja": "ganglion はギリシャ語の「こぶ」。",
+  "related_phrases": [
+   "nervous system"
+  ]
+ },
+ {
+  "phrase": "general education",
+  "extra_examples": [
+   {
+    "en": "Students take general education courses in their first two years.",
+    "ja": "学生は最初の2年間で一般教養の科目を取る。",
+    "ja_highlight": [
+     "一般教養"
+    ]
+   },
+   {
+    "en": "General education includes science and the arts.",
+    "ja": "一般教養には理系と文系の両方がある。",
+    "ja_highlight": [
+     "一般教養"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの大学では gen ed と略す。",
+  "similar_ja": [
+   {
+    "phrase": "liberal arts",
+    "note_ja": "「教養科目」"
+   },
+   {
+    "phrase": "core curriculum",
+    "note_ja": "「必修科目群」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "liberal arts",
+   "core curriculum"
+  ]
+ },
+ {
+  "phrase": "generation gap",
+  "extra_examples": [
+   {
+    "en": "There's a generation gap between me and my parents.",
+    "ja": "両親と私の間には世代の断絶がある。",
+    "ja_highlight": [
+     "世代の断絶"
+    ]
+   },
+   {
+    "en": "Social media has widened the generation gap.",
+    "ja": "SNSが世代間のずれを広げた。",
+    "ja_highlight": [
+     "世代間のずれ"
+    ]
+   }
+  ],
+  "usage_note_ja": "日本語の「ジェネレーションギャップ」と同じ。",
+  "similar_ja": [
+   {
+    "phrase": "culture gap",
+    "note_ja": "「文化の違い」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "go over",
+  "extra_examples": [
+   {
+    "en": "Let's go over the main points again.",
+    "ja": "要点をもう一度見直そう。",
+    "ja_highlight": [
+     "見直そう"
+    ]
+   },
+   {
+    "en": "I went over my notes before the exam.",
+    "ja": "試験の前にノートを復習した。",
+    "ja_highlight": [
+     "復習した"
+    ]
+   }
+  ],
+  "usage_note_ja": "「〜を越える」「向こうへ行く」の意味もある。",
+  "similar_ja": [
+   {
+    "phrase": "review",
+    "note_ja": "「復習する」"
+   },
+   {
+    "phrase": "look over",
+    "note_ja": "「ざっと目を通す」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "grading system",
+  "extra_examples": [
+   {
+    "en": "The grading system goes from A to F.",
+    "ja": "成績評価法はAからFまである。",
+    "ja_highlight": [
+     "成績評価法"
+    ]
+   },
+   {
+    "en": "Japan and the US use different grading systems.",
+    "ja": "日本とアメリカでは成績評価の仕組みが違う。",
+    "ja_highlight": [
+     "成績評価の仕組み"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスでは marking system とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "pass-fail grading system",
+    "note_ja": "「合否評価制」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "pass-fail grading system"
+  ]
+ },
+ {
+  "phrase": "graduate assistant",
+  "extra_examples": [
+   {
+    "en": "She works as a graduate assistant in the chemistry lab.",
+    "ja": "彼女は化学の研究室で大学院生助手として働いている。",
+    "ja_highlight": [
+     "大学院生助手"
+    ]
+   },
+   {
+    "en": "Graduate assistants get free tuition.",
+    "ja": "大学院生助手は授業料が免除される。",
+    "ja_highlight": [
+     "大学院生助手"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの大学の用語。授業担当は teaching assistant（TA）。",
+  "similar_ja": [
+   {
+    "phrase": "teaching assistant",
+    "note_ja": "「ティーチングアシスタント」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "health centre",
+  "extra_examples": [
+   {
+    "en": "Go to the health centre if you feel ill.",
+    "ja": "具合が悪ければ保健センターに行って。",
+    "ja_highlight": [
+     "保健センター"
+    ]
+   },
+   {
+    "en": "The university health centre is free for students.",
+    "ja": "大学の保健センターは学生は無料だ。",
+    "ja_highlight": [
+     "保健センター"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカでは center と書く。",
+  "similar_ja": [
+   {
+    "phrase": "clinic",
+    "note_ja": "「診療所」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "medical insurance"
+  ]
+ },
+ {
+  "phrase": "honor society",
+  "extra_examples": [
+   {
+    "en": "She was invited to join the honor society.",
+    "ja": "彼女は優等生協会に招かれた。",
+    "ja_highlight": [
+     "優等生協会"
+    ]
+   },
+   {
+    "en": "Phi Beta Kappa is a famous honor society.",
+    "ja": "ファイ・ベータ・カッパは有名な成績優秀者クラブだ。",
+    "ja_highlight": [
+     "成績優秀者クラブ"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの言い方。イギリスでは honour と書く。",
+  "similar_ja": [
+   {
+    "phrase": "honors program",
+    "note_ja": "「優等生プログラム」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "honors program"
+  ]
+ },
+ {
+  "phrase": "honors program",
+  "extra_examples": [
+   {
+    "en": "He was accepted into the honors program.",
+    "ja": "彼は優等生プログラムに入った。",
+    "ja_highlight": [
+     "優等生プログラム"
+    ]
+   },
+   {
+    "en": "The honors program has small classes.",
+    "ja": "優等生プログラムは少人数のクラスだ。",
+    "ja_highlight": [
+     "優等生プログラム"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの大学の言い方。",
+  "similar_ja": [
+   {
+    "phrase": "honor society",
+    "note_ja": "「優等生協会」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "honor society"
+  ]
+ },
+ {
+  "phrase": "mortality rate",
+  "extra_examples": [
+   {
+    "en": "The mortality rate has dropped.",
+    "ja": "死亡率は下がった。",
+    "ja_highlight": [
+     "死亡率"
+    ]
+   },
+   {
+    "en": "The disease has a high mortality rate.",
+    "ja": "その病気は死亡率が高い。",
+    "ja_highlight": [
+     "死亡率"
+    ]
+   }
+  ],
+  "usage_note_ja": "death rate とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "death rate",
+    "note_ja": "「死亡率」"
+   },
+   {
+    "phrase": "fertility rate",
+    "note_ja": "「出生率」"
+   }
+  ],
+  "origin_ja": "mortal はラテン語の「死（mors）」から。",
+  "related_phrases": [
+   "fertility rate"
+  ]
+ },
+ {
+  "phrase": "national pension system",
+  "extra_examples": [
+   {
+    "en": "Everyone over 20 joins the national pension system.",
+    "ja": "20歳以上は全員国民年金制度に入る。",
+    "ja_highlight": [
+     "国民年金制度"
+    ]
+   },
+   {
+    "en": "The national pension system faces problems.",
+    "ja": "国民年金制度は問題を抱えている。",
+    "ja_highlight": [
+     "国民年金制度"
+    ]
+   }
+  ],
+  "usage_note_ja": "日本の制度の英訳としてよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "old-age pension",
+    "note_ja": "「老齢年金」"
+   },
+   {
+    "phrase": "state pension",
+    "note_ja": "イギリスの「国の年金」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "old-age pension"
+  ]
+ },
+ {
+  "phrase": "nuclear family",
+  "extra_examples": [
+   {
+    "en": "The nuclear family is now the norm.",
+    "ja": "今は核家族が普通だ。",
+    "ja_highlight": [
+     "核家族"
+    ]
+   },
+   {
+    "en": "Nuclear families became common after the war.",
+    "ja": "戦後に核家族が一般的になった。",
+    "ja_highlight": [
+     "核家族"
+    ]
+   }
+  ],
+  "usage_note_ja": "extended family と対比される。",
+  "similar_ja": [
+   {
+    "phrase": "extended family",
+    "note_ja": "「拡大家族」反対の意味"
+   }
+  ],
+  "origin_ja": "nucleus（核）のように家族の中心だけという意味。",
+  "related_phrases": [
+   "extended family",
+   "single-parent household"
+  ]
+ },
+ {
+  "phrase": "old-age pension",
+  "extra_examples": [
+   {
+    "en": "My grandmother lives on her old-age pension.",
+    "ja": "祖母は老齢年金で暮らしている。",
+    "ja_highlight": [
+     "老齢年金"
+    ]
+   },
+   {
+    "en": "The old-age pension starts at 65.",
+    "ja": "老齢年金は65歳から支給される。",
+    "ja_highlight": [
+     "老齢年金"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスでは今は state pension と言う。",
+  "similar_ja": [
+   {
+    "phrase": "state pension",
+    "note_ja": "イギリスの「国の年金」"
+   },
+   {
+    "phrase": "national pension system",
+    "note_ja": "「国民年金制度」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "national pension system"
+  ]
+ },
+ {
+  "phrase": "population density",
+  "extra_examples": [
+   {
+    "en": "Tokyo has a very high population density.",
+    "ja": "東京は人口密度がとても高い。",
+    "ja_highlight": [
+     "人口密度"
+    ]
+   },
+   {
+    "en": "Population density is low in the countryside.",
+    "ja": "田舎は人口密度が低い。",
+    "ja_highlight": [
+     "人口密度"
+    ]
+   }
+  ],
+  "usage_note_ja": "high / low population density の形で使う。",
+  "similar_ja": [
+   {
+    "phrase": "population explosion",
+    "note_ja": "「人口爆発」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "population explosion"
+  ]
+ }
+]

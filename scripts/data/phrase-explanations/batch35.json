@@ -1,0 +1,1509 @@
+[
+ {
+  "phrase": "population explosion",
+  "extra_examples": [
+   {
+    "en": "The population explosion put pressure on food supplies.",
+    "ja": "人口爆発が食料供給を圧迫した。",
+    "ja_highlight": [
+     "人口爆発"
+    ]
+   },
+   {
+    "en": "Africa is experiencing a population explosion.",
+    "ja": "アフリカでは人口爆発が起きている。",
+    "ja_highlight": [
+     "人口爆発"
+    ]
+   }
+  ],
+  "usage_note_ja": "ニュース・社会科の用語。",
+  "similar_ja": [
+   {
+    "phrase": "population growth",
+    "note_ja": "「人口増加」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "population density",
+   "fertility rate"
+  ]
+ },
+ {
+  "phrase": "psychiatric examination",
+  "extra_examples": [
+   {
+    "en": "The court ordered a psychiatric examination.",
+    "ja": "裁判所は精神鑑定を命じた。",
+    "ja_highlight": [
+     "精神鑑定"
+    ]
+   },
+   {
+    "en": "He underwent a psychiatric examination.",
+    "ja": "彼は精神鑑定を受けた。",
+    "ja_highlight": [
+     "精神鑑定"
+    ]
+   }
+  ],
+  "usage_note_ja": "psychiatric evaluation とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "psychiatric evaluation",
+    "note_ja": "「精神鑑定」"
+   }
+  ],
+  "origin_ja": "psychiatry はギリシャ語の「心（psyche）」＋「治療」。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "ruling party",
+  "extra_examples": [
+   {
+    "en": "The ruling party lost the election.",
+    "ja": "与党は選挙に負けた。",
+    "ja_highlight": [
+     "与党"
+    ]
+   },
+   {
+    "en": "The ruling party has a majority.",
+    "ja": "与党が過半数を持っている。",
+    "ja_highlight": [
+     "与党"
+    ]
+   }
+  ],
+  "usage_note_ja": "governing party とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "opposition party",
+    "note_ja": "「野党」反対の意味"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "opposition party",
+   "cabinet meeting"
+  ]
+ },
+ {
+  "phrase": "single-parent household",
+  "extra_examples": [
+   {
+    "en": "She grew up in a single-parent household.",
+    "ja": "彼女はひとり親家庭で育った。",
+    "ja_highlight": [
+     "ひとり親家庭"
+    ]
+   },
+   {
+    "en": "Single-parent households are increasing.",
+    "ja": "ひとり親家庭が増えている。",
+    "ja_highlight": [
+     "ひとり親家庭"
+    ]
+   }
+  ],
+  "usage_note_ja": "single-parent family とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "single-parent family",
+    "note_ja": "「ひとり親家庭」"
+   },
+   {
+    "phrase": "nuclear family",
+    "note_ja": "「核家族」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "nuclear family"
+  ]
+ },
+ {
+  "phrase": "the Anglican Church",
+  "extra_examples": [
+   {
+    "en": "The Anglican Church broke away from Rome in the 16th century.",
+    "ja": "イギリス国教会は16世紀にローマから分かれた。",
+    "ja_highlight": [
+     "イギリス国教会"
+    ]
+   },
+   {
+    "en": "She is a member of the Anglican Church.",
+    "ja": "彼女はイギリス国教会の信者だ。",
+    "ja_highlight": [
+     "イギリス国教会"
+    ]
+   }
+  ],
+  "usage_note_ja": "イングランドのものは the Church of England とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "the Church of England",
+    "note_ja": "「イングランド国教会」"
+   }
+  ],
+  "origin_ja": "Anglican はラテン語の「イングランドの」。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "the Crusades",
+  "extra_examples": [
+   {
+    "en": "The Crusades lasted for about 200 years.",
+    "ja": "十字軍は約200年続いた。",
+    "ja_highlight": [
+     "十字軍"
+    ]
+   },
+   {
+    "en": "Many knights died in the Crusades.",
+    "ja": "多くの騎士が十字軍で死んだ。",
+    "ja_highlight": [
+     "十字軍"
+    ]
+   }
+  ],
+  "usage_note_ja": "複数形で歴史上の遠征全体を指す。crusade 単独では「運動、改革運動」の意味でも使う。",
+  "similar_ja": [
+   {
+    "phrase": "crusade",
+    "note_ja": "「改革運動」"
+   }
+  ],
+  "origin_ja": "crusade は「十字架（cross）の印をつける」こと。兵士が十字の印をつけたことから。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "the disabled",
+  "extra_examples": [
+   {
+    "en": "The building has facilities for the disabled.",
+    "ja": "その建物には障害者向けの設備がある。",
+    "ja_highlight": [
+     "障害者"
+    ]
+   },
+   {
+    "en": "Parking spaces are reserved for the disabled.",
+    "ja": "駐車場の一部は障害者用だ。",
+    "ja_highlight": [
+     "障害者"
+    ]
+   }
+  ],
+  "usage_note_ja": "今は disabled people や people with disabilities のほうが好まれる。",
+  "similar_ja": [
+   {
+    "phrase": "disabled people",
+    "note_ja": "「障害のある人々」"
+   },
+   {
+    "phrase": "people with disabilities",
+    "note_ja": "「障害のある人々」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "the Ecumenical Movement",
+  "extra_examples": [
+   {
+    "en": "The Ecumenical Movement aims to unite Christians.",
+    "ja": "世界教会運動はキリスト教徒の一致を目指す。",
+    "ja_highlight": [
+     "世界教会運動"
+    ]
+   },
+   {
+    "en": "The Pope supported the Ecumenical Movement.",
+    "ja": "教皇は世界教会運動を支持した。",
+    "ja_highlight": [
+     "世界教会運動"
+    ]
+   }
+  ],
+  "usage_note_ja": "宗教・歴史の用語。",
+  "similar_ja": [
+   {
+    "phrase": "interfaith dialogue",
+    "note_ja": "「宗教間対話」"
+   }
+  ],
+  "origin_ja": "ecumenical はギリシャ語の「人の住む世界全体の」。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "upward mobility",
+  "extra_examples": [
+   {
+    "en": "Education is a path to upward mobility.",
+    "ja": "教育は上昇移動への道だ。",
+    "ja_highlight": [
+     "上昇移動"
+    ]
+   },
+   {
+    "en": "Upward mobility has slowed in many countries.",
+    "ja": "多くの国で上昇移動が鈍っている。",
+    "ja_highlight": [
+     "上昇移動"
+    ]
+   }
+  ],
+  "usage_note_ja": "social mobility（社会移動）の一種。",
+  "similar_ja": [
+   {
+    "phrase": "social mobility",
+    "note_ja": "「社会移動」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "women's lib",
+  "extra_examples": [
+   {
+    "en": "My mother was part of women's lib in the 70s.",
+    "ja": "母は70年代に女性解放運動に加わっていた。",
+    "ja_highlight": [
+     "女性解放運動"
+    ]
+   },
+   {
+    "en": "Women's lib changed attitudes to work.",
+    "ja": "女性解放運動は仕事への考え方を変えた。",
+    "ja_highlight": [
+     "女性解放運動"
+    ]
+   }
+  ],
+  "usage_note_ja": "少し古い言い方。今は feminism や the women's movement と言う。",
+  "similar_ja": [
+   {
+    "phrase": "feminism",
+    "note_ja": "「フェミニズム」"
+   },
+   {
+    "phrase": "the women's movement",
+    "note_ja": "「女性運動」"
+   }
+  ],
+  "origin_ja": "women's liberation（女性の解放）の略。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "housing office",
+  "extra_examples": [
+   {
+    "en": "Ask the housing office about dorm rooms.",
+    "ja": "寮の部屋については住居課に聞いて。",
+    "ja_highlight": [
+     "住居課"
+    ]
+   },
+   {
+    "en": "The housing office helped me find a flat.",
+    "ja": "住居課が部屋探しを手伝ってくれた。",
+    "ja_highlight": [
+     "住居課"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの大学の用語。",
+  "similar_ja": [
+   {
+    "phrase": "accommodation office",
+    "note_ja": "イギリスの「住居課」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "meal plan"
+  ]
+ },
+ {
+  "phrase": "immunisation requirement",
+  "extra_examples": [
+   {
+    "en": "Check the immunisation requirements before you arrive.",
+    "ja": "来る前に予防接種の証明義務を確認して。",
+    "ja_highlight": [
+     "予防接種の証明義務"
+    ]
+   },
+   {
+    "en": "I couldn't register because I missed an immunisation requirement.",
+    "ja": "予防接種の証明義務を満たしていなかったので登録できなかった。",
+    "ja_highlight": [
+     "予防接種の証明義務"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカでは immunization と書く。",
+  "similar_ja": [
+   {
+    "phrase": "vaccination record",
+    "note_ja": "「予防接種の記録」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "health centre"
+  ]
+ },
+ {
+  "phrase": "independent study",
+  "extra_examples": [
+   {
+    "en": "I'm doing an independent study on local history.",
+    "ja": "地元の歴史について個人研究をしている。",
+    "ja_highlight": [
+     "個人研究"
+    ]
+   },
+   {
+    "en": "Independent study counts for three credits.",
+    "ja": "自主研究は3単位になる。",
+    "ja_highlight": [
+     "自主研究"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの大学の用語。",
+  "similar_ja": [
+   {
+    "phrase": "research paper",
+    "note_ja": "「研究論文」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "research paper"
+  ]
+ },
+ {
+  "phrase": "instructor evaluation sheet",
+  "extra_examples": [
+   {
+    "en": "Please fill in the instructor evaluation sheet.",
+    "ja": "教員評価表に記入してください。",
+    "ja_highlight": [
+     "教員評価表"
+    ]
+   },
+   {
+    "en": "Instructor evaluation sheets are anonymous.",
+    "ja": "教員評価表は匿名だ。",
+    "ja_highlight": [
+     "教員評価表"
+    ]
+   }
+  ],
+  "usage_note_ja": "course evaluation とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "course evaluation",
+    "note_ja": "「授業評価」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "interdisciplinary major",
+  "extra_examples": [
+   {
+    "en": "Environmental studies is an interdisciplinary major.",
+    "ja": "環境学は学際的専攻だ。",
+    "ja_highlight": [
+     "学際的専攻"
+    ]
+   },
+   {
+    "en": "She designed her own interdisciplinary major.",
+    "ja": "彼女は自分で学際的専攻を組んだ。",
+    "ja_highlight": [
+     "学際的専攻"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの大学の用語。",
+  "similar_ja": [
+   {
+    "phrase": "double major",
+    "note_ja": "「二重専攻」"
+   }
+  ],
+  "origin_ja": "inter（間）＋ discipline（学問分野）。",
+  "related_phrases": [
+   "double major"
+  ]
+ },
+ {
+  "phrase": "joint degree",
+  "extra_examples": [
+   {
+    "en": "She earned a joint degree in law and business.",
+    "ja": "彼女は法学と経営学の共同学位を取った。",
+    "ja_highlight": [
+     "共同学位"
+    ]
+   },
+   {
+    "en": "The two universities offer a joint degree.",
+    "ja": "その2大学は共同学位を出している。",
+    "ja_highlight": [
+     "共同学位"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスでは2分野を学ぶ joint honours という言い方もある。",
+  "similar_ja": [
+   {
+    "phrase": "double major",
+    "note_ja": "「二重専攻」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "double major"
+  ]
+ },
+ {
+  "phrase": "Juris Doctor",
+  "extra_examples": [
+   {
+    "en": "He received his Juris Doctor from Harvard.",
+    "ja": "彼はハーバードで法務博士を取った。",
+    "ja_highlight": [
+     "法務博士"
+    ]
+   },
+   {
+    "en": "A Juris Doctor takes three years.",
+    "ja": "法務博士は3年かかる。",
+    "ja_highlight": [
+     "法務博士"
+    ]
+   }
+  ],
+  "usage_note_ja": "普通は JD と言う。",
+  "similar_ja": [
+   {
+    "phrase": "JD",
+    "note_ja": "「法務博士」"
+   }
+  ],
+  "origin_ja": "ラテン語で「法の博士」。",
+  "related_phrases": [
+   "professional school"
+  ]
+ },
+ {
+  "phrase": "late registration",
+  "extra_examples": [
+   {
+    "en": "There's a fee for late registration.",
+    "ja": "遅延登録には料金がかかる。",
+    "ja_highlight": [
+     "遅延登録"
+    ]
+   },
+   {
+    "en": "Late registration ends on Friday.",
+    "ja": "遅延登録は金曜に締め切られる。",
+    "ja_highlight": [
+     "遅延登録"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの大学の用語。",
+  "similar_ja": [
+   {
+    "phrase": "register for",
+    "note_ja": "「登録する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "register for"
+  ]
+ },
+ {
+  "phrase": "leave of absence",
+  "extra_examples": [
+   {
+    "en": "She took a leave of absence to care for her mother.",
+    "ja": "彼女は母の介護のために休学した。",
+    "ja_highlight": [
+     "休学"
+    ]
+   },
+   {
+    "en": "He is on leave of absence from work.",
+    "ja": "彼は休職中だ。",
+    "ja_highlight": [
+     "休職"
+    ]
+   }
+  ],
+  "usage_note_ja": "仕事なら「休職」、学校なら「休学」。",
+  "similar_ja": [
+   {
+    "phrase": "sabbatical",
+    "note_ja": "「研究休暇」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "liberal arts",
+  "extra_examples": [
+   {
+    "en": "She studied liberal arts at college.",
+    "ja": "彼女は大学で教養科目を学んだ。",
+    "ja_highlight": [
+     "教養科目"
+    ]
+   },
+   {
+    "en": "A liberal arts education teaches you to think.",
+    "ja": "一般教養の教育は考える力を育てる。",
+    "ja_highlight": [
+     "一般教養"
+    ]
+   }
+  ],
+  "usage_note_ja": "liberal arts college とも関連。",
+  "similar_ja": [
+   {
+    "phrase": "general education",
+    "note_ja": "「一般教養」"
+   }
+  ],
+  "origin_ja": "ラテン語の artes liberales（自由人の学問）から。",
+  "related_phrases": [
+   "general education",
+   "liberal arts college"
+  ]
+ },
+ {
+  "phrase": "liberal arts college",
+  "extra_examples": [
+   {
+    "en": "She chose a small liberal arts college.",
+    "ja": "彼女は小さなリベラルアーツ大学を選んだ。",
+    "ja_highlight": [
+     "リベラルアーツ大学"
+    ]
+   },
+   {
+    "en": "Liberal arts colleges have small classes.",
+    "ja": "教養大学は少人数の授業だ。",
+    "ja_highlight": [
+     "教養大学"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの大学の種類。",
+  "similar_ja": [
+   {
+    "phrase": "university",
+    "note_ja": "「総合大学」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "liberal arts"
+  ]
+ },
+ {
+  "phrase": "lower-division course",
+  "extra_examples": [
+   {
+    "en": "Lower-division courses are for first- and second-year students.",
+    "ja": "下級課程科目は1・2年生向けだ。",
+    "ja_highlight": [
+     "下級課程科目"
+    ]
+   },
+   {
+    "en": "I still need two lower-division courses.",
+    "ja": "下級課程科目があと二つ必要だ。",
+    "ja_highlight": [
+     "下級課程科目"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの大学の用語。",
+  "similar_ja": [
+   {
+    "phrase": "upper-division course",
+    "note_ja": "「上級課程科目」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "course number"
+  ]
+ },
+ {
+  "phrase": "make-up exam",
+  "extra_examples": [
+   {
+    "en": "I missed the test, so I'll take a make-up exam.",
+    "ja": "試験を休んだので追試験を受ける。",
+    "ja_highlight": [
+     "追試験"
+    ]
+   },
+   {
+    "en": "The make-up exam is next Monday.",
+    "ja": "追試験は来週月曜だ。",
+    "ja_highlight": [
+     "追試験"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの言い方。イギリスでは resit は「再試験」で意味が少し違う。",
+  "similar_ja": [
+   {
+    "phrase": "resit",
+    "note_ja": "イギリスの「再試験」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "final exam"
+  ]
+ },
+ {
+  "phrase": "meal plan",
+  "extra_examples": [
+   {
+    "en": "I signed up for the meal plan.",
+    "ja": "ミールプランに申し込んだ。",
+    "ja_highlight": [
+     "ミールプラン"
+    ]
+   },
+   {
+    "en": "The meal plan includes three meals a day.",
+    "ja": "その食事プランは1日3食付きだ。",
+    "ja_highlight": [
+     "食事プラン"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの大学の用語。",
+  "similar_ja": [
+   {
+    "phrase": "dining hall",
+    "note_ja": "「学生食堂」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "housing office"
+  ]
+ },
+ {
+  "phrase": "medical insurance",
+  "extra_examples": [
+   {
+    "en": "Do you have medical insurance?",
+    "ja": "医療保険に入ってる？",
+    "ja_highlight": [
+     "医療保険"
+    ]
+   },
+   {
+    "en": "International students must buy medical insurance.",
+    "ja": "留学生は医療保険に入らなければならない。",
+    "ja_highlight": [
+     "医療保険"
+    ]
+   }
+  ],
+  "usage_note_ja": "health insurance のほうがよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "health insurance",
+    "note_ja": "「健康保険」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "health centre"
+  ]
+ },
+ {
+  "phrase": "midterm exam",
+  "extra_examples": [
+   {
+    "en": "I studied all night for the midterm exam.",
+    "ja": "中間試験のために徹夜で勉強した。",
+    "ja_highlight": [
+     "中間試験"
+    ]
+   },
+   {
+    "en": "The midterm exam counts for 30%.",
+    "ja": "中間試験は30%を占める。",
+    "ja_highlight": [
+     "中間試験"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では midterm(s) と言う。",
+  "similar_ja": [
+   {
+    "phrase": "final exam",
+    "note_ja": "「期末試験」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "final exam"
+  ]
+ },
+ {
+  "phrase": "natural science",
+  "extra_examples": [
+   {
+    "en": "Physics is a natural science.",
+    "ja": "物理学は自然科学だ。",
+    "ja_highlight": [
+     "自然科学"
+    ]
+   },
+   {
+    "en": "She teaches natural science at high school.",
+    "ja": "彼女は高校で自然科学を教えている。",
+    "ja_highlight": [
+     "自然科学"
+    ]
+   }
+  ],
+  "usage_note_ja": "複数形 the natural sciences でも使う。",
+  "similar_ja": [
+   {
+    "phrase": "physical science",
+    "note_ja": "「物理科学」"
+   },
+   {
+    "phrase": "social science",
+    "note_ja": "「社会科学」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "physical science"
+  ]
+ },
+ {
+  "phrase": "notary public",
+  "extra_examples": [
+   {
+    "en": "Have the document signed in front of a notary public.",
+    "ja": "公証人の前で書類に署名して。",
+    "ja_highlight": [
+     "公証人"
+    ]
+   },
+   {
+    "en": "The notary public stamped the form.",
+    "ja": "公証人が書類に印を押した。",
+    "ja_highlight": [
+     "公証人"
+    ]
+   }
+  ],
+  "usage_note_ja": "複数形は notaries public。",
+  "similar_ja": [
+   {
+    "phrase": "solicitor",
+    "note_ja": "イギリスの「事務弁護士」"
+   }
+  ],
+  "origin_ja": "notary はラテン語の「書記」。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "office hours",
+  "extra_examples": [
+   {
+    "en": "Come to my office hours if you have questions.",
+    "ja": "質問があればオフィスアワーに来て。",
+    "ja_highlight": [
+     "オフィスアワー"
+    ]
+   },
+   {
+    "en": "Her office hours are on Tuesdays.",
+    "ja": "彼女のオフィスアワーは火曜だ。",
+    "ja_highlight": [
+     "オフィスアワー"
+    ]
+   }
+  ],
+  "usage_note_ja": "一般には「営業時間、勤務時間」の意味もある。",
+  "similar_ja": [
+   {
+    "phrase": "consultation hours",
+    "note_ja": "「相談時間」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "on-campus work",
+  "extra_examples": [
+   {
+    "en": "International students can do on-campus work.",
+    "ja": "留学生は学内アルバイトができる。",
+    "ja_highlight": [
+     "学内アルバイト"
+    ]
+   },
+   {
+    "en": "I found on-campus work at the library.",
+    "ja": "図書館で学内アルバイトを見つけた。",
+    "ja_highlight": [
+     "学内アルバイト"
+    ]
+   }
+  ],
+  "usage_note_ja": "on-campus job とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "part-time job",
+    "note_ja": "「アルバイト」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "practical training"
+  ]
+ },
+ {
+  "phrase": "online application",
+  "extra_examples": [
+   {
+    "en": "Complete the online application by March.",
+    "ja": "3月までにオンライン出願を済ませて。",
+    "ja_highlight": [
+     "オンライン出願"
+    ]
+   },
+   {
+    "en": "The online application takes an hour.",
+    "ja": "オンライン出願は1時間かかる。",
+    "ja_highlight": [
+     "オンライン出願"
+    ]
+   }
+  ],
+  "usage_note_ja": "apply online（オンラインで申し込む）の形でもよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "application form",
+    "note_ja": "「申込書」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "prospective student"
+  ]
+ },
+ {
+  "phrase": "open admission",
+  "extra_examples": [
+   {
+    "en": "Community colleges have open admission.",
+    "ja": "コミュニティカレッジは無試験入学だ。",
+    "ja_highlight": [
+     "無試験入学"
+    ]
+   },
+   {
+    "en": "The university has an open admission policy.",
+    "ja": "その大学はオープンアドミッション方式だ。",
+    "ja_highlight": [
+     "オープンアドミッション"
+    ]
+   }
+  ],
+  "usage_note_ja": "open enrollment とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "selective admission",
+    "note_ja": "「選抜入学」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "community college"
+  ]
+ },
+ {
+  "phrase": "open-book exam",
+  "extra_examples": [
+   {
+    "en": "The final is an open-book exam.",
+    "ja": "期末は持ち込み可の試験だ。",
+    "ja_highlight": [
+     "持ち込み可の試験"
+    ]
+   },
+   {
+    "en": "Open-book exams are not always easier.",
+    "ja": "持ち込み可の試験が簡単とは限らない。",
+    "ja_highlight": [
+     "持ち込み可の試験"
+    ]
+   }
+  ],
+  "usage_note_ja": "反対は closed-book exam。",
+  "similar_ja": [
+   {
+    "phrase": "take-home exam",
+    "note_ja": "「持ち帰り試験」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "final exam"
+  ]
+ },
+ {
+  "phrase": "oral exam",
+  "extra_examples": [
+   {
+    "en": "The oral exam lasts 15 minutes.",
+    "ja": "口頭試験は15分だ。",
+    "ja_highlight": [
+     "口頭試験"
+    ]
+   },
+   {
+    "en": "I was nervous before my oral exam.",
+    "ja": "口頭試験の前は緊張した。",
+    "ja_highlight": [
+     "口頭試験"
+    ]
+   }
+  ],
+  "usage_note_ja": "語学試験では speaking test とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "written exam",
+    "note_ja": "「筆記試験」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "final exam"
+  ]
+ },
+ {
+  "phrase": "parking sticker",
+  "extra_examples": [
+   {
+    "en": "Put your parking sticker on the windscreen.",
+    "ja": "駐車証をフロントガラスに貼って。",
+    "ja_highlight": [
+     "駐車証"
+    ]
+   },
+   {
+    "en": "I need to buy a parking sticker for campus.",
+    "ja": "大学の駐車証を買わなければならない。",
+    "ja_highlight": [
+     "駐車証"
+    ]
+   }
+  ],
+  "usage_note_ja": "parking permit とも言う。アメリカではフロントガラスは windshield。",
+  "similar_ja": [
+   {
+    "phrase": "parking permit",
+    "note_ja": "「駐車許可証」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "part-time student",
+  "extra_examples": [
+   {
+    "en": "As a part-time student, I take two classes.",
+    "ja": "パートタイムの学生なので二つの授業を取っている。",
+    "ja_highlight": [
+     "パートタイムの学生"
+    ]
+   },
+   {
+    "en": "Many part-time students work full-time.",
+    "ja": "パートタイムの学生の多くはフルタイムで働いている。",
+    "ja_highlight": [
+     "パートタイムの学生"
+    ]
+   }
+  ],
+  "usage_note_ja": "full-time student と対比される。",
+  "similar_ja": [
+   {
+    "phrase": "full-time student",
+    "note_ja": "「正規学生」反対の意味"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "full-time student"
+  ]
+ },
+ {
+  "phrase": "pass-fail grading system",
+  "extra_examples": [
+   {
+    "en": "This class uses a pass-fail grading system.",
+    "ja": "この授業は合否評価制だ。",
+    "ja_highlight": [
+     "合否評価制"
+    ]
+   },
+   {
+    "en": "A pass-fail grading system reduces stress.",
+    "ja": "合否評価制はストレスを減らす。",
+    "ja_highlight": [
+     "合否評価制"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では pass/fail だけで言う。",
+  "similar_ja": [
+   {
+    "phrase": "grading system",
+    "note_ja": "「成績評価法」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "grading system"
+  ]
+ },
+ {
+  "phrase": "personal cheque",
+  "extra_examples": [
+   {
+    "en": "Can I pay by personal cheque?",
+    "ja": "個人小切手で払えますか？",
+    "ja_highlight": [
+     "個人小切手"
+    ]
+   },
+   {
+    "en": "Personal cheques are rarely used now.",
+    "ja": "今は個人小切手はめったに使わない。",
+    "ja_highlight": [
+     "個人小切手"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカでは check と書く。",
+  "similar_ja": [
+   {
+    "phrase": "cheque",
+    "note_ja": "「小切手」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "physical science",
+  "extra_examples": [
+   {
+    "en": "Chemistry is a physical science.",
+    "ja": "化学は物理科学だ。",
+    "ja_highlight": [
+     "物理科学"
+    ]
+   },
+   {
+    "en": "She majored in physical science.",
+    "ja": "彼女は物理科学を専攻した。",
+    "ja_highlight": [
+     "物理科学"
+    ]
+   }
+  ],
+  "usage_note_ja": "生命科学 life science と対比される。",
+  "similar_ja": [
+   {
+    "phrase": "natural science",
+    "note_ja": "「自然科学」"
+   },
+   {
+    "phrase": "life science",
+    "note_ja": "「生命科学」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "natural science"
+  ]
+ },
+ {
+  "phrase": "placement test",
+  "extra_examples": [
+   {
+    "en": "New students take a placement test in maths.",
+    "ja": "新入生は数学のクラス分けテストを受ける。",
+    "ja_highlight": [
+     "クラス分けテスト"
+    ]
+   },
+   {
+    "en": "I did well on the placement test.",
+    "ja": "クラス分けテストはよくできた。",
+    "ja_highlight": [
+     "クラス分けテスト"
+    ]
+   }
+  ],
+  "usage_note_ja": "語学学校でよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "English proficiency test",
+    "note_ja": "「英語力判定テスト」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "English proficiency test"
+  ]
+ },
+ {
+  "phrase": "pop quiz",
+  "extra_examples": [
+   {
+    "en": "The teacher gave us a pop quiz.",
+    "ja": "先生が抜き打ち小テストをした。",
+    "ja_highlight": [
+     "抜き打ち小テスト"
+    ]
+   },
+   {
+    "en": "I wasn't ready for the pop quiz.",
+    "ja": "抜き打ち小テストの準備ができていなかった。",
+    "ja_highlight": [
+     "抜き打ち小テスト"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの言い方。イギリスでは surprise test。",
+  "similar_ja": [
+   {
+    "phrase": "surprise test",
+    "note_ja": "イギリスの「抜き打ちテスト」"
+   }
+  ],
+  "origin_ja": "pop は「ひょいと出てくる」。",
+  "related_phrases": [
+   "midterm exam"
+  ]
+ },
+ {
+  "phrase": "practical training",
+  "extra_examples": [
+   {
+    "en": "Practical training is part of the course.",
+    "ja": "実地研修は課程の一部だ。",
+    "ja_highlight": [
+     "実地研修"
+    ]
+   },
+   {
+    "en": "He did practical training at a hospital.",
+    "ja": "彼は病院で実地研修をした。",
+    "ja_highlight": [
+     "実地研修"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカでは留学生の就労制度 OPT（Optional Practical Training）を指すことも多い。",
+  "similar_ja": [
+   {
+    "phrase": "internship",
+    "note_ja": "「インターンシップ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "on-campus work"
+  ]
+ },
+ {
+  "phrase": "professional school",
+  "extra_examples": [
+   {
+    "en": "Law school is a professional school.",
+    "ja": "ロースクールは専門職大学院だ。",
+    "ja_highlight": [
+     "専門職大学院"
+    ]
+   },
+   {
+    "en": "She applied to several professional schools.",
+    "ja": "彼女はいくつかの専門職大学院に出願した。",
+    "ja_highlight": [
+     "専門職大学院"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの言い方。",
+  "similar_ja": [
+   {
+    "phrase": "graduate school",
+    "note_ja": "「大学院」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "Juris Doctor"
+  ]
+ },
+ {
+  "phrase": "professor emeritus",
+  "extra_examples": [
+   {
+    "en": "He is now a professor emeritus.",
+    "ja": "彼は今は名誉教授だ。",
+    "ja_highlight": [
+     "名誉教授"
+    ]
+   },
+   {
+    "en": "The professor emeritus still gives lectures.",
+    "ja": "その名誉教授は今も講義をしている。",
+    "ja_highlight": [
+     "名誉教授"
+    ]
+   }
+  ],
+  "usage_note_ja": "emeritus professor の語順でもよい。",
+  "similar_ja": [
+   {
+    "phrase": "retired professor",
+    "note_ja": "「退職した教授」"
+   }
+  ],
+  "origin_ja": "emeritus はラテン語の「務めを終えた」。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "prospective student",
+  "extra_examples": [
+   {
+    "en": "The campus tour is for prospective students.",
+    "ja": "キャンパスツアーは入学希望者向けだ。",
+    "ja_highlight": [
+     "入学希望者"
+    ]
+   },
+   {
+    "en": "Prospective students can visit classes.",
+    "ja": "入学希望者は授業を見学できる。",
+    "ja_highlight": [
+     "入学希望者"
+    ]
+   }
+  ],
+  "usage_note_ja": "prospective は「見込みのある、〜になる予定の」。",
+  "similar_ja": [
+   {
+    "phrase": "applicant",
+    "note_ja": "「出願者」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "online application"
+  ]
+ },
+ {
+  "phrase": "qualifying exam",
+  "extra_examples": [
+   {
+    "en": "She passed her qualifying exam.",
+    "ja": "彼女は資格試験に合格した。",
+    "ja_highlight": [
+     "資格試験"
+    ]
+   },
+   {
+    "en": "The qualifying exam takes two days.",
+    "ja": "資格試験は2日かかる。",
+    "ja_highlight": [
+     "資格試験"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの大学院の用語。会話では quals と言う。",
+  "similar_ja": [
+   {
+    "phrase": "comprehensive exam",
+    "note_ja": "「総合試験」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "comprehensive exam"
+  ]
+ },
+ {
+  "phrase": "register for",
+  "extra_examples": [
+   {
+    "en": "Register for classes before Friday.",
+    "ja": "金曜までに授業に登録して。",
+    "ja_highlight": [
+     "登録して"
+    ]
+   },
+   {
+    "en": "I registered for the marathon.",
+    "ja": "マラソンに登録した。",
+    "ja_highlight": [
+     "登録した"
+    ]
+   }
+  ],
+  "usage_note_ja": "sign up for とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "sign up for",
+    "note_ja": "「申し込む」"
+   },
+   {
+    "phrase": "enrol in",
+    "note_ja": "イギリスの「登録する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "late registration"
+  ]
+ },
+ {
+  "phrase": "remedial course",
+  "extra_examples": [
+   {
+    "en": "He had to take a remedial course in maths.",
+    "ja": "彼は数学の補習コースを取らなければならなかった。",
+    "ja_highlight": [
+     "補習コース"
+    ]
+   },
+   {
+    "en": "Remedial courses don't count towards a degree.",
+    "ja": "補習コースは学位の単位にならない。",
+    "ja_highlight": [
+     "補習コース"
+    ]
+   }
+  ],
+  "usage_note_ja": "remedial は「治療の、改善のための」。",
+  "similar_ja": [
+   {
+    "phrase": "developmental course",
+    "note_ja": "「基礎強化コース」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "placement test"
+  ]
+ },
+ {
+  "phrase": "required course",
+  "extra_examples": [
+   {
+    "en": "Statistics is a required course.",
+    "ja": "統計学は必修科目だ。",
+    "ja_highlight": [
+     "必修科目"
+    ]
+   },
+   {
+    "en": "I still have two required courses left.",
+    "ja": "必修科目がまだ二つ残っている。",
+    "ja_highlight": [
+     "必修科目"
+    ]
+   }
+  ],
+  "usage_note_ja": "elective（選択科目）と対比される。",
+  "similar_ja": [
+   {
+    "phrase": "elective",
+    "note_ja": "「選択科目」"
+   },
+   {
+    "phrase": "core curriculum",
+    "note_ja": "「必修科目群」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "core curriculum"
+  ]
+ },
+ {
+  "phrase": "research paper",
+  "extra_examples": [
+   {
+    "en": "I'm writing a research paper on climate change.",
+    "ja": "気候変動について研究論文を書いている。",
+    "ja_highlight": [
+     "研究論文"
+    ]
+   },
+   {
+    "en": "The research paper is due next week.",
+    "ja": "研究論文の締め切りは来週だ。",
+    "ja_highlight": [
+     "研究論文"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの大学では学期末のレポートも research paper と言う。",
+  "similar_ja": [
+   {
+    "phrase": "thesis",
+    "note_ja": "「学位論文」"
+   },
+   {
+    "phrase": "essay",
+    "note_ja": "「小論文」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "case study"
+  ]
+ }
+]
