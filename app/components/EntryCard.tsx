@@ -9,7 +9,6 @@ import CardShell from '@/components/CardShell'
 import CardHeader from '@/components/CardHeader'
 import SenseRow from '@/components/SenseRow'
 import PhraseBadges from '@/components/PhraseBadges'
-import DomainTag from '@/components/DomainTag'
 import { isBritishSense } from '@/lib/britishSenses'
 import SenseExample from '@/components/SenseExample'
 import EtymologyBlock from '@/components/EtymologyBlock'
@@ -35,7 +34,6 @@ type SenseItem = {
   example?: string
   exampleTranslation?: string
   note?: string
-  domains?: string[]
 }
 
 type Props = {
@@ -256,10 +254,7 @@ export default function EntryCard({
                     </Badge>
                     {isBritishSense(sense.senseId) && <PhraseBadges locale="en-GB" displayLocale={displayLocale} />}
                   </div>
-                  <p className="mt-2 text-base font-medium text-black">
-                    {sense.meaning}
-                    {sense.domains?.map((d) => <DomainTag key={d} domain={d} displayLocale={displayLocale} />)}
-                  </p>
+                  <p className="mt-2 text-base font-medium text-black">{sense.meaning}</p>
                   <SenseExample
                     example={sense.example}
                     translation={sense.exampleTranslation}
@@ -289,7 +284,6 @@ export default function EntryCard({
                       example={sense.example}
                       translation={sense.exampleTranslation}
                       note={sense.note}
-                      domains={sense.domains}
                       displayLocale={displayLocale}
                       exampleAudio={wordExampleAudio(headword, sense.senseId, deckId)}
                       grammarTags={grammarTags[sense.senseId]}
