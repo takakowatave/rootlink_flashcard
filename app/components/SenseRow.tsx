@@ -6,7 +6,8 @@ import SenseExample from '@/components/SenseExample'
 import SensePinButton from '@/components/SensePinButton'
 import Badge from '@/components/Badge'
 import GrammarTags, { isRegisterTag, getDisplayedGrammarTag } from '@/components/GrammarTags'
-import PhraseBadges from '@/components/PhraseBadges'
+import DomainTag from '@/components/DomainTag'
+import { LOCALE_LABEL, pickLabel } from '@/lib/phraseLabels'
 import PhraseNotes from '@/components/PhraseNotes'
 
 type Props = {
@@ -38,6 +39,8 @@ type Props = {
   illustration?: { src: string; alt: string }
   // 単語の意味ごとの補足（dictionary_cache の locales.ja.senses[].note）
   note?: string | null
+  // その意味が使われる分野（computing / medicine など）
+  domains?: string[]
 }
 
 export default function SenseRow({
@@ -61,11 +64,17 @@ export default function SenseRow({
   note,
   usEquivalent,
   illustration,
+  domains,
 }: Props) {
   // 口語・軽蔑的などの位相ラベルは、補足があるときだけ灰色の囲みの見出しにする。
   // 補足が無いときに囲みを出すと中身がラベルだけの空き箱に見えるので、意味のすぐ下にラベルだけ出す
   const registerLabels = [...new Set((grammarTags ?? []).filter(isRegisterTag).map((t) => getDisplayedGrammarTag(t, displayLocale)))]
-  const inlineTags = (grammarTags ?? []).filter((t) => !isRegisterTag(t))
+  // 可算・他動詞・イギリス英語など、意味の下に文字だけで並べるもの
+  const regionLabel = pickLabel(LOCALE_LABEL, region, displayLocale)
+  const inlineTags = [
+    ...(grammarTags ?? []).filter((t) => !isRegisterTag(t)),
+    ...(regionLabel ? [regionLabel] : []),
+  ]
   const registerBadges = registerLabels.map((label) => (
     <Badge key={label} shape="square">{label}</Badge>
   ))
@@ -80,6 +89,7 @@ export default function SenseRow({
             <span className="text-muted mr-2">{ordinal}.</span>
           )}
           {meaning}
+          {domains?.map((d) => <DomainTag key={d} domain={d} displayLocale={displayLocale} />)}
         </p>
         {showPinButton && onTogglePin && (
           <div className="-my-2 shrink-0">
@@ -93,10 +103,9 @@ export default function SenseRow({
         )}
       </div>
 
-      {(inlineTags.length > 0 || region || showInlineRegister) && (
+      {(inlineTags.length > 0 || showInlineRegister) && (
         <div className="mt-2 flex flex-wrap items-center gap-2">
           {inlineTags.length > 0 && <GrammarTags tags={inlineTags} displayLocale={displayLocale} />}
-          <PhraseBadges locale={region} displayLocale={displayLocale} />
           {showInlineRegister && registerBadges}
         </div>
       )}

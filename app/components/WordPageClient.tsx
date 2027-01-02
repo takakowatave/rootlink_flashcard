@@ -53,6 +53,7 @@ type ParsedLocalizedSenseItem = {
   meaning: LocalizedText
   example?: LocalizedExample
   noteJa?: string
+  domains?: string[]
   hidden?: boolean
 }
 
@@ -63,6 +64,7 @@ type DisplaySenseItem = {
   example?: string
   exampleTranslation?: string
   note?: string
+  domains?: string[]
 }
 
 // このコンポーネント内で扱う辞書データ shape
@@ -790,6 +792,7 @@ export default function WordPageClient({
               },
               example,
               noteJa: jaLocaleSense?.note,
+              domains: readStringArray(sense.domains),
               hidden: jaLocaleSense?.hidden === true,
             }
           }
@@ -861,6 +864,7 @@ export default function WordPageClient({
           exampleTranslation:
             displayLocale === 'ja' ? sense.example?.ja : undefined,
           note: displayLocale === 'ja' ? sense.noteJa : undefined,
+          domains: sense.domains,
         })),
       ])
     ) as Record<string, DisplaySenseItem[]>
