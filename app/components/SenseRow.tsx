@@ -69,7 +69,7 @@ export default function SenseRow({
   // 口語・軽蔑的などの位相ラベルは、補足があるときだけ灰色の囲みの見出しにする。
   // 補足が無いときに囲みを出すと中身がラベルだけの空き箱に見えるので、意味のすぐ下にラベルだけ出す
   const registerLabels = [...new Set((grammarTags ?? []).filter(isRegisterTag).map((t) => getDisplayedGrammarTag(t, displayLocale)))]
-  // 可算・他動詞・イギリス英語など、意味の下に文字だけで並べるもの
+  // 可算・他動詞・イギリス英語など、意味の下に四角い枠で並べるもの
   const regionLabel = pickLabel(LOCALE_LABEL, region, displayLocale)
   const inlineTags = [
     ...(grammarTags ?? []).filter((t) => !isRegisterTag(t)),

@@ -1,8 +1,10 @@
 'use client'
 
+import Badge from '@/components/Badge'
+
 // sense ごとの文法タグ表示担当
 // grammatical note の日英切り替えとタグ見た目をこのコンポーネントに閉じ込める。
-// 品詞（Badge の丸枠）より下の階層なので、枠を付けず文字だけで出す
+// 品詞（Badge の丸枠）より下の階層なので、四角い枠で見分けられるようにする
 
 type DisplayLocale = 'en' | 'ja'
 
@@ -81,8 +83,10 @@ export default function GrammarTags({ tags, displayLocale }: Props) {
   }
 
   return (
-    <span className="text-xs text-muted">
-      {normalizedTags.map((tag) => getDisplayedGrammarTag(tag, displayLocale)).join(' · ')}
-    </span>
+    <>
+      {normalizedTags.map((tag) => (
+        <Badge key={tag} shape="square">{getDisplayedGrammarTag(tag, displayLocale)}</Badge>
+      ))}
+    </>
   )
 }
