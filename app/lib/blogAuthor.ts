@@ -44,7 +44,7 @@ export const BLOG_AUTHORS: Record<string, BlogAuthor> = {
     // /cuppa は LP にまとめた（2026-12-27）。記事一覧は LP の #blog
     seriesHref: '/cuppa/app#blog',
     links: [
-      { label: 'YouTube', href: 'https://www.youtube.com/@Cuppa_English' },
+      { label: 'YouTube', href: 'https://www.youtube.com/@CuppaEnglishJP' },
       { label: 'TikTok', href: 'https://www.tiktok.com/@cuppa_english___' },
       { label: 'Instagram', href: 'https://www.instagram.com/cuppa__english/' },
     ],
