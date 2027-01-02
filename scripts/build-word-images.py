@@ -25,7 +25,7 @@ SKIP = {
     "allude", "condescending", "dissension", "distend", "ignominious", "insolvent", "manipulate",
     # 絵だけでは意味が伝わらない
     "abduction", "compel", "concur", "confluence", "contravene", "conversely", "dictate", "engender",
-    "expedient", "fluid", "impose", "inject", "malady", "malevolent", "pathological", "provision",
+    "expedient", "fluid", "inject", "malady", "malevolent", "pathological", "provision",
     "resurrection", "retribution",
     "abruptly", "connotation", "dissemble", "inherent", "inhibit", "levy", "manifest", "nominal", "notable",
     "ostensible", "persecution", "precedence", "pretence", "retain", "sanctity", "semblance", "static", "subversive",
