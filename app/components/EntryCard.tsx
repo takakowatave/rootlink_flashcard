@@ -213,7 +213,7 @@ export default function EntryCard({
                 /{shown.ipa}/
               </span>
             )}
-            {!compact && <VariantToggle value={variant} onChange={setVariant} />}
+            {!compact && <VariantToggle size="sm" value={variant} onChange={setVariant} />}
           </div>
         )}
 

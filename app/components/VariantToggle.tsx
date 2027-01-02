@@ -9,6 +9,7 @@ type Props = {
   /** ボタンの文字。既定は UK / US */
   labels?: Record<EnglishVariant, string>
   ariaLabel?: string
+  size?: 'sm' | 'md'
 }
 
 const DEFAULT_LABELS: Record<EnglishVariant, string> = { uk: 'UK', us: 'US' }
@@ -19,6 +20,7 @@ export default function VariantToggle({
   onChange,
   labels = DEFAULT_LABELS,
   ariaLabel = 'UK / US',
+  size,
 }: Props) {
   return (
     <SegmentedToggle
@@ -26,6 +28,7 @@ export default function VariantToggle({
       value={value}
       onChange={onChange}
       ariaLabel={ariaLabel}
+      size={size}
     />
   )
 }
