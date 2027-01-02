@@ -172,11 +172,11 @@ function StoreBadges({ className }: { className: string }) {
 
 export const revalidate = 60
 
-// 「すべての記事を見る」の行き先。会話表現タグは Cuppa の記事だけに付いている
-const ALL_POSTS_HREF = `/blog/tag/${encodeURIComponent('会話表現')}`
+// SNSから来る人にはハリー・ポッターの記事を見せない（記事そのものは公開のまま）
+const HIDDEN_TAG = 'ハリー・ポッター'
 
 export default async function CuppaAppLandingPage() {
-  const posts = await fetchPostsByAuthor('cuppa-english')
+  const posts = (await fetchPostsByAuthor('cuppa-english')).filter((p) => !p.tags?.includes(HIDDEN_TAG))
   return (
     <main>
       {/* ── Hero。主役はアプリ画面（スマホ2台）。見出しで「アプリ」と明言する。
@@ -359,12 +359,7 @@ export default async function CuppaAppLandingPage() {
       {posts.length > 0 && (
         <section id="blog" className="scroll-mt-20 bg-white px-4 py-14">
           <div className="mx-auto flex max-w-[600px] flex-col gap-3">
-            <div className="flex items-center justify-between">
-              <h2 className="text-lg font-bold text-gray-950">イギリス英語の表現ブログ</h2>
-              <Link href={ALL_POSTS_HREF} className="text-sm font-medium text-cuppa hover:text-cuppa-hover">
-                すべて見る →
-              </Link>
-            </div>
+            <h2 className="text-lg font-bold text-gray-950">イギリス英語の表現ブログ</h2>
             <BlogCarousel posts={posts} />
           </div>
         </section>
@@ -389,7 +384,7 @@ export default async function CuppaAppLandingPage() {
       </section>
 
       <nav className="flex flex-wrap justify-center gap-x-6 gap-y-2 bg-white py-6 text-sm text-cuppa-dark">
-        <Link href={ALL_POSTS_HREF} className="hover:underline">
+        <Link href="#blog" className="hover:underline">
           イギリス英語の表現ブログ
         </Link>
         <Link href="/cuppa/app/privacy" className="hover:underline">
