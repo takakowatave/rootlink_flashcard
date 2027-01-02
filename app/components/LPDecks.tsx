@@ -41,6 +41,7 @@ const DECK_GROUPS: DeckGroup[] = [
   {
     key: 'eiken',
     decks: [
+      { slug: 'eiken-grade-2', name: '英検 2級', shortName: '2級', wordCount: 1000, imageLabel: '英検', imageShortName: '2級' },
       { slug: 'eiken-grade-pre-1', name: '英検 準1級', shortName: '準1級', wordCount: 363, imageLabel: '英検', imageShortName: '準1級' },
       { slug: 'eiken-grade-1',     name: '英検 1級',   shortName: '1級',   wordCount: 383, imageLabel: '英検', imageShortName: '1級'  },
     ],
@@ -52,6 +53,7 @@ export default function LPDecks({ locale }: Props) {
 
   const localizedShortName = (groupKey: DeckGroup['key'], raw: string): string => {
     if (groupKey !== 'eiken') return raw
+    if (raw === '2級')   return copy.g2Label
     if (raw === '準1級') return copy.pre1Label
     if (raw === '1級')   return copy.g1Label
     return raw

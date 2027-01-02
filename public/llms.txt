@@ -23,7 +23,7 @@ URL は `https://www.rootlink.app/word/<英単語>` の形です。公開済み�
 
 ## 単語デッキ / Decks
 
-- [デッキ一覧](https://www.rootlink.app/decks): TOEIC 600+ / 730+ / 860+ / 990+ / 頻出、英検 準1級 / 1級、IELTS 5.5 / 6.5 / 7.5、TOEFL 60 / 80 / 100
+- [デッキ一覧](https://www.rootlink.app/decks): TOEIC 600+ / 730+ / 860+ / 990+ / 頻出、英検 2級 / 準1級 / 1級、IELTS 5.5 / 6.5 / 7.5、TOEFL 60 / 80 / 100
 - [Cuppa English](https://www.rootlink.app/cuppa): イギリス英語の会話表現
 
 ## ブログ / Blog

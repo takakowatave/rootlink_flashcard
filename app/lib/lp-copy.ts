@@ -21,6 +21,7 @@ type LpCopy = {
     title: string
     body: string
     groups: Record<'TOEIC' | 'IELTS' | 'TOEFL' | 'eiken', string>
+    g2Label: string
     pre1Label: string
     g1Label: string
   }
@@ -82,6 +83,7 @@ export const lpCopy: Record<DisplayLocale, LpCopy> = {
       title: '試験対策の教材も充実',
       body: 'RootLinkは試験対策にも対応。オリジナルの単語帳も作れますが、幅広い試験対策の教材も用意しています。',
       groups: { TOEIC: 'TOEIC', IELTS: 'IELTS', TOEFL: 'TOEFL', eiken: '英検' },
+      g2Label: '2級',
       pre1Label: '準1級',
       g1Label: '1級',
     },
@@ -141,6 +143,7 @@ export const lpCopy: Record<DisplayLocale, LpCopy> = {
       title: 'Ready-made decks for major exams',
       body: 'RootLink supports test prep too. Build your own wordlist, or use the official decks covering major English exams.',
       groups: { TOEIC: 'TOEIC', IELTS: 'IELTS', TOEFL: 'TOEFL', eiken: 'Eiken' },
+      g2Label: 'Grade 2',
       pre1Label: 'Pre-1',
       g1Label: 'Grade 1',
     },

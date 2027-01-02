@@ -54,6 +54,7 @@ const DECK_IMAGES: Record<string, string> = {
   'TOEFL-60': '/deck-covers/toefl-60.png',
   'TOEFL-80': '/deck-covers/toefl-80.png',
   'TOEFL-100': '/deck-covers/toefl-100.png',
+  '英検-2級': '/deck-covers/eiken-2.png',
   '英検-準1級': '/deck-covers/eiken-jun1.png',
   '英検-1級': '/deck-covers/eiken-1.png',
   '英会話-瞬間英作文': '/dashboard/hard-words.png',
@@ -76,7 +77,7 @@ const DIFFICULTY_ORDER: Record<string, string[]> = {
   TOEIC: ['頻出', '600', '730', '860', '990'],
   IELTS: ['5.5', '6.5', '7.5'],
   TOEFL: ['iBT 60', 'iBT 80', 'iBT 100', '60', '80', '100'],
-  英検: ['準1級', '1級'],
+  英検: ['2級', '準1級', '1級'],
 }
 
 function difficultyRank(label: string, shortName: string): number {
