@@ -1274,9 +1274,7 @@ const grammarTags = useMemo<GrammarTagsBySense>(() => {
     )}
 
     {!noCard && dictionary && (
-      <section className="w-full mx-auto max-w-[600px] px-4 mt-4">
-        <AppDownloadCta placement="word" />
-      </section>
+      <AppDownloadCta placement="word" className="w-full mx-auto max-w-[600px] px-4 mt-4" />
     )}
 
     {/* 収録デッキカルーセル (単語カード直下)。該当なしなら何も出さない

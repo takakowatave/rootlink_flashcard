@@ -16,6 +16,7 @@ const BADGES_CLASS = 'flex items-center justify-center gap-2'
 
 // 検索から来る人が多いページ（単語・熟語・ブログ）に置くアプリの案内カード。
 // イギリス英語の熟語には Cuppa English も出し、Cuppa がストアで公開されたら Cuppa だけにする。
+// スマホ幅では出さない（全ページ共通。余白も残さないよう、外側の余白は className で渡す）。
 // アプリの中 (iOS / Android) では、すでに入れている人しか見ないので出さない。
 export default function AppDownloadCta({ placement, className }: { placement: CtaPlacement; className?: string }) {
   const userLocale = useLocale()
@@ -28,7 +29,7 @@ export default function AppDownloadCta({ placement, className }: { placement: Ct
   const isBritish = placement === 'phrase_british'
 
   return (
-    <div className={`flex flex-col gap-3 ${className ?? ''}`}>
+    <div className={`hidden flex-col gap-3 md:flex ${className ?? ''}`}>
       {isBritish && (
         <FeaturedDeckCard
           title="アプリ Cuppa English"
