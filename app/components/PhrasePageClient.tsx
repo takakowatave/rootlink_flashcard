@@ -286,9 +286,10 @@ export default function PhrasePageClient({ card, containingDecks, linkableCompon
       <ReportContentLink kind="phrase" content={card.phrase} />
 
       {!embedded && (
-        <section className="w-full mx-auto max-w-[600px] px-4 mt-4">
-          <AppDownloadCta placement={isBritish ? 'phrase_british' : 'phrase'} />
-        </section>
+        <AppDownloadCta
+          placement={isBritish ? 'phrase_british' : 'phrase'}
+          className="w-full mx-auto max-w-[600px] px-4 mt-4"
+        />
       )}
 
       {/* 収録デッキカルーセル。単語ページ (WordPageClient) と同じ見た目。該当なしなら出さない */}

@@ -42,7 +42,11 @@ export function LocaleProvider({ initialLocale, children }: { initialLocale: Dis
         setLocale(saved)
         writeLocaleCookie(saved)
         // localStorage も揃えておく (同端末の他タブや anonymous 復帰時の初期値に使う)
-        try { window.localStorage.setItem(DISPLAY_LOCALE_STORAGE_KEY, saved) } catch {}
+        // 端末の言語で先に描いた画面 (単語ページの収録単語帳など) にも知らせて、保存した言語にそろえる
+        try {
+          window.localStorage.setItem(DISPLAY_LOCALE_STORAGE_KEY, saved)
+          window.dispatchEvent(new Event(DISPLAY_LOCALE_EVENT_NAME))
+        } catch {}
       }
     })
 
