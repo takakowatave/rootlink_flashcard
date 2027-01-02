@@ -15,8 +15,6 @@ export type RewrittenSense = {
   patterns?: unknown
   /** Oxford の位相ラベル（informal / derogatory / dated など） */
   registerCodes?: string[]
-  /** その意味が使われる分野（computing / medicine など）。表示名は DomainTag */
-  domains?: string[]
 }
 
 export type RewrittenSenseGroup = {
