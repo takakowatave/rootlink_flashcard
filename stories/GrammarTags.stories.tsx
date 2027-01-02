@@ -29,11 +29,6 @@ export const En: Story = {
   args: { tags: SAMPLE, displayLocale: 'en' },
 }
 
-export const Domains: Story = {
-  name: '分野（IT・医療など）',
-  args: { tags: ['computing', 'business', 'medicine', 'law', 'finance'], displayLocale: 'ja' },
-}
-
 export const Empty: Story = {
   args: { tags: [], displayLocale: 'ja' },
 }

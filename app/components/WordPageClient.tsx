@@ -53,6 +53,7 @@ type ParsedLocalizedSenseItem = {
   meaning: LocalizedText
   example?: LocalizedExample
   noteJa?: string
+  domains?: string[]
   hidden?: boolean
 }
 
@@ -63,6 +64,7 @@ type DisplaySenseItem = {
   example?: string
   exampleTranslation?: string
   note?: string
+  domains?: string[]
 }
 
 // このコンポーネント内で扱う辞書データ shape
@@ -790,6 +792,7 @@ export default function WordPageClient({
               },
               example,
               noteJa: jaLocaleSense?.note,
+              domains: readStringArray(sense.domains),
               hidden: jaLocaleSense?.hidden === true,
             }
           }
@@ -861,6 +864,7 @@ export default function WordPageClient({
           exampleTranslation:
             displayLocale === 'ja' ? sense.example?.ja : undefined,
           note: displayLocale === 'ja' ? sense.noteJa : undefined,
+          domains: sense.domains,
         })),
       ])
     ) as Record<string, DisplaySenseItem[]>
@@ -902,15 +906,15 @@ const grammarTags = useMemo<GrammarTagsBySense>(() => {
       }
     })
 
-    // 分野（IT・医療など）と、口語・軽蔑的・古風などの位相ラベル（Oxford registerCodes）を先頭に足す
+    // 口語・軽蔑的・古風などの位相ラベル（Oxford registerCodes）を先頭に足す
     const groups = Array.isArray(dictionary.senseGroups) ? dictionary.senseGroups : []
     groups.forEach((group) => {
       const groupSenses = isRecord(group) && Array.isArray(group.senses) ? group.senses : []
       groupSenses.forEach((sense) => {
         if (!isRecord(sense) || typeof sense.senseId !== 'string') return
-        const codes = [sense.domains, sense.registerCodes]
-          .flatMap((list) => (Array.isArray(list) ? list : []))
-          .filter((c): c is string => typeof c === 'string' && c.trim() !== '')
+        const codes = Array.isArray(sense.registerCodes)
+          ? sense.registerCodes.filter((c): c is string => typeof c === 'string' && c.trim() !== '')
+          : []
         if (codes.length === 0) return
         result[sense.senseId] = [...new Set([...codes, ...(result[sense.senseId] ?? [])])]
       })

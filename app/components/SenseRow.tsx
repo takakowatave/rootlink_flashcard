@@ -6,6 +6,7 @@ import SenseExample from '@/components/SenseExample'
 import SensePinButton from '@/components/SensePinButton'
 import Badge from '@/components/Badge'
 import GrammarTags, { isRegisterTag, getDisplayedGrammarTag } from '@/components/GrammarTags'
+import DomainTag from '@/components/DomainTag'
 import PhraseBadges from '@/components/PhraseBadges'
 import PhraseNotes from '@/components/PhraseNotes'
 
@@ -38,6 +39,8 @@ type Props = {
   illustration?: { src: string; alt: string }
   // 単語の意味ごとの補足（dictionary_cache の locales.ja.senses[].note）
   note?: string | null
+  // その意味が使われる分野（computing / medicine など）
+  domains?: string[]
 }
 
 export default function SenseRow({
@@ -61,6 +64,7 @@ export default function SenseRow({
   note,
   usEquivalent,
   illustration,
+  domains,
 }: Props) {
   // 口語・軽蔑的などの位相ラベルは、補足があるときだけ灰色の囲みの見出しにする。
   // 補足が無いときに囲みを出すと中身がラベルだけの空き箱に見えるので、意味のすぐ下にラベルだけ出す
@@ -80,6 +84,7 @@ export default function SenseRow({
             <span className="text-muted mr-2">{ordinal}.</span>
           )}
           {meaning}
+          {domains?.map((d) => <DomainTag key={d} domain={d} displayLocale={displayLocale} />)}
         </p>
         {showPinButton && onTogglePin && (
           <div className="-my-2 shrink-0">
