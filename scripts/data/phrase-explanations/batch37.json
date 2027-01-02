@@ -1,0 +1,1524 @@
+[
+ {
+  "phrase": "throw someone under the bus",
+  "extra_examples": [
+   {
+    "en": "He threw his colleague under the bus to save himself.",
+    "ja": "彼は自分が助かるために同僚を犠牲にした。",
+    "ja_highlight": [
+     "犠牲に"
+    ]
+   },
+   {
+    "en": "Don't throw me under the bus!",
+    "ja": "私のせいにしないでよ！",
+    "ja_highlight": [
+     "私のせいにしない"
+    ]
+   }
+  ],
+  "usage_note_ja": "くだけた言い方。アメリカ発の表現だがイギリスでも使う。",
+  "similar_ja": [
+   {
+    "phrase": "stab someone in the back",
+    "note_ja": "「裏切る」"
+   },
+   {
+    "phrase": "sell someone down the river",
+    "note_ja": "「裏切る」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "sell someone down the river"
+  ]
+ },
+ {
+  "phrase": "try and do something",
+  "extra_examples": [
+   {
+    "en": "Try and get some sleep.",
+    "ja": "少し寝るようにして。",
+    "ja_highlight": [
+     "ように"
+    ]
+   },
+   {
+    "en": "I'll try and call you tomorrow.",
+    "ja": "明日電話してみるね。",
+    "ja_highlight": [
+     "電話してみる"
+    ]
+   }
+  ],
+  "usage_note_ja": "話し言葉では try to do より多い。過去形では使わない。",
+  "similar_ja": [
+   {
+    "phrase": "try to do something",
+    "note_ja": "「〜しようとする」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "account for something",
+  "extra_examples": [
+   {
+    "en": "Women account for 60% of our staff.",
+    "ja": "女性が社員の60%を占める。",
+    "ja_highlight": [
+     "占める"
+    ]
+   },
+   {
+    "en": "Exports account for half of the economy.",
+    "ja": "輸出が経済の半分を占めている。",
+    "ja_highlight": [
+     "占めている"
+    ]
+   }
+  ],
+  "usage_note_ja": "「説明する」の意味もある（account for the delay）。",
+  "similar_ja": [
+   {
+    "phrase": "make up",
+    "note_ja": "「構成する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "bring something together",
+  "extra_examples": [
+   {
+    "en": "The festival brings the community together.",
+    "ja": "そのお祭りは地域をひとつにまとめる。",
+    "ja_highlight": [
+     "まとめる"
+    ]
+   },
+   {
+    "en": "The book brings together essays from ten writers.",
+    "ja": "その本は10人の作家の文章をまとめている。",
+    "ja_highlight": [
+     "まとめ"
+    ]
+   }
+  ],
+  "usage_note_ja": "人にも物にも使う。",
+  "similar_ja": [
+   {
+    "phrase": "unite",
+    "note_ja": "「団結させる」"
+   },
+   {
+    "phrase": "combine",
+    "note_ja": "「組み合わせる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "come across something",
+  "extra_examples": [
+   {
+    "en": "I came across an old photo in a drawer.",
+    "ja": "引き出しで古い写真を偶然見つけた。",
+    "ja_highlight": [
+     "偶然見つけ"
+    ]
+   },
+   {
+    "en": "I came across this café by chance.",
+    "ja": "このカフェはたまたま見つけた。",
+    "ja_highlight": [
+     "たまたま見つけた"
+    ]
+   }
+  ],
+  "usage_note_ja": "人が主語で come across as は「〜という印象を与える」。",
+  "similar_ja": [
+   {
+    "phrase": "stumble across something",
+    "note_ja": "「偶然出くわす」"
+   },
+   {
+    "phrase": "run into someone",
+    "note_ja": "「ばったり会う」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "flip side",
+  "extra_examples": [
+   {
+    "en": "The flip side of fame is losing your privacy.",
+    "ja": "有名になることの裏返しはプライバシーを失うことだ。",
+    "ja_highlight": [
+     "裏返し"
+    ]
+   },
+   {
+    "en": "On the flip side, the job pays well.",
+    "ja": "その一方で、その仕事は給料がいい。",
+    "ja_highlight": [
+     "その一方で"
+    ]
+   }
+  ],
+  "usage_note_ja": "on the flip side（その一方で）の形でよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "downside",
+    "note_ja": "「欠点」"
+   },
+   {
+    "phrase": "on the other hand",
+    "note_ja": "「一方で」"
+   }
+  ],
+  "origin_ja": "レコードの裏面（B面）から。",
+  "related_phrases": [
+   "on the other hand"
+  ]
+ },
+ {
+  "phrase": "lose track of something",
+  "extra_examples": [
+   {
+    "en": "I lost track of time.",
+    "ja": "時間を忘れた。",
+    "ja_highlight": [
+     "時間を忘れた"
+    ]
+   },
+   {
+    "en": "I've lost track of how many times I've told you.",
+    "ja": "何回言ったかわからなくなった。",
+    "ja_highlight": [
+     "わからなくなった"
+    ]
+   }
+  ],
+  "usage_note_ja": "lose track of time（時間を忘れる）が定番。反対は keep track of。",
+  "similar_ja": [
+   {
+    "phrase": "keep track of something",
+    "note_ja": "「把握しておく」反対の意味"
+   }
+  ],
+  "origin_ja": "track は「足跡」。獲物の足跡を見失うことから。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "out there",
+  "extra_examples": [
+   {
+    "en": "There are lots of good people out there.",
+    "ja": "世の中にはいい人がたくさんいる。",
+    "ja_highlight": [
+     "世の中に"
+    ]
+   },
+   {
+    "en": "The perfect job is out there somewhere.",
+    "ja": "理想の仕事はどこかにある。",
+    "ja_highlight": [
+     "どこかにある"
+    ]
+   }
+  ],
+  "usage_note_ja": "「とんでもない、ぶっ飛んだ」の意味でも使う（His ideas are a bit out there.）。",
+  "similar_ja": [
+   {
+    "phrase": "in the world",
+    "note_ja": "「世の中に」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "people person",
+  "extra_examples": [
+   {
+    "en": "I'm a people person, so I love working in sales.",
+    "ja": "人付き合いが好きな人なので営業の仕事が大好きだ。",
+    "ja_highlight": [
+     "人付き合いが好きな人"
+    ]
+   },
+   {
+    "en": "You need to be a people person for this job.",
+    "ja": "この仕事は人と関わるのが好きな人でないと務まらない。",
+    "ja_highlight": [
+     "人と関わるのが好きな人"
+    ]
+   }
+  ],
+  "usage_note_ja": "面接の自己紹介でよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "sociable",
+    "note_ja": "「社交的な」"
+   },
+   {
+    "phrase": "outgoing",
+    "note_ja": "「外向的な」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "see something as something",
+  "extra_examples": [
+   {
+    "en": "I see this as a chance to learn.",
+    "ja": "これを学ぶチャンスと捉えている。",
+    "ja_highlight": [
+     "捉え"
+    ]
+   },
+   {
+    "en": "Many people see him as a hero.",
+    "ja": "多くの人が彼を英雄とみなしている。",
+    "ja_highlight": [
+     "みなしている"
+    ]
+   }
+  ],
+  "usage_note_ja": "regard something as something より口語的。",
+  "similar_ja": [
+   {
+    "phrase": "regard something as something",
+    "note_ja": "「〜を…とみなす」"
+   },
+   {
+    "phrase": "view something as something",
+    "note_ja": "「〜を…と見る」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "take something seriously",
+  "extra_examples": [
+   {
+    "en": "Please take this warning seriously.",
+    "ja": "この警告を真剣に受け止めてください。",
+    "ja_highlight": [
+     "真剣に受け止め"
+    ]
+   },
+   {
+    "en": "Nobody takes him seriously.",
+    "ja": "誰も彼を本気にしない。",
+    "ja_highlight": [
+     "本気にしない"
+    ]
+   }
+  ],
+  "usage_note_ja": "don't take it seriously（真に受けないで）もよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "take something lightly",
+    "note_ja": "「軽く考える」反対の意味"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "time is of the essence",
+  "extra_examples": [
+   {
+    "en": "Time is of the essence, so let's start now.",
+    "ja": "一刻を争うので今すぐ始めよう。",
+    "ja_highlight": [
+     "一刻を争う"
+    ]
+   },
+   {
+    "en": "In an emergency, time is of the essence.",
+    "ja": "緊急時には急がなければならない。",
+    "ja_highlight": [
+     "急がなければならない"
+    ]
+   }
+  ],
+  "usage_note_ja": "やや硬い言い方。契約書にも出てくる。",
+  "similar_ja": [
+   {
+    "phrase": "every second counts",
+    "note_ja": "「一秒一秒が大事」"
+   },
+   {
+    "phrase": "there's no time to lose",
+    "note_ja": "「ぐずぐずしていられない」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "undersell yourself",
+  "extra_examples": [
+   {
+    "en": "Don't undersell yourself in the interview.",
+    "ja": "面接で自分を過小評価して伝えないで。",
+    "ja_highlight": [
+     "自分を過小評価して伝え"
+    ]
+   },
+   {
+    "en": "She always undersells herself.",
+    "ja": "彼女はいつも自分を低く見せてしまう。",
+    "ja_highlight": [
+     "自分を低く見せて"
+    ]
+   }
+  ],
+  "usage_note_ja": "反対は sell yourself（自分を売り込む）。",
+  "similar_ja": [
+   {
+    "phrase": "sell yourself short",
+    "note_ja": "「自分を安売りする」"
+   },
+   {
+    "phrase": "sell yourself",
+    "note_ja": "「自分を売り込む」反対の意味"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "sell yourself short"
+  ]
+ },
+ {
+  "phrase": "work on something",
+  "extra_examples": [
+   {
+    "en": "I'm working on a new project.",
+    "ja": "新しいプロジェクトに取り組んでいる。",
+    "ja_highlight": [
+     "取り組"
+    ]
+   },
+   {
+    "en": "You need to work on your pronunciation.",
+    "ja": "発音を練習する必要がある。",
+    "ja_highlight": [
+     "練習する"
+    ]
+   }
+  ],
+  "usage_note_ja": "「（苦手なところを）改善する、練習する」の意味でもよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "deal with something",
+    "note_ja": "「対処する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "a bit much",
+  "extra_examples": [
+   {
+    "en": "Calling ten times a day is a bit much.",
+    "ja": "1日10回電話するのはちょっとやりすぎだ。",
+    "ja_highlight": [
+     "ちょっとやりすぎ"
+    ]
+   },
+   {
+    "en": "The noise got a bit much, so I left.",
+    "ja": "騒がしさが少し耐えられなくなって帰った。",
+    "ja_highlight": [
+     "少し耐えられなく"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスでよく使う遠回しな言い方。",
+  "similar_ja": [
+   {
+    "phrase": "over the top",
+    "note_ja": "「やりすぎ」"
+   },
+   {
+    "phrase": "too much",
+    "note_ja": "「多すぎる、ひどすぎる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "over the top"
+  ]
+ },
+ {
+  "phrase": "burn out",
+  "extra_examples": [
+   {
+    "en": "He burned out after years of overtime.",
+    "ja": "彼は何年も残業して燃え尽きた。",
+    "ja_highlight": [
+     "燃え尽き"
+    ]
+   },
+   {
+    "en": "Take breaks or you'll burn out.",
+    "ja": "休まないと燃え尽きるよ。",
+    "ja_highlight": [
+     "燃え尽きる"
+    ]
+   }
+  ],
+  "usage_note_ja": "名詞は burnout。イギリスでは過去形 burnt out も使う。",
+  "similar_ja": [
+   {
+    "phrase": "wear someone out",
+    "note_ja": "「疲れ果てさせる」"
+   }
+  ],
+  "origin_ja": "ろうそくや火が燃え尽きる様子から。",
+  "related_phrases": [
+   "wear someone out"
+  ]
+ },
+ {
+  "phrase": "enjoy doing something",
+  "extra_examples": [
+   {
+    "en": "I enjoy cooking for friends.",
+    "ja": "友だちに料理を作るのを楽しんでいる。",
+    "ja_highlight": [
+     "楽し"
+    ]
+   },
+   {
+    "en": "Did you enjoy meeting them?",
+    "ja": "その人たちに会って楽しかった？",
+    "ja_highlight": [
+     "楽しかった"
+    ]
+   }
+  ],
+  "usage_note_ja": "enjoy to do とは言わない。",
+  "similar_ja": [
+   {
+    "phrase": "like doing something",
+    "note_ja": "「〜するのが好きだ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "full of something",
+  "extra_examples": [
+   {
+    "en": "The room was full of people.",
+    "ja": "部屋は人でいっぱいだった。",
+    "ja_highlight": [
+     "いっぱい"
+    ]
+   },
+   {
+    "en": "Your essay is full of mistakes.",
+    "ja": "君の作文は間違いだらけだ。",
+    "ja_highlight": [
+     "だらけ"
+    ]
+   }
+  ],
+  "usage_note_ja": "full of oneself は「うぬぼれている」。",
+  "similar_ja": [
+   {
+    "phrase": "packed with something",
+    "note_ja": "「〜でぎっしりの」"
+   },
+   {
+    "phrase": "filled with something",
+    "note_ja": "「〜で満たされた」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "get away from something",
+  "extra_examples": [
+   {
+    "en": "I need to get away from the city for a while.",
+    "ja": "しばらく都会から離れたい。",
+    "ja_highlight": [
+     "離れ"
+    ]
+   },
+   {
+    "en": "She wanted to get away from her problems.",
+    "ja": "彼女は問題から逃れたかった。",
+    "ja_highlight": [
+     "逃れたかった"
+    ]
+   }
+  ],
+  "usage_note_ja": "get away だけで「休暇に出かける」の意味もある。",
+  "similar_ja": [
+   {
+    "phrase": "escape from something",
+    "note_ja": "「〜から逃げる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "get rid of something",
+  "extra_examples": [
+   {
+    "en": "I need to get rid of some old clothes.",
+    "ja": "古い服を処分しなければならない。",
+    "ja_highlight": [
+     "処分"
+    ]
+   },
+   {
+    "en": "How do I get rid of this headache?",
+    "ja": "この頭痛はどうしたら取れる？",
+    "ja_highlight": [
+     "取れる"
+    ]
+   }
+  ],
+  "usage_note_ja": "くだけた言い方で、会話でとてもよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "throw something away",
+    "note_ja": "「捨てる」"
+   },
+   {
+    "phrase": "kick someone out",
+    "note_ja": "「追い出す」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "throw something away"
+  ]
+ },
+ {
+  "phrase": "hardly ever",
+  "extra_examples": [
+   {
+    "en": "I hardly ever eat breakfast.",
+    "ja": "朝ごはんはほとんど食べない。",
+    "ja_highlight": [
+     "ほとんど食べない"
+    ]
+   },
+   {
+    "en": "We hardly ever see each other now.",
+    "ja": "今ではほとんど会わない。",
+    "ja_highlight": [
+     "ほとんど会わない"
+    ]
+   }
+  ],
+  "usage_note_ja": "almost never と同じ意味。",
+  "similar_ja": [
+   {
+    "phrase": "rarely",
+    "note_ja": "「めったに〜ない」"
+   },
+   {
+    "phrase": "almost never",
+    "note_ja": "「ほとんど〜ない」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "instead of",
+  "extra_examples": [
+   {
+    "en": "Let's walk instead of taking the bus.",
+    "ja": "バスに乗る代わりに歩こう。",
+    "ja_highlight": [
+     "代わりに"
+    ]
+   },
+   {
+    "en": "I had tea instead of coffee.",
+    "ja": "コーヒーの代わりに紅茶を飲んだ。",
+    "ja_highlight": [
+     "代わりに"
+    ]
+   }
+  ],
+  "usage_note_ja": "後ろは名詞か -ing 形。",
+  "similar_ja": [
+   {
+    "phrase": "rather than",
+    "note_ja": "「〜よりむしろ」"
+   }
+  ],
+  "origin_ja": "stead は古い英語で「場所」。「その場所に」から。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "keep an eye on something",
+  "extra_examples": [
+   {
+    "en": "Can you keep an eye on my bag?",
+    "ja": "私のかばんを見ておいてくれる？",
+    "ja_highlight": [
+     "見てお"
+    ]
+   },
+   {
+    "en": "Keep an eye on the weather.",
+    "ja": "天気に注意しておいて。",
+    "ja_highlight": [
+     "注意しておいて"
+    ]
+   }
+  ],
+  "usage_note_ja": "子どもや荷物の番をするときにもよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "look after someone",
+    "note_ja": "「世話をする」"
+   },
+   {
+    "phrase": "watch out for something",
+    "note_ja": "「気をつける」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "look after someone"
+  ]
+ },
+ {
+  "phrase": "keep out of something",
+  "extra_examples": [
+   {
+    "en": "Keep out of their argument.",
+    "ja": "二人のけんかには関わらないで。",
+    "ja_highlight": [
+     "関わらない"
+    ]
+   },
+   {
+    "en": "Try to keep out of trouble.",
+    "ja": "面倒なことには関わらないようにして。",
+    "ja_highlight": [
+     "関わらないように"
+    ]
+   }
+  ],
+  "usage_note_ja": "看板の Keep out は「立入禁止」。",
+  "similar_ja": [
+   {
+    "phrase": "stay out of something",
+    "note_ja": "「関わらない」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "mess around",
+  "extra_examples": [
+   {
+    "en": "Stop messing around and do your homework.",
+    "ja": "ふざけてないで宿題をやりなさい。",
+    "ja_highlight": [
+     "ふざけて"
+    ]
+   },
+   {
+    "en": "We spent the afternoon messing around on the beach.",
+    "ja": "午後は浜辺でだらだら過ごした。",
+    "ja_highlight": [
+     "だらだら過ごした"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスでは mess about とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "mess about",
+    "note_ja": "イギリスの「ふざける」"
+   },
+   {
+    "phrase": "muck about",
+    "note_ja": "イギリスの「ふざける」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "muck about"
+  ]
+ },
+ {
+  "phrase": "next door",
+  "extra_examples": [
+   {
+    "en": "Who lives next door?",
+    "ja": "隣に誰が住んでいるの？",
+    "ja_highlight": [
+     "隣に"
+    ]
+   },
+   {
+    "en": "The shop next door sells good bread.",
+    "ja": "隣の店はおいしいパンを売っている。",
+    "ja_highlight": [
+     "隣の"
+    ]
+   }
+  ],
+  "usage_note_ja": "名詞の前では next-door とハイフンを入れる（our next-door neighbour）。",
+  "similar_ja": [
+   {
+    "phrase": "neighbour",
+    "note_ja": "「隣人」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "put pressure on someone",
+  "extra_examples": [
+   {
+    "en": "My parents put pressure on me to study law.",
+    "ja": "両親は法律を学ぶよう私にプレッシャーをかけた。",
+    "ja_highlight": [
+     "プレッシャーをかけ"
+    ]
+   },
+   {
+    "en": "Don't put too much pressure on yourself.",
+    "ja": "自分を追い込みすぎないで。",
+    "ja_highlight": [
+     "追い込み"
+    ]
+   }
+  ],
+  "usage_note_ja": "put pressure on someone to do something の形でよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "push someone",
+    "note_ja": "「せかす」"
+   },
+   {
+    "phrase": "pressure someone",
+    "note_ja": "「圧力をかける」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "spread a rumour",
+  "extra_examples": [
+   {
+    "en": "Someone spread a rumour about her.",
+    "ja": "誰かが彼女について噂を広めた。",
+    "ja_highlight": [
+     "噂を広め"
+    ]
+   },
+   {
+    "en": "Don't spread rumours you can't prove.",
+    "ja": "確かでない噂を広めないで。",
+    "ja_highlight": [
+     "噂を広め"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカでは rumor と書く。",
+  "similar_ja": [
+   {
+    "phrase": "gossip",
+    "note_ja": "「うわさ話をする」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "start a family",
+  "extra_examples": [
+   {
+    "en": "They want to start a family soon.",
+    "ja": "二人はすぐに家庭を持ちたいと思っている。",
+    "ja_highlight": [
+     "家庭を持"
+    ]
+   },
+   {
+    "en": "When are you going to start a family?",
+    "ja": "いつ子どもをもうけるつもり？",
+    "ja_highlight": [
+     "子どもをもうける"
+    ]
+   }
+  ],
+  "usage_note_ja": "結婚ではなく最初の子どもを持つことを指すのが普通。",
+  "similar_ja": [
+   {
+    "phrase": "have children",
+    "note_ja": "「子どもを持つ」"
+   },
+   {
+    "phrase": "settle down",
+    "note_ja": "「身を落ち着ける」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "settle down"
+  ]
+ },
+ {
+  "phrase": "thanks for doing something",
+  "extra_examples": [
+   {
+    "en": "Thanks for coming.",
+    "ja": "来てくれてありがとう。",
+    "ja_highlight": [
+     "てくれてありがとう"
+    ]
+   },
+   {
+    "en": "Thanks for letting me know.",
+    "ja": "知らせてくれてありがとう。",
+    "ja_highlight": [
+     "てくれてありがとう"
+    ]
+   }
+  ],
+  "usage_note_ja": "Thank you for doing のくだけた形。",
+  "similar_ja": [
+   {
+    "phrase": "thank you for doing something",
+    "note_ja": "「〜してくれてありがとう」丁寧"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "turn someone against someone",
+  "extra_examples": [
+   {
+    "en": "He tried to turn my friends against me.",
+    "ja": "彼は私の友だちを私の敵に回そうとした。",
+    "ja_highlight": [
+     "敵に回"
+    ]
+   },
+   {
+    "en": "The scandal turned voters against the party.",
+    "ja": "スキャンダルで有権者はその党に反感を持った。",
+    "ja_highlight": [
+     "反感を持った"
+    ]
+   }
+  ],
+  "usage_note_ja": "against の後が敵対させられる相手。",
+  "similar_ja": [
+   {
+    "phrase": "set someone against someone",
+    "note_ja": "「〜を…と対立させる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "wear someone out",
+  "extra_examples": [
+   {
+    "en": "The kids wore me out.",
+    "ja": "子どもたちに疲れ果てた。",
+    "ja_highlight": [
+     "疲れ果てた"
+    ]
+   },
+   {
+    "en": "This job is wearing me out.",
+    "ja": "この仕事でへとへとだ。",
+    "ja_highlight": [
+     "へとへと"
+    ]
+   }
+  ],
+  "usage_note_ja": "物が目的語だと「すり減らす」の意味になる。形容詞 worn out。",
+  "similar_ja": [
+   {
+    "phrase": "tire someone out",
+    "note_ja": "「疲れさせる」"
+   },
+   {
+    "phrase": "burn out",
+    "note_ja": "「燃え尽きる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "burn out"
+  ]
+ },
+ {
+  "phrase": "arrange to do something",
+  "extra_examples": [
+   {
+    "en": "We arranged to meet at six.",
+    "ja": "6時に会う約束をした。",
+    "ja_highlight": [
+     "約束を"
+    ]
+   },
+   {
+    "en": "I've arranged to see the doctor tomorrow.",
+    "ja": "明日医者に診てもらう手はずを整えた。",
+    "ja_highlight": [
+     "手はずを整えた"
+    ]
+   }
+  ],
+  "usage_note_ja": "arrange for someone to do は「〜が…するよう手配する」。",
+  "similar_ja": [
+   {
+    "phrase": "make plans to do something",
+    "note_ja": "「〜する予定を立てる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "backlash against something",
+  "extra_examples": [
+   {
+    "en": "There was a backlash against the new tax.",
+    "ja": "新しい税金に反発が起きた。",
+    "ja_highlight": [
+     "反発"
+    ]
+   },
+   {
+    "en": "The ad caused a backlash online.",
+    "ja": "その広告はネットで反発を招いた。",
+    "ja_highlight": [
+     "反発"
+    ]
+   }
+  ],
+  "usage_note_ja": "a backlash の形で使う。",
+  "similar_ja": [
+   {
+    "phrase": "outcry",
+    "note_ja": "「抗議の声」"
+   }
+  ],
+  "origin_ja": "機械の歯車のがたつき（逆回りの動き）を表す語から。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "be famous for something",
+  "extra_examples": [
+   {
+    "en": "Kyoto is famous for its temples.",
+    "ja": "京都はお寺で有名だ。",
+    "ja_highlight": [
+     "有名だ"
+    ]
+   },
+   {
+    "en": "He's famous for being late.",
+    "ja": "彼は遅刻で有名だ。",
+    "ja_highlight": [
+     "有名だ"
+    ]
+   }
+  ],
+  "usage_note_ja": "悪い意味で有名なら be notorious for。",
+  "similar_ja": [
+   {
+    "phrase": "be known for something",
+    "note_ja": "「〜で知られる」"
+   },
+   {
+    "phrase": "be notorious for something",
+    "note_ja": "「〜で悪名高い」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "be particular about something",
+  "extra_examples": [
+   {
+    "en": "He's very particular about his coffee.",
+    "ja": "彼はコーヒーにとてもこだわる。",
+    "ja_highlight": [
+     "こだわる"
+    ]
+   },
+   {
+    "en": "She's particular about who she works with.",
+    "ja": "彼女は一緒に働く相手にうるさい。",
+    "ja_highlight": [
+     "うるさい"
+    ]
+   }
+  ],
+  "usage_note_ja": "「細かくてうるさい」という少し否定的な意味にもなる。",
+  "similar_ja": [
+   {
+    "phrase": "fussy",
+    "note_ja": "「好みがうるさい」"
+   },
+   {
+    "phrase": "picky",
+    "note_ja": "「えり好みする」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "be worth doing something",
+  "extra_examples": [
+   {
+    "en": "The film is worth watching.",
+    "ja": "その映画は見る価値がある。",
+    "ja_highlight": [
+     "価値がある"
+    ]
+   },
+   {
+    "en": "It's worth asking.",
+    "ja": "聞いてみる価値はある。",
+    "ja_highlight": [
+     "価値"
+    ]
+   }
+  ],
+  "usage_note_ja": "it's worth it（その価値はある）も決まり文句。",
+  "similar_ja": [
+   {
+    "phrase": "be worthwhile",
+    "note_ja": "「やりがいがある」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "decide on something",
+  "extra_examples": [
+   {
+    "en": "Have you decided on a name for the baby?",
+    "ja": "赤ちゃんの名前は決めた？",
+    "ja_highlight": [
+     "決めた"
+    ]
+   },
+   {
+    "en": "We decided on the blue one.",
+    "ja": "青いのに決めた。",
+    "ja_highlight": [
+     "決めた"
+    ]
+   }
+  ],
+  "usage_note_ja": "いくつかの中から選ぶときに使う。",
+  "similar_ja": [
+   {
+    "phrase": "settle on something",
+    "note_ja": "「〜に決める」"
+   },
+   {
+    "phrase": "choose",
+    "note_ja": "「選ぶ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "get back to something",
+  "extra_examples": [
+   {
+    "en": "Let's get back to work.",
+    "ja": "仕事に戻ろう。",
+    "ja_highlight": [
+     "戻ろう"
+    ]
+   },
+   {
+    "en": "I'll get back to the main point.",
+    "ja": "本題に戻ります。",
+    "ja_highlight": [
+     "戻ります"
+    ]
+   }
+  ],
+  "usage_note_ja": "get back to someone は「あとで連絡する」。",
+  "similar_ja": [
+   {
+    "phrase": "return to something",
+    "note_ja": "「〜に戻る」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "give someone notice",
+  "extra_examples": [
+   {
+    "en": "Please give us a week's notice.",
+    "ja": "1週間前には知らせてください。",
+    "ja_highlight": [
+     "知らせて"
+    ]
+   },
+   {
+    "en": "They gave him two weeks' notice.",
+    "ja": "彼は2週間前に解雇を通告された。",
+    "ja_highlight": [
+     "解雇を通告された"
+    ]
+   }
+  ],
+  "usage_note_ja": "仕事の文脈では「退職・解雇の予告」の意味になる。hand in one's notice は「辞表を出す」。",
+  "similar_ja": [
+   {
+    "phrase": "let someone know",
+    "note_ja": "「知らせる」"
+   },
+   {
+    "phrase": "hand in one's notice",
+    "note_ja": "「辞表を出す」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "hang out with someone",
+  "extra_examples": [
+   {
+    "en": "I hung out with friends at the weekend.",
+    "ja": "週末は友だちと一緒に過ごした。",
+    "ja_highlight": [
+     "一緒に過ご"
+    ]
+   },
+   {
+    "en": "Who do you hang out with at school?",
+    "ja": "学校では誰と遊んでるの？",
+    "ja_highlight": [
+     "遊んでる"
+    ]
+   }
+  ],
+  "usage_note_ja": "くだけた言い方。",
+  "similar_ja": [
+   {
+    "phrase": "spend time with someone",
+    "note_ja": "「〜と過ごす」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "keep at something",
+  "extra_examples": [
+   {
+    "en": "Keep at it and you'll improve.",
+    "ja": "根気よく続ければ上達するよ。",
+    "ja_highlight": [
+     "根気よく続け"
+    ]
+   },
+   {
+    "en": "She kept at her piano practice for years.",
+    "ja": "彼女は何年もピアノの練習を根気よく続けた。",
+    "ja_highlight": [
+     "根気よく続け"
+    ]
+   }
+  ],
+  "usage_note_ja": "Keep at it!（その調子で続けて！）が決まり文句。",
+  "similar_ja": [
+   {
+    "phrase": "stick at something",
+    "note_ja": "イギリスの「根気よく続ける」"
+   },
+   {
+    "phrase": "keep doing something",
+    "note_ja": "「し続ける」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "keep doing something"
+  ]
+ },
+ {
+  "phrase": "reason for doing something",
+  "extra_examples": [
+   {
+    "en": "What's your reason for leaving?",
+    "ja": "辞める理由は何？",
+    "ja_highlight": [
+     "理由"
+    ]
+   },
+   {
+    "en": "There's no reason for being rude.",
+    "ja": "失礼な態度をとる理由はない。",
+    "ja_highlight": [
+     "理由"
+    ]
+   }
+  ],
+  "usage_note_ja": "the reason why 節の形もよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "cause",
+    "note_ja": "「原因」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "recommend something to someone",
+  "extra_examples": [
+   {
+    "en": "I recommended the book to my friend.",
+    "ja": "その本を友だちに勧めた。",
+    "ja_highlight": [
+     "勧め"
+    ]
+   },
+   {
+    "en": "Can you recommend a good restaurant to us?",
+    "ja": "いいレストランを教えてくれる？",
+    "ja_highlight": [
+     "教えて"
+    ]
+   }
+  ],
+  "usage_note_ja": "recommend me the book とは言わない。",
+  "similar_ja": [
+   {
+    "phrase": "suggest something to someone",
+    "note_ja": "「〜を…に提案する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "recommend that someone do something"
+  ]
+ },
+ {
+  "phrase": "search for something",
+  "extra_examples": [
+   {
+    "en": "Police are searching for the missing boy.",
+    "ja": "警察は行方不明の少年を探している。",
+    "ja_highlight": [
+     "探し"
+    ]
+   },
+   {
+    "en": "I searched for my keys everywhere.",
+    "ja": "鍵をあちこち探した。",
+    "ja_highlight": [
+     "探した"
+    ]
+   }
+  ],
+  "usage_note_ja": "search the room（部屋を調べる）とは意味が違う。",
+  "similar_ja": [
+   {
+    "phrase": "look for something",
+    "note_ja": "「探す」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "look for something"
+  ]
+ },
+ {
+  "phrase": "stand someone up",
+  "extra_examples": [
+   {
+    "en": "She stood me up last night.",
+    "ja": "昨夜彼女に約束をすっぽかされた。",
+    "ja_highlight": [
+     "すっぽかされた"
+    ]
+   },
+   {
+    "en": "I was stood up on my first date.",
+    "ja": "初デートですっぽかされた。",
+    "ja_highlight": [
+     "すっぽかされた"
+    ]
+   }
+  ],
+  "usage_note_ja": "受け身 be stood up もよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "let someone down",
+    "note_ja": "「がっかりさせる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "try doing something",
+  "extra_examples": [
+   {
+    "en": "Try turning it off and on again.",
+    "ja": "試しに電源を切って入れ直してみて。",
+    "ja_highlight": [
+     "試しに"
+    ]
+   },
+   {
+    "en": "Have you tried drinking ginger tea?",
+    "ja": "しょうが湯を飲んでみた？",
+    "ja_highlight": [
+     "飲んでみた"
+    ]
+   }
+  ],
+  "usage_note_ja": "try to do は「〜しようと努力する」で意味が違う。",
+  "similar_ja": [
+   {
+    "phrase": "try and do something",
+    "note_ja": "「〜するようにする」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "try and do something"
+  ]
+ },
+ {
+  "phrase": "turn something into something",
+  "extra_examples": [
+   {
+    "en": "They turned the garage into a studio.",
+    "ja": "彼らはガレージをスタジオに変えた。",
+    "ja_highlight": [
+     "変え"
+    ]
+   },
+   {
+    "en": "Her story was turned into a film.",
+    "ja": "彼女の物語は映画になった。",
+    "ja_highlight": [
+     "映画になった"
+    ]
+   }
+  ],
+  "usage_note_ja": "変身や加工の話に幅広く使う。",
+  "similar_ja": [
+   {
+    "phrase": "convert something into something",
+    "note_ja": "「〜を…に変換する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "turn up",
+  "extra_examples": [
+   {
+    "en": "He turned up an hour late.",
+    "ja": "彼は1時間遅れて現れた。",
+    "ja_highlight": [
+     "現れ"
+    ]
+   },
+   {
+    "en": "Only five people turned up.",
+    "ja": "5人しか来なかった。",
+    "ja_highlight": [
+     "来なかった"
+    ]
+   }
+  ],
+  "usage_note_ja": "「（音量を）上げる」の意味もある。",
+  "similar_ja": [
+   {
+    "phrase": "show up",
+    "note_ja": "「現れる」"
+   },
+   {
+    "phrase": "stop by",
+    "note_ja": "「立ち寄る」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "show up"
+  ]
+ },
+ {
+  "phrase": "wonder if",
+  "extra_examples": [
+   {
+    "en": "I wonder if it'll rain tomorrow.",
+    "ja": "明日は雨かなと思う。",
+    "ja_highlight": [
+     "かなと思う"
+    ]
+   },
+   {
+    "en": "I was wondering if you could help me.",
+    "ja": "手伝ってもらえないかなと思って。",
+    "ja_highlight": [
+     "かなと思って"
+    ]
+   }
+  ],
+  "usage_note_ja": "I was wondering if you could は丁寧な頼み方の決まり文句。",
+  "similar_ja": [
+   {
+    "phrase": "I'm not sure if",
+    "note_ja": "「〜かどうかわからない」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ }
+]

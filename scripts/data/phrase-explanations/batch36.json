@@ -1,0 +1,1566 @@
+[
+ {
+  "phrase": "residence hall",
+  "extra_examples": [
+   {
+    "en": "First-year students live in residence halls.",
+    "ja": "1年生は学生寮に住む。",
+    "ja_highlight": [
+     "学生寮"
+    ]
+   },
+   {
+    "en": "The residence hall has a shared kitchen.",
+    "ja": "その学生寮には共用の台所がある。",
+    "ja_highlight": [
+     "学生寮"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの言い方。会話では dorm と言う。イギリスでは hall of residence。",
+  "similar_ja": [
+   {
+    "phrase": "dorm",
+    "note_ja": "「寮」"
+   },
+   {
+    "phrase": "hall of residence",
+    "note_ja": "イギリスの「学生寮」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "resident assistant",
+   "room and board"
+  ]
+ },
+ {
+  "phrase": "residency requirement",
+  "extra_examples": [
+   {
+    "en": "There's a one-year residency requirement for lower fees.",
+    "ja": "学費が安くなるには1年の居住要件がある。",
+    "ja_highlight": [
+     "居住要件"
+    ]
+   },
+   {
+    "en": "He didn't meet the residency requirement.",
+    "ja": "彼は居住要件を満たしていなかった。",
+    "ja_highlight": [
+     "居住要件"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの州立大学の学費や選挙の立候補でよく出る。",
+  "similar_ja": [
+   {
+    "phrase": "eligibility",
+    "note_ja": "「資格」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "state university"
+  ]
+ },
+ {
+  "phrase": "resident assistant",
+  "extra_examples": [
+   {
+    "en": "Talk to your resident assistant if you have a problem.",
+    "ja": "困ったことがあれば寮の相談係に話して。",
+    "ja_highlight": [
+     "寮の相談係"
+    ]
+   },
+   {
+    "en": "She works as a resident assistant in exchange for free housing.",
+    "ja": "彼女は寮費免除と引き換えに寮の相談係をしている。",
+    "ja_highlight": [
+     "寮の相談係"
+    ]
+   }
+  ],
+  "usage_note_ja": "普通は RA と言う。",
+  "similar_ja": [
+   {
+    "phrase": "RA",
+    "note_ja": "「寮の相談係」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "residence hall"
+  ]
+ },
+ {
+  "phrase": "rolling admission",
+  "extra_examples": [
+   {
+    "en": "The college has rolling admission, so apply early.",
+    "ja": "その大学は随時入学審査なので早めに出願して。",
+    "ja_highlight": [
+     "随時入学審査"
+    ]
+   },
+   {
+    "en": "With rolling admission, you hear back quickly.",
+    "ja": "随時入学審査だと結果がすぐ届く。",
+    "ja_highlight": [
+     "随時入学審査"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの大学の用語。",
+  "similar_ja": [
+   {
+    "phrase": "open admission",
+    "note_ja": "「無試験入学」"
+   }
+  ],
+  "origin_ja": "rolling は「次々と続く」。",
+  "related_phrases": [
+   "open admission"
+  ]
+ },
+ {
+  "phrase": "room and board",
+  "extra_examples": [
+   {
+    "en": "Room and board costs about $12,000 a year.",
+    "ja": "寮費と食費で年に約1万2千ドルかかる。",
+    "ja_highlight": [
+     "寮費と食費"
+    ]
+   },
+   {
+    "en": "The job includes room and board.",
+    "ja": "その仕事は住み込みで食事付きだ。",
+    "ja_highlight": [
+     "住み込みで食事付き"
+    ]
+   }
+  ],
+  "usage_note_ja": "仕事の条件では「住み込み食事付き」の意味になる。イギリスでは board and lodging とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "board and lodging",
+    "note_ja": "イギリスの「下宿代」"
+   }
+  ],
+  "origin_ja": "board はもとは「食卓の板」。食事の意味になった。",
+  "related_phrases": [
+   "residence hall",
+   "meal plan"
+  ]
+ },
+ {
+  "phrase": "sabbatical leave",
+  "extra_examples": [
+   {
+    "en": "The professor is on sabbatical leave this year.",
+    "ja": "その教授は今年は研究休暇中だ。",
+    "ja_highlight": [
+     "研究休暇"
+    ]
+   },
+   {
+    "en": "She used her sabbatical leave to write a book.",
+    "ja": "彼女はサバティカルを使って本を書いた。",
+    "ja_highlight": [
+     "サバティカル"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では sabbatical だけでよい。",
+  "similar_ja": [
+   {
+    "phrase": "sabbatical",
+    "note_ja": "「研究休暇」"
+   },
+   {
+    "phrase": "leave of absence",
+    "note_ja": "「休職」"
+   }
+  ],
+  "origin_ja": "ユダヤ教の安息日（sabbath）から。7年ごとの休みの年を指した。",
+  "related_phrases": [
+   "leave of absence"
+  ]
+ },
+ {
+  "phrase": "second-hand bookshop",
+  "extra_examples": [
+   {
+    "en": "I found this novel in a second-hand bookshop.",
+    "ja": "この小説は古本屋で見つけた。",
+    "ja_highlight": [
+     "古本屋"
+    ]
+   },
+   {
+    "en": "The town is full of second-hand bookshops.",
+    "ja": "その町には古本屋がたくさんある。",
+    "ja_highlight": [
+     "古本屋"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスの言い方。アメリカでは used bookstore。",
+  "similar_ja": [
+   {
+    "phrase": "used bookstore",
+    "note_ja": "アメリカの「古本屋」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "used book"
+  ]
+ },
+ {
+  "phrase": "security deposit",
+  "extra_examples": [
+   {
+    "en": "You'll get your security deposit back when you leave.",
+    "ja": "退去するときに敷金は返ってくる。",
+    "ja_highlight": [
+     "敷金"
+    ]
+   },
+   {
+    "en": "The landlord kept part of the security deposit.",
+    "ja": "大家は保証金の一部を返さなかった。",
+    "ja_highlight": [
+     "保証金"
+    ]
+   }
+  ],
+  "usage_note_ja": "会話では deposit だけでよい。",
+  "similar_ja": [
+   {
+    "phrase": "deposit",
+    "note_ja": "「保証金」"
+   },
+   {
+    "phrase": "advance deposit",
+    "note_ja": "「前払金」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "advance deposit"
+  ]
+ },
+ {
+  "phrase": "sign up for",
+  "extra_examples": [
+   {
+    "en": "I signed up for a yoga class.",
+    "ja": "ヨガの教室に申し込んだ。",
+    "ja_highlight": [
+     "申し込"
+    ]
+   },
+   {
+    "en": "Sign up for our newsletter.",
+    "ja": "ニュースレターに登録してください。",
+    "ja_highlight": [
+     "登録して"
+    ]
+   }
+  ],
+  "usage_note_ja": "register for より気軽な言い方。",
+  "similar_ja": [
+   {
+    "phrase": "register for",
+    "note_ja": "「登録する」"
+   },
+   {
+    "phrase": "enrol in",
+    "note_ja": "「入学する、登録する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "register for"
+  ]
+ },
+ {
+  "phrase": "social science",
+  "extra_examples": [
+   {
+    "en": "Economics is a social science.",
+    "ja": "経済学は社会科学だ。",
+    "ja_highlight": [
+     "社会科学"
+    ]
+   },
+   {
+    "en": "She studies social science at university.",
+    "ja": "彼女は大学で社会科学を学んでいる。",
+    "ja_highlight": [
+     "社会科学"
+    ]
+   }
+  ],
+  "usage_note_ja": "複数形 the social sciences でも使う。",
+  "similar_ja": [
+   {
+    "phrase": "natural science",
+    "note_ja": "「自然科学」"
+   },
+   {
+    "phrase": "the humanities",
+    "note_ja": "「人文科学」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "natural science",
+   "the humanities"
+  ]
+ },
+ {
+  "phrase": "social security number",
+  "extra_examples": [
+   {
+    "en": "You need a social security number to work in the US.",
+    "ja": "アメリカで働くには社会保障番号が必要だ。",
+    "ja_highlight": [
+     "社会保障番号"
+    ]
+   },
+   {
+    "en": "Never share your social security number online.",
+    "ja": "社会保障番号をネットで人に教えないで。",
+    "ja_highlight": [
+     "社会保障番号"
+    ]
+   }
+  ],
+  "usage_note_ja": "SSN と略す。日本のマイナンバーに近い。",
+  "similar_ja": [
+   {
+    "phrase": "national insurance number",
+    "note_ja": "イギリスの「国民保険番号」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "state university",
+  "extra_examples": [
+   {
+    "en": "She goes to a state university in Ohio.",
+    "ja": "彼女はオハイオの州立大学に通っている。",
+    "ja_highlight": [
+     "州立大学"
+    ]
+   },
+   {
+    "en": "State universities are cheaper for residents.",
+    "ja": "州立大学は州の住民には安い。",
+    "ja_highlight": [
+     "州立大学"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの大学の種類。",
+  "similar_ja": [
+   {
+    "phrase": "private university",
+    "note_ja": "「私立大学」"
+   },
+   {
+    "phrase": "community college",
+    "note_ja": "「公立2年制大学」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "residency requirement"
+  ]
+ },
+ {
+  "phrase": "student union",
+  "extra_examples": [
+   {
+    "en": "Let's meet at the student union.",
+    "ja": "学生会館で会おう。",
+    "ja_highlight": [
+     "学生会館"
+    ]
+   },
+   {
+    "en": "The student union has a café and a bookshop.",
+    "ja": "学生会館にはカフェと本屋がある。",
+    "ja_highlight": [
+     "学生会館"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスでは「学生自治会」の意味でもよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "student council",
+    "note_ja": "「生徒会」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "summer school",
+  "extra_examples": [
+   {
+    "en": "I'm taking a maths class at summer school.",
+    "ja": "夏学期に数学の授業を取っている。",
+    "ja_highlight": [
+     "夏学期"
+    ]
+   },
+   {
+    "en": "He went to summer school in Oxford.",
+    "ja": "彼はオックスフォードの夏期講座に通った。",
+    "ja_highlight": [
+     "夏期講座"
+    ]
+   }
+  ],
+  "usage_note_ja": "語学などの「夏期講座」の意味でもよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "summer session",
+    "note_ja": "「夏学期」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "summer vacation"
+  ]
+ },
+ {
+  "phrase": "teaching assistant",
+  "extra_examples": [
+   {
+    "en": "The teaching assistant marked our essays.",
+    "ja": "授業助手が私たちの作文を採点した。",
+    "ja_highlight": [
+     "授業助手"
+    ]
+   },
+   {
+    "en": "She works as a teaching assistant while doing her PhD.",
+    "ja": "彼女は博士課程の間TAとして働いている。",
+    "ja_highlight": [
+     "TA"
+    ]
+   }
+  ],
+  "usage_note_ja": "普通は TA と言う。イギリスの小学校では先生を手伝う大人を指す。",
+  "similar_ja": [
+   {
+    "phrase": "graduate assistant",
+    "note_ja": "「大学院生助手」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "graduate assistant"
+  ]
+ },
+ {
+  "phrase": "term paper",
+  "extra_examples": [
+   {
+    "en": "My term paper is due on Friday.",
+    "ja": "学期末レポートの締め切りは金曜だ。",
+    "ja_highlight": [
+     "学期末レポート"
+    ]
+   },
+   {
+    "en": "I stayed up all night writing my term paper.",
+    "ja": "学期末レポートを書いて徹夜した。",
+    "ja_highlight": [
+     "学期末レポート"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの言い方。",
+  "similar_ja": [
+   {
+    "phrase": "research paper",
+    "note_ja": "「研究論文」"
+   },
+   {
+    "phrase": "essay",
+    "note_ja": "「小論文」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "research paper"
+  ]
+ },
+ {
+  "phrase": "the humanities",
+  "extra_examples": [
+   {
+    "en": "She teaches in the humanities department.",
+    "ja": "彼女は人文科学の学部で教えている。",
+    "ja_highlight": [
+     "人文科学"
+    ]
+   },
+   {
+    "en": "Fewer students are studying the humanities.",
+    "ja": "人文科学を学ぶ学生が減っている。",
+    "ja_highlight": [
+     "人文科学"
+    ]
+   }
+  ],
+  "usage_note_ja": "普通は複数形で the をつける。",
+  "similar_ja": [
+   {
+    "phrase": "social science",
+    "note_ja": "「社会科学」"
+   },
+   {
+    "phrase": "liberal arts",
+    "note_ja": "「一般教養」"
+   }
+  ],
+  "origin_ja": "ラテン語の humanitas（人間らしさ、教養）から。",
+  "related_phrases": [
+   "social science",
+   "liberal arts"
+  ]
+ },
+ {
+  "phrase": "undeclared major",
+  "extra_examples": [
+   {
+    "en": "I'm still an undeclared major.",
+    "ja": "私はまだ専攻未定だ。",
+    "ja_highlight": [
+     "専攻未定"
+    ]
+   },
+   {
+    "en": "Many first-year students are undeclared majors.",
+    "ja": "1年生の多くは専攻未定だ。",
+    "ja_highlight": [
+     "専攻未定"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの大学の用語。I'm undeclared. とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "double major",
+    "note_ja": "「二重専攻」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "double major"
+  ]
+ },
+ {
+  "phrase": "upper-division course",
+  "extra_examples": [
+   {
+    "en": "Upper-division courses are for third- and fourth-year students.",
+    "ja": "上級課程科目は3・4年生向けだ。",
+    "ja_highlight": [
+     "上級課程科目"
+    ]
+   },
+   {
+    "en": "I took three upper-division courses this term.",
+    "ja": "今学期は上級課程科目を三つ取った。",
+    "ja_highlight": [
+     "上級課程科目"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカの大学の用語。",
+  "similar_ja": [
+   {
+    "phrase": "lower-division course",
+    "note_ja": "「下級課程科目」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "lower-division course"
+  ]
+ },
+ {
+  "phrase": "used book",
+  "extra_examples": [
+   {
+    "en": "I buy used books online.",
+    "ja": "ネットで中古本を買う。",
+    "ja_highlight": [
+     "中古本"
+    ]
+   },
+   {
+    "en": "Used books are much cheaper.",
+    "ja": "中古本はずっと安い。",
+    "ja_highlight": [
+     "中古本"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスでは second-hand book とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "second-hand book",
+    "note_ja": "イギリスの「古本」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "second-hand bookshop"
+  ]
+ },
+ {
+  "phrase": "clean something up",
+  "extra_examples": [
+   {
+    "en": "Clean up your room before dinner.",
+    "ja": "夕食の前に部屋を片付けて。",
+    "ja_highlight": [
+     "片付け"
+    ]
+   },
+   {
+    "en": "Volunteers cleaned up the beach.",
+    "ja": "ボランティアが浜辺を掃除した。",
+    "ja_highlight": [
+     "掃除した"
+    ]
+   }
+  ],
+  "usage_note_ja": "「（悪い状態を）一掃する」の意味でも使う（clean up the city）。",
+  "similar_ja": [
+   {
+    "phrase": "tidy up",
+    "note_ja": "イギリスの「片付ける」"
+   },
+   {
+    "phrase": "clear up",
+    "note_ja": "「片付ける」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "tidy up"
+  ]
+ },
+ {
+  "phrase": "drop someone off",
+  "extra_examples": [
+   {
+    "en": "Can you drop me off at the station?",
+    "ja": "駅まで送ってくれる？",
+    "ja_highlight": [
+     "送って"
+    ]
+   },
+   {
+    "en": "I drop the kids off at school every morning.",
+    "ja": "毎朝子どもたちを学校に送り届けている。",
+    "ja_highlight": [
+     "送り届け"
+    ]
+   }
+  ],
+  "usage_note_ja": "迎えに行くのは pick someone up。",
+  "similar_ja": [
+   {
+    "phrase": "pick someone up",
+    "note_ja": "「迎えに行く」反対の意味"
+   },
+   {
+    "phrase": "give someone a lift",
+    "note_ja": "イギリスの「車に乗せる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "pick someone up"
+  ]
+ },
+ {
+  "phrase": "even though",
+  "extra_examples": [
+   {
+    "en": "I went to work even though I was ill.",
+    "ja": "具合が悪かったにもかかわらず仕事に行った。",
+    "ja_highlight": [
+     "にもかかわらず"
+    ]
+   },
+   {
+    "en": "Even though it was raining, we had fun.",
+    "ja": "雨だったけど楽しかった。",
+    "ja_highlight": [
+     "けど"
+    ]
+   }
+  ],
+  "usage_note_ja": "even if は「たとえ〜でも」で仮定の話。even though は事実の話。",
+  "similar_ja": [
+   {
+    "phrase": "although",
+    "note_ja": "「〜だけれども」"
+   },
+   {
+    "phrase": "even if",
+    "note_ja": "「たとえ〜でも」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "even if"
+  ]
+ },
+ {
+  "phrase": "give someone the creeps",
+  "extra_examples": [
+   {
+    "en": "That old house gives me the creeps.",
+    "ja": "あの古い家にはぞっとする。",
+    "ja_highlight": [
+     "ぞっと"
+    ]
+   },
+   {
+    "en": "He gives me the creeps.",
+    "ja": "あの人は気味が悪い。",
+    "ja_highlight": [
+     "気味が悪い"
+    ]
+   }
+  ],
+  "usage_note_ja": "気味の悪いものを主語にする。",
+  "similar_ja": [
+   {
+    "phrase": "freak someone out",
+    "note_ja": "「怖がらせる」"
+   },
+   {
+    "phrase": "creepy",
+    "note_ja": "「気味の悪い」"
+   }
+  ],
+  "origin_ja": "creep は「這う」。虫が肌を這うような感じから。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "go bankrupt",
+  "extra_examples": [
+   {
+    "en": "The company went bankrupt last year.",
+    "ja": "その会社は去年倒産した。",
+    "ja_highlight": [
+     "倒産"
+    ]
+   },
+   {
+    "en": "He went bankrupt after the business failed.",
+    "ja": "事業に失敗して彼は破産した。",
+    "ja_highlight": [
+     "破産した"
+    ]
+   }
+  ],
+  "usage_note_ja": "go bust（くだけた言い方）もよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "go bust",
+    "note_ja": "「つぶれる」くだけた言い方"
+   },
+   {
+    "phrase": "go under",
+    "note_ja": "「つぶれる」"
+   }
+  ],
+  "origin_ja": "イタリア語の banca rotta（壊れた台）から。両替商が破産すると台を壊されたことから。",
+  "related_phrases": []
+ },
+ {
+  "phrase": "go for it",
+  "extra_examples": [
+   {
+    "en": "If you want the job, go for it!",
+    "ja": "その仕事がしたいなら、やってみなよ！",
+    "ja_highlight": [
+     "やってみ"
+    ]
+   },
+   {
+    "en": "I decided to go for it and apply.",
+    "ja": "思い切って応募することにした。",
+    "ja_highlight": [
+     "思い切って"
+    ]
+   }
+  ],
+  "usage_note_ja": "人の背中を押すときの決まり文句。",
+  "similar_ja": [
+   {
+    "phrase": "give it a go",
+    "note_ja": "「やってみる」"
+   },
+   {
+    "phrase": "give it a shot",
+    "note_ja": "「試してみる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "give something a go"
+  ]
+ },
+ {
+  "phrase": "hold someone back",
+  "extra_examples": [
+   {
+    "en": "Fear of failure is holding you back.",
+    "ja": "失敗への恐れがあなたの成長を妨げている。",
+    "ja_highlight": [
+     "妨げ"
+    ]
+   },
+   {
+    "en": "Don't let anyone hold you back.",
+    "ja": "誰にも邪魔させないで。",
+    "ja_highlight": [
+     "邪魔させない"
+    ]
+   }
+  ],
+  "usage_note_ja": "「（感情を）抑える」の意味もある（hold back tears）。",
+  "similar_ja": [
+   {
+    "phrase": "stand in someone's way",
+    "note_ja": "「〜の邪魔をする」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "landing page",
+  "extra_examples": [
+   {
+    "en": "The ad links to a landing page.",
+    "ja": "その広告はランディングページにつながっている。",
+    "ja_highlight": [
+     "ランディングページ"
+    ]
+   },
+   {
+    "en": "We redesigned our landing page.",
+    "ja": "ランディングページを作り直した。",
+    "ja_highlight": [
+     "ランディングページ"
+    ]
+   }
+  ],
+  "usage_note_ja": "マーケティングの用語。LP と略す。",
+  "similar_ja": [
+   {
+    "phrase": "home page",
+    "note_ja": "「トップページ」"
+   }
+  ],
+  "origin_ja": "訪問者が最初に「着陸する（land）」ページという意味。",
+  "related_phrases": [
+   "social media"
+  ]
+ },
+ {
+  "phrase": "over time",
+  "extra_examples": [
+   {
+    "en": "Your English will improve over time.",
+    "ja": "英語は時間とともに上達する。",
+    "ja_highlight": [
+     "時間とともに"
+    ]
+   },
+   {
+    "en": "Over time, they became friends.",
+    "ja": "だんだん二人は友だちになった。",
+    "ja_highlight": [
+     "だんだん"
+    ]
+   }
+  ],
+  "usage_note_ja": "1語の overtime は「残業」で別の意味。",
+  "similar_ja": [
+   {
+    "phrase": "gradually",
+    "note_ja": "「徐々に」"
+   },
+   {
+    "phrase": "in the long run",
+    "note_ja": "「長い目で見れば」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "in the long run"
+  ]
+ },
+ {
+  "phrase": "pull out",
+  "extra_examples": [
+   {
+    "en": "They pulled out of the deal at the last minute.",
+    "ja": "彼らは土壇場でその取引から手を引いた。",
+    "ja_highlight": [
+     "手を引"
+    ]
+   },
+   {
+    "en": "The army pulled out of the city.",
+    "ja": "軍はその街から撤退した。",
+    "ja_highlight": [
+     "撤退した"
+    ]
+   }
+  ],
+  "usage_note_ja": "「（車が）道に出る」の意味もある。",
+  "similar_ja": [
+   {
+    "phrase": "back out",
+    "note_ja": "「手を引く」"
+   },
+   {
+    "phrase": "withdraw",
+    "note_ja": "「撤退する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "back out"
+  ]
+ },
+ {
+  "phrase": "social media",
+  "extra_examples": [
+   {
+    "en": "She spends hours on social media.",
+    "ja": "彼女はソーシャルメディアに何時間も使っている。",
+    "ja_highlight": [
+     "ソーシャルメディア"
+    ]
+   },
+   {
+    "en": "I saw it on social media.",
+    "ja": "SNSで見た。",
+    "ja_highlight": [
+     "SNS"
+    ]
+   }
+  ],
+  "usage_note_ja": "英語では SNS はあまり言わず social media と言う。",
+  "similar_ja": [
+   {
+    "phrase": "social networking site",
+    "note_ja": "「SNS」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "go viral"
+  ]
+ },
+ {
+  "phrase": "stop by",
+  "extra_examples": [
+   {
+    "en": "I'll stop by your office later.",
+    "ja": "あとで事務所に立ち寄るよ。",
+    "ja_highlight": [
+     "立ち寄る"
+    ]
+   },
+   {
+    "en": "Stop by for a coffee sometime.",
+    "ja": "今度コーヒーを飲みに寄ってね。",
+    "ja_highlight": [
+     "寄って"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスでは pop in や call in とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "pop in",
+    "note_ja": "イギリスの「ちょっと寄る」"
+   },
+   {
+    "phrase": "drop by",
+    "note_ja": "「立ち寄る」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "pop in"
+  ]
+ },
+ {
+  "phrase": "be good at something",
+  "extra_examples": [
+   {
+    "en": "She's good at maths.",
+    "ja": "彼女は数学が得意だ。",
+    "ja_highlight": [
+     "得意だ"
+    ]
+   },
+   {
+    "en": "I'm not good at remembering names.",
+    "ja": "名前を覚えるのが得意じゃない。",
+    "ja_highlight": [
+     "得意"
+    ]
+   }
+  ],
+  "usage_note_ja": "反対は be bad at something。",
+  "similar_ja": [
+   {
+    "phrase": "be bad at something",
+    "note_ja": "「〜が苦手だ」反対の意味"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "be grateful to someone for something",
+  "extra_examples": [
+   {
+    "en": "I'm grateful to you for your help.",
+    "ja": "あなたの助けに感謝している。",
+    "ja_highlight": [
+     "感謝している"
+    ]
+   },
+   {
+    "en": "We are grateful to everyone for coming.",
+    "ja": "来てくださった皆さんに感謝しています。",
+    "ja_highlight": [
+     "感謝しています"
+    ]
+   }
+  ],
+  "usage_note_ja": "thankful より丁寧で気持ちがこもる。",
+  "similar_ja": [
+   {
+    "phrase": "be thankful",
+    "note_ja": "「ありがたく思う」"
+   },
+   {
+    "phrase": "appreciate",
+    "note_ja": "「ありがたく思う」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "birth certificate",
+  "extra_examples": [
+   {
+    "en": "You need your birth certificate to get a passport.",
+    "ja": "パスポートを取るには出生証明書が必要だ。",
+    "ja_highlight": [
+     "出生証明書"
+    ]
+   },
+   {
+    "en": "Her name is spelled differently on her birth certificate.",
+    "ja": "出生証明書では彼女の名前のつづりが違う。",
+    "ja_highlight": [
+     "出生証明書"
+    ]
+   }
+  ],
+  "usage_note_ja": "日本の戸籍謄本の英訳にも使うことがある。",
+  "similar_ja": [
+   {
+    "phrase": "passport",
+    "note_ja": "「パスポート」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "delaying tactic",
+  "extra_examples": [
+   {
+    "en": "The long speech was just a delaying tactic.",
+    "ja": "その長い演説は時間稼ぎの策にすぎなかった。",
+    "ja_highlight": [
+     "時間稼ぎの策"
+    ]
+   },
+   {
+    "en": "Asking for more documents was a delaying tactic.",
+    "ja": "書類を追加で求めたのは時間稼ぎだった。",
+    "ja_highlight": [
+     "時間稼ぎ"
+    ]
+   }
+  ],
+  "usage_note_ja": "複数形 delaying tactics でよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "stalling",
+    "note_ja": "「引き延ばし」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "do badly in something",
+  "extra_examples": [
+   {
+    "en": "I did badly in the exam.",
+    "ja": "試験はうまくいかなかった。",
+    "ja_highlight": [
+     "うまくいかな"
+    ]
+   },
+   {
+    "en": "The party did badly in the election.",
+    "ja": "その党は選挙で振るわなかった。",
+    "ja_highlight": [
+     "振るわなかった"
+    ]
+   }
+  ],
+  "usage_note_ja": "反対は do well in something。",
+  "similar_ja": [
+   {
+    "phrase": "do well in something",
+    "note_ja": "「〜でうまくいく」反対の意味"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "feel sorry for someone",
+  "extra_examples": [
+   {
+    "en": "I feel sorry for him.",
+    "ja": "彼を気の毒に思う。",
+    "ja_highlight": [
+     "気の毒に思う"
+    ]
+   },
+   {
+    "en": "Stop feeling sorry for yourself.",
+    "ja": "自分を哀れむのはやめて。",
+    "ja_highlight": [
+     "自分を哀れむ"
+    ]
+   }
+  ],
+  "usage_note_ja": "feel sorry for yourself は「自分を哀れむ、くよくよする」。",
+  "similar_ja": [
+   {
+    "phrase": "pity",
+    "note_ja": "「哀れむ」"
+   },
+   {
+    "phrase": "sympathise with",
+    "note_ja": "「同情する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "jump out at someone",
+  "extra_examples": [
+   {
+    "en": "A man jumped out at me from behind the door.",
+    "ja": "ドアの陰から男が私に向かって飛び出してきた。",
+    "ja_highlight": [
+     "飛び出"
+    ]
+   },
+   {
+    "en": "The mistake jumped out at me.",
+    "ja": "その間違いがすぐ目についた。",
+    "ja_highlight": [
+     "目についた"
+    ]
+   }
+  ],
+  "usage_note_ja": "物が主語だと「すぐ目につく」の意味になる。",
+  "similar_ja": [
+   {
+    "phrase": "leap out",
+    "note_ja": "「飛び出す」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "keep a diary",
+  "extra_examples": [
+   {
+    "en": "I've kept a diary since I was ten.",
+    "ja": "10歳のときから日記をつけている。",
+    "ja_highlight": [
+     "日記をつけ"
+    ]
+   },
+   {
+    "en": "Keeping a diary helps me think.",
+    "ja": "日記をつけると考えが整理できる。",
+    "ja_highlight": [
+     "日記をつける"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカでは keep a journal とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "keep a journal",
+    "note_ja": "「日記をつける」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "keep doing something",
+  "extra_examples": [
+   {
+    "en": "Keep trying and you'll get there.",
+    "ja": "やり続ければできるようになる。",
+    "ja_highlight": [
+     "やり続け"
+    ]
+   },
+   {
+    "en": "He kept calling me all night.",
+    "ja": "彼は一晩中電話をかけ続けてきた。",
+    "ja_highlight": [
+     "かけ続け"
+    ]
+   }
+  ],
+  "usage_note_ja": "「何度も〜する」のいらだちにも使う。",
+  "similar_ja": [
+   {
+    "phrase": "carry on doing something",
+    "note_ja": "「〜し続ける」"
+   },
+   {
+    "phrase": "keep at something",
+    "note_ja": "「根気よく続ける」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "keep at something"
+  ]
+ },
+ {
+  "phrase": "kick someone out",
+  "extra_examples": [
+   {
+    "en": "His landlord kicked him out.",
+    "ja": "大家が彼を追い出した。",
+    "ja_highlight": [
+     "追い出"
+    ]
+   },
+   {
+    "en": "She was kicked out of school.",
+    "ja": "彼女は退学になった。",
+    "ja_highlight": [
+     "退学"
+    ]
+   }
+  ],
+  "usage_note_ja": "受け身 be kicked out of で「〜を追い出される」。",
+  "similar_ja": [
+   {
+    "phrase": "throw someone out",
+    "note_ja": "「追い出す」"
+   },
+   {
+    "phrase": "get rid of something",
+    "note_ja": "「取り除く」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "get rid of something"
+  ]
+ },
+ {
+  "phrase": "look up to someone",
+  "extra_examples": [
+   {
+    "en": "I've always looked up to my older sister.",
+    "ja": "ずっと姉を尊敬してきた。",
+    "ja_highlight": [
+     "尊敬"
+    ]
+   },
+   {
+    "en": "Kids look up to sports stars.",
+    "ja": "子どもはスポーツ選手に憧れる。",
+    "ja_highlight": [
+     "憧れる"
+    ]
+   }
+  ],
+  "usage_note_ja": "反対は look down on someone（見下す）。",
+  "similar_ja": [
+   {
+    "phrase": "admire",
+    "note_ja": "「尊敬する」"
+   },
+   {
+    "phrase": "look down on someone",
+    "note_ja": "「見下す」反対の意味"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "manage to do something",
+  "extra_examples": [
+   {
+    "en": "We managed to catch the last train.",
+    "ja": "なんとか終電に間に合った。",
+    "ja_highlight": [
+     "なんとか"
+    ]
+   },
+   {
+    "en": "Did you manage to finish the report?",
+    "ja": "報告書はなんとか終わった？",
+    "ja_highlight": [
+     "なんとか"
+    ]
+   }
+  ],
+  "usage_note_ja": "過去の1回の成功には could ではなく managed to を使う。",
+  "similar_ja": [
+   {
+    "phrase": "succeed in doing something",
+    "note_ja": "「〜に成功する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "name someone after someone",
+  "extra_examples": [
+   {
+    "en": "They named their son after his grandfather.",
+    "ja": "彼らは息子を祖父にちなんで名付けた。",
+    "ja_highlight": [
+     "ちなんで"
+    ]
+   },
+   {
+    "en": "The street is named after a famous poet.",
+    "ja": "その通りは有名な詩人にちなんで名付けられている。",
+    "ja_highlight": [
+     "ちなんで"
+    ]
+   }
+  ],
+  "usage_note_ja": "アメリカでは name for someone とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "call someone after someone",
+    "note_ja": "「〜にちなんで呼ぶ」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "rake something up",
+  "extra_examples": [
+   {
+    "en": "We raked up the leaves in the garden.",
+    "ja": "庭の落ち葉をかき集めた。",
+    "ja_highlight": [
+     "かき集め"
+    ]
+   },
+   {
+    "en": "Why rake up the past?",
+    "ja": "なぜ昔のことを蒸し返すの？",
+    "ja_highlight": [
+     "蒸し返す"
+    ]
+   }
+  ],
+  "usage_note_ja": "rake up the past（昔の嫌なことを蒸し返す）の形でもよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "dig something up",
+    "note_ja": "「掘り起こす」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "recommend that someone do something",
+  "extra_examples": [
+   {
+    "en": "The doctor recommended that I rest.",
+    "ja": "医師は私に休むよう勧めた。",
+    "ja_highlight": [
+     "勧め"
+    ]
+   },
+   {
+    "en": "I recommend that you book early.",
+    "ja": "早めに予約するよう勧めます。",
+    "ja_highlight": [
+     "勧めます"
+    ]
+   }
+  ],
+  "usage_note_ja": "that節の動詞は原形。イギリスでは should を入れることも多い。",
+  "similar_ja": [
+   {
+    "phrase": "suggest that someone do something",
+    "note_ja": "「〜するよう提案する」"
+   },
+   {
+    "phrase": "advise someone to do something",
+    "note_ja": "「〜するよう助言する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "recommend something to someone"
+  ]
+ },
+ {
+  "phrase": "stop doing something",
+  "extra_examples": [
+   {
+    "en": "I stopped eating sugar.",
+    "ja": "砂糖を食べるのをやめた。",
+    "ja_highlight": [
+     "やめ"
+    ]
+   },
+   {
+    "en": "Stop talking and listen.",
+    "ja": "しゃべるのをやめて聞いて。",
+    "ja_highlight": [
+     "やめ"
+    ]
+   }
+  ],
+  "usage_note_ja": "stop to do は「〜するために立ち止まる」で意味が違う。",
+  "similar_ja": [
+   {
+    "phrase": "give something up",
+    "note_ja": "「やめる」"
+   },
+   {
+    "phrase": "quit",
+    "note_ja": "「やめる」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "give something up"
+  ]
+ },
+ {
+  "phrase": "take a strange turn",
+  "extra_examples": [
+   {
+    "en": "The conversation took a strange turn.",
+    "ja": "会話が妙な展開になった。",
+    "ja_highlight": [
+     "妙な展開にな"
+    ]
+   },
+   {
+    "en": "Things took a strange turn after midnight.",
+    "ja": "真夜中を過ぎて事態は奇妙な方向に進んだ。",
+    "ja_highlight": [
+     "奇妙な方向に進んだ"
+    ]
+   }
+  ],
+  "usage_note_ja": "take a turn for the worse（悪化する）もよく使う。",
+  "similar_ja": [
+   {
+    "phrase": "take a turn for the worse",
+    "note_ja": "「悪化する」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": []
+ },
+ {
+  "phrase": "talk nonsense",
+  "extra_examples": [
+   {
+    "en": "Don't talk nonsense!",
+    "ja": "でたらめを言わないで！",
+    "ja_highlight": [
+     "でたらめを言"
+    ]
+   },
+   {
+    "en": "He was talking nonsense after a few drinks.",
+    "ja": "彼は少し飲むと適当なことを言っていた。",
+    "ja_highlight": [
+     "適当なことを言って"
+    ]
+   }
+  ],
+  "usage_note_ja": "イギリスでは talk rubbish や talk rot とも言う。",
+  "similar_ja": [
+   {
+    "phrase": "talk rubbish",
+    "note_ja": "イギリスの「くだらないことを言う」"
+   }
+  ],
+  "origin_ja": null,
+  "related_phrases": [
+   "talk rubbish"
+  ]
+ }
+]
