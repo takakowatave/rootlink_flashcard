@@ -46,6 +46,15 @@ const GRAMMAR_TAG_LABELS_JA: Record<string, string> = {
   'formal': '改まった表現',
 }
 
+// 分野ラベル（dictionary_cache の senses[].domains）。分野を増やすときはここに足す
+export const DOMAIN_LABELS: Record<string, { ja: string; en: string }> = {
+  computing: { ja: 'IT', en: 'IT' },
+  business: { ja: 'ビジネス', en: 'Business' },
+  medicine: { ja: '医療', en: 'Medicine' },
+  law: { ja: '法律', en: 'Law' },
+  finance: { ja: '金融', en: 'Finance' },
+}
+
 // 位相ラベル（口語・軽蔑的など）のコード。補足がある意味では、補足の囲みの見出しとして使う
 export const REGISTER_TAGS = new Set([
   'informal', 'slang', 'vulgar_slang', 'vulgar slang', 'derogatory', 'offensive', 'dated', 'archaic', 'formal',
@@ -65,6 +74,9 @@ export function getDisplayedGrammarTag(
   tag: string,
   displayLocale: DisplayLocale
 ): string {
+  const domain = DOMAIN_LABELS[normalizeGrammarTag(tag)]
+  if (domain) return domain[displayLocale]
+
   if (displayLocale === 'en') {
     return tag.replace(/_/g, ' ')
   }
